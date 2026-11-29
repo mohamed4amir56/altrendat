@@ -4,13 +4,13 @@
   "name_en": "Worldwide",
   "lang": "en",
   "flag": "🌐",
-  "generated_at": "2026-11-29T10:24:55.127606+00:00",
+  "generated_at": "2026-11-29T10:31:41.766588+00:00",
   "day": "2026-11-29",
   "trends": [
     {
       "title": "aus vs eng",
-      "traffic": "+66000",
-      "traffic_num": 66000,
+      "traffic": "+68000",
+      "traffic_num": 68000,
       "published": "Sun, 29 Nov 2026 00:00:00 -0800",
       "image": "",
       "image_source": "",
@@ -863,8 +863,8 @@
     },
     {
       "title": "weather winter storm warning",
-      "traffic": "+10700",
-      "traffic_num": 10700,
+      "traffic": "+13100",
+      "traffic_num": 13100,
       "published": "Sat, 28 Nov 2026 23:40:00 -0800",
       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8ExNdTaTscchKXQRdOyY_3FkdZjhLukfYaIDa7VKWiFa8ETD93jGrqLqMR8U",
       "image_source": "9News",
@@ -1052,6 +1052,17 @@
           "og_desc": "CARPINTERIA, Calif. (KEYT) Some people headed to the beach to watch the latest high tide. It happened just after 10:30 on Friday morning. It wasn't",
           "og_image": "https://keyt.b-cdn.net/2021/11/Weather-Generic.png",
           "ok": true
+        },
+        {
+          "title": "UPDATE: The high surf advisory for Malibu Coast and Los Angeles is anticipated to expire at 4 p.m.",
+          "url": "https://www.fresnobee.com/news/weather-news/article318286437.html",
+          "source": "Fresno Bee",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPxoSGDQeK-tKeZP_wO9P0PLu1_Yg2WV271k-UAUJcKaf4euLDFXb2mzVvfls",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "TimeoutError"
         }
       ],
       "geos": [
@@ -3409,10 +3420,11 @@
           "url": "https://demokratis.co.id/en/scarecrow-pacino-hackman-collaboration",
           "source": "Demokratis.co.id",
           "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQg0Q28X1QgC-YKXg7cmzAtoNvdzIY0QECO-mKQfwc8mhrk1iAAmTy6rLpLIqk",
-          "og_title": "Scarecrow Highlights Pacino and Hackman's Only Film Collaboration",
-          "og_desc": "Jerry Schatzberg's Scarecrow brought Al Pacino and Gene Hackman together in 1972 despite their contrasting acting styles and awkward relationship.",
-          "og_image": "https://cdn.demokratis.co.id/media/images/2026/11/xdWNVVG8Ue.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
-          "ok": true
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
         },
         {
           "title": "In 1972, Al Pacino and Gene Hackman worked together for the only time and made a masterpiece. They couldn’t stand each other",

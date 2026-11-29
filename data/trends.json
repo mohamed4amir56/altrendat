@@ -5,7 +5,7 @@
     "name_en": "Worldwide",
     "lang": "en",
     "flag": "🌐",
-    "generated_at": "2026-11-29T19:15:51.134924+00:00",
+    "generated_at": "2026-11-29T19:31:27.444154+00:00",
     "day": "2026-11-29",
     "trends": [
       {
@@ -13,39 +13,40 @@
         "traffic": "50000+",
         "traffic_num": 50000,
         "published": "Sun, 29 Nov 2026 11:00:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR55cgNEpBfcEf991mJxFRqcJyBImu2M5zAiO9wzdBpenCgxIUf4m_WCqSx9aA",
-        "image_source": "MyNorthwest.com",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8jF7eTtBhs8MDXU-pchyOkF05UgQCTzMl4juvIbuknkCiNMto8u-qFVXrBg8",
+        "image_source": "The New York Times",
         "news": [
           {
-            "title": "Skokomish River expected to flood as heavy rain, wind hit Mason County",
-            "url": "https://mynorthwest.com/pacific-northwest-weather/skokomish-river/4304687",
-            "source": "MyNorthwest.com",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR55cgNEpBfcEf991mJxFRqcJyBImu2M5zAiO9wzdBpenCgxIUf4m_WCqSx9aA",
-            "og_title": "Skokomish River expected to flood as heavy rain, wind hit Mason County - MyNorthwest.com",
-            "og_desc": "The Skokomish River in Mason County is expected to rise above flood stage Wednesday afternoon, with strong winds also forecast.",
-            "og_image": "https://mynorthwest.com/wp-content/uploads/2026/11/Skokomish-River-.jpg",
-            "ok": true
-          },
-          {
-            "title": "When floodwaters rise, will you be ready?",
-            "url": "https://seatacblog.com/2026/11/28/when-floodwaters-rise-will-you-be-ready-2/",
-            "source": "The SeaTac Blog",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRB8JZi4YPOPjacE5UkqRtU8T_7SpLCJCJeg9yxZJ1KW_jt1N_S9XR_Zxm9UJc",
-            "og_title": "When floodwaters rise, will you be ready? | The SeaTac Blog",
-            "og_desc": "SPONSORED: When floodwaters rise, will you be ready? Flooding is Washington’s most common disaster, and flood season is here. Atmospheric rivers a",
-            "og_image": "https://seatacblog.com/wp-content/uploads/2026/11/SKM-KCFloodDistrict120825Post.jpg",
-            "ok": true
-          },
-          {
-            "title": "UPDATE: Mason County placed under a flood warning until early Friday evening",
-            "url": "https://www.thenewstribune.com/news/weather-news/article318254058.html",
-            "source": "Tacoma News Tribune",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWVXmwa_J4nkXgw74m28gAcZZUcsGWB7l0hXwAiyZ4wh2OsatfzY74KJUM5_U",
+            "title": "Powerful Storm Is Poised to Inundate Southern California Next Week",
+            "url": "https://www.nytimes.com/2026/11/28/weather/rain-storm-southern-california.html",
+            "source": "The New York Times",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8jF7eTtBhs8MDXU-pchyOkF05UgQCTzMl4juvIbuknkCiNMto8u-qFVXrBg8",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
             "ok": false,
-            "error": "TimeoutError"
+            "error": "HTTPError"
+          },
+          {
+            "title": "Powerful storm set to bring flooding rain threat to Southern California this week",
+            "url": "https://www.cnn.com/2026/11/29/weather/flooding-storm-southern-california-climate",
+            "source": "CNN",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGuPT0AOYTWayeOFVCjWi1jXinBODjszFNiJayWHhBJ_WgTHM7EJ3h7t6aJj0",
+            "og_title": "Powerful storm set to bring flooding rain threat to Los Angeles and San Diego this week | CNN",
+            "og_desc": "",
+            "og_image": "https://media.cnn.com/api/v1/images/stellar/prod/app-future-radar-pressure-1128.png?c=16x9&q=w_800,c_fill",
+            "ok": true
+          },
+          {
+            "title": "Evacuation warning issued for Malibu due to risk of mudslides",
+            "url": "https://ktla.com/news/local-news/evacuation-warning-issued-for-malibu-due-to-risk-of-mudslides/",
+            "source": "KTLA",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSp6ueFYAysF46a2Jn6E3rhj4rxWpjNqknefWQ_l_SAVRFIMjVq6z-w5MBk1rg",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
           }
         ],
         "geos": [
@@ -54,134 +55,135 @@
         "category": "طقس",
         "icon": "🌤️",
         "color": "#7fd8ff",
-        "reason": "العنوان يطابق: flood",
-        "publishable": true,
+        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+        "publishable": false,
         "card": "cards/world-2026-11-29-flood-watch.png"
       },
       {
-        "title": "vikings",
+        "title": "cricket scores",
         "traffic": "50000+",
         "traffic_num": 50000,
-        "published": "Sun, 29 Nov 2026 10:40:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTd3sRPU_fZTUl8lfp3Zid6sB6iIrF-lRGBWTLCPzongphwh_NPL-aKqGChTsU",
-        "image_source": "Vikings.com",
+        "published": "Sun, 29 Nov 2026 11:00:00 -0800",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREBnd7jwRi6FXpmP11v9-u9r3GQMVxWc7qgoaP_w-A26FkTRSnx6A07A-hSq4",
+        "image_source": "cricket.com.au",
         "news": [
           {
-            "title": "How to Watch, Listen to & Stream Vikings Against Falcons in 2026 Week 12 Game",
-            "url": "https://www.vikings.com/news/how-to-watch-listen-to-stream-falcons-week-12",
-            "source": "Vikings.com",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTd3sRPU_fZTUl8lfp3Zid6sB6iIrF-lRGBWTLCPzongphwh_NPL-aKqGChTsU",
-            "og_title": "How to Watch, Listen to & Stream Vikings Against Falcons in 2026 Week 12 Game",
-            "og_desc": "",
-            "og_image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/vikings/x5izjpfq52vpwr5s948c",
+            "title": "England surge to series win despite Marsh's emotional ton",
+            "url": "https://www.cricket.com.au/news/4616082/match-report-australia-england-fourth-t20-international-scg-mitch-marsh-century-curran-crocombe",
+            "source": "cricket.com.au",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREBnd7jwRi6FXpmP11v9-u9r3GQMVxWc7qgoaP_w-A26FkTRSnx6A07A-hSq4",
+            "og_title": "England surge to series win despite Marsh's emotional ton | cricket.com.au",
+            "og_desc": "Australia captain plays an all-time innings but finds little support as visitors take unassailable...",
+            "og_image": "https://resources.cricket-australia.pulselive.com/cricket-australia/photo/2026/11/29/d3ea09ef-256c-49ca-9dee-9a101cb5da1d/marsh-100.jpg",
             "ok": true
           },
           {
-            "title": "Kirk Cousins TD to T.J. Hockenson gives Vikings 14-0 lead",
-            "url": "https://sports.yahoo.com/nfl/articles/kirk-cousins-td-t-j-182759431.html",
-            "source": "Yahoo Sports",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYA4MpF1VlWFIjAydDtOP1kPzeeNhnxbMnneDo9bvuVkHbF1dzu8NFCzDKXfA",
-            "og_title": "Kirk Cousins TD to T.J. Hockenson gives Vikings 14-0 lead",
-            "og_desc": "Welcome back to Minneapolis, Kirk Cousins.",
-            "og_image": "https://s.yimg.com/lo/mysterio/api/6685998a0cfde5f13abd294d0a0ea0c58324f15ba59ad561433d5a1ee12bdaaa/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2Fd796b19cc430c2b119f6c1f7934e3233.jpg",
+            "title": "OVER AND OUT! Marsh's career-best not enough as Poms clinch series in final-over thriller",
+            "url": "https://www.foxsports.com.au/en-AU/news/cricket/cricket-2026-australia-vs-england-third-t20i-match-report-and-final-scores-blog-who-won-mitch-marsh-century/13762tk9k18ni1ariqe2u2jp4g",
+            "source": "Fox Sports",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmNuBOggEHdpYvsJyBA-JI4n4deXuD9JjpLtFzoz9_fbAPR1spnsePQGKZapc",
+            "og_title": "OVER AND OUT! Marsh's career-best not enough as Poms clinch series in final-over thriller",
+            "og_desc": "A full match report from Australia and England's Fourth T20I at the SCG. Read more at foxsports.com.au.",
+            "og_image": "https://images.daznservices.com/di/library/foxtel_news/3b/20/mitchell-marsh-reacts-and-henry-crocombe-celebrates_198lx8abiav031vkgbvqvctckg.jpg?t=697940114",
             "ok": true
           },
           {
-            "title": "Falcons, Kirk Cousins reunite in Minnesota",
-            "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-kirk-cousins-reunite-in-minnesota",
-            "source": "NBC Sports",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGSxN59_-27XjVzH6KPicL2RHwQ3iMe_dw6zMHaZSLeU451gzDIVxjWlGIjTc",
-            "og_title": "Falcons, Kirk Cousins reunite in Minnesota",
-            "og_desc": "More than 37 months since quarterback Kirk Cousins last played a Vikings game in Minnesota, he'll return in purple to U.S.",
-            "og_image": "https://nbcsports.brightspotcdn.com/dims4/default/8674d00/2147483647/strip/true/crop/4074x2292+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2F6c%2F4ab0cfca4a8b9cf69153341dd200%2F2026-11-29t152118z-1123358730-mt1usatoday30472499-rtrmadp-3-nfl-atlanta-falcons-at-minnesota-vikings.jpg",
+            "title": "Australia v England: Henry Crocombe holds nerve at the death to help tourists secure T20 series 3-1 with one to play",
+            "url": "https://www.bbc.com/sport/cricket/articles/c8752qglyp5xo",
+            "source": "BBC",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2rMqkayLWBbvUPVWwutU9EE-SfPY6XnnMmNPh7pvq-WvSX7MLfY30VPcBcsw",
+            "og_title": "Australia v England: Henry Crocombe holds nerve at the death to help tourists secure T20 series 3-1 with one to play",
+            "og_desc": "Henry Crocombe holds his nerve at the death as England beat Australia by seven runs in a thrilling fourth T20 international to clinch the series 3-1 with one match to play.",
+            "og_image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/7c60/live/94a2d840-ebee-11f1-a094-5fdc692f3e33.jpg",
             "ok": true
           }
         ],
         "geos": [
-          "US"
+          "AU"
         ],
-        "category": "رياضة",
-        "icon": "⚽",
-        "color": "#3ddc97",
-        "reason": "الأخبار تطابق: game",
-        "publishable": true,
-        "card": "cards/world-2026-11-29-vikings.png"
+        "category": "حوادث وقضايا",
+        "icon": "⛔",
+        "color": "#ff6b6b",
+        "reason": "ورد لفظ حسّاس: death",
+        "publishable": false,
+        "card": "cards/world-2026-11-29-cricket-scores.png"
       },
       {
-        "title": "sekhukhune united f.c. vs siwelele f.c. standings",
+        "title": "what cancer did kate middleton have",
         "traffic": "10000+",
         "traffic_num": 10000,
-        "published": "Sun, 29 Nov 2026 10:10:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
+        "published": "Sun, 29 Nov 2026 10:40:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3SXwpqCPeMAhJGUbIkk3GDl-zN50qfKUr1r9NsiC9GLYIrr-8boqARgdHLHU",
         "image_source": "BBC",
         "news": [
           {
-            "title": "Sekhukhune United vs Siwelele: South Africa PSL stats & head-to-head",
-            "url": "https://www.bbc.com/sport/football/live/cm9q8xwxqx9pt",
+            "title": "Catherine's emotional cancer documentary strips away the stiff upper lip",
+            "url": "https://www.bbc.co.uk/news/articles/c6zxvy9j0wpjo",
             "source": "BBC",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
-            "og_title": "Sekhukhune United vs Siwelele: South Africa PSL stats & head-to-head",
-            "og_desc": "Follow live text commentary, score updates and match stats from Sekhukhune United vs Siwelele in the South Africa PSL",
-            "og_image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/5e08/live/008791f0-4235-11f0-835b-310c7b938e84.jpg",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3SXwpqCPeMAhJGUbIkk3GDl-zN50qfKUr1r9NsiC9GLYIrr-8boqARgdHLHU",
+            "og_title": "Catherine's emotional cancer documentary strips away the stiff upper lip",
+            "og_desc": "The Princess of Wales has made a documentary, Heal, describing her cancer experience in her own words.",
+            "og_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/daa6/live/05399b00-ea84-11f1-99a1-253766e7ad8b.jpg",
             "ok": true
           },
           {
-            "title": "Sekhukhune Leapfrog Chiefs Despite Siwelele Draw",
-            "url": "https://supersport.com/football/news/5537a045-7b0d-44f3-ac4b-318200658740/sekhukhune-leapfrog-chiefs-despite-siwelele-draw",
-            "source": "SuperSport",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTX3yRC-tFvsACzu4ZH1XIeIK46MjuTuRQHkfLY25nPQgwUVgInQp7Uq2WvD5g",
+            "title": "Heal with the Princess of Wales review — quiet candour about cancer",
+            "url": "https://www.thetimes.com/uk/education/article/heal-with-the-princess-of-wales-review-h6j98n3js",
+            "source": "The Times",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2vA0BWRx70x4SKyFwvyzvcway4QYXQE_qWHenFA_LDSYO3vlu_UzlPWYUNA0",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
             "ok": false
           },
           {
-            "title": "Sekhukhune Leapfrog Chiefs Despite Siwelele Draw",
-            "url": "https://supersport.com/football/news/5537a045-7b0d-44f3-ac4b-318200658740/sekhukhune-leapfrog-chiefs-despite-siwelele-draw",
-            "source": "SuperSport",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTX3yRC-tFvsACzu4ZH1XIeIK46MjuTuRQHkfLY25nPQgwUVgInQp7Uq2WvD5g",
+            "title": "'She slipped in and out of consciousness': What we learn about Kate in cancer documentary",
+            "url": "https://news.sky.com/video/kate-princess-of-wales-on-her-cancer-diagnosis-in-new-documentary-clip-13617308",
+            "source": "Sky News",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6Adw9jI5IFrppNi7bypbzbSna5xldTc6t_KhzbEeIv9UtpM5fcyuyJ3yztFg",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
-            "ok": false
+            "ok": false,
+            "error": "HTTPError"
           }
         ],
         "geos": [
-          "ZA"
+          "GB"
         ],
-        "category": "رياضة",
-        "icon": "⚽",
-        "color": "#3ddc97",
-        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+        "category": "حوادث وقضايا",
+        "icon": "⛔",
+        "color": "#ff6b6b",
+        "reason": "ورد لفظ حسّاس: cancer",
         "publishable": false,
-        "card": "cards/world-2026-11-29-sekhukhune-united-fc-vs-siwelele-fc-standings.png"
+        "card": "cards/world-2026-11-29-what-cancer-did-kate-middleton-have.png"
       },
       {
         "title": "arsenal vs man city",
         "traffic": "10000+",
         "traffic_num": 10000,
         "published": "Sun, 29 Nov 2026 07:30:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcCOgXRM5j4tGsYpkP2RFWJqsLv1Pw-T5p6YEAmR6yUU89sdIKJY8TmDxRhHc",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCJJYotf2eAgskXcusROuKmYCSRrGyRny9wZlnAAySnOAp0NdOoFn-TEtMMzg",
         "image_source": "BBC",
         "news": [
           {
             "title": "Arsenal 2-2 Man City: Jurrien Timber rescues point for Gunners in dramatic draw",
             "url": "https://www.bbc.com/sport/football/live/cjr4gwnw4674t",
             "source": "BBC",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcCOgXRM5j4tGsYpkP2RFWJqsLv1Pw-T5p6YEAmR6yUU89sdIKJY8TmDxRhHc",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCJJYotf2eAgskXcusROuKmYCSRrGyRny9wZlnAAySnOAp0NdOoFn-TEtMMzg",
             "og_title": "Arsenal 2-2 Man City: Jurrien Timber rescues point for Gunners in dramatic draw",
             "og_desc": "Reaction as Arsenal and Manchester City draw in a dramatic Premier League encounter which sees the Gunners stay six points clear.",
-            "og_image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/2f1f/live/6003cc10-ec26-11f1-8a8c-2ba7b93aad4a.jpg",
+            "og_image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/7c55/live/d1fd78e0-ec29-11f1-8a8c-2ba7b93aad4a.jpg",
             "ok": true
           },
           {
-            "title": "Late Timber goal rescues Arsenal against Man City",
-            "url": "https://www.channelnewsasia.com/sport/late-timber-goal-rescues-arsenal-against-man-city-6591026",
-            "source": "CNA",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLgfffG2q5-hyXC-pehLZ2XpNEEqaPZAvT95F7IoWrxvjdIVHkHWYae1uPVnM",
-            "og_title": "Arsenal survive late VAR drama to draw 2-2 with Man City",
-            "og_desc": "LONDON, Nov 29 : Jurrien Timber scored a contentious late equaliser before Arsenal survived an injury-time VAR check for a possible penalty as the Premier League leaders drew 2-2 with fierce rivals Manchester City on Sunday after a breathless contest.After weathering a ferocious Arsenal start, Erling Haaland",
-            "og_image": "https://dam.mediacorp.sg/image/upload/s--BzQUIdCF--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-11-29T183810Z_1_LYNXMPEMAS0HM_RTROPTP_3_SOCCER-ENGLAND-ARS-MCI.JPG?itok=eh04TBXu",
+            "title": "Arsenal 2-2 Man City: Visitors controversially denied stoppage-time penalty by VAR in thrilling draw",
+            "url": "https://www.skysports.com/football/arsenal-vs-man-city/5981433312850378232",
+            "source": "Sky Sports",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjZH7b3IIvnroY6LBljpq5SDOsdygY4QjXod75L0hpXTrr9zONyvTdFm0n-IA",
+            "og_title": "Arsenal 2-2 Man City: Visitors controversially denied stoppage-time penalty by VAR in thrilling draw",
+            "og_desc": "Manchester City were controversially denied a stoppage-time penalty in an incident-packed 2-2 draw with Premier League leaders Arsenal at the Emirates Stadium.",
+            "og_image": "https://e0.365dm.com/26/11/1600x900/skysports-jurrien-timber-arsenal_7419949.jpg?20261129181943&outputformat=webp",
             "ok": true
           },
           {
@@ -190,7 +192,7 @@
             "source": "The Guardian",
             "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPNoyI6FPWwC0ctFkkMYCA5e2ehW0XDNAMsOynSuTzkPiGDbP2O9rxRbNK8rE",
             "og_title": "Arsenal 2-2 Manchester City: Premier League – live",
-            "og_desc": "Minute-by-minute report: Join Rob Smyth for all the reaction after an entertaining share of the spoils in north London",
+            "og_desc": "Manchester City led the champions twice in a dramatic game that included multiple VAR controversies",
             "og_image": "https://i.guim.co.uk/img/media/28c4c2598555bdf0c0d9fcf4b6884353cf313a97/243_0_2426_1940/master/2426.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=92bbc7728189506038ba12bdc5c04503",
             "ok": true
           }
@@ -224,16 +226,6 @@
             "ok": true
           },
           {
-            "title": "Team news: Confirmed Liverpool line-up v Everton",
-            "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-everton",
-            "source": "Liverpool FC",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaLbOf4-XC7StVOy9e8W29LqkHv65ao4Ai1r5PkyZpJxY-qoFm5qFXtqt8x34",
-            "og_title": "Team news: Confirmed Liverpool line-up v Everton - Liverpool FC",
-            "og_desc": "Rio Ngumoha starts for Liverpool at Everton this afternoon.",
-            "og_image": "https://images.ctfassets.net/rm6ms1yxue4m/1y5kqq6KDAFJHgyBhKBTkS/472943bbcade4b2cfdee57fb0f69b8bc/rio-ngumoha-291126.jpg?w=1200&h=630&fit=crop&f=face",
-            "ok": true
-          },
-          {
             "title": "Everton vs Liverpool LIVE! Premier League match updates, news and score",
             "url": "https://www.skysports.com/football/live-blog/13610960/everton-vs-liverpool-live-premier-league-match-updates-news-and-score",
             "source": "Sky Sports",
@@ -241,6 +233,16 @@
             "og_title": "Everton vs Liverpool LIVE! Premier League match updates, news and score",
             "og_desc": "Everton vs Liverpool LIVE! Premier League match updates, news and score",
             "og_image": "https://e0.365dm.com/26/11/1600x900/skysports-premier-league-liverpool_7419482.jpg?20261129134104&outputformat=webp",
+            "ok": true
+          },
+          {
+            "title": "Liverpool held by Everton, Brighton lose at home, Bournemouth win again",
+            "url": "https://www.channelnewsasia.com/sport/liverpool-held-everton-brighton-lose-home-bournemouth-win-again-6590796",
+            "source": "CNA",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdrq3OwvoaCwa258ogevo64LH-pVehmWdVdDUGHCJQquEKplxVNtLt0nIpYgw",
+            "og_title": "Liverpool held by Everton, Brighton lose at home, Bournemouth win again",
+            "og_desc": "Nov 29 : Fourth-placed Liverpool had to settle for a 1-1 draw away to rivals Everton after a thrilling Premier League clash in the 249th Merseyside derby on Sunday, as English football's longest-running top-flight rivalry produced another rip-roaring contest.Brighton & Hove Albion lost 1-0 at home to Newcastl",
+            "og_image": "https://dam.mediacorp.sg/image/upload/s--lLCzr7iP--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-11-29T140615Z_1_LYNXMPEMAS0AP_RTROPTP_3_SOCCER-ENGLAND-EVE-LIV.JPG?itok=ui2xazKK",
             "ok": true
           }
         ],
@@ -255,43 +257,113 @@
         "card": "cards/world-2026-11-29-everton-fc-vs-liverpool-fc-standings.png"
       },
       {
-        "title": "como vs juventus",
-        "traffic": "+3000",
-        "traffic_num": 3000,
-        "published": "Sun, 29 Nov 2026 10:50:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYuJYwfUFXu0LH-Bz7PBUaTeyqHuDylSUKBzQut7WUdvjR4X1z1g5saC4RADY",
-        "image_source": "Fubo",
+        "title": "justin jefferson",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "published": "Sun, 29 Nov 2026 11:10:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMvCEJ6KG20a4n9XZUqLXUM3kGBxUqF73mUAb6eGIhcGdcypCqZZCWtk-yScQ",
+        "image_source": "ESPN",
         "news": [
           {
-            "title": "Como vs Juventus FC - Where to Watch, Stream Info, TV Channel, and Live Updates (November 29, 2026)",
-            "url": "https://www.fubo.tv/news/soccer/como-vs-juventus-fc-where-to-watch-stream-info-tv-channel-and-live-updates-november-29-2026/",
-            "source": "Fubo",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYuJYwfUFXu0LH-Bz7PBUaTeyqHuDylSUKBzQut7WUdvjR4X1z1g5saC4RADY",
-            "og_title": "Como vs Juventus FC - Where to Watch, Stream Info, TV Channel, and Live Updates (November 29, 2026)",
-            "og_desc": "Como sit second in the table with a 4-3-0 record and 15 points, and they host a Juventus side that has had a harder time turning chances into points.",
-            "og_image": "https://www.fubo.tv/news/wp-content/uploads/2026/11/Como_vs_Juventus_FC_-_Where_to_Watch_Stream_Info_TV_Channel_and_Live_Updates_November_29_2026.webp",
-            "ok": true
+            "title": "NFL Week 12 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+            "url": "https://www.espn.com/nfl/story/_/id/50595037/week-12-predictions-upsets-fantasy-sleepers-stats-2026",
+            "source": "ESPN",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMvCEJ6KG20a4n9XZUqLXUM3kGBxUqF73mUAb6eGIhcGdcypCqZZCWtk-yScQ",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false
           },
           {
-            "title": "How to watch Como 1907 vs Juventus match in the USA: Live stream and TV for 2026-27 Serie A",
-            "url": "https://worldsoccertalk.com/watch-on-us-tv/how-to-watch-como-1907-vs-juventus-match-in-the-usa-live-stream-and-tv-for-2026-27-serie-a/",
-            "source": "World Soccer Talk",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3v2QM7G76KhrKZu_L3dYnFL1MhtZL-CV78PdJyg35dEyvmEEyNcl1y8lTNG0",
-            "og_title": "How to watch Como 1907 vs Juventus match in the USA: Live stream and TV for 2026-27 Serie A",
-            "og_desc": "Here are all of the details of where you can watch Como 1907 vs Juventus for the 2026-27 Serie A on US television and via legal streaming.",
-            "og_image": "https://media.worldsoccertalk.com/wp-content/uploads/sites/6/2026/11/29065147/mimir_31f1e5d4-1-1200x740.webp",
-            "ok": true
-          },
-          {
-            "title": "How to watch Serie A: Como host Juventus on Sunday for in key top four match",
-            "url": "https://www.cbssports.com/soccer/news/how-to-watch-serie-a-como-host-juventus-on-sunday-for-in-key-top-four-match/",
+            "title": "NFL odds, picks: Brinson's best bets, player props, anytime TD scorers for Sunday NFL Week 12 matchups",
+            "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-brinsons-best-bets-player-props-anytime-td-scorers-for-sunday-nfl-week-12-matchups/",
             "source": "CBS Sports",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTxf1R12TID5I-6Rr1ET7CV9pn_XRx1a0ImKhfP8ud48iUMwF2yNMHvPGqm-A4",
-            "og_title": "How to watch Serie A: Como host Juventus on Sunday for in key top four match",
-            "og_desc": "Elsewhere, Lautaro Martinez will likely make his first start after recovering from his recent injury",
-            "og_image": "https://sportshub.cbsistatic.com/i/r/2026/11/28/a081d03d-2179-42db-8cd6-bc99021c6eec/thumbnail/1200x675/58e13236b0b92e478b1b518d66a6fe6c/untitled-design-2026-11-28t174151-630.png",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKnxsU4GuEOkBHhqveNql9i_Ds73DSvyJxROZ_p_kG4yHZBccPiFVNGudfsIc",
+            "og_title": "NFL odds, picks: Brinson's best bets, player props, anytime TD scorers for Sunday NFL Week 12 matchups",
+            "og_desc": "Target a Kirk Cousins revenge spot against Atlanta, catch points with Indianapolis and Miami, and bet on a Quinshon Judkins breakout",
+            "og_image": "https://sportshub.cbsistatic.com/i/r/2026/10/27/25bb56ff-6f7c-4ac7-9164-2f9ff08d04de/thumbnail/1200x675/f85c13d51523b7858a53cc975ec072e9/imagn-quinshon-judkins-browns.jpg",
             "ok": true
           },
+          {
+            "title": "NFL Week 12 bold predictions: Giants' Abdul Carter, Cam Skattebo go OFF; Tommy DeVito cooks Chargers",
+            "url": "https://www.nfl.com/news/nfl-week-12-bold-predictions-giants-abdul-carter-cam-skattebo-go-off-tommy-devito-cooks-chargers",
+            "source": "NFL.com",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0dQpZ0e_9jpuCMnpI8vs0UilkStF6q2FySHGod0LjRrixYZl4rhyfflHHok4",
+            "og_title": "NFL Week 12 bold predictions: Giants' Abdul Carter, Cam Skattebo go OFF; Tommy DeVito cooks Chargers",
+            "og_desc": "Which two young Giants are poised to go OFF in Indy? How many touchdown passes will Tommy DeVito rack up in his first start for the Patriots? What's in store for a crucial showdown in the NFC South? Our analysts provide bold predictions for Week 12 of the 2026 NFL season.",
+            "og_image": "https://static.www.nfl.com/image/upload/t_editorial_landscape_12_desktop/league/nz3knyvq3bbsigfcyuom",
+            "ok": true
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "رياضة",
+        "icon": "⚽",
+        "color": "#3ddc97",
+        "reason": "حجم بحث أقل من 10000",
+        "publishable": false,
+        "card": "cards/world-2026-11-29-justin-jefferson.png"
+      },
+      {
+        "title": "jumanji open world",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "published": "Sun, 29 Nov 2026 11:10:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYXyqkbqIi3yL2IoP2Y-MUMIS6cTi_0MjwukXbnHdNgqdewGi3xWb2FdjQl0A",
+        "image_source": "People.com",
+        "news": [
+          {
+            "title": "Dwayne Johnson, Jack Black and Danny DeVito in Final ‘Jumanji’ Photos (Exclusive)",
+            "url": "https://people.com/see-new-photos-of-danny-devito-jack-black-and-dwayne-johnson-making-jumanji-exclusive-12277842",
+            "source": "People.com",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYXyqkbqIi3yL2IoP2Y-MUMIS6cTi_0MjwukXbnHdNgqdewGi3xWb2FdjQl0A",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "THE ADVENTURE IS REAL. THE JUNGLE IS CALLING. BOOKINGS NOW OPEN FOR VR EXPERIENCE JUMANJI: THE LOST LEVELS FROM ZERO LATENCY VR",
+            "url": "https://www.taiwannews.com.tw/en/news/6478267",
+            "source": "Taiwan News",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0O4FFzfBxvpf67lsMmsnG2yqbKZnyRoLqrzO6Sr4WPfUW10bj3TSpet4QD9E",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "Win tickets to a special preview screening event of Jumanji: Open World",
+            "url": "https://www.96fm.com.au/competition/win-tickets-to-a-special-preview-screening-event-of-jumanji-open-world/",
+            "source": "GOLD96FM",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5ZZpGEdZ7Y-IUIiqjS25S5nJphQmOxzyrzUt4K21V4Iz_y-9S16VgnTiFGh0",
+            "og_title": "Win tickets to a special preview screening event of Jumanji: Open World",
+            "og_desc": "To celebrate the upcoming release of Jumanji: Open World we are giving you the chance to see it first with GOLD96FM! This Boxing Day, Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan are reunited in Jumanji: Open World, the hilarious final instalment of the globally beloved action-adventure trilogy. Our heroes have escaped the perilous […]",
+            "og_image": "https://www.96fm.com.au/wp-content/uploads/sites/8/2026/11/processed-01314EF9-05B3-4114-94EE-9C92EA9F7500_r.jpg?crop=0px,376px,2420px,1362px&resize=2400,1350&quality=75",
+            "ok": true
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "عام",
+        "icon": "🌐",
+        "color": "#9aa4b2",
+        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+        "publishable": false,
+        "card": "cards/world-2026-11-29-jumanji-open-world.png"
+      },
+      {
+        "title": "como - juventus",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "published": "Sun, 29 Nov 2026 11:00:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-8cdkGAjqBXLBUaJlTMOEiFWlDhnJ3vGsTsPIoSPMd96LsXBZ3CENJu8xJ4Y",
+        "image_source": "ESPN Deportes",
+        "news": [
           {
             "title": "Cuándo juegan Como vs. Juventus por la fecha 13 de la Serie A 2026: equipo, fecha y hora y TV en vivo",
             "url": "https://espndeportes.espn.com/futbol/italia/nota/_/id/17567221/como-vs-juventus-fecha-13-serie-a-equipo-fecha-hora-en-vivo",
@@ -326,167 +398,17 @@
         "geos": [
           "US"
         ],
-        "category": "رياضة",
-        "icon": "⚽",
-        "color": "#3ddc97",
+        "category": "سياسة",
+        "icon": "🏛️",
+        "color": "#ff5c7c",
         "reason": "حجم بحث أقل من 10000",
         "publishable": false,
-        "card": "cards/world-2026-11-29-como-vs-juventus.png"
-      },
-      {
-        "title": "bijan robinson",
-        "traffic": "2000+",
-        "traffic_num": 2000,
-        "published": "Sun, 29 Nov 2026 10:40:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTBtW5i6aOunjIX09C49LbhWh2wKU8ao8puZJaL8gvNbrh39IyDME0wWY0HSs",
-        "image_source": "Star Tribune",
-        "news": [
-          {
-            "title": "Meet the Vikings coach in charge of stopping Falcons star Bijan Robinson",
-            "url": "https://www.startribune.com/minnesota-vikings-atlanta-falcons-nfl-week-12-game-bijan-robinson-brian-flores-defense-ryan-nielsen/601910683",
-            "source": "Star Tribune",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTBtW5i6aOunjIX09C49LbhWh2wKU8ao8puZJaL8gvNbrh39IyDME0wWY0HSs",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "The Vikings Can’t Let Bijan Robinson Beat Them",
-            "url": "https://purpleptsd.com/2026/vikings/vikings-analysis/bijan-robinson-key/",
-            "source": "purplePTSD",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRu5ra6S-oGxM1YC9HL-h0bJi_H2Ocw6weybHoTAObu8Z0hwuiLW7CPRl_gWlk",
-            "og_title": "The Vikings Can't Let Bijan Robinson Beat Them",
-            "og_desc": "The 49ers McCaffrey is a different sort of back than Atlanta's Bijan Robinson, but so too is the offense. Keeping Bijan in check will be key to victory.",
-            "og_image": "https://media.purpleptsd.com/wp-content/uploads/2026/11/NFL-Kansas-City-Chiefs-at-Atlanta-Falcons-tagreuters-com2026newsml_mt1usatoday303593941811704200-scaled-e1795970007451-1600x900.jpg",
-            "ok": true
-          },
-          {
-            "title": "The Two-Man Tackle That Can Neutralize Bijan Robinson's Jump Cut",
-            "url": "https://sports.yahoo.com/general/videos/two-man-tackle-neutralize-bijan-031247623.html",
-            "source": "Yahoo Sports",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQleL5TH0MSpJlFiacjOqItHI5cdbLNfwa_8-cv_0RyS8IJSNtOerX8CUtartg",
-            "og_title": "The Two-Man Tackle That Can Neutralize Bijan Robinson's Jump Cut",
-            "og_desc": "Brian Flores' defense faces an Atlanta Falcons rushing attack that exposed Minnesota in last season's meeting.",
-            "og_image": "https://s.yimg.com/lo/mysterio/api/bb4fc0a18243c7dc2ea93616dd1062c2be5399e751ea99337e2a1123b78cc377/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fathlon_sports_video_973%2F3040f534a331ceedbad9cc5c447d87b8.jpg",
-            "ok": true
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "رياضة",
-        "icon": "⚽",
-        "color": "#3ddc97",
-        "reason": "حجم بحث أقل من 10000",
-        "publishable": false,
-        "card": "cards/world-2026-11-29-bijan-robinson.png"
-      },
-      {
-        "title": "david bailey",
-        "traffic": "1000+",
-        "traffic_num": 1000,
-        "published": "Sun, 29 Nov 2026 10:50:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtOHFJ2SQglxNUlwvGZr6YjDsxdFV_4vtWx4rMZdnLejNKRs7O3cS7nE3BXCY",
-        "image_source": "Yahoo Sports",
-        "news": [
-          {
-            "title": "After Chargers Win, Jets Seek Consecutive Victories in South Florida",
-            "url": "https://sports.yahoo.com/nfl/articles/chargers-win-jets-seek-consecutive-174500679.html",
-            "source": "Yahoo Sports",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtOHFJ2SQglxNUlwvGZr6YjDsxdFV_4vtWx4rMZdnLejNKRs7O3cS7nE3BXCY",
-            "og_title": "After Chargers Win, Jets Seek Consecutive Victories in South Florida",
-            "og_desc": "The Jets face a chance to end a long losing streak in South Florida. Coach Aaron Glenn knows the stakes for the team's season momentum.",
-            "og_image": "https://s.yimg.com/lo/mysterio/api/3629715a652f0d0b77ffa348025c4bd3f814ad0d1e223e579be50df26273d5df/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Foff_day_chatter_601%2F7a3f99751ec452f5062c569ad582fcf2.jpg",
-            "ok": true
-          },
-          {
-            "title": "The ‘real’ David Bailey juice should excite New York Jets fans",
-            "url": "https://jetsxfactor.com/2026/11/26/real-david-bailey-juice-excite-new-york-jets-fans/",
-            "source": "Jets X-Factor",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSuzUUC5gE5OAOiab9BhgxvtRsidIfJAal2hg8V7uhtypsXnzNJEoVj5_XmzZU",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "David Bailey is first player with 9.5 sacks, six forced fumbles in first 10 NFL games",
-            "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/david-bailey-is-first-player-with-9-5-sacks-six-forced-fumbles-in-first-10-nfl-games",
-            "source": "NBC Sports",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbTea5iU3vkAxlKE3UTUU449w8f4kxs4MY-3pUY1lWKDzlWnbcGyIP2WTlThk",
-            "og_title": "David Bailey is first player with 9.5 sacks, six forced fumbles in first 10 NFL games",
-            "og_desc": "The Jets haven't won a lot of games this season, but they picked a winner when they drafted linebacker David Bailey with the No. 2 pick in this year's draft.",
-            "og_image": "https://nbcsports.brightspotcdn.com/dims4/default/3c681cc/2147483647/strip/true/crop/5679x3194+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F1a%2Fef496bf54abdb2904c36c00e5f14%2F2306416735.jpg",
-            "ok": true
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "رياضة",
-        "icon": "⚽",
-        "color": "#3ddc97",
-        "reason": "حجم بحث أقل من 10000",
-        "publishable": false,
-        "card": "cards/world-2026-11-29-david-bailey.png"
-      },
-      {
-        "title": "will anderson jr",
-        "traffic": "1000+",
-        "traffic_num": 1000,
-        "published": "Sun, 29 Nov 2026 10:50:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRlfW5CzQ5UKotljfhS7dRXFwY7NWxfZ3BnPj1B105mWPako2xu6ow06hxuq4",
-        "image_source": "CBS Sports",
-        "news": [
-          {
-            "title": "Texans' Will Anderson: Exits with eye injury",
-            "url": "https://www.cbssports.com/fantasy/football/news/texans-will-anderson-exits-with-eye-injury/",
-            "source": "CBS Sports",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRlfW5CzQ5UKotljfhS7dRXFwY7NWxfZ3BnPj1B105mWPako2xu6ow06hxuq4",
-            "og_title": "Texans' Will Anderson: Exits with eye injury",
-            "og_desc": "Texans' Will Anderson: Exits with eye injury",
-            "og_image": "https://sportsfly.cbsistatic.com/fly-906/bundles/sportsmediacss/images/fantasy/default-article-image-large.png",
-            "ok": true
-          },
-          {
-            "title": "Why Will Anderson Jr. Exited Texans' Week 12 Game vs. Ravens",
-            "url": "https://www.si.com/nfl/texans/onsi/why-will-anderson-jr-exited-texans-week-12-game-vs-ravens",
-            "source": "Sports Illustrated",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzyi80ENpmh-eIgdr4WOoWgz8MmKzgD21y239JKz800yPMHDlYryT7vaP1DFw",
-            "og_title": "Why Will Anderson Jr. Exited Texans' Week 12 Game vs. Ravens",
-            "og_desc": "The Houston Texans saw their star edge rusher head to the locker room in Week 12.",
-            "og_image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_64,y_61,w_2956,h_1662/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/texans_daily/01m8m9fkrbstqv47jegz.jpg",
-            "ok": true
-          },
-          {
-            "title": "Will Anderson leaves Houston Texans game with eye injury, return is questionable",
-            "url": "https://www.al.com/nfl/2026/11/former-alabama-star-leaves-game-with-eye-injury.html",
-            "source": "AL.com",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS121-XQbBWaoSgf_2D2RT4Sp5KMEzRfzt1ae3z4emA50qf49pS3KyItVRIg-A",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "رياضة",
-        "icon": "⚽",
-        "color": "#3ddc97",
-        "reason": "حجم بحث أقل من 10000",
-        "publishable": false,
-        "card": "cards/world-2026-11-29-will-anderson-jr.png"
+        "card": "cards/world-2026-11-29-como---juventus.png"
       },
       {
         "title": "isaiah likely",
-        "traffic": "500+",
-        "traffic_num": 500,
+        "traffic": "1000+",
+        "traffic_num": 1000,
         "published": "Sun, 29 Nov 2026 11:00:00 -0800",
         "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT87aWDuDGMzacJdWoXujyCTU8yyfDttWabf2Iodccn3OHIcZk8mFg84-LJoC8",
         "image_source": "Sports Illustrated",
@@ -533,28 +455,48 @@
         "card": "cards/world-2026-11-29-isaiah-likely.png"
       },
       {
-        "title": "sony playstation",
-        "traffic": "500+",
-        "traffic_num": 500,
-        "published": "Sun, 29 Nov 2026 11:00:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJvKCXkVrzMYmpgnHh5zZFk2B8EJwt0SHCb0OBy9X90-dgzuFbj3N_1JWD-SE",
-        "image_source": "Mashable",
+        "title": "real sociedad vs sevilla",
+        "traffic": "+1000",
+        "traffic_num": 1000,
+        "published": "Sun, 29 Nov 2026 11:10:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuYfy0rFINyf5HXdJAnOTqF_QYwsc2JJs2jJE8rdCkn31IuKtEdK0KP-1A9K4",
+        "image_source": "BBC",
         "news": [
           {
-            "title": "Black Friday PlayStation deals are selling out fast: See the best of what's left",
-            "url": "https://mashable.com/entertainment/black-friday-best-playstation-deals-2026",
-            "source": "Mashable",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJvKCXkVrzMYmpgnHh5zZFk2B8EJwt0SHCb0OBy9X90-dgzuFbj3N_1JWD-SE",
-            "og_title": "Best Cyber Monday PlayStation deals are selling out fast",
-            "og_desc": "A PlayStation Portal bundle? Gone. 'Marvel's Spider-Man 2' for $28? Also gone.",
-            "og_image": "https://helios-i.mashable.com/imagery/articles/00x4i3cdzkINbbmpkC0o893/hero-image.fill.size_1200x675.v1795938638.jpg",
+            "title": "Real Sociedad vs Sevilla: Spanish La Liga stats & head-to-head",
+            "url": "https://www.bbc.com/sport/football/live/cmrlg0d0l015t",
+            "source": "BBC",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuYfy0rFINyf5HXdJAnOTqF_QYwsc2JJs2jJE8rdCkn31IuKtEdK0KP-1A9K4",
+            "og_title": "Real Sociedad vs Sevilla: Spanish La Liga stats & head-to-head",
+            "og_desc": "Follow live text commentary, score updates and match stats from Real Sociedad vs Sevilla in the Spanish La Liga",
+            "og_image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/5e08/live/008791f0-4235-11f0-835b-310c7b938e84.jpg",
             "ok": true
           },
           {
-            "title": "PlayStation 5 Is Hot Item as Black Friday Shoppers Hunt for Deals: Full Coverage",
-            "url": "https://www.bloomberg.com/news/live-blog/2026-11-27/black-friday-retail-sales-live-updates",
-            "source": "Bloomberg.com",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzHjR3_XaPughok3A5KULZ6EZv8vIYYqRrAM7bkT18JRlficgW5hs4bBg_Vfo",
+            "title": "Sevilla boss Garcia rates La Real ahead of clash",
+            "url": "https://www.beinsports.com/en-au/football/laliga/articles/sevilla-boss-garcia-rates-la-real-ahead-of-clash-2026-11-28",
+            "source": "beIN SPORTS",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgTEVzNEZOsdDCQgf1LsTYYtML6mGxU7hVkwG6c2RNKVpGkEdoYrIgtCw_8fE",
+            "og_title": "Sevilla boss Garcia rates La Real ahead of clash",
+            "og_desc": "Sevilla boss Luis Garcia believes Real Sociedad has a case to be the best of the rest in LaLiga, arguing his side's showdown at Anoeta will be one of the toughest tests awaiting his side on Monday (AEDT).",
+            "og_image": "https://prod-media.beinsports.com/image/1795881603289_9443168d-b0ee-4cd6-a6de-2f5076ca9308.1080.jpg",
+            "ok": true
+          },
+          {
+            "title": "Real Sociedad-Sevilla: Real arrive with four injuries",
+            "url": "https://www.tufutbolero.com/en/news/real-sociedad-sevilla-real-arrive-with-four-injuries-fcf0cf",
+            "source": "Tu Futbolero",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdD4XzuzxP1MGN-ZFYO3-CnZU1do_hYhr9kLr8E_phT39udpDcP4Zwfa97jBs",
+            "og_title": "Real Sociedad-Sevilla: Real arrive with four injuries",
+            "og_desc": "Real Sociedad host Sevilla on Sunday 29 November at Anoeta with four absences per side and a 45% draw chance in our data.",
+            "og_image": "https://www.tufutbolero.com/cabeceras/v4/real-sociedad-sevilla-la-real-llega-con-cuatro-bajas-fcf0cf/en.jpg",
+            "ok": true
+          },
+          {
+            "title": "Real Sociedad vs Sevilla: horario y dónde ver hoy por TV y online el partido de LaLiga 2026/27 a través de DAZN",
+            "url": "https://www.dazn.com/es-ES/news/futbol/real-sociedad-vs-sevilla-horario-donde-ver-hoy-tv-online-partido-laliga-2026-2027/vtf7b3a22cl91puplcbskpwz4",
+            "source": "DAZN",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTivaH0tF1DMqhCvq_jCXL7ExOU8WkKN3-iM2W5s83PanusmI6LRoeqjH9iGqs",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
@@ -562,63 +504,23 @@
             "error": "HTTPError"
           },
           {
-            "title": "Sony Makes Its Final Push With the PlayStation DualSense Wireless Controller at Its Lowest Price on Amazon",
-            "url": "https://gizmodo.com/sony-makes-its-final-push-with-the-playstation-dualsense-wireless-controller-at-its-lowest-price-on-amazon-2000846471",
-            "source": "Gizmodo",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfJ6Kq7Ov23eW9Q0lC39dg6Drkd4uj0nb8Phn9mw76AzAI5XvQlWYn-ocjV7s",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "اقتصاد",
-        "icon": "💰",
-        "color": "#f5c542",
-        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
-        "publishable": false,
-        "card": "cards/world-2026-11-29-sony-playstation.png"
-      },
-      {
-        "title": "carnell tate",
-        "traffic": "500+",
-        "traffic_num": 500,
-        "published": "Sun, 29 Nov 2026 11:00:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRi0HPt2IErGjfcKt3rE8Cz8t7tDSQ6oP7F60ogPAlaUZMwz2llATugaovyCuY",
-        "image_source": "NBC Sports",
-        "news": [
-          {
-            "title": "CBS: Carnell Tate (shoulder) likely to play vs. DAL",
-            "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-21/cbs-carnell-tate-shoulder-likely-to-play-vs-dal",
-            "source": "NBC Sports",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRi0HPt2IErGjfcKt3rE8Cz8t7tDSQ6oP7F60ogPAlaUZMwz2llATugaovyCuY",
-            "og_title": "CBS: Carnell Tate (shoulder) likely to play vs. DAL",
-            "og_desc": "CBS Sports' Matt Zenitz reports Titans WR Carnell Tate (shoulder) is likely to return against the Cowboys in Week 11.",
-            "og_image": "https://nbcsports.brightspotcdn.com/dims4/default/5c96310/2147483647/strip/true/crop/800x450+0+315/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8d%2F48%2F9cd313cf4568b99b7eb49bbcd795%2Ftate-carnell-800-1080-3c0eb6ad5de89288.jpg",
+            "title": "«Lo del Sevilla tiene mucho mérito, han casado bien jugadores, entrenador y afición»",
+            "url": "https://www.abc.es/deportes/orgullodenervion/noticias-sevilla-fc/sevilla-merito-casado-bien-jugadores-entrenador-aficion-20261129221323-nts.html",
+            "source": "ABC",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrkyVV_J7dG-LTi7lyH64voMhZgP6FsikN1kJuJIMEeBGRVLJLroJAUypmGDE",
+            "og_title": "«Lo del Sevilla tiene mucho mérito, han casado bien jugadores, entrenador y afición»",
+            "og_desc": "Alberto de la Bella, exfutbolista de ambos clubes, analiza en ABC la previa del Real Sociedad - Sevilla FC",
+            "og_image": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/11/29/22719650-U37416783078lHa-1200x630@diario_abc.jpg",
             "ok": true
           },
           {
-            "title": "Carnell Tate - Fantasy Football Risers, Breakouts for Week 12 (2026) - NFL News",
-            "url": "https://www.rotoballer.com/player-news/carnell-tate-remains-the-primary-weapon-in-titans-passing-attack/2006417",
-            "source": "RotoBaller",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0u391h0lSsGMWvhCQVj-WnHfDOwcy1XiC8GTWVq75GGpLZOAfHHJG35hLJks",
-            "og_title": "Carnell Tate - Fantasy Football Risers, Breakouts for Week 12 (2026) - NFL News",
-            "og_desc": "Carnell Tate is a riser and potential fantasy football sleeper, breakout candidate for Week 12 of 2026. Carnell Tate start/sit fantasy football analysis.",
-            "og_image": "https://www.rotoballer.com/wp-content/uploads/2026/11/Carnell-Tate-Fantasy-Football-Rankings-Draft-Sleepers-NFL-Injury-News-icon-rotoballer-1220x813.jpeg",
-            "ok": true
-          },
-          {
-            "title": "Carnell Tate set to play for the Titans in Week 12",
-            "url": "https://www.aol.com/articles/carnell-tate-set-play-titans-210050000.html",
-            "source": "AOL.com",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRM81Br8Ai9FtDDzddY-COlRro2V7fox1J7X98qFKeFYHlR-mTNmj-sAe-fBcQ",
-            "og_title": "Carnell Tate set to play for the Titans in Week 12 - AOL",
-            "og_desc": "The Titans top wide receiver is cleared to play in Week 12.",
-            "og_image": "https://hermes.media.static.aol.com/media/2026/11/27/09b0a24f-77c9-3eb9-9e07-a1f35c6709a7/1a9a452c-c55a-418d-9c4e-1139dbc41e0a.jpg",
+            "title": "Guridi regresa a sus orígenes para afianzarse en el Sevilla",
+            "url": "https://www.diariodesevilla.es/sevillafc/guridi-regresa-origenes-afianzarse-sevilla_0_2008607948.html",
+            "source": "Diario de Sevilla",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4SdqS68CLt_d1IFlVcmhsDfg7VDmZAh8Oivljr9O5txwR6Lx3gERjHhvK-tE",
+            "og_title": "Guridi regresa a sus orígenes para afianzarse en el Sevilla",
+            "og_desc": "El centrocampista guipuzcoano, novedad en el derbi, podría repetir titularidad",
+            "og_image": "https://static.grupojoly.com/clip/fc3e2571-b7db-41be-889e-dbc4745b54f8_facebook-aspect-ratio_default_0.jpg",
             "ok": true
           }
         ],
@@ -630,7 +532,154 @@
         "color": "#3ddc97",
         "reason": "حجم بحث أقل من 10000",
         "publishable": false,
-        "card": "cards/world-2026-11-29-carnell-tate.png"
+        "card": "cards/world-2026-11-29-real-sociedad-vs-sevilla.png"
+      },
+      {
+        "title": "braelon allen",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "published": "Sun, 29 Nov 2026 11:10:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVdV6u5ML6EFus11wznhpIIpI8df4hpggLcN3VMIbneTQ-OZJYCNnDBDleHME",
+        "image_source": "BVM Sports",
+        "news": [
+          {
+            "title": "Braelon Allen on Aaron Rodgers, the Jets running game, mentors in New York & MORE | PFF NFL Show",
+            "url": "https://bvmsports.com/2026/11/28/braelon-allen-on-aaron-rodgers-the-jets-running-game-mentors-in-new-york-more-pff-nfl-show/",
+            "source": "BVM Sports",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVdV6u5ML6EFus11wznhpIIpI8df4hpggLcN3VMIbneTQ-OZJYCNnDBDleHME",
+            "og_title": "Braelon Allen on Aaron Rodgers, the Jets running game, mentors in New York & MORE | PFF NFL Show",
+            "og_desc": "Jac interviews Jets running back Braelon Allen to talk about this current Jets team, coach Aaron Glenn & more. SUBSCRIBE TO OUR CHANNEL: / profootballfocus",
+            "og_image": "https://i1.ytimg.com/vi/hnKnc6ImxOc/hqdefault.jpg",
+            "ok": true
+          },
+          {
+            "title": "Fantasy football rankings for Week 12: Running back",
+            "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50573676/nfl-fantasy-football-rankings-2026-rb-running-back",
+            "source": "ESPN",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoyIScTiQZW5sbsP75GG_J8GtNnyJWTLS5gTkAD_NZ7EygWYNLQGMt8k5m_pc",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false
+          },
+          {
+            "title": "Week 12 Fantasy Football Start 'Em, Sit 'Em: Lineup advice from Justin Boone",
+            "url": "https://sports.yahoo.com/fantasy/article/week-12-fantasy-football-start-em-sit-em-lineup-advice-from-justin-boone-144136836.html",
+            "source": "Yahoo Sports",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6-aXipel8vHeFRVzd2gZOXBcXxO8GsFG2edGddYagaDWD9MCzAM9OgBubVyA",
+            "og_title": "Week 12 Fantasy Football Start 'Em, Sit 'Em: Lineup advice from Justin Boone",
+            "og_desc": "Justin Boone takes you through his starts and sits to help your lineup for fantasy football in Week 12.",
+            "og_image": "https://s.yimg.com/lo/mysterio/api/331023c2e0436928b00f9d6079a8e70caf27687b5753b666ca854b37dd153202/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2F88566893-c3cb-43a1-9924-b4a3bda32b90",
+            "ok": true
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "رياضة",
+        "icon": "⚽",
+        "color": "#3ddc97",
+        "reason": "حجم بحث أقل من 10000",
+        "publishable": false,
+        "card": "cards/world-2026-11-29-braelon-allen.png"
+      },
+      {
+        "title": "arvell reese",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "published": "Sun, 29 Nov 2026 11:10:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS34LTh5Ksa6DFZxq5xdCqYZ_uPLWfFvJVVU7HvLvdGo0xRQnj6I_qAogiKhHg",
+        "image_source": "CBS Sports",
+        "news": [
+          {
+            "title": "Giants' Arvell Reese: Good to go against Indianapolis",
+            "url": "https://www.cbssports.com/fantasy/football/news/giants-arvell-reese-good-to-go-against-indianapolis/",
+            "source": "CBS Sports",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS34LTh5Ksa6DFZxq5xdCqYZ_uPLWfFvJVVU7HvLvdGo0xRQnj6I_qAogiKhHg",
+            "og_title": "Giants' Arvell Reese: Good to go against Indianapolis",
+            "og_desc": "Giants' Arvell Reese: Good to go against Indianapolis",
+            "og_image": "https://sportsfly.cbsistatic.com/fly-906/bundles/sportsmediacss/images/fantasy/default-article-image-large.png",
+            "ok": true
+          },
+          {
+            "title": "Arvell Reese can stop Richardson from stealing first downs against the Giants",
+            "url": "https://empiresportsmedia.com/new-york-giants/arvell-reese-can-stop-richardson-from-stealing-first-downs-against-the-giants/",
+            "source": "Empire Sports Media",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7Pqw1XRwiNnHrsboqkaJa5EuM90aLKl4DGVFGVxHOr2RITBZpasnu7CYP0jY",
+            "og_title": "Arvell Reese can stop Richardson from stealing first downs against the Giants",
+            "og_desc": "The Giants should give Arvell Reese a job on third-and-long against Anthony Richardson and save the rush for a different look.",
+            "og_image": "https://media.empiresportsmedia.com/wp-content/uploads/2026/11/nov28-reese-featured-reuters.jpg",
+            "ok": true
+          },
+          {
+            "title": "Arvell Reese News: Good to go against Indianapolis",
+            "url": "https://www.rotowire.com/football/headlines/arvell-reese-news-good-to-go-against-indianapolis-650212",
+            "source": "RotoWire",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREd6sv7j3AuWA9CdZi9Eu8rlHfEkpY2MXYV1mJdvwBySXXApuXRfPIL3754e8",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "عام",
+        "icon": "🌐",
+        "color": "#9aa4b2",
+        "reason": "حجم بحث أقل من 10000",
+        "publishable": false,
+        "card": "cards/world-2026-11-29-arvell-reese.png"
+      },
+      {
+        "title": "brenton strange",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "published": "Sun, 29 Nov 2026 11:10:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8JXw1ZzLXPkOLuYCyrsC5H1N_Ap2RyzWEXm5WTJjixBkR7sy56WSLvyiRKXY",
+        "image_source": "FantasyPros",
+        "news": [
+          {
+            "title": "Brenton Strange Week 12 Outlook - Titans at Jaguars",
+            "url": "https://www.fantasypros.com/nfl/notes/507939/brenton-strange-2026-week-12-outlook.php",
+            "source": "FantasyPros",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8JXw1ZzLXPkOLuYCyrsC5H1N_Ap2RyzWEXm5WTJjixBkR7sy56WSLvyiRKXY",
+            "og_title": "Brenton Strange Week 12 Outlook - Titans at Jaguars (2026) - Derek Brown (FantasyPros)",
+            "og_desc": "View Brenton Strange notes and advice from Derek Brown (FantasyPros) for week 12 of the 2026 fantasy football season.",
+            "og_image": "https://images.fantasypros.com/images/logos/fp-billboard-1200x630.png",
+            "ok": true
+          },
+          {
+            "title": "Brenton Strange Week 12 Outlook for Fantasy Football (2026)",
+            "url": "https://www.rotoballer.com/player-news/brenton-strange-an-intriguing-tight-end-with-upside-in-week-12/2007098",
+            "source": "RotoBaller",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXmuhvTl4dsp77UEBCxAOKbDATbGSzqpcj-roMfEI-D12JxSVCdgvXj-aDjyo",
+            "og_title": "Brenton Strange Week 12 Outlook for Fantasy Football (2026)",
+            "og_desc": "Read Brenton Strange's fantasy football outlook for Week 12 of the 2026 NFL season. Notes, updates, analysis and advice, including predictions for his upcoming matchup.",
+            "og_image": "https://www.rotoballer.com/wp-content/uploads/2024/12/Brenton-Strange-Fantasy-Football-NFL-DFS-TE-Streamers-Waiver-Wire-Icon_edited-1220x813-1220x813.jpg",
+            "ok": true
+          },
+          {
+            "title": "Brenton Strange Quiet performance in Week 11",
+            "url": "https://www.thefantasyfootballers.com/news/649295/brenton-strange-quiet-performance-in-week-11/",
+            "source": "Fantasy Footballers Podcast",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTEOVGtuYO82Z_jtWiDL1KzxVlsTnVEA4bHosxvRwq8PL4mZEr8b6utmWEjYJE",
+            "og_title": "Brenton Strange Quiet performance in Week 11 - Fantasy Football News",
+            "og_desc": "Strange caught all three of his targets for 16 yards during Sunday's 23-18 loss to the Giants.",
+            "og_image": "https://cloud.thefantasyfootballers.com/images/web-profile/headshots/fdbg24223.jpg",
+            "ok": true
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "رياضة",
+        "icon": "⚽",
+        "color": "#3ddc97",
+        "reason": "حجم بحث أقل من 10000",
+        "publishable": false,
+        "card": "cards/world-2026-11-29-brenton-strange.png"
       }
     ]
   },
@@ -640,7 +689,7 @@
     "name_en": "Egypt",
     "lang": "ar",
     "flag": "🇪🇬",
-    "generated_at": "2026-11-29T19:15:53.059336+00:00",
+    "generated_at": "2026-11-29T19:31:29.185968+00:00",
     "day": "2026-11-29",
     "trends": [
       {
@@ -648,17 +697,17 @@
         "traffic": "+60000",
         "traffic_num": 60000,
         "published": "Sun, 29 Nov 2026 10:50:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTW-radfGOHL2ElBJPzlerCGGnLMtLE90B-aDLQxrR5enELFwVSO0wIGGDk_ho",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRn10mrWxLDBY7KtQxeIOb_-RaFInEc3hsUXMxdDHHZIeXaGMsCBJlPBljox9s",
         "image_source": "اليوم السابع",
         "news": [
           {
-            "title": "الطقس غدا غير مستقر وأمطار رعدية وبرق ورعد والصغرى بالقاهرة 14 درجة",
-            "url": "https://www.youm7.com/story/2026/11/29/%D8%A7%D9%84%D8%B7%D9%82%D8%B3-%D8%BA%D8%AF%D8%A7-%D8%BA%D9%8A%D8%B1-%D9%85%D8%B3%D8%AA%D9%82%D8%B1-%D9%88%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%B1%D8%B9%D8%AF%D9%8A%D8%A9-%D9%88%D8%A8%D8%B1%D9%82-%D9%88%D8%B1%D8%B9%D8%AF-%D9%88%D8%A7%D9%84%D8%B5%D8%BA%D8%B1%D9%89-%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9/7636720",
+            "title": "تبدأ غدا ولمدة 5 أيام.. حالة عدم استقرار بالأحوال الجوية وأمطار متفاوتة الشدة",
+            "url": "https://www.youm7.com/story/2026/11/29/%D8%AA%D8%A8%D8%AF%D8%A3-%D8%BA%D8%AF%D8%A7-%D9%88%D9%84%D9%85%D8%AF%D8%A9-5-%D8%A3%D9%8A%D8%A7%D9%85-%D8%AD%D8%A7%D9%84%D8%A9-%D8%B9%D8%AF%D9%85-%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%A8%D8%A7%D9%84%D8%A3%D8%AD%D9%88%D8%A7%D9%84-%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9/7636244",
             "source": "اليوم السابع",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTW-radfGOHL2ElBJPzlerCGGnLMtLE90B-aDLQxrR5enELFwVSO0wIGGDk_ho",
-            "og_title": "الطقس غدا غير مستقر وأمطار رعدية وبرق ورعد والصغرى بالقاهرة 14 درجة - اليوم السابع",
-            "og_desc": "تتوقع الهيئة العامة للأرصاد الجوية، أن يشهد غدا الإثنين 30 نوفمبر 2026، حالة من عدم الاستقرار في الأحوال الجوية على مناطق من شمال البلاد يصاحبها فرص سقوط",
-            "og_image": "https://img.youm7.com/xlarge/202603250140464046_23666.jpg",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRn10mrWxLDBY7KtQxeIOb_-RaFInEc3hsUXMxdDHHZIeXaGMsCBJlPBljox9s",
+            "og_title": "تبدأ غدا ولمدة 5 أيام.. حالة عدم استقرار بالأحوال الجوية وأمطار متفاوتة الشدة - اليوم السابع",
+            "og_desc": "حذرت الهيئة العامة للأرصاد الجوية من تعرض البلاد لحالة من عدم الاستقرار في الأحوال الجوية من يوم الإثنين 30 نوفمبر إلى يوم الجمعة  4 ديسمبر على مناطق من شمال البلاد وسيناء.",
+            "og_image": "https://img.youm7.com/xlarge/202604011037183718_223.jpg",
             "ok": true
           },
           {
@@ -682,14 +731,14 @@
             "ok": true
           },
           {
-            "title": "IMD forecast says rainfall and thunderstorms in TN and Keralam; Delhi may get showers on Dec...",
-            "url": "https://www.theweek.in/news/india/2026/11/29/delhi-imd-forecast-says-rainfall-and-thunderstorms-in-tn-and-keralam.html",
-            "source": "The Week",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkjwogHR4QpndYP52ALuLpRs2mxuOAfQ20B1JD1WVnQZ8awfdLJdxr-eBg0f0",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false
+            "title": "Weather tomorrow (November 30): IMD issues fog alert for Delhi, UP and Haryana, thunderstorms likely in so",
+            "url": "https://m.economictimes.com/news/new-updates/weather-november-30-delhi-up-haryana-under-fog-alertthunderstorms-in-southern-states-check-imds-forecast/articleshow/136266789.cms",
+            "source": "The Economic Times",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSflWHq842gl4gfTdlSbnmJ5ZjS7sv010hDuFofkNYFxa7SkKxq5vF-nhB2qYg",
+            "og_title": "Weather tomorrow (November 30): IMD issues fog alert for Delhi, UP and Haryana, thunderstorms likely in southern states; check forecast",
+            "og_desc": "Weather latest news: The India Meteorological Department has issued warnings for dense fog across many northern and northeastern states. Odisha is expected to experience reduced visibility due to fog, while heavy rainfall is projected in the Andaman and Nicobar Islands. Tamil Nadu, Puducherry, and Karaikal may also see thunderstorms accompanied by lightning. Himachal Pradesh is likely to continue experiencing foggy conditions until December 1.",
+            "og_image": "https://img.etimg.com/thumb/msid-136266863,width-1200,height-900,imgsize-68062,overlay-economictimes/articleshow.jpg",
+            "ok": true
           },
           {
             "title": "Heavy rain likely in 10 TN districts today as northeast monsoon intensifies",
@@ -702,14 +751,14 @@
             "ok": true
           },
           {
-            "title": "Daily weather tracker: Water bodies begin freezing in Himalayas; dense fog and heavy rain alerts issued",
-            "url": "https://www.downtoearth.org.in/climate-change/daily-weather-tracker-water-bodies-begin-freezing-in-himalayas-dense-fog-and-heavy-rain-alerts-issued",
-            "source": "Down To Earth",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrd-nwz7vvcB1YHbSEIK8UygLHLzeLgYnLE7xrtSiKMFlVD4f3GAMto1JkP_s",
-            "og_title": "Daily weather tracker: Water bodies begin freezing in Himalayas; dense fog and heavy rain alerts issued",
-            "og_desc": "Temperatures in Kashmir and Himachal Pradesh have dropped below freezing, causing water bodies to freeze. Dense fog is forecast across northern plains, while southern India braces for heavy rain and thunderstorms. Uttarakhand faces frost risks, and eastern Rajasthan may experience cold wave-like conditions.",
-            "og_image": "https://cf-images.assettype.com/downtoearth%2F2026-11-27%2F56vg4ngu%2FiStock-2217339473.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-            "ok": true
+            "title": "IMD forecast says rainfall and thunderstorms in TN and Keralam; Delhi may get showers on Dec...",
+            "url": "https://www.theweek.in/news/india/2026/11/29/delhi-imd-forecast-says-rainfall-and-thunderstorms-in-tn-and-keralam.html",
+            "source": "The Week",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkjwogHR4QpndYP52ALuLpRs2mxuOAfQ20B1JD1WVnQZ8awfdLJdxr-eBg0f0",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false
           }
         ],
         "category": "طقس",
@@ -743,11 +792,10 @@
             "url": "https://www.yallakora.com/ksa-league/3040/news/575596/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D8%B9%D9%86-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%82%D8%AF-%D9%85%D8%B9-%D8%B9%D9%85%D9%88%D8%AA%D8%A9-%D9%83%D8%B0%D8%A8",
             "source": "يلاكورة",
             "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6aQK8tErsDqy3wftpBlTMbLbq0mFBmKd-4j-JpCQ6wdXjexg3dIUYZ4R0nyg",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
+            "og_title": "رئيس الرياض عن التعاقد مع عموتة: كذب",
+            "og_desc": "نفى بندر بن فهد المقيل، رئيس نادي الرياض، تعيين المغربي الحسين عموتة، مدرب الأهلي السابق، من أجل قيادة الفريق العاصمي في الفترة المقبلة.",
+            "og_image": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/11/24/1000488846-6aef8cb9627e3-easy-resize-com2026_11_24_2_32.webp",
+            "ok": true
           },
           {
             "title": "خاص.. الرياض يغلق باب عموتة ويحسم موقف دولاك",
@@ -764,8 +812,9 @@
         "category": "شخصية",
         "icon": "👤",
         "color": "#ffd166",
-        "reason": "شخصية بأقل من مصدرين",
+        "reason": "حجم بحث أقل من 2000",
         "publishable": false,
+        "person": true,
         "card": "cards/eg-2026-11-29-الحسين-عموتة.png"
       },
       {
@@ -797,15 +846,14 @@
             "ok": true
           },
           {
-            "title": "Wetteraussichten: Erster Advent grau - Glättegefahr bis in die Nacht",
-            "url": "https://www.stern.de/gesellschaft/regional/rheinland-pfalz-saarland/wetteraussichten--erster-advent-grau---glaettegefahr-bis-in-die-nacht-38624594.html",
-            "source": "STERN.de",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZ362Rk0s00FLXQyKYPiDd45sX5aaQaFCzC8wqMnbgWrybZPk9tQaEx_M5jB4",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
+            "title": "Bei München morgen früh Glättegefahr",
+            "url": "https://www.wetteronline.de/wetterticker/bei-muenchen-morgen-frueh-glaettegefahr--32534d74-9bfa-4838-b3d1-d9b5f425906c",
+            "source": "WetterOnline",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmPLvn3m_Nl3N1-7kanO99qfXA5kmeMy-Gm2l63AOq_vvCoss8GAe-RJsTsuM",
+            "og_title": "Bei München morgen früh Glättegefahr",
+            "og_desc": "In Oberbayern kann es am Montag zum Berufsverkehr glatt werden. Ein Mix aus Regen, Eisregen und Schnee zieht am frühen Morgen unter anderem über München. Besser also ein bisschen mehr Zeit einplanen und entsprechend vorsichtig fahren.",
+            "og_image": "https://purple-cdn.web-apps-prod.wo-cloud.com/purple/0f7a645f-e3c1-4a9c-a6dd-ccfa5dff68a7/ccaeda65-166e-49c6-bbcd-ece973f0339c/32534d74-9bfa-4838-b3d1-d9b5f425906c/thumbnails/3e29ed60-1c32-46e4-b5ce-29114edc583f.jpg?appId=fe993293-751a-4449-bbc9-ea0d220e823b&platform=WEB",
+            "ok": true
           }
         ],
         "category": "عام",
@@ -817,8 +865,8 @@
       },
       {
         "title": "كومو ضد يوفنتوس",
-        "traffic": "200+",
-        "traffic_num": 200,
+        "traffic": "500+",
+        "traffic_num": 500,
         "published": "Sun, 29 Nov 2026 11:00:00 -0800",
         "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVJvZ0jM3D3b2-GCaGgvUQkkWloN_eHPLn2g6ykllOCsZyU4AV56qKmXO9HHc",
         "image_source": "اليوم السابع",
@@ -865,8 +913,8 @@
       },
       {
         "title": "como vs juventus",
-        "traffic": "200+",
-        "traffic_num": 200,
+        "traffic": "500+",
+        "traffic_num": 500,
         "published": "Sun, 29 Nov 2026 11:00:00 -0800",
         "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRxeqD2OHYz_x2JNODB5L4jImTnDcBT9V0z6GcW2j_cdBb_oS5GRNeqo11mYKI",
         "image_source": "SportyTrader",
@@ -876,11 +924,10 @@
             "url": "https://www.sportytrader.es/pronosticos/como-calcio-juventus-389692/",
             "source": "SportyTrader",
             "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRxeqD2OHYz_x2JNODB5L4jImTnDcBT9V0z6GcW2j_cdBb_oS5GRNeqo11mYKI",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
+            "og_title": "Pronóstico Como 1907 - Juventus - Serie A",
+            "og_desc": "Multiplica las opciones de acertar el pronóstico Como 1907 Juventus. Sigue los consejos gratis de nuestros expertos de la competición Serie A - 29/11/26",
+            "og_image": "https://static.sportytrader.com/betting-tip-thumbnail/prod/389692.webp",
+            "ok": true
           },
           {
             "title": "Como-Juventus: Un duelo directo por la Champions",
@@ -909,6 +956,52 @@
         "reason": "حجم بحث أقل من 2000",
         "publishable": false,
         "card": "cards/eg-2026-11-29-como-vs-juventus.png"
+      },
+      {
+        "title": "dortmund vs leverkusen",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "published": "Sun, 29 Nov 2026 10:10:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA5GCuKN_uQOHpGSplOWy2F31nauY8Tb0C_VhW7SQtzPnCfvI0972GicLteq8",
+        "image_source": "Ruhr Nachrichten",
+        "news": [
+          {
+            "title": "Kurzfristiger BVB-Ausfall gegen Leverkusen: Auf diesen Kader setzt Kovac im Topspiel",
+            "url": "https://www.ruhrnachrichten.de/bvb/borussia-dortmund-kader-topspiel-leverkusen-kurzfristiger-ausfall-kovac-elf-w1279914-2002317369/",
+            "source": "Ruhr Nachrichten",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA5GCuKN_uQOHpGSplOWy2F31nauY8Tb0C_VhW7SQtzPnCfvI0972GicLteq8",
+            "og_title": "Kurzfristiger BVB-Ausfall gegen Leverkusen: Auf diesen Kader setzt Kovac im Topspiel",
+            "og_desc": "Borussia Dortmund will den FC Bayern München mit einem Sieg gegen Leverkusen distanzieren. Ein Profi fällt kurzfristig aus. Das ist der BVB-Kader.",
+            "og_image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/11/29/13/630_0900_7215382_-1648x824.jpg",
+            "ok": true
+          },
+          {
+            "title": "Kurzpässe: Angriffslust trifft auf Defensiv-Bollwerk",
+            "url": "https://www.bayer04.de/de-de/news/bundesliga/kurzpaesse-angriffslust-trifft-auf-defensiv-bollwerk",
+            "source": "Bayer04.de",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSCl8q9SFnkwwXPvhhpFswKd9XC7eoSdVJC7FVnPO_TUARz9oKtMQz7RAm86s",
+            "og_title": "Kurzpässe: Angriffslust trifft auf Defensiv-Bollwerk | Bayer04.de",
+            "og_desc": "",
+            "og_image": "https://b04-ep-media-prod.azureedge.net/pickerimages/Kurzpaesse_BVBB04_986492_XL.jpg",
+            "ok": true
+          },
+          {
+            "title": "Bundesliga heute live: Dortmund vs. Leverkusen im TV, Stream und Liveticker - alle Infos",
+            "url": "https://ran.joyn.de/sports/fussball/bundesliga/bundesliga-heute-live-borussia-dortmund-vs-bayer04-leverkusen-im-tv-stream-und-ticker-alle-infos-im-ueberblick-223009",
+            "source": "Joyn",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhiNnYGLgvqUid27tqCc4U0bjRcg02UoCShyhDeQ2CHpd9Eot-Lmt-xALJIqc",
+            "og_title": "Bundesliga jetzt live: Dortmund vs. Leverkusen im TV, Stream und Liveticker - alle Infos",
+            "og_desc": "Borussia Dortmund empfängt am elften Spieltag der Bundesliga-Saison 2026/27 Bayer 04 Leverkusen. Wer überträgt das Spiel im TV und Livestream?",
+            "og_image": "https://img.joyn.de/lido/images/2026/11/26/99220162-6c0a-41a9-8992-54bc643507ee.jpg/profile:original.webp/%7B%22width%22%3A1200%2C%22rect%22%3A%7B%22x%22%3A0%2C%22y%22%3A80%2C%22width%22%3A1537%2C%22height%22%3A865%7D%2C%22height%22%3A630%7D",
+            "ok": true
+          }
+        ],
+        "category": "رياضة",
+        "icon": "⚽",
+        "color": "#3ddc97",
+        "reason": "حجم بحث أقل من 2000",
+        "publishable": false,
+        "card": "cards/eg-2026-11-29-dortmund-vs-leverkusen.png"
       },
       {
         "title": "الطريق الدائري الأوسطي",
@@ -1007,59 +1100,23 @@
         "card": "cards/eg-2026-11-29-مال.png"
       },
       {
-        "title": "dortmund vs leverkusen",
-        "traffic": "200+",
-        "traffic_num": 200,
-        "published": "Sun, 29 Nov 2026 10:10:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA5GCuKN_uQOHpGSplOWy2F31nauY8Tb0C_VhW7SQtzPnCfvI0972GicLteq8",
-        "image_source": "Ruhr Nachrichten",
-        "news": [
-          {
-            "title": "Kurzfristiger BVB-Ausfall gegen Leverkusen: Auf diesen Kader setzt Kovac im Topspiel",
-            "url": "https://www.ruhrnachrichten.de/bvb/borussia-dortmund-kader-topspiel-leverkusen-kurzfristiger-ausfall-kovac-elf-w1279914-2002317369/",
-            "source": "Ruhr Nachrichten",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA5GCuKN_uQOHpGSplOWy2F31nauY8Tb0C_VhW7SQtzPnCfvI0972GicLteq8",
-            "og_title": "Kurzfristiger BVB-Ausfall gegen Leverkusen: Auf diesen Kader setzt Kovac im Topspiel",
-            "og_desc": "Borussia Dortmund will den FC Bayern München mit einem Sieg gegen Leverkusen distanzieren. Ein Profi fällt kurzfristig aus. Das ist der BVB-Kader.",
-            "og_image": "https://www.ruhrnachrichten.de/wp-content/uploads/2026/11/29/13/630_0900_7215382_-1648x824.jpg",
-            "ok": true
-          },
-          {
-            "title": "Kurzpässe: Angriffslust trifft auf Defensiv-Bollwerk",
-            "url": "https://www.bayer04.de/de-de/news/bundesliga/kurzpaesse-angriffslust-trifft-auf-defensiv-bollwerk",
-            "source": "Bayer04.de",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSCl8q9SFnkwwXPvhhpFswKd9XC7eoSdVJC7FVnPO_TUARz9oKtMQz7RAm86s",
-            "og_title": "Kurzpässe: Angriffslust trifft auf Defensiv-Bollwerk | Bayer04.de",
-            "og_desc": "",
-            "og_image": "https://b04-ep-media-prod.azureedge.net/pickerimages/Kurzpaesse_BVBB04_986492_XL.jpg",
-            "ok": true
-          },
-          {
-            "title": "Bundesliga heute live: Dortmund vs. Leverkusen im TV, Stream und Liveticker - alle Infos",
-            "url": "https://ran.joyn.de/sports/fussball/bundesliga/bundesliga-heute-live-borussia-dortmund-vs-bayer04-leverkusen-im-tv-stream-und-ticker-alle-infos-im-ueberblick-223009",
-            "source": "Joyn",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhiNnYGLgvqUid27tqCc4U0bjRcg02UoCShyhDeQ2CHpd9Eot-Lmt-xALJIqc",
-            "og_title": "Bundesliga heute live: Dortmund vs. Leverkusen im TV, Stream und Liveticker - alle Infos",
-            "og_desc": "Borussia Dortmund empfängt am elften Spieltag der Bundesliga-Saison 2026/27 Bayer 04 Leverkusen. Wer überträgt das Spiel im TV und Livestream?",
-            "og_image": "https://img.joyn.de/lido/images/2026/11/26/99220162-6c0a-41a9-8992-54bc643507ee.jpg/profile:original.webp/%7B%22width%22%3A1200%2C%22rect%22%3A%7B%22x%22%3A0%2C%22y%22%3A80%2C%22width%22%3A1537%2C%22height%22%3A865%7D%2C%22height%22%3A630%7D",
-            "ok": true
-          }
-        ],
-        "category": "رياضة",
-        "icon": "⚽",
-        "color": "#3ddc97",
-        "reason": "حجم بحث أقل من 2000",
-        "publishable": false,
-        "card": "cards/eg-2026-11-29-dortmund-vs-leverkusen.png"
-      },
-      {
         "title": "météo demain",
         "traffic": "100+",
         "traffic_num": 100,
         "published": "Sun, 29 Nov 2026 10:50:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYweFfWUFokG0pkJawbQTxEy_aE1RQMVFvQpDcWX2z6OuBnI-ov46lvkA_AiQ",
-        "image_source": "Actu.fr",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0J_dJVN6ILITsS4YVTogq88lGsLv8dXravFY9-z8BkHoB0cnSSgl2zEcWVik",
+        "image_source": "InfOccitanie",
         "news": [
+          {
+            "title": "Météo : quel temps pour votre première semaine de décembre ?",
+            "url": "https://infoccitanie.fr/meteo-quel-temps-pour-votre-premiere-semaine-de-decembre/",
+            "source": "InfOccitanie",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0J_dJVN6ILITsS4YVTogq88lGsLv8dXravFY9-z8BkHoB0cnSSgl2zEcWVik",
+            "og_title": "Météo : quel temps pour votre première semaine de décembre ?",
+            "og_desc": "Les prévisions à venir pour les prochains jours.",
+            "og_image": "https://infoccitanie.fr/uploads/2023/04/road-595101_960_720-16x9.jpg",
+            "ok": true
+          },
           {
             "title": "France coupée en deux, retour des gelées ce week-end… La météo de la semaine, jour par jour",
             "url": "https://actu.fr/meteo/france-coupee-en-deux-retour-des-gelees-ce-week-end-la-meteo-de-la-semaine-jour-par-jour_65115310.html",
@@ -1079,16 +1136,6 @@
             "og_desc": "Ce début de semaine s'annonce majoritairement nuageux, bien que le ciel s'éclaircisse temporairement par endroits dans l'après-midi. Le temps sera sec mais venteux vers la mer avec des températures proches des niveaux de...",
             "og_image": "https://france3-regions.franceinfo.fr/image/2-gxKZhYrECsvStL8vgbF18_Mkw/930x620/regions/2026/11/29/6b0c4a99d00f7504883766.jpg",
             "ok": true
-          },
-          {
-            "title": "Météo : quel temps pour votre première semaine de décembre ?",
-            "url": "https://infoccitanie.fr/meteo-quel-temps-pour-votre-premiere-semaine-de-decembre/",
-            "source": "InfOccitanie",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0J_dJVN6ILITsS4YVTogq88lGsLv8dXravFY9-z8BkHoB0cnSSgl2zEcWVik",
-            "og_title": "Météo : quel temps pour votre première semaine de décembre ?",
-            "og_desc": "Les prévisions à venir pour les prochains jours.",
-            "og_image": "https://infoccitanie.fr/uploads/2023/04/road-595101_960_720-16x9.jpg",
-            "ok": true
           }
         ],
         "category": "سياسة",
@@ -1106,9 +1153,138 @@
     "name_en": "Saudi Arabia",
     "lang": "ar",
     "flag": "🇸🇦",
-    "generated_at": "2026-11-29T19:16:00.143904+00:00",
+    "generated_at": "2026-11-29T19:31:31.712945+00:00",
     "day": "2026-11-29",
     "trends": [
+      {
+        "title": "كومو ضد يوفنتوس",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "published": "Sun, 29 Nov 2026 11:10:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_Av9Bh0P5d6C3ccKd1n7cI8B83Qd4y3Cu5_j2rqzxNhp_p7qEg370ZNasHiU",
+        "image_source": "صحيفة الرياضية",
+        "news": [
+          {
+            "title": "المرة الأولى.. كومو يواجه يوفنتوس بأفضلية الترتيب",
+            "url": "https://arriyadiyah.com/905888/%D8%A7%D9%84%D9%85%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89..-%D9%83%D9%88%D9%85%D9%88-%D9%8A%D9%88%D8%A7%D8%AC%D9%87-%D9%8A%D9%88%D9%81%D9%86%D8%AA%D9%88%D8%B3-%D8%A8%D8%A3%D9%81%D8%B6%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8",
+            "source": "صحيفة الرياضية",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_Av9Bh0P5d6C3ccKd1n7cI8B83Qd4y3Cu5_j2rqzxNhp_p7qEg370ZNasHiU",
+            "og_title": "المرة الأولى.. كومو يواجه يوفنتوس بأفضلية الترتيب",
+            "og_desc": "يدخل فريق كومو الأول لكرة القدم الخامس، للمرة الأولى في تاريخ الدوري الإيطالي، مواجهته أمام يوفنتوس السادس  ...",
+            "og_image": "https://arriyadiyah.com/media/thumb/3d/87/800_0117759fef.png",
+            "ok": true
+          },
+          {
+            "title": "فابريغاس: أحترم سباليتي كثيرًا.. وأحب اليوفي وأخشى كاريزمته",
+            "url": "https://twaslnews1.twaslnews.com/8472448/",
+            "source": "شبكة تواصل الإخبارية",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZUDN7g75R4yKu98Bz---x_tJMPkXX6RNUl6h-8Z0RhDsRWHX-cxL4OvHImY0",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "قمة كومو ويوفنتوس تخطف الأنظار في الجولة الـ13 للدوري الإيطالي",
+            "url": "https://akhbarelyom.com/news/newdetails/4915558/1/%D9%82%D9%85%D8%A9-%D9%83%D9%88%D9%85%D9%88-%D9%88%D9%8A%D9%88%D9%81%D9%86%D8%AA%D9%88%D8%B3-%D8%AA%D8%AE%D8%B7%D9%81-%D8%A7%D9%84%D8%A3%D9%86%D8%B8%D8%A7%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9",
+            "source": "بوابة أخبار اليوم الإلكترونية",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWlixH8KRKYra_acZf649y7TF6OmPZ3AU8lXb-rMJFr_D071qrsoXnUQYaI6c",
+            "og_title": "قمة كومو ويوفنتوس تخطف الأنظار في الجولة الـ13 للدوري الإيطالي",
+            "og_desc": "بوابة أخبار اليوم الإلكترونية",
+            "og_image": "https://Images.akhbarelyom.com/images/images/large/20261129115449437.jpg",
+            "ok": true
+          }
+        ],
+        "category": "شخصية",
+        "icon": "👤",
+        "color": "#ffd166",
+        "reason": "شخصية لا يرد اسمها في مصدرين",
+        "publishable": false,
+        "card": "cards/sa-2026-11-29-كومو-ضد-يوفنتوس.png"
+      },
+      {
+        "title": "vitória vs santos",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "published": "Sun, 29 Nov 2026 10:10:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoZegOxDhMsmj5eT1yrX6FcJfdXQO2RALUNAKylubLzjxV4g7h6S3qt1C7_1A",
+        "image_source": "TV Sim Brasil",
+        "news": [
+          {
+            "title": "Santos pode igualar melhor campanha fora de casa desde 2019",
+            "url": "https://tvsimbrasil.com.br/ba/salvador/esportes/noticia/2026/11/29/santos-pode-igualar-melhor-campanha-fora-de-casa",
+            "source": "TV Sim Brasil",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoZegOxDhMsmj5eT1yrX6FcJfdXQO2RALUNAKylubLzjxV4g7h6S3qt1C7_1A",
+            "og_title": "Santos pode igualar melhor campanha fora de casa desde 2019",
+            "og_desc": "O Santos visita o Vitória no domingo (29 de novembro); uma vitória iguala a melhor campanha do clube como visitante desde 2019 e mantém a briga por vaga na",
+            "og_image": "https://tvsimbrasil.com.br/_next/image?url=https%3A%2F%2Fapi-news.tvsimbrasil.com.br%2Fstorage%2Farticles%2F12b2f4e3-5310-43b2-84d6-3c6cb386dcc5.webp&w=1200&q=75",
+            "ok": true
+          },
+          {
+            "title": "Santos tem Gustavo Henrique como novidade e Veríssimo no banco contra o Vitória",
+            "url": "https://www.gazetaesportiva.com/times/santos/santos-tem-gustavo-henrique-como-novidade-e-verissimo-no-banco-contra-o-vitoria/",
+            "source": "Gazeta Esportiva",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRM6-osG7uHotCq-WEM4gzrKkxemm2o5M-fZlZ9eJYhiJGDyVY2qSP8j7ctiI",
+            "og_title": "Santos tem Gustavo Henrique como novidade e Veríssimo no banco contra o Vitória",
+            "og_desc": "Santos enfrenta o Vitória neste domingo, às 16h, no Barradão, pela 37ª rodada do Brasileirão. Veja as escalações e os desfalques das equipes.",
+            "og_image": "https://static.gazetaesportiva.com/uploads/2026/11/IMG_6668.webp",
+            "ok": true
+          }
+        ],
+        "category": "رياضة",
+        "icon": "⚽",
+        "color": "#3ddc97",
+        "reason": "العنوان يطابق: vs",
+        "publishable": true,
+        "card": "cards/sa-2026-11-29-vitória-vs-santos.png"
+      },
+      {
+        "title": "como vs juventus",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "published": "Sun, 29 Nov 2026 11:00:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRxeqD2OHYz_x2JNODB5L4jImTnDcBT9V0z6GcW2j_cdBb_oS5GRNeqo11mYKI",
+        "image_source": "SportyTrader",
+        "news": [
+          {
+            "title": "Pronóstico Como 1907 - Juventus - Serie A",
+            "url": "https://www.sportytrader.es/pronosticos/como-calcio-juventus-389692/",
+            "source": "SportyTrader",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRxeqD2OHYz_x2JNODB5L4jImTnDcBT9V0z6GcW2j_cdBb_oS5GRNeqo11mYKI",
+            "og_title": "Pronóstico Como 1907 - Juventus - Serie A",
+            "og_desc": "Multiplica las opciones de acertar el pronóstico Como 1907 Juventus. Sigue los consejos gratis de nuestros expertos de la competición Serie A - 29/11/26",
+            "og_image": "https://static.sportytrader.com/betting-tip-thumbnail/prod/389692.webp",
+            "ok": true
+          },
+          {
+            "title": "Como-Juventus: Un duelo directo por la Champions",
+            "url": "https://onefootball.com/es/noticias/como-juventus-un-duelo-directo-por-la-champions-43862377",
+            "source": "OneFootball",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUDjmU2sdHU1CBdhg_kwrxmcvmSTI-nD9ymfcAnXGhTHFkd_wI1UrSanK_Tn8",
+            "og_title": "Como-Juventus: Un duelo directo por la Champions",
+            "og_desc": "El Como y la Juventus se enfrentan este domingo 29 de noviembre a las 20:45h en el Stadio Giuseppe Sinigaglia, en el encuentro correspondiente a la jornada 13…",
+            "og_image": "https://photobooth-api.onefootball.com/api/screenshot/%2Fv2%2Fphotobooth%2Fcms%2Fes%2F43862377%3Fdate=2026-11-29",
+            "ok": true
+          },
+          {
+            "title": "Como-Juventus: Spalletti se juega el puesto esta noche si pierde, con Conte a la espera",
+            "url": "https://www.goal.com/es-mx/noticias/como-juventus-spalletti-se-juega-el-puesto-esta-noche-si-pierde-con-conte-a-la-espera/blt9416014a5491e43b",
+            "source": "Goal.com",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3k8ABMpdlEZz933TfBYkfxi8fSzCtjxa-S4cmfMfbbtTMi0RhkHMxnBcFYac",
+            "og_title": "Como-Juventus: Spalletti se juega el puesto esta noche si pierde, con Conte a la espera | Goal.com México",
+            "og_desc": "",
+            "og_image": "https://assets.goal.com/images/v3/blt560cda5774d5e3a2/WhatsApp%20Image%202026-10-19%20at%2009.24.36.jpeg",
+            "ok": true
+          }
+        ],
+        "category": "رياضة",
+        "icon": "⚽",
+        "color": "#3ddc97",
+        "reason": "حجم بحث أقل من 2000",
+        "publishable": false,
+        "card": "cards/sa-2026-11-29-como-vs-juventus.png"
+      },
       {
         "title": "saudi arabia houthis",
         "traffic": "1000+",
@@ -1139,59 +1315,22 @@
             "ok": true
           },
           {
-            "title": "Pakistan and Turkey pledge to support Saudi Arabia against Houthi attacks under defense pact",
-            "url": "https://apnews.com/article/pakistan-saudi-turkey-meeting-trilateral-alliance-6c17e4827e5aef3e69f78cdb01d597dc",
-            "source": "AP News",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4Z4dpR9I1v7bo1FbsZ8vyhtiuorA2xYsI_QIlgnzX7bu-HcIP5alp1H3Bh8Y",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
+            "title": "Saudi Arabia, Pakistan to strengthen bilateral defense capabilities",
+            "url": "https://saudigazette.com.sa/article/666586/saudi-arabia/saudi-arabia-pakistan-to-strengthen-bilateral-defense-capabilities",
+            "source": "Saudi Gazette",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPF_XBIAnpEoGIixiz3kmoWPNVNOBNXV2x9msiv9s2WBwvxQoNZ2C1YtOrwJc",
+            "og_title": "Saudi Arabia, Pakistan to strengthen bilateral defense capabilities",
+            "og_desc": "Upon arrival at Nur Khan Air Base in Islamabad, Saudi Minister of Defense Prince Khalid bin Salman was received by Pakistan's Chief of Defense Forces and Chief of Army Staff Field Marshal Asim Munir and other officials.",
+            "og_image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/11/28/2800793.webp",
+            "ok": true
           }
         ],
         "category": "سياسة",
         "icon": "🏛️",
         "color": "#ff5c7c",
-        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
-        "publishable": false,
-        "card": "cards/sa-2026-11-29-saudi-arabia-houthis.png"
-      },
-      {
-        "title": "vitória vs santos",
-        "traffic": "1000+",
-        "traffic_num": 1000,
-        "published": "Sun, 29 Nov 2026 10:10:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoZegOxDhMsmj5eT1yrX6FcJfdXQO2RALUNAKylubLzjxV4g7h6S3qt1C7_1A",
-        "image_source": "TV Sim Brasil",
-        "news": [
-          {
-            "title": "Santos pode igualar melhor campanha fora de casa desde 2019",
-            "url": "https://tvsimbrasil.com.br/ba/salvador/esportes/noticia/2026/11/29/santos-pode-igualar-melhor-campanha-fora-de-casa",
-            "source": "TV Sim Brasil",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoZegOxDhMsmj5eT1yrX6FcJfdXQO2RALUNAKylubLzjxV4g7h6S3qt1C7_1A",
-            "og_title": "Santos pode igualar melhor campanha fora de casa desde 2019",
-            "og_desc": "O Santos visita o Vitória no domingo (29 de novembro); uma vitória iguala a melhor campanha do clube como visitante desde 2019 e mantém a briga por vaga na",
-            "og_image": "https://tvsimbrasil.com.br/_next/image?url=https%3A%2F%2Fapi-news.tvsimbrasil.com.br%2Fstorage%2Farticles%2F12b2f4e3-5310-43b2-84d6-3c6cb386dcc5.webp&w=1200&q=75",
-            "ok": true
-          },
-          {
-            "title": "Santos tem Gustavo Henrique como novidade e Veríssimo no banco contra o Vitória",
-            "url": "https://www.gazetaesportiva.com/times/santos/santos-tem-gustavo-henrique-como-novidade-e-verissimo-no-banco-contra-o-vitoria/",
-            "source": "Gazeta Esportiva",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRM6-osG7uHotCq-WEM4gzrKkxemm2o5M-fZlZ9eJYhiJGDyVY2qSP8j7ctiI",
-            "og_title": "Santos tem Gustavo Henrique como novidade e Veríssimo no banco contra o Vitória",
-            "og_desc": "Santos enfrenta o Vitória neste domingo, às 16h, no Barradão, pela 37ª rodada do Brasileirão. Veja as escalações e os desfalques das equipes.",
-            "og_image": "https://static.gazetaesportiva.com/uploads/2026/11/IMG_6668.webp",
-            "ok": true
-          }
-        ],
-        "category": "رياضة",
-        "icon": "⚽",
-        "color": "#3ddc97",
         "reason": "حجم بحث أقل من 2000",
         "publishable": false,
-        "card": "cards/sa-2026-11-29-vitória-vs-santos.png"
+        "card": "cards/sa-2026-11-29-saudi-arabia-houthis.png"
       },
       {
         "title": "سعر الريال السعودي في بنك مصر",
@@ -1286,100 +1425,6 @@
         "card": "cards/sa-2026-11-29-dortmund-vs-leverkusen.png"
       },
       {
-        "title": "دورتموند ضد ليفركوزن",
-        "traffic": "500+",
-        "traffic_num": 500,
-        "published": "Sun, 29 Nov 2026 10:00:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqBHcWd3HuFPhyMIMAi-Or8zNV-M7Wnlp5xzmarwztNmb2H8rJyHft-31oWms",
-        "image_source": "قناة ومنصة المشهد - أخبار العالم اليوم",
-        "news": [
-          {
-            "title": "القنوات الناقلة لمباراة دورتموند ضد ليفركوزن اليوم في الدوري الألماني مع الموعد والتشكيلة",
-            "url": "https://www.almashhad.com/article/218257510540304-sports/980007464936794-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%AF%D9%88%D8%B1%D8%AA%D9%85%D9%88%D9%86%D8%AF-%D8%B6%D8%AF-%D9%84%D9%8A%D9%81%D8%B1%D9%83%D9%88%D8%B2%D9%86-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A-%D9%85%D8%B9-%D8%A7%D9%84%D9%85%D9%88%D8%B9%D8%AF-%D9%88%D8%A7%D9%84%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D8%A9/",
-            "source": "قناة ومنصة المشهد - أخبار العالم اليوم",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqBHcWd3HuFPhyMIMAi-Or8zNV-M7Wnlp5xzmarwztNmb2H8rJyHft-31oWms",
-            "og_title": "القنوات الناقلة لمباراة دورتموند ضد ليفركوزن اليوم في الدوري الألماني مع الموعد والتشكيلة",
-            "og_desc": "تتجه الأنظار مساء اليوم الأحد 29 نوفمبر 2026 إلى ملعب سيغنال إيدونا بارك، الذي يستضيف مواجهة قوية بين بوروسيا دورتموند وباير ليفركوزن، ضمن منافسات الجولة الـ11",
-            "og_image": "https://media.almashhad.com/storage/attachments/9801/1795956719105zniRwwebp-1795956719106_highres.webp",
-            "ok": true
-          },
-          {
-            "title": "بن سبعيني ومازة.. مواجهة جزائرية مرتقبة في قمة البوندسليغا",
-            "url": "https://www.elbilad.net/sports/%D8%A8%D9%86-%D8%B3%D8%A8%D8%B9%D9%8A%D9%86%D9%8A-%D9%88%D9%85%D8%A7%D8%B2%D8%A9-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A%D8%A9-%D9%85%D8%B1%D8%AA%D9%82%D8%A8%D8%A9-%D9%81%D9%8A-%D9%82%D9%85%D8%A9-%D8%A7%D9%84%D8%A8%D9%88%D9%86%D8%AF%D8%B3%D9%84%D9%8A%D8%BA%D8%A7-146767",
-            "source": "ElBilad",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4Yexb4oWNCf6SEBHFLu-wGaMSKsCxTWNmF3bSy8hzLv9Dv-b-jbOYeKNgTlA",
-            "og_title": "بن سبعيني ومازة.. مواجهة جزائرية مرتقبة في قمة البوندسليغا - الرياضي : البلاد",
-            "og_desc": "منصف مايدة\nيلتقي الدوليان الجزائريان رامي بن سبعيني، رفقة فريقه بوروسيا دورتموند، وإبراهيم مازة، لاعب باير ليفركوزن، مساء اليوم، في قمة كروية مرتقبة لحساب الجولة الـ11 من الدوري الألماني \"البوندسليغا\".\nويحتل بوروسيا دورتموند، صاحب الأرض، المركز الثاني في جدول ترتيب...",
-            "og_image": "https://www.elbilad.net/storage/images/article/d_a01b649a5311c0a7ac340a35ae2eb82c.png",
-            "ok": true
-          },
-          {
-            "title": "مازة أساسيا وبن سبعيني احتياطيا في القمة الجزائرية بين بوروسيا وباير ليفركوزن",
-            "url": "https://www.ennaharonline.com/%D9%85%D8%A7%D8%B2%D8%A9-%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%D8%A7-%D9%88%D8%A8%D9%86-%D8%B3%D8%A8%D8%B9%D9%8A%D9%86%D9%8A-%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D8%B7%D9%8A%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D9%82/",
-            "source": "النهار أونلاين",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7RESlPnW-6ki3Btgeme5nUUW_3bvq9x0h0lVmp1Q5b0Z1c2qhpFG_TjOaFZ4",
-            "og_title": "مازة أساسيًا وبن سبعيني احتياطيًا في قمّة البوندسليغا – النهار أونلاين",
-            "og_desc": "تتجه الأنظار إلى القمة المرتقبة بين بوروسيا دورتموند وضيفه باير ليفركوزن، لحساب الجولة الـ11 من الدوري الألماني، والتي ستشهد حضورا جزائريا من خلال الثنائي إبراهيم مازة ورامي بن سبعيني، لكن بوضعيتين مختلفتين.",
-            "og_image": "https://www.ennaharonline.com/wp-content/uploads/2026/11/mail.google-2.png",
-            "ok": true
-          }
-        ],
-        "category": "شخصية",
-        "icon": "👤",
-        "color": "#ffd166",
-        "reason": "حجم بحث أقل من 2000",
-        "publishable": false,
-        "person": true,
-        "card": "cards/sa-2026-11-29-دورتموند-ضد-ليفركوزن.png"
-      },
-      {
-        "title": "como vs juventus",
-        "traffic": "200+",
-        "traffic_num": 200,
-        "published": "Sun, 29 Nov 2026 11:00:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRxeqD2OHYz_x2JNODB5L4jImTnDcBT9V0z6GcW2j_cdBb_oS5GRNeqo11mYKI",
-        "image_source": "SportyTrader",
-        "news": [
-          {
-            "title": "Pronóstico Como 1907 - Juventus - Serie A",
-            "url": "https://www.sportytrader.es/pronosticos/como-calcio-juventus-389692/",
-            "source": "SportyTrader",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRxeqD2OHYz_x2JNODB5L4jImTnDcBT9V0z6GcW2j_cdBb_oS5GRNeqo11mYKI",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "Como-Juventus: Un duelo directo por la Champions",
-            "url": "https://onefootball.com/es/noticias/como-juventus-un-duelo-directo-por-la-champions-43862377",
-            "source": "OneFootball",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUDjmU2sdHU1CBdhg_kwrxmcvmSTI-nD9ymfcAnXGhTHFkd_wI1UrSanK_Tn8",
-            "og_title": "Como-Juventus: Un duelo directo por la Champions",
-            "og_desc": "El Como y la Juventus se enfrentan este domingo 29 de noviembre a las 20:45h en el Stadio Giuseppe Sinigaglia, en el encuentro correspondiente a la jornada 13…",
-            "og_image": "https://photobooth-api.onefootball.com/api/screenshot/%2Fv2%2Fphotobooth%2Fcms%2Fes%2F43862377%3Fdate=2026-11-29",
-            "ok": true
-          },
-          {
-            "title": "Como-Juventus: Spalletti se juega el puesto esta noche si pierde, con Conte a la espera",
-            "url": "https://www.goal.com/es-mx/noticias/como-juventus-spalletti-se-juega-el-puesto-esta-noche-si-pierde-con-conte-a-la-espera/blt9416014a5491e43b",
-            "source": "Goal.com",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3k8ABMpdlEZz933TfBYkfxi8fSzCtjxa-S4cmfMfbbtTMi0RhkHMxnBcFYac",
-            "og_title": "Como-Juventus: Spalletti se juega el puesto esta noche si pierde, con Conte a la espera | Goal.com México",
-            "og_desc": "",
-            "og_image": "https://assets.goal.com/images/v3/blt560cda5774d5e3a2/WhatsApp%20Image%202026-10-19%20at%2009.24.36.jpeg",
-            "ok": true
-          }
-        ],
-        "category": "رياضة",
-        "icon": "⚽",
-        "color": "#3ddc97",
-        "reason": "حجم بحث أقل من 2000",
-        "publishable": false,
-        "card": "cards/sa-2026-11-29-como-vs-juventus.png"
-      },
-      {
         "title": "علاء آل حجي",
         "traffic": "200+",
         "traffic_num": 200,
@@ -1453,6 +1498,16 @@
             "og_desc": "أنهى الرياضيون منافسات الرماية في دورة الألعاب الرياضية الوطنية العاشرة 2026 بفوزهم ببطولات مستحقة.",
             "og_image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/11/29/1795936914111_img-3090-6915-4204-jpg.webp",
             "ok": true
+          },
+          {
+            "title": "بعد المؤتمر، تزوجا...",
+            "url": "https://www.vietnam.vn/ar/sau-dai-hoi-la-nen-duyen-vo-chong",
+            "source": "Vietnam.vn",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSN2Hm-zb5rwpkTXH7XohsT9uHmUZaOC3DX2AKepuPBy6pvV63r_Kg5kqCchYw",
+            "og_title": "بعد المؤتمر، تزوجا...",
+            "og_desc": "بعد اختتام دورة الألعاب الرياضية الوطنية العاشرة لعام 2026، ينشغل العديد من الأبطال بالاستعداد ليومهم الكبير...",
+            "og_image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/11/29/1795957070016_img-3088-623-4290-jpeg.webp",
+            "ok": true
           }
         ],
         "category": "شخصية",
@@ -1464,87 +1519,97 @@
         "card": "cards/sa-2026-11-29-الرماية.png"
       },
       {
-        "title": "yarınki hava durumu",
-        "traffic": "200+",
-        "traffic_num": 200,
-        "published": "Sun, 29 Nov 2026 10:00:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSB7d4AQyrNijOO168FrKPsG4H7m8dFPXRzlTZ-8kavX4QtGTewTIbNLY0Z4tY",
-        "image_source": "kayserihaber.com",
+        "title": "تعليق الدراسة",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "published": "Sun, 29 Nov 2026 11:20:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTX01jXiRdrFTX0IofRlMzuLKeEDna2S1MuEUI2NCbUxop0dMhCiWQiRWtkl40",
+        "image_source": "العربية",
         "news": [
           {
-            "title": "29 Kasım 2026 hava durumu nasıl olacak, hangi illerde kar yağacak, fırtına nereleri etkileyecek?",
-            "url": "https://www.kayserihaber.com/29-kasim-2026-hava-durumu-nasil-olacak-hangi-illerde-kar-yagacak-firtina-nereleri-etkileyecek",
-            "source": "kayserihaber.com",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSB7d4AQyrNijOO168FrKPsG4H7m8dFPXRzlTZ-8kavX4QtGTewTIbNLY0Z4tY",
-            "og_title": "29 Kasım 2026 hava durumu nasıl olacak, hangi illerde kar yağacak, fırtına nereleri etkileyecek?",
-            "og_desc": "Meteoroloji Genel Müdürlüğü, 29 Kasım Pazar günü için kuvvetli yağış, kar ve fırtına uyarısında bulundu. Marmara, Karadeniz, Doğu Anadolu ve Güneydoğu…",
-            "og_image": "https://kayserihabercom.teimg.com/crop/1280x720/kayserihaber-com/uploads/2026/11/2026/11/kar-hava-durumu.jpg",
+            "title": "4358 إصابة بالسحايا في العراق.. ووزارة الصحة تطمئن",
+            "url": "https://www.alarabiya.net/arab-and-world/iraq/2026/11/29/4358-%D8%A7%D8%B5%D8%A7%D8%A8%D8%A9-%D8%A8%D8%A7%D9%84%D8%B3%D8%AD%D8%A7%D9%8A%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%88%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%AA%D8%B7%D9%85%D8%A6%D9%86-",
+            "source": "العربية",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTX01jXiRdrFTX0IofRlMzuLKeEDna2S1MuEUI2NCbUxop0dMhCiWQiRWtkl40",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "الصحة: السحايا في واسط \"ليس وباءً\" ولا مبرر لغلق المدارس أو تعطيل الدوام",
+            "url": "https://ultrairaq.ultrasawt.com/%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D8%B3%D8%AD%D8%A7%D9%8A%D8%A7-%D9%81%D9%8A-%D9%88%D8%A7%D8%B3%D8%B7-%D9%84%D9%8A%D8%B3-%D9%88%D8%A8%D8%A7%D8%A1%D9%8B-%D9%88%D9%84%D8%A7-%D9%85%D8%A8%D8%B1%D8%B1-%D9%84%D8%BA%D9%84%D9%82-%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%A3%D9%88-%D8%AA%D8%B9%D8%B7%D9%8A%D9%84-%D8%A7%D9%84%D8%AF%D9%88%D8%A7%D9%85/%D9%81%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1/%D9%85%D8%AC%D8%AA%D9%85%D8%B9",
+            "source": "الترا العراق",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRVoS09bDi6-iyGvEMCqydklsNcPzXS8CFeVLF5uYPvZvJGHx4I9oILjOFyGQc",
+            "og_title": "الصحة: السحايا في واسط \"ليس وباءً\" ولا مبرر لغلق المدارس أو تعطيل الدوام",
+            "og_desc": "أعلنت وزارة الصحة نتائج المتابعة الميدانية لحالات الإصابة بالتهاب السحايا في محافظة واسط، مؤكدة أنّ المعدلات \"طبيعية\" ولا تعتبر وباءً",
+            "og_image": "https://ultrairaq.ultrasawt.com/sites/ultrairaq.ultrasawt.com/files/styles/news_og_800x450/public/2026-11/3b4bfc97-0304-405d-a88b-3a01122352a2.jpeg?itok=wPfTQvYq",
             "ok": true
           },
           {
-            "title": "Manisa'da kuvvetli sağanak yağış bekleniyor",
-            "url": "https://www.manisahaber.com/manisada-kuvvetli-saganak-yagis-bekleniyor",
-            "source": "https://www.manisahaber.com/",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUHAK4Ff5KreBfLWGZopCn8h3cdu4_BIVoWr-z3X2c5Tkv7TAlUAZdmUejcyc",
-            "og_title": "Manisa'da  kuvvetli sağanak yağış bekleniyor",
-            "og_desc": "Meteoroloji Genel Müdürlüğü tahminlerine göre bugün Manisa'da sağanak ve gök gürültülü sağanak yağışların yerel olarak kuvvetli olması beklenirken, hava…",
-            "og_image": "https://manisahabercom.teimg.com/crop/1280x720/manisahaber-com/uploads/2026/11/images-2026-11-23t090619544.jpg",
-            "ok": true
-          },
-          {
-            "title": "Meteoroloji açıkladı: 28 Kasım 2026 hava durumu raporu... Bugün hava nasıl olacak?",
-            "url": "https://www.cumhuriyet.com.tr/turkiye/meteoroloji-acikladi-28-kasim-2026-hava-durumu-raporu-bugun-hava-nasil-olacak-2560090",
-            "source": "Cumhuriyet",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCp-USUkaitGG8pjxhIsazbT1mDuWX40Av3X0HccaEvdtgoDjJon_n0J4TEvk",
-            "og_title": "Meteoroloji açıkladı: 28 Kasım 2026 hava durumu raporu... Bugün hava nasıl olacak?",
-            "og_desc": "Türkiye genelinde hava sıcaklıkları artarak mevsim normalleri civarında seyredecek. Ancak Pazar gününden itibaren Balkanlar üzerinden gelecek soğuk hava dalgasıyla birlikte sıcaklıkların düşmesi ve birçok bölgede yağış görülmesi bekleniyor.",
-            "og_image": "https://media.cumhuriyet.com.tr/Archive/58bf1b08-9d86-48f6-b209-3c33d1acce5f.png",
+            "title": "15 وفاة و361 إصابة بالسحايا.. واستنفار صحي في 4 محافظات عراقية",
+            "url": "https://www.okaz.com.sa/variety/na/2277776",
+            "source": "عكاظ",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSiPCJXC6PF-JvzWIxI5UaspfW_yXjfh3M9NCkfmBRrMqLlc4trY7J4zyL4VxI",
+            "og_title": "15 وفاة و361 إصابة بالسحايا.. واستنفار صحي في 4 محافظات عراقية",
+            "og_desc": "استنفرت أربع محافظات عراقية طواقمها الصحية والتربوية لمواجهة مرض التهاب السحايا، عقب تسجيل 15 حالة وفاة و361 إصابة في محافظة واسط، وسط إجراءات وقائية مشددة وتعطيل للدراسة للحد من انتشار المرض.",
+            "og_image": "https://www.okaz.com.sa/okaz/uploads/images/2026/11/28/2800908.webp",
             "ok": true
           }
         ],
-        "category": "عام",
-        "icon": "🌐",
-        "color": "#9aa4b2",
-        "reason": "حجم بحث أقل من 2000",
+        "category": "حوادث وقضايا",
+        "icon": "⛔",
+        "color": "#ff6b6b",
+        "reason": "ورد لفظ حسّاس: وفاة",
         "publishable": false,
-        "card": "cards/sa-2026-11-29-yarınki-hava-durumu.png"
+        "card": "cards/sa-2026-11-29-تعليق-الدراسة.png"
       },
       {
         "title": "تحذير من هطول أمطار",
         "traffic": "100+",
         "traffic_num": 100,
         "published": "Sun, 29 Nov 2026 11:00:00 -0800",
-        "image": "https://turkey-breaking.com/wp-content/uploads/2026/11/turkey-ajel-287327-article-1200x675-img287303.webp",
-        "image_source": "تركيا عاجل",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRplCx6AF-yIAozvkRoreDdrMlvhHHtp36NExmpfFMoFi5grCElvvhIwhsFGY8",
+        "image_source": "Vietnam.vn",
         "news": [
           {
-            "title": "أجواء مغبرة وعواصف ترابية في جدة.. حالة الطقس في السعودية يوم غد 30 نوفمبر 2026",
-            "url": "https://turkey-breaking.com/news/2026/11/29/%D8%AC%D8%AF%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A3%D8%AC%D9%88%D8%A7%D8%A1-%D9%85%D8%BA%D8%A8%D8%B1%D8%A9-%D9%88%D8%B9%D9%88%D8%A7%D8%B5%D9%81/",
-            "source": "تركيا عاجل",
-            "thumb": "http://www.bing.com/th?id=ONUT.1LS156SS6cNNS0qSR7XccA&pid=News",
-            "og_title": "أجواء مغبرة وعواصف ترابية في جدة.. حالة الطقس في السعودية يوم غد 30 نوفمبر 2026",
-            "og_desc": "تشير أحدث توقعات الطقس إلى تفاوت حالة الأجواء بين مناطق السعودية يوم غد 30 نوفمبر 2026.",
-            "og_image": "https://turkey-breaking.com/wp-content/uploads/2026/11/turkey-ajel-287327-article-1200x675-img287303.webp",
+            "title": "من المتوقع هطول أمطار غزيرة من مدينة هوي إلى داك لاك في 29 نوفمبر 2026، مع تعرض بعض المناطق لهطول أمطار غزيرة جداً تتجاوز 100 ملم.",
+            "url": "https://www.vietnam.vn/ar/du-bao-mua-lon-tu-tp-hue-den-dak-lak-ngay-29-11-2026-cuc-bo-co-noi-mua-rat-to-tren-100mm",
+            "source": "Vietnam.vn",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRplCx6AF-yIAozvkRoreDdrMlvhHHtp36NExmpfFMoFi5grCElvvhIwhsFGY8",
+            "og_title": "من المتوقع هطول أمطار غزيرة من مدينة هوي إلى داك لاك في 29 نوفمبر 2026، مع تعرض بعض المناطق لهطول أمطار غزيرة جداً تتجاوز 100 ملم.",
+            "og_desc": "من مساء يوم 29 نوفمبر إلى صباح يوم 30 نوفمبر 2026، ستشهد مدينة هوي ومدينة دا نانغ والأجزاء الشرقية من المقاطعات من كوانغ نغاي إلى داك لاك هطول أمطار يتراوح بين 30 و60 ملم، مع خطر حدوث فيضانات مفاجئة وانهيارات أرضية وتجمعات مائية.",
+            "og_image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/11/29/1795944267173_img_7d7d53de.jpeg",
             "ok": true
           },
           {
-            "title": "الأرصاد يتوقع أمطاراً رعدية غزيرة على مناطق شمالية وغربية مع نشاط للرياح المثيرة للغبار",
-            "url": "https://alsaudi.news/local/2911/130541/",
-            "source": "alsaudi",
-            "thumb": "http://www.bing.com/th?id=ONUT.uqwTnd6PZZEKSDIj6y96DQ&pid=News",
-            "og_title": "الأرصاد يتوقع أمطاراً رعدية غزيرة على مناطق شمالية وغربية مع نشاط للرياح المثيرة للغبار » السعودية الإخبارية",
-            "og_desc": "أعلن المركز الوطني للأرصاد عن توقعات بهطول أمطار رعدية تتفاوت شدتها بين المتوسطة والغزيرة على أجزاء من مناطق المدينة المنورة وتبوك وحائل والجوف والحدود",
-            "og_image": "https://alsaudi.news/wp-content/uploads/2026/11/article-642260.webp",
+            "title": "تستجيب داك لاك بشكل عاجل لآثار الأمطار الغزيرة والفيضانات في المنطقة الشرقية وتعمل على تخفيفها.",
+            "url": "https://www.vietnam.vn/ar/dak-lak-khan-truong-ung-pho-khac-phuc-mua-lu-khu-vuc-phia-dong",
+            "source": "Vietnam.vn",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1vqFPLs3HmHoSQwjU9Xu8kOSeAMs6dr7RWol7OQw9hVnIbtoTETET00f5NEo",
+            "og_title": "تستجيب داك لاك بشكل عاجل لآثار الأمطار الغزيرة والفيضانات في المنطقة الشرقية وتعمل على تخفيفها.",
+            "og_desc": "استجابةً للأمطار الغزيرة والفيضانات التي تسببت في انهيارات أرضية في الجزء الشرقي من المقاطعة، يقوم قادة مقاطعة داك لاك بتفقد المناطق المتضررة مباشرة، وتشديد إدارة الخزانات، وحماية الإنتاج الزراعي.",
+            "og_image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/11/29/1795960728351_sb1-19183288.jpg",
+            "ok": true
+          },
+          {
+            "title": "داك لاك: أعاصير تقتلع أسطح المنازل، والعديد من الطرق تتضرر بسبب الانهيارات الأرضية الناجمة عن الأمطار الغزيرة والفيضانات.",
+            "url": "https://www.vietnam.vn/ar/dak-lak-loc-xoay-toc-mai-nha-nhieu-diem-duong-sat-lo-do-mua-lu",
+            "source": "Vietnam.vn",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2jSjXQD7YvGP1XQcDe2AuIuf3e976KgC0bMYDJAPJcLDfG017WxNIqt2jFyY",
+            "og_title": "داك لاك: أعاصير تقتلع أسطح المنازل، والعديد من الطرق تتضرر بسبب الانهيارات الأرضية الناجمة عن الأمطار الغزيرة والفيضانات.",
+            "og_desc": "في مساء يوم 29 نوفمبر، صرّح السيد فو نغوك ثاتش، رئيس اللجنة الشعبية لحي شوان داي (مقاطعة داك لاك)، بأنه خلال فترة ما بعد ظهر اليوم نفسه، تضررت ستة منازل في حي تان ثانه جراء إعصار مفاجئ، حيث اقتلعت الرياح أسقف ثلاثة منازل. ولحسن الحظ، لم تقع أي إصابات.",
+            "og_image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/11/29/1795956169489_potal-dak-lak-khan-truong-khac-phuc-cac-diem-sat-lo-do-mua-lu-gay-ra-stand-jpg.webp",
             "ok": true
           }
         ],
         "category": "طقس",
         "icon": "🌤️",
         "color": "#7fd8ff",
-        "reason": "حجم بحث أقل من 2000",
+        "reason": "موضوع محلي ومصادره عن بلد آخر، ولا أخبار محلية كافية",
         "publishable": false,
         "local_only": true,
-        "localized": true,
         "card": "cards/sa-2026-11-29-تحذير-من-هطول-أمطار.png"
       }
     ]

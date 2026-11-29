@@ -5095,11 +5095,11 @@
         "traffic": "2000+",
         "traffic_num": 2000,
         "category": "دول وأماكن",
-        "publishable": false,
+        "publishable": true,
         "headlines": [
-          "البنك الدولي: إصلاحات الكهرباء في الأردن تحقق وفورات مالية",
-          "البنك الدولي يصرف 361 مليون دولار لبرنامج كفاءة قطاع الكهرباء في الأردن",
-          "قفزة نوعية في قطاع الكهرباء الاردني بدعم دولي ومؤشرات اداء ايجابية"
+          "أمور هامة يجب معرفتها عن توقعات الأمطار والطقس الأيام القادمة",
+          "#عاجل بدء تأثر الأردن بحالة من عدم الاستقرار الجوي",
+          "الأرصاد: منخفض جوي يؤثر على المملكة اعتبارا من الاثنين"
         ]
       }
     ],
@@ -16733,14 +16733,14 @@
         "date": "2026-11-29",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "500+",
-        "traffic_num": 500,
+        "traffic": "1000+",
+        "traffic_num": 1000,
         "category": "حوادث وقضايا",
         "publishable": false,
         "headlines": [
-          "حادثة الوراق.. حين تتحول الثواني إلى فارق بين الحياة والموت",
-          "لم تكن السرعة وحدها.. خبير يكشف سبب انقلاب سيارة الوقود في حادث الوراق",
-          "استشاري تخطيط وهندسة مرور: اصطدام الملاكي بإطار شاحنة الوقود على الدائري لا يؤدي إلى انقلابها"
+          "مسئول سابق بالبترول: حادث انقلاب صهريج الوقود على الدائري غريب جدا.. خبطة الملاكي لا يمكن تؤدي لانقلابها",
+          "نائب رئيس هيئة البترول السابق يكشف حقيقة مخالفة حمولة تريلا حادث الوراق",
+          "حادثة الوراق.. حين تتحول الثواني إلى فارق بين الحياة والموت"
         ]
       }
     ],
@@ -16977,9 +16977,9 @@
         "category": "عام",
         "publishable": false,
         "headlines": [
-          "Regen prägt das Wetter in Vallorbe am 29 November",
           "Aussichten: Erster Adventssonntag - so wird das Wetter in Bayern",
-          "Dichter Nebel und Dauerfrost zum ersten Advent in Baden-Württemberg"
+          "Dichter Nebel und Dauerfrost zum ersten Advent in Baden-Württemberg",
+          "Weihnachtsmärkte in Heilbronn und Hohenlohe: So kalt wird das erste Adventswochenende"
         ]
       }
     ],
@@ -39977,12 +39977,12 @@
         "country_name": "السعودية",
         "traffic": "100+",
         "traffic_num": 100,
-        "category": "عام",
+        "category": "سياسة",
         "publishable": false,
         "headlines": [
-          "Météo en Nouvelle-Aquitaine : fin de la pluie et retour des conditions anticycloniques",
-          "Météo semaine : peu de pluie, mais pas beaucoup de soleil non plus",
-          "Prévisions météorologiques pour les 3 prochains jours du 29 novembre au 1er décembre dans les trois régions"
+          "Météo : un dimanche avec de la pluie",
+          "Météo : le Nord, l'Est et le Sud-Est de l'île placé en vigilance jaune fortes pluies et orages dès 21h",
+          "Météo à La Réunion : le soleil va céder la place aux orages dès cette nuit"
         ]
       }
     ],
@@ -39994,7 +39994,7 @@
       "world"
     ],
     "peak_traffic": 200,
-    "category": "عام"
+    "category": "سياسة"
   },
   "tristan-stubbs": {
     "slug": "tristan-stubbs",
@@ -84555,14 +84555,29 @@
           "طقس الـ6 أيام.. الأرصاد تُعلن خريطة الأمطار وتحذيرات من الشبورة",
           "الأرصاد: الطقس غدا معتدل نهارا وبارد ليلا.. والعظمى بالقاهرة 23 درجة"
         ]
+      },
+      {
+        "key": "2026-11-29|eg",
+        "date": "2026-11-29",
+        "country": "eg",
+        "country_name": "مصر",
+        "traffic": "+2400",
+        "traffic_num": 2400,
+        "category": "طقس",
+        "publishable": true,
+        "headlines": [
+          "حالة الطقس اليوم الأحد 29 نوفمبر 2026.. شبورة كثيفة وأمطار ببعض المناطق",
+          "موجة باردة وأمطار لنهاية الأسبوع",
+          "الأرصاد تحذر من منخفض جوي يضرب البلاد بدءا من الاثنين المقبل"
+        ]
       }
     ],
-    "last_seen": "2026-11-10",
-    "total": 4,
+    "last_seen": "2026-11-29",
+    "total": 5,
     "countries": [
       "eg"
     ],
-    "peak_traffic": 1300,
+    "peak_traffic": 2400,
     "category": "طقس"
   },
   "tommy-paul": {
@@ -87320,14 +87335,14 @@
         "date": "2026-11-29",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "100+",
-        "traffic_num": 100,
+        "traffic": "200+",
+        "traffic_num": 200,
         "category": "شخصية",
         "publishable": false,
         "headlines": [
           "ലോസ് ആഞ്ജലീസ് ഭൂകമ്പം; റൺവേയിൽ ഇറങ്ങാനൊരുങ്ങി, പിന്നെ വീണ്ടും പറന്നുയർന്ന് വിമാനം | വീഡിയോ",
           "യുഎസിൽ ഭൂചലനം; റിക്റ്റർ സ്കെയിലിൽ 5 തീവ്രത",
-          "ലോസ് ഏഞ്ചൽസിൽ വൻ ഭൂചലനം: ലാൻഡിംഗിന് തൊട്ടുമുമ്പ് വിമാനം വീണ്ടും ആകാശത്തേക്ക് ഉയർത്തി പൈലറ്റ് | Delta Flight"
+          "ലോസ് ഏഞ്ചല്‍സില്‍ ഭൂചലനം; വീടുകള്‍ തകര്‍ന്നു, റണ്‍വേയില്‍ ഇറങ്ങാനൊരുങ്ങി, വീണ്ടും പറന്നുയര്‍ന്ന് വിമാനം"
         ]
       }
     ],
@@ -271070,15 +271085,30 @@
           "Blake Lively’s beverage company goes down the drain after feud with Justin Baldoni",
           "BLAKE LIVELY: GOING BUST | Star - celebrity"
         ]
+      },
+      {
+        "key": "2026-11-29|world",
+        "date": "2026-11-29",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "Former MTV VJ Claims Taylor Swift Is 'a Mean Girl' and Questions Blake Lively's Wedding Absence",
+          "Blake Lively Reveals an Unexpected Perk of Being Married to Ryan Reynolds",
+          "Ryan Reynolds Signs With Power Publicist Kelly Bush Novak, Joining Blake Lively"
+        ]
       }
     ],
-    "last_seen": "2026-11-19",
-    "total": 3,
+    "last_seen": "2026-11-29",
+    "total": 4,
     "countries": [
       "world"
     ],
     "peak_traffic": 200,
-    "category": "فن ومشاهير"
+    "category": "عام"
   },
   "jacob-batalon": {
     "slug": "jacob-batalon",
@@ -589331,14 +589361,14 @@
         "date": "2026-11-29",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "200+",
-        "traffic_num": 200,
+        "traffic": "5000+",
+        "traffic_num": 5000,
         "category": "شخصية",
-        "publishable": false,
+        "publishable": true,
         "headlines": [
-          "دعاء الفجر اليوم الأحد 29 نوفمبر 2026.. اللهم يسر أمورنا واشرح صدورنا",
-          "أذكار الصباح اليوم السبت 28 نوفمبر/ تشرين الثاني 2026",
-          "أذكار الصباح كاملة"
+          "مواقيت الصلاة اليوم الأحد 29 نوفمبر 2026 بمحافظات الجمهورية",
+          "«الظهر في الإسكندرية 11.48».. مواقيت الصلاة في محافظات مصر غداً الأحد 29 نوفمبر 2026",
+          "موعد صلاة الجمعة اليوم بالقاهرة والمحافظات"
         ]
       }
     ],
@@ -752456,8 +752486,8 @@
         "date": "2026-11-29",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "200+",
-        "traffic_num": 200,
+        "traffic": "500+",
+        "traffic_num": 500,
         "category": "حوادث وقضايا",
         "publishable": false,
         "headlines": [
@@ -752472,7 +752502,7 @@
     "countries": [
       "eg"
     ],
-    "peak_traffic": 200,
+    "peak_traffic": 500,
     "category": "حوادث وقضايا"
   },
   "knock-knock": {
@@ -817342,8 +817372,8 @@
         "date": "2026-11-29",
         "country": "world",
         "country_name": "عالمي (Worldwide)",
-        "traffic": "200+",
-        "traffic_num": 200,
+        "traffic": "500+",
+        "traffic_num": 500,
         "category": "حوادث وقضايا",
         "publishable": false,
         "headlines": [
@@ -817358,7 +817388,7 @@
     "countries": [
       "world"
     ],
-    "peak_traffic": 200,
+    "peak_traffic": 500,
     "category": "حوادث وقضايا"
   },
   "pierre-gasly": {
@@ -863357,12 +863387,28 @@
           "بعد رفع أعلام فلسطين.. يويفا يخرج عن صمته بشأن أحداث مباراة بشكتاش وبئر السبع",
           "الاتحاد التركي يلوّح بالتصعيد أمام الاتحاد الأوروبي بسبب أحداث جماهير بشكتاش"
         ]
+      },
+      {
+        "key": "2026-11-29|sa",
+        "date": "2026-11-29",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "شاهد.. الشرطة تشتبك مع مشجعي كرة قدم رفعوا اعلام فلسطين بمباراة اوروبية",
+          "فيديو. جماهير بشكتاش تشتبك مع الشرطة في باتومي خلال مباراة في الدوري الأوروبي أمام نادٍ إسرائيلي",
+          "من مدرجات جورجيا إلى ركام غزة.. جدارية تخلّد تضامن بشيكتاش مع فلسطين"
+        ]
       }
     ],
-    "last_seen": "2026-11-27",
-    "total": 1,
+    "last_seen": "2026-11-29",
+    "total": 2,
     "countries": [
-      "eg"
+      "eg",
+      "sa"
     ],
     "peak_traffic": 2000,
     "category": "رياضة"
@@ -878814,9 +878860,9 @@
         "category": "رياضة",
         "publishable": false,
         "headlines": [
-          "Miami 87-81 Alabama (Nov 27, 2026) Game Recap",
-          "Familiar problems plague Alabama in loss to Miami to close Las Vegas tournament",
-          "Alabama Basketball vs Miami: 3 Keys, How to Watch"
+          "Sain scores 24 points in loss to Tulane",
+          "Wave Rolls Past Maine to Sweep Daytona Beach Classic",
+          "Maine women’s basketball falls to Tulane"
         ]
       }
     ],
@@ -878903,7 +878949,7 @@
         "headlines": [
           "وزير المالية: «أفريقيا قارتنا وعمقنا الاستراتيجي.. ومصلحتها مصلحتنا»",
           "توفير ضمانات لمخاطر التصدير والاستثمار في إفريقيا بالتنسيق مع البنك المركزي",
-          "مباشر | وزيرة الإسكان: إنشاء وتطوير 39 مدينة جديدة و36 منطقة صناعية في مصر منذ 2014"
+          "الإسكان: إنشاء وتطوير 39 مدينة جديدة تضم 36 منطقة صناعية منذ 2014"
         ]
       }
     ],
@@ -878954,8 +879000,8 @@
         "date": "2026-11-29",
         "country": "world",
         "country_name": "عالمي (Worldwide)",
-        "traffic": "500+",
-        "traffic_num": 500,
+        "traffic": "1000+",
+        "traffic_num": 1000,
         "category": "عام",
         "publishable": false,
         "headlines": [
@@ -878970,7 +879016,7 @@
     "countries": [
       "world"
     ],
-    "peak_traffic": 500,
+    "peak_traffic": 1000,
     "category": "عام"
   },
   "arsenal-vs-man-city": {
@@ -879045,8 +879091,8 @@
         "publishable": false,
         "headlines": [
           "فاضل 71 يوما.. موعد شهر رمضان 2027 وأول أيام عيد الفطر فلكيا",
-          "ليلة الرغائب مساء الخميس 10 ديسمبر: ما معناها وكيف تُحيا؟",
-          "مواعيد التداول في رمضان 2027 وعطلات الأسواق في عيد الفطر حسب الدولة"
+          "رمضان 2027 في فصل الشتاء بكامل أيامه.. وهذا موعد بدايته فلكياً",
+          "ليلة الرغائب مساء الخميس 10 ديسمبر: ما معناها وكيف تُحيا؟"
         ]
       }
     ],
@@ -879057,5 +879103,92 @@
     ],
     "peak_traffic": 200,
     "category": "شخصية"
+  },
+  "strictly-come-dancing-week-10-results": {
+    "slug": "strictly-come-dancing-week-10-results",
+    "name": "strictly come dancing week 10 results",
+    "first_seen": "2026-11-29",
+    "appearances": [
+      {
+        "key": "2026-11-29|world",
+        "date": "2026-11-29",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "20000+",
+        "traffic_num": 20000,
+        "category": "اقتصاد",
+        "publishable": true,
+        "headlines": [
+          "Strictly’s latest challenge is a recipe for disaster – and television gold",
+          "Strictly star tells celeb partner 'you ruined it' during Instant Dance challenge chaos",
+          "Strictly Come Dancing 2026 scores from week 10 - see who topped the leaderboard"
+        ]
+      }
+    ],
+    "last_seen": "2026-11-29",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 20000,
+    "category": "اقتصاد"
+  },
+  "guardians-of-the-galaxy": {
+    "slug": "guardians-of-the-galaxy",
+    "name": "guardians of the galaxy",
+    "first_seen": "2026-11-29",
+    "appearances": [
+      {
+        "key": "2026-11-29|world",
+        "date": "2026-11-29",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "فن ومشاهير",
+        "publishable": false,
+        "headlines": [
+          "Guardians Of The Galaxy 4 Is Now Possible In The MCU",
+          "Chris Pratt Knows When Star-Lord Will Return To The MCU & Wants James Gunn To Return For Guardians 4",
+          "‘Guardians of the Galaxy’ Star Wants James Gunn to Return to Marvel After DC Exit"
+        ]
+      }
+    ],
+    "last_seen": "2026-11-29",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 200,
+    "category": "فن ومشاهير"
+  },
+  "chapter-3-missions-gta-6": {
+    "slug": "chapter-3-missions-gta-6",
+    "name": "chapter 3 missions gta 6",
+    "first_seen": "2026-11-29",
+    "appearances": [
+      {
+        "key": "2026-11-29|world",
+        "date": "2026-11-29",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "All Randy’s Wishlist car locations in GTA 6",
+          "Pegassi Toros GTA 6 Location – Where to Find Randy’s SUV",
+          "Where to Find All of Randy’s Wishlist Supercars in GTA 6—Car Locations & Tips"
+        ]
+      }
+    ],
+    "last_seen": "2026-11-29",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 200,
+    "category": "عام"
   }
 }

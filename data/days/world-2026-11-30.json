@@ -4,7 +4,7 @@
   "name_en": "Worldwide",
   "lang": "en",
   "flag": "🌐",
-  "generated_at": "2026-11-30T05:31:39.375859+00:00",
+  "generated_at": "2026-11-30T06:01:40.774996+00:00",
   "day": "2026-11-30",
   "trends": [
     {
@@ -128,13 +128,104 @@
       "published_at": "2026-11-30T05:02:15.727158+00:00"
     },
     {
-      "title": "weather tomorrow",
-      "traffic": "+25500",
-      "traffic_num": 25500,
-      "published": "Sun, 29 Nov 2026 13:00:00 -0800",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQQo-Rr2OQXQSRjpv-ZqQP7Z2Ss-T1PnPU74ohanVuDmYjQz4-pFxFVlzQNLg",
-      "image_source": "Hindustan Times",
+      "title": "california",
+      "traffic": "+25000",
+      "traffic_num": 25000,
+      "published": "Sun, 29 Nov 2026 20:50:00 -0800",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt1VvFLKK_5dmlDDcRQcErANrOrqUwSSL6vDxlH5kps6F5JijWBPhBU9UPS8w",
+      "image_source": "NBC Los Angeles",
       "news": [
+        {
+          "title": "5.0-magnitude earthquake, aftershocks rattle SoCal: USGS",
+          "url": "https://www.nbclosangeles.com/news/local/earthquake-rattles-manhattan-beach/3975678/",
+          "source": "NBC Los Angeles",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt1VvFLKK_5dmlDDcRQcErANrOrqUwSSL6vDxlH5kps6F5JijWBPhBU9UPS8w",
+          "og_title": "5.0-magnitude earthquake, aftershocks rattle SoCal: USGS",
+          "og_desc": "There were no immediate reports of injuries or structural damage.",
+          "og_image": "https://media.nbclosangeles.com/2021/06/earthquake-generic.jpeg?quality=85&strip=all&resize=1200%2C675",
+          "ok": true
+        },
+        {
+          "title": "Earthquakes continue to shake Los Angeles as 3.6-magnitude quake strikes off the coast",
+          "url": "https://ktla.com/news/earthquakes/earthquakes-continue-to-shake-los-angeles-as-3-6-magnitude-quake-strikes-off-the-coast/",
+          "source": "KTLA",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRz-pUHR3ZqzAhCvLnKvNQ2UJeGJZvviSqhFh19Rsa-PTSyZewlzDIKp7w2PGg",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        },
+        {
+          "title": "Strong aftershock rattles LAX while ABC7 reporter gets ready for live shot",
+          "url": "https://abc7.com/videoClip/20098149/",
+          "source": "ABC7 Los Angeles",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUOb93GVpXjsrtnFoSeP3G6XeMSQnm1c_S1cp9J_oRlY6z85za1BT1bd_9MkA",
+          "og_title": "Strong aftershock rattles LAX while ABC7 reporter gets ready for live shot",
+          "og_desc": "ABC7 reporter Tim Pulliam was getting ready for a live shot when a preliminary 4.2-magnitude quake rattled LAX Saturday night.",
+          "og_image": "https://cdn.abcotvs.com/dip/images/20098148_vert-quake-lax-live-tv.jpg?w=1600",
+          "ok": true
+        },
+        {
+          "title": "Manhattan Beach residents urged to prep for storm as quake damage inspections continue",
+          "url": "https://abc7.com/videoClip/20101422/",
+          "source": "ABC7 Los Angeles",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxAv2F2fIunPNNY8AtkUFjQyjwq3GmlbaTiWtiWFshqk3x9H7OmvQMrUTrP7o",
+          "og_title": "Manhattan Beach residents urged to prep for storm as quake damage inspections continue",
+          "og_desc": "With rain coming, Manhattan Beach's interim fire chief shares storm prep tips as crews continue assessing damage from the 5.0 quake and aftershocks.",
+          "og_image": "https://cdn.abcotvs.com/dip/images/20101421_vert-112926-kabc-raw-mb-fire-chief-interview.jpg?w=1600",
+          "ok": true
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "حوادث وقضايا",
+      "icon": "⛔",
+      "color": "#ff6b6b",
+      "reason": "ورد لفظ حسّاس: shot",
+      "publishable": false,
+      "card": "cards/world-2026-11-30-california.png",
+      "published_at": "2026-11-30T05:31:39.375859+00:00"
+    },
+    {
+      "title": "weather tomorrow",
+      "traffic": "20000+",
+      "traffic_num": 20000,
+      "published": "Sun, 29 Nov 2026 13:00:00 -0800",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-Fs_Wfl2ZZhBazkV72TyuGHzc7L_ew-bPHilMRG0oxb3oTIivRVASrdcWleQ",
+      "image_source": "ETV Bharat",
+      "news": [
+        {
+          "title": "Dense Fog To Continue Over Delhi-NCR Till December 2; Rain Likely On Dec 5",
+          "url": "https://www.etvbharat.com/en/bharat/dense-fog-to-continue-over-delhi-ncr-till-december-2-rain-likely-on-december-5-enn26113001508",
+          "source": "ETV Bharat",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-Fs_Wfl2ZZhBazkV72TyuGHzc7L_ew-bPHilMRG0oxb3oTIivRVASrdcWleQ",
+          "og_title": "Dense Fog To Continue Over Delhi-NCR Till December 2; Rain Likely On Dec 5",
+          "og_desc": "Dense fog is likely at isolated places over Uttar Pradesh, Nagaland, Manipur, Mizoram, Tripura and Odisha on November 30.",
+          "og_image": "https://imgs.etvbharat.com/etvbharat/prod-images/30-11-2026/1200-675-28227802-474-28227802-1796015279737.jpg",
+          "ok": true
+        },
+        {
+          "title": "IMD forecast says rainfall and thunderstorms in TN and Keralam; Delhi may get showers on Dec...",
+          "url": "https://www.theweek.in/news/india/2026/11/29/delhi-imd-forecast-says-rainfall-and-thunderstorms-in-tn-and-keralam.html",
+          "source": "The Week",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkjwogHR4QpndYP52ALuLpRs2mxuOAfQ20B1JD1WVnQZ8awfdLJdxr-eBg0f0",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false
+        },
+        {
+          "title": "Orange alert issued for very dense fog in Punjab tomorrow; Dense fog conditions to persist over Haryana, Himachal Pradesh for next two days | Akashvani News",
+          "url": "https://newsonair.gov.in/orange-alert-issued-for-very-dense-fog-in-punjab-tomorrow-dense-fog-conditions-to-persist-over-haryana-himachal-pradesh-for-next-two-days/",
+          "source": "News On AIR",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXzwGDtjz863SF3pKBiwZN-p4Oi1vuLv0tsLFbpvkz6EyGdwizs3HdQcOV1UA",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false
+        },
         {
           "title": "Ludhiana: IMD extends dense fog alert for two more days | Hindustan Times",
           "url": "https://www.hindustantimes.com/cities/chandigarh-news/ludhiana-imd-extends-dense-fog-alert-for-two-more-days-101795975588976.html",
@@ -154,16 +245,6 @@
           "og_desc": "The India Meteorological Department predicts thunderstorms, lightning, and dense fog across parts of India, alongside a temperature drop in Maharashtra.",
           "og_image": "https://images.cnbctv18.com/uploads/2026/11/image-2026-11-e34341888124f4d5f6c95e783eb95ffa.jpg?im=FitAndFill,width=1200,height=675",
           "ok": true
-        },
-        {
-          "title": "Orange alert issued for very dense fog in Punjab tomorrow; Dense fog conditions to persist over Haryana, Himachal Pradesh for next two days | Akashvani News",
-          "url": "https://newsonair.gov.in/orange-alert-issued-for-very-dense-fog-in-punjab-tomorrow-dense-fog-conditions-to-persist-over-haryana-himachal-pradesh-for-next-two-days/",
-          "source": "News On AIR",
-          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXzwGDtjz863SF3pKBiwZN-p4Oi1vuLv0tsLFbpvkz6EyGdwizs3HdQcOV1UA",
-          "og_title": "",
-          "og_desc": "",
-          "og_image": "",
-          "ok": false
         },
         {
           "title": "Cold and gusty showers tonight across Cincinnati",
@@ -265,8 +346,8 @@
       "category": "طقس",
       "icon": "🌤️",
       "color": "#7fd8ff",
-      "reason": "العنوان يطابق: weather",
-      "publishable": true,
+      "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+      "publishable": false,
       "article": {
         "headline": "Sunny skies and breezy conditions await Maui throughout the coming Monday",
         "summary": "Maui residents can expect a sunny and breezy Monday with temperatures reaching highs between 75 and 85 degrees across the island.",
@@ -317,64 +398,104 @@
       "published_at": "2026-11-30T05:02:15.727158+00:00"
     },
     {
-      "title": "california",
-      "traffic": "+15000",
-      "traffic_num": 15000,
-      "published": "Sun, 29 Nov 2026 20:50:00 -0800",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt1VvFLKK_5dmlDDcRQcErANrOrqUwSSL6vDxlH5kps6F5JijWBPhBU9UPS8w",
-      "image_source": "NBC Los Angeles",
+      "title": "shane steichen",
+      "traffic": "20000+",
+      "traffic_num": 20000,
+      "published": "Sun, 29 Nov 2026 21:00:00 -0800",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYZ3uzE6YVBqe5wQB10fVHrt-cmHJZnNyhYHz3XtOKXEjniODX4058tgmoHes",
+      "image_source": "ESPN",
       "news": [
         {
-          "title": "5.0-magnitude earthquake, aftershocks rattle SoCal: USGS",
-          "url": "https://www.nbclosangeles.com/news/local/earthquake-rattles-manhattan-beach/3975678/",
-          "source": "NBC Los Angeles",
-          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt1VvFLKK_5dmlDDcRQcErANrOrqUwSSL6vDxlH5kps6F5JijWBPhBU9UPS8w",
-          "og_title": "5.0-magnitude earthquake, aftershocks rattle SoCal: USGS",
-          "og_desc": "There were no immediate reports of injuries or structural damage.",
-          "og_image": "https://media.nbclosangeles.com/2021/06/earthquake-generic.jpeg?quality=85&strip=all&resize=1200%2C675",
-          "ok": true
-        },
-        {
-          "title": "Earthquakes continue to shake Los Angeles as 3.6-magnitude quake strikes off the coast",
-          "url": "https://ktla.com/news/earthquakes/earthquakes-continue-to-shake-los-angeles-as-3-6-magnitude-quake-strikes-off-the-coast/",
-          "source": "KTLA",
-          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRz-pUHR3ZqzAhCvLnKvNQ2UJeGJZvviSqhFh19Rsa-PTSyZewlzDIKp7w2PGg",
+          "title": "Anthony Richardson Sr. makes most of starting nod, ignites Colts' offense in loss",
+          "url": "https://www.espn.com/nfl/story/_/id/50639599/despite-loss-anthony-richardson-sr-ignites-colts-offense",
+          "source": "ESPN",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYZ3uzE6YVBqe5wQB10fVHrt-cmHJZnNyhYHz3XtOKXEjniODX4058tgmoHes",
           "og_title": "",
           "og_desc": "",
           "og_image": "",
-          "ok": false,
-          "error": "HTTPError"
+          "ok": false
         },
         {
-          "title": "Strong aftershock rattles LAX while ABC7 reporter gets ready for live shot",
-          "url": "https://abc7.com/videoClip/20098149/",
-          "source": "ABC7 Los Angeles",
-          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUOb93GVpXjsrtnFoSeP3G6XeMSQnm1c_S1cp9J_oRlY6z85za1BT1bd_9MkA",
-          "og_title": "Strong aftershock rattles LAX while ABC7 reporter gets ready for live shot",
-          "og_desc": "ABC7 reporter Tim Pulliam was getting ready for a live shot when a preliminary 4.2-magnitude quake rattled LAX Saturday night.",
-          "og_image": "https://cdn.abcotvs.com/dip/images/20098148_vert-quake-lax-live-tv.jpg?w=1600",
+          "title": "‘Fire This Dude,’ ‘Beginning of the End’ — NFL Fans Call Out Shane Steichen for ‘Contradicting Himself’ Over Question on Daniel Jones",
+          "url": "https://sports.yahoo.com/nfl/articles/fire-dude-beginning-end-nfl-052246680.html",
+          "source": "Yahoo Sports",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfzYYL4WdD67EhAgnZT-yMTqesRSG7OerGMhiL8rq_V4LAo3M7ULOpUJuGzFI",
+          "og_title": "‘Fire This Dude,’ ‘Beginning of the End’ — NFL Fans Call Out Shane Steichen for ‘Contradicting Himself’ Over Question on Daniel Jones",
+          "og_desc": "Shane Steichen is taking heat from Indianapolis Colts fans after his explanation of the team’s quarterback decision raised more questions than answers. Following Sunday’s narrow 34-30 loss to the New York Giants, Steichen was asked why the Colts waited so long to give Anthony Richardson another shot.",
+          "og_image": "https://s.yimg.com/lo/mysterio/api/9548874f6c47d4a1e7ebf06c000b46a328229560cdacadcefc6f1cd09694d034/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpro_football_network_512%2F15b1ebb46369200992ef32a8104d54cd.jpg",
           "ok": true
         },
         {
-          "title": "Manhattan Beach residents urged to prep for storm as quake damage inspections continue",
-          "url": "https://abc7.com/videoClip/20101422/",
-          "source": "ABC7 Los Angeles",
-          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxAv2F2fIunPNNY8AtkUFjQyjwq3GmlbaTiWtiWFshqk3x9H7OmvQMrUTrP7o",
-          "og_title": "Manhattan Beach residents urged to prep for storm as quake damage inspections continue",
-          "og_desc": "With rain coming, Manhattan Beach's interim fire chief shares storm prep tips as crews continue assessing damage from the 5.0 quake and aftershocks.",
-          "og_image": "https://cdn.abcotvs.com/dip/images/20101421_vert-112926-kabc-raw-mb-fire-chief-interview.jpg?w=1600",
+          "title": "Week 12 Stock Up, Stock Down: Anthony Richardson saves Taylor and Warren",
+          "url": "https://www.nbcsports.com/fantasy/football/news/week-12-stock-up-stock-down-anthony-richardson-saves-taylor-and-warren",
+          "source": "NBC Sports",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTiAkcwlj2rZr-Ye4HICaL-IHRktZDblaTKMtLb0jYV8lpyvt6YgArEdDZbkuc",
+          "og_title": "Week 12 Stock Up, Stock Down: Anthony Richardson saves Taylor and Warren",
+          "og_desc": "Rivers McCown highlights four fantasy players whose fantasy football stock rose in Week 12 of the NFL season and four whose stock fell.",
+          "og_image": "https://nbcsports.brightspotcdn.com/dims4/default/f2920fc/2147483647/strip/true/crop/4433x2494+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F36%2Ff1%2Ffd4b4a2b4de98bdf16ae54933b08%2F2305398276.jpg",
           "ok": true
         }
       ],
       "geos": [
         "US"
       ],
-      "category": "حوادث وقضايا",
-      "icon": "⛔",
-      "color": "#ff6b6b",
-      "reason": "ورد لفظ حسّاس: shot",
-      "publishable": false,
-      "card": "cards/world-2026-11-30-california.png",
+      "category": "اقتصاد",
+      "icon": "💰",
+      "color": "#f5c542",
+      "reason": "الأخبار تطابق: stock",
+      "publishable": true,
+      "article": {
+        "headline": "Shane Steichen faces fan backlash after contradictory quarterback decision regarding Daniel Jones",
+        "summary": "Indianapolis Colts head coach Shane Steichen is under fire from fans for his inconsistent explanation of why he persisted with starting Daniel Jones.",
+        "body": "Fans expressed intense frustration following Sunday's 34-30 loss to the New York Giants, with many accusing coach Shane Steichen of contradicting himself regarding his decision to stick with Daniel Jones as the starting quarterback for several weeks. In post-game remarks, Steichen stated that the team paid Jones a big contract and gave him every opportunity, yet he simultaneously denied that the contract played any role in his decision to keep Jones as the starter. Critics quickly flooded social media to call for the coach's termination, citing the inconsistency of his logic as a sign of deeper internal issues.   The controversy carries weight for the organization because the offense reached its highest scoring output since Week 4 once Anthony Richardson entered the lineup. Richardson completed 14 of 25 passes for 198 yards, threw one interception, and added 53 rushing yards and a touchdown against the Giants. This change has proven significant for the team's production, as Richardson’s ability to act as a credible running threat has provided a necessary spark for other players. Jonathan Taylor recorded his first 100-yard rushing game since Week 1, and Tyler Warren saw his third-highest yardage total of the season with 63 yards.   According to Yahoo Sports, Jones was waived by the Colts on Nov. 20 after posting a 3-8 record as a starter. During his tenure, he threw seven touchdowns against 13 interceptions and ranked last among qualified quarterbacks with a PFN QB Impact Score of 62.2. While NBC Sports notes that Richardson may not become a major star, his presence has visibly improved the team's ability to marry the run and pass games. The Colts are now looking toward their remaining schedule against beatable defenses to capitalize on this offensive shift.",
+        "facts": [
+          {
+            "label": "Result",
+            "value": "34-30 loss to New York Giants"
+          },
+          {
+            "label": "Daniel Jones waiver date",
+            "value": "Nov. 20"
+          },
+          {
+            "label": "Anthony Richardson performance",
+            "value": "14/25 passes, 198 yards, 1 interception, 53 rushing yards, 1 touchdown"
+          },
+          {
+            "label": "Jonathan Taylor performance",
+            "value": "First 100-yard rushing game since Week 1"
+          },
+          {
+            "label": "Daniel Jones 2025 record",
+            "value": "3-8 as a starter"
+          }
+        ],
+        "tags": [
+          "Shane Steichen",
+          "Indianapolis Colts",
+          "Daniel Jones",
+          "Anthony Richardson",
+          "NFL"
+        ],
+        "_v": 4,
+        "_by": "gemini",
+        "written_at": "2026-11-30T06:01:54.384525+00:00",
+        "photo": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Shane_Steichen.jpg",
+          "width": 1280,
+          "height": 2120,
+          "artist": "All-Pro Reels",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+          "file_page": "https://commons.wikimedia.org/wiki/File:Shane_Steichen.jpg",
+          "wiki_title": "Shane Steichen",
+          "wiki_lang": "en"
+        },
+        "photo_v": 8,
+        "_had_data": false,
+        "_localized": false
+      },
+      "card": "cards/world-2026-11-30-shane-steichen.png",
       "published_at": "2026-11-30T05:31:39.375859+00:00"
     },
     {
@@ -698,6 +819,107 @@
       "published_at": "2026-11-30T05:02:15.727158+00:00"
     },
     {
+      "title": "walmart pokemon cyber monday",
+      "traffic": "1000+",
+      "traffic_num": 1000,
+      "published": "Sun, 29 Nov 2026 20:50:00 -0800",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLQ9epESpa8RaR9xhXJqjKnnHrFQ660_gDrwdGXJ4mwR6qgzojkJCd76_3-JM",
+      "image_source": "ComicBook.com",
+      "news": [
+        {
+          "title": "Don't Miss Your Chance to Score Pokemon TCG: 30th Celebration and Delta Reign at Walmart Today",
+          "url": "https://comicbook.com/crate/pokemon-tcg-walmart-drawing/",
+          "source": "ComicBook.com",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLQ9epESpa8RaR9xhXJqjKnnHrFQ660_gDrwdGXJ4mwR6qgzojkJCd76_3-JM",
+          "og_title": "Don't Miss Your Chance to Score Pokemon TCG: 30th Celebration and Delta Reign at Walmart Today",
+          "og_desc": "Walmart now sells hot Pokémon TCG products by lottery. Get the next drawing date and time, how to enter, this week's lineup, and more.",
+          "og_image": "https://comicbook.com/wp-content/uploads/sites/4/2026/11/Pokemon-TCG-Restock.jpg?resize=2000,1125",
+          "ok": true
+        },
+        {
+          "title": "Walmart's Cyber Monday Pokemon Collection Drops Tonight",
+          "url": "https://resellcalendar.com/news/news/walmart-cyber-monday-pokemon-30th-anniversary-upc-price-details-msrp/",
+          "source": "Resell Calendar",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSeHeOpPOos9_bD01iVfXTSE5j8l__iWR_Gt0iRs1mlFbVzsZ17GFkh6yyYQtA",
+          "og_title": "Walmart's Cyber Monday Pokemon Collection Drops Tonight - Resell Calendar",
+          "og_desc": "Walmart is set to kick off Cyber Monday in less than four hours, including 30th Anniversary Pokemon UPCs sold at MSRP",
+          "og_image": "https://resellcalendar.com/wp-content/uploads/2026/11/walmartcybermondaypokemon.jpg",
+          "ok": true
+        },
+        {
+          "title": "Walmart Schedules Pokemon Cyber Monday Drop for November 30",
+          "url": "https://bsinews.id/en/walmart-pokemon-cyber-monday-drop",
+          "source": "bsinews.id",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4rpDRIeBHMBPCyPv_7JFr3dkb_qBnf2gfmsW_-zx6j1ml24320khAmrHTdJ0",
+          "og_title": "Walmart Schedules Pokemon Cyber Monday Drop for November 30",
+          "og_desc": "Walmart plans a November 30 Pokemon release featuring 30th Anniversary collections, Unova Heavy Hitters and limited-edition trading card products.",
+          "og_image": "https://cdn.bsinews.id/media/images/2026/11/2N1hZwOBja.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+          "ok": true
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "تقنية",
+      "icon": "💻",
+      "color": "#5aa9ff",
+      "reason": "حجم بحث أقل من 10000",
+      "publishable": false,
+      "card": "cards/world-2026-11-30-walmart-pokemon-cyber-monday.png",
+      "published_at": "2026-11-30T05:31:39.375859+00:00"
+    },
+    {
+      "title": "iran news",
+      "traffic": "1000+",
+      "traffic_num": 1000,
+      "published": "Sun, 29 Nov 2026 21:40:00 -0800",
+      "image": "",
+      "image_source": "Al Jazeera",
+      "news": [
+        {
+          "title": "US says it destroyed an Iranian mine-laying vessel in the Strait of Hormuz",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit",
+          "source": "Al Jazeera",
+          "thumb": "",
+          "og_title": "US says it destroyed an Iranian mine-laying vessel in the Strait of Hormuz",
+          "og_desc": "Araghchi says 'no new development' in indirect talks with the US, as Saudi-led coalition and Houthis trade attacks.",
+          "og_image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-25T143502Z_1861734672_RC20VOA6OO4H_RTRMADP_3_IRAN-CRISIS-1796007945.jpg?resize=1920%2C1440",
+          "ok": true
+        },
+        {
+          "title": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz",
+          "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
+          "source": "U.S. Central Command (.mil)",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7DnruWEw2nU5CrDhsUWjFW8D7i--mc1n01L4n3txgUXerS1_omCziKm4CumY",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        },
+        {
+          "title": "US destroys Iranian unmanned vessel attempting to lay mines in Strait of Hormuz, CENTCOM says",
+          "url": "https://www.jpost.com/middle-east/iran-news/article-916548",
+          "source": "The Jerusalem Post",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRs6rW61LD7YBMl9qx2SyzUxXsu3VEb7QoEmBG81A6WgtIMmimD-xEUskgJXpA",
+          "og_title": "CENTCOM destroys IRGC drone boat attempting to mine Strait of Hormuz | The Jerusalem Post",
+          "og_desc": "According to CENTCOM, US forces identified Iran's IRGC as the operator of the vessel and destroyed it with precision strikes before it could lay mines.",
+          "og_image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/747261",
+          "ok": true
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "عام",
+      "icon": "🌐",
+      "color": "#9aa4b2",
+      "reason": "حجم بحث أقل من 10000",
+      "publishable": false,
+      "card": "cards/world-2026-11-30-iran-news.png",
+      "published_at": "2026-11-30T06:01:40.774996+00:00"
+    },
+    {
       "title": "panthers vs buccaneers",
       "traffic": "500+",
       "traffic_num": 500,
@@ -749,42 +971,94 @@
       "published_at": "2026-11-30T05:02:15.727158+00:00"
     },
     {
-      "title": "walmart pokemon cyber monday",
+      "title": "pokemon 30th anniversary",
       "traffic": "500+",
       "traffic_num": 500,
-      "published": "Sun, 29 Nov 2026 20:50:00 -0800",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRol3vBrNz7OxBL4DAI7ams7MVY_47l0xwzH9G75-d8GWTR2D9zzOvBeFsSyk",
-      "image_source": "Yahoo",
+      "published": "Sun, 29 Nov 2026 21:10:00 -0800",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbf0NnRv8XvUTA_c_l2_m_k4FdDDRAmE_M3nd-7jTl5aslxZ1bol4J7Sm4jww",
+      "image_source": "Comic Book Resources",
       "news": [
         {
-          "title": "Our Latest Hyperfixation: Blind Boxes & Pokémon Cards!",
-          "url": "https://www.yahoo.com/lifestyle/videos/latest-hyperfixation-blind-boxes-pok-170000270.html",
-          "source": "Yahoo",
-          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRol3vBrNz7OxBL4DAI7ams7MVY_47l0xwzH9G75-d8GWTR2D9zzOvBeFsSyk",
-          "og_title": "Our Latest Hyperfixation: Blind Boxes & Pokémon Cards!",
-          "og_desc": "What's my hyperfixation right now? We dive into our latest obsession: collecting blind boxes and Pokémon cards from Target. We can't get enough!",
-          "og_image": "https://s.yimg.com/lo/mysterio/api/c5b1b0e86ce0c60725691b6cf18743375341167c59b13a5e2f369b48d257c568/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmarie_claire_vertical_videos_214%2Fbafa8aae0b12864f9f253110873ed0da.jpg",
+          "title": "Pokémon Celebrates 30th Anniversary With 11 New Retro-Inspired Releases",
+          "url": "https://www.cbr.com/pokemon-30th-anniversary-11-new-releases-this-december/",
+          "source": "Comic Book Resources",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbf0NnRv8XvUTA_c_l2_m_k4FdDDRAmE_M3nd-7jTl5aslxZ1bol4J7Sm4jww",
+          "og_title": "Pokémon Celebrates 30th Anniversary With 11 New Retro-Inspired Releases",
+          "og_desc": "One of the oldest toys associated with the Pokémon franchise is making a comeback as part of 11 new releases celebrating the series' 30th anniversary.",
+          "og_image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/pokemon-day-illustration-cover.jpg?w=1600&h=900&fit=crop",
           "ok": true
         },
         {
-          "title": "Walmart's Cyber Monday Pokemon Collection Drops Tonight",
-          "url": "https://resellcalendar.com/news/news/walmart-cyber-monday-pokemon-30th-anniversary-upc-price-details-msrp/",
-          "source": "Resell Calendar",
-          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSeHeOpPOos9_bD01iVfXTSE5j8l__iWR_Gt0iRs1mlFbVzsZ17GFkh6yyYQtA",
-          "og_title": "Walmart's Cyber Monday Pokemon Collection Drops Tonight - Resell Calendar",
-          "og_desc": "Walmart is set to kick off Cyber Monday in less than four hours, including 30th Anniversary Pokemon UPCs sold at MSRP",
-          "og_image": "https://resellcalendar.com/wp-content/uploads/2026/11/walmartcybermondaypokemon.jpg",
+          "title": "Pokemon Card Game Card Illustration Figure Collection: 30th CELEBRATION Revealed",
+          "url": "https://www.pokeguardian.com/3457722_pokemon-card-game-card-illustration-figure-collection-30th-celebration-revealed",
+          "source": "PokeGuardian",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-y74pqZSDjQViZNvnIVSesvbaxaAmfU0qZlmHKw8_AK-jYpfWC-vsz_utk9s",
+          "og_title": "Pokemon Card Game Card Illustration Figure Collection:  30th CELEBRATION Revealed | PokeGuardian | The Latest Pokémon TCG News and Updates Daily",
+          "og_desc": "Will you collect all 13?",
+          "og_image": "https://primary.jwwb.nl/public/h/t/i/temp-zjpebgcobmaxydcmrfwb/005764_1-high.jpg?enable-io=true&enable=upscale&fit=bounds&width=1200",
           "ok": true
         },
         {
-          "title": "Where to Buy Pokemon Cards 2026 - Pokemon Card Packs Online Guide",
-          "url": "https://www.gamereactor.eu/card-rips/where-to-buy-pokemon-cards/",
-          "source": "Gamereactor UK",
-          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkFxjKQm23HL5lP0smLPJi5_8eBkPyUxfh_j6zndPJHB1fw7bqEMa5nWYpYA",
-          "og_title": "Where to Buy Pokemon Cards 2026 - Pokemon Card Packs Online Guide",
-          "og_desc": "Where to buy pokemon cards: we compare the best sites to buy and rip Pokemon card packs online on price, odds, buyback and shipping, with Clutchpacks as our top pick.",
-          "og_image": "https://www.gamereactor.eu/wp-content/uploads/sites/3/2026/11/clutchpacks-logo.webp",
+          "title": "Pokemon's Mew and Mewtwo Officially Get New Designs",
+          "url": "https://www.imdb.com/news/ni66131539/?ref_=ttnw_art_perm",
+          "source": "IMDb",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRziL9ysBKpcAcJdBxgLo7T_MW6RC_ek9zrPK77m6fReQujs0a22DsSYSGWHx4",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "رياضة",
+      "icon": "⚽",
+      "color": "#3ddc97",
+      "reason": "حجم بحث أقل من 10000",
+      "publishable": false,
+      "card": "cards/world-2026-11-30-pokemon-30th-anniversary.png",
+      "published_at": "2026-11-30T05:31:39.375859+00:00"
+    },
+    {
+      "title": "when is spotify wrapped coming out",
+      "traffic": "500+",
+      "traffic_num": 500,
+      "published": "Sun, 29 Nov 2026 21:00:00 -0800",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRnGKx89I3q-xZ-ILMtcAet4rZiwmfBvJym6_ZA4Z2e9JAYZPKZQEx4VngIfI",
+      "image_source": "Mashable",
+      "news": [
+        {
+          "title": "Is Spotify still tracking your listening for Wrapped 2026? Here's what we know.",
+          "url": "https://mashable.com/life/spotify-wrapped-tracking-cutoff-date",
+          "source": "Mashable",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRnGKx89I3q-xZ-ILMtcAet4rZiwmfBvJym6_ZA4Z2e9JAYZPKZQEx4VngIfI",
+          "og_title": "Is Spotify still tracking your listening for Wrapped 2026? Here's what we know.",
+          "og_desc": "There's still time to influence your Spotify Wrapped. Or is there?",
+          "og_image": "https://helios-i.mashable.com/imagery/articles/03m7qH5O7zAYhR6BDrc9pBC/hero-image.fill.size_1200x675.v1795462601.jpg",
           "ok": true
+        },
+        {
+          "title": "Spotify Wrapped 2026: The Ultimate Guide To Your Music Taste",
+          "url": "https://www.vanityteen.com/what-your-spotify-wrapped-2026-says-about-you/",
+          "source": "Vanity Teen",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKcsD7IwejNCXJ0baIcsXgB7Gv3wZcmoUjlD1yICYISf680wHRyLo8Ck_x2OM",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "URLError"
+        },
+        {
+          "title": "Spotify Wrapped 2026 Is Near: Sound Town, AI Podcasts and Other Past Twists",
+          "url": "https://aroundprague.cz/en/news/technology/spotify-wrapped-2026-is-near-sound-town-ai-podcasts-and-other-past-twists",
+          "source": "Around Prague",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaITNCE48Ze5v1xE2rLoJz5rBioBef7FSLisWTupMd1RGU6Yw56MrS4QksoAw",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
         }
       ],
       "geos": [
@@ -793,10 +1067,110 @@
       "category": "تقنية",
       "icon": "💻",
       "color": "#5aa9ff",
+      "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+      "publishable": false,
+      "card": "cards/world-2026-11-30-when-is-spotify-wrapped-coming-out.png",
+      "published_at": "2026-11-30T05:31:39.375859+00:00"
+    },
+    {
+      "title": "michael soroka",
+      "traffic": "500+",
+      "traffic_num": 500,
+      "published": "Sun, 29 Nov 2026 20:50:00 -0800",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_SMj9vzIu1cRvLW8nbi4SBfxUfVP1sRUySlWxi02ktAeRtnm1G0U5E8UY0mo",
+      "image_source": "Dodgers Digest",
+      "news": [
+        {
+          "title": "Dodgers should look to RHP Michael Soroka to fill SP/RP vacancy",
+          "url": "https://dodgersdigest.com/2026/11/29/dodgers-should-look-to-rhp-michael-soroka-to-fill-the-sp-rp-vacancy/",
+          "source": "Dodgers Digest",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_SMj9vzIu1cRvLW8nbi4SBfxUfVP1sRUySlWxi02ktAeRtnm1G0U5E8UY0mo",
+          "og_title": "Dodgers should look to RHP Michael Soroka to fill SP/RP vacancy - Dodgers Digest",
+          "og_desc": "We know the Dodgers haven't gotten involved in the starting pitcher market so far -- or free agency",
+          "og_image": "https://dodgersdigest.com/wp-content/uploads/2026/11/MichaelSorokaDiamondbacks.webp",
+          "ok": true
+        },
+        {
+          "title": "Dodgers Consider Michael Soroka for Rotation and Bullpen Depth",
+          "url": "https://demokratis.co.id/en/dodgers-michael-soroka-pitching-depth",
+          "source": "Demokratis.co.id",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYFPfG6819OlPWHE32IBNsrBwCzoHWDPw2n4ccMmjHB6UZ7C0Aa4R4dftjXUo",
+          "og_title": "Dodgers Consider Michael Soroka for Rotation and Bullpen Depth",
+          "og_desc": "The Dodgers could pursue Michael Soroka as a versatile pitcher capable of strengthening their starting rotation and providing long-relief options.",
+          "og_image": "https://cdn.demokratis.co.id/media/images/2026/11/DB6IvJLMLH.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+          "ok": true
+        },
+        {
+          "title": "Dodgers Consider Michael Soroka for Starting and Relief Role",
+          "url": "https://peradaban.id/en/dodgers-michael-soroka-pitching-option",
+          "source": "Peradaban.id",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYFPfG6819OlPWHE32IBNsrBwCzoHWDPw2n4ccMmjHB6UZ7C0Aa4R4dftjXUo",
+          "og_title": "Dodgers Consider Michael Soroka for Starting and Relief Role",
+          "og_desc": "The Dodgers could target Michael Soroka as a versatile pitcher capable of filling starting rotation and long-relief duties in 2027.",
+          "og_image": "https://cdn.peradaban.id/media/images/2026/11/FlxmK8ZRUZ.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+          "ok": true
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "عام",
+      "icon": "🌐",
+      "color": "#9aa4b2",
       "reason": "حجم بحث أقل من 10000",
       "publishable": false,
-      "card": "cards/world-2026-11-30-walmart-pokemon-cyber-monday.png",
+      "card": "cards/world-2026-11-30-michael-soroka.png",
       "published_at": "2026-11-30T05:31:39.375859+00:00"
+    },
+    {
+      "title": "kenley jansen",
+      "traffic": "500+",
+      "traffic_num": 500,
+      "published": "Sun, 29 Nov 2026 21:30:00 -0800",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuNPZP1ZpW-JMBrTV-HVXbSKqQnDoDbmsAe6AstKkCDWcyOTW1mKMdfOG8Fxg",
+      "image_source": "MLB Trade Rumors",
+      "news": [
+        {
+          "title": "Giants To Sign Kenley Jansen",
+          "url": "https://www.mlbtraderumors.com/2026/11/giants-sign-kenley-jansen.html",
+          "source": "MLB Trade Rumors",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuNPZP1ZpW-JMBrTV-HVXbSKqQnDoDbmsAe6AstKkCDWcyOTW1mKMdfOG8Fxg",
+          "og_title": "Giants To Sign Kenley Jansen",
+          "og_desc": "The Giants are adding a future Hall of Famer to close games. Head to MLB Trade Rumors to get all the details.",
+          "og_image": "https://cdn.mlbtraderumors.com/files/2026/11/kenley-jansen-closer-1024x683.jpg",
+          "ok": true
+        },
+        {
+          "title": "Kenley Jansen returns to National League West, signs with Dodgers’ longtime rivals",
+          "url": "https://sports.yahoo.com/mlb/articles/kenley-jansen-returns-national-league-053815676.html",
+          "source": "Yahoo Sports",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQjaj1bGgUNTzyuJwpj1Cb32QGZ9wbzQNgNgLNZZGoxrWnyP1scNV_SA8pOdk",
+          "og_title": "Kenley Jansen returns to National League West on $9 million contract",
+          "og_desc": "The 39-year-old closer has 498 career saves",
+          "og_image": "https://s.yimg.com/lo/mysterio/api/2c57efc96c70a420cfad44cc19f07237676345e9e2cc2e59d794d63d3d34ce28/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_big_lead_articles_114%2F2a2ffc008dd284203b2d2287af015e36.jpg",
+          "ok": true
+        },
+        {
+          "title": "BREAKING: San Francisco Giants Sign 4-Time All-Star Closer",
+          "url": "https://heavy.com/sports/mlb/san-francisco-giants/sign-4-time-all-star-closer/",
+          "source": "Heavy.com",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1ThRpzGf6_lyu3x5Sa6uUDEf9b9bawGDmUUubIWAHbJgUSAYKQ7dZFBnSIBE",
+          "og_title": "BREAKING: San Francisco Giants Sign 4-Time All-Star Closer Kenley Jansen",
+          "og_desc": "The San Francisco Giants are signing four-time All-Star closer Kenley Jansen, according to Ken Rosenthal of The Athletic.",
+          "og_image": "",
+          "ok": true
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "فن ومشاهير",
+      "icon": "🎬",
+      "color": "#c77dff",
+      "reason": "حجم بحث أقل من 10000",
+      "publishable": false,
+      "card": "cards/world-2026-11-30-kenley-jansen.png",
+      "published_at": "2026-11-30T06:01:40.774996+00:00"
     },
     {
       "title": "kourtney kardashian",
@@ -901,68 +1275,78 @@
       "published_at": "2026-11-30T05:02:15.727158+00:00"
     },
     {
-      "title": "pokemon 30th anniversary",
+      "title": "russia news",
       "traffic": "200+",
       "traffic_num": 200,
-      "published": "Sun, 29 Nov 2026 21:10:00 -0800",
-      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbf0NnRv8XvUTA_c_l2_m_k4FdDDRAmE_M3nd-7jTl5aslxZ1bol4J7Sm4jww",
-      "image_source": "Comic Book Resources",
+      "published": "Sun, 29 Nov 2026 21:30:00 -0800",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmrGUWPz6s_Ve8KfTz65M54BUl60FEMIm66V1pma34uMnMreQKP0qsgMPN3r4",
+      "image_source": "Fox News",
       "news": [
         {
-          "title": "Pokémon Celebrates 30th Anniversary With 11 New Retro-Inspired Releases",
-          "url": "https://www.cbr.com/pokemon-30th-anniversary-11-new-releases-this-december/",
-          "source": "Comic Book Resources",
-          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbf0NnRv8XvUTA_c_l2_m_k4FdDDRAmE_M3nd-7jTl5aslxZ1bol4J7Sm4jww",
-          "og_title": "Pokémon Celebrates 30th Anniversary With 11 New Retro-Inspired Releases",
-          "og_desc": "One of the oldest toys associated with the Pokémon franchise is making a comeback as part of 11 new releases celebrating the series' 30th anniversary.",
-          "og_image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/pokemon-day-illustration-cover.jpg?w=1600&h=900&fit=crop",
+          "title": "Russia warns of Ukrainian strike from NATO soil as military convoy reverses, Libya blockades port",
+          "url": "https://www.foxnews.com/world/russia-warns-ukrainian-strike-nato-soil-convoy-reverses-libya-blockades-port",
+          "source": "Fox News",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmrGUWPz6s_Ve8KfTz65M54BUl60FEMIm66V1pma34uMnMreQKP0qsgMPN3r4",
+          "og_title": "Russia warns of Ukrainian strike from NATO soil as military convoy reverses, Libya blockades port",
+          "og_desc": "The Russian Embassy in Italy warns Ukraine could use Italian territory for attacks after Zelenskyy confirmed Mediterranean strikes on Russian vessels.",
+          "og_image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/benghazi-zelenskyy.jpg",
           "ok": true
         },
         {
-          "title": "Pokemon's Mew and Mewtwo Officially Get New Designs",
-          "url": "https://www.imdb.com/news/ni66131539/?ref_=ttnw_art_perm",
-          "source": "IMDb",
-          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRziL9ysBKpcAcJdBxgLo7T_MW6RC_ek9zrPK77m6fReQujs0a22DsSYSGWHx4",
-          "og_title": "",
-          "og_desc": "",
-          "og_image": "",
-          "ok": false
+          "title": "Russia accuses Ukraine of trying to spread war to Mediterranean and Baltic seas after attack on Russian ships in Libya",
+          "url": "https://africa.businessinsider.com/local/markets/russia-accuses-ukraine-of-trying-to-spread-war-to-mediterranean-and-baltic-seas-after/04ewvw1",
+          "source": "Business Insider Africa",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJl72Mg8vtx7_PMJffFf1SHqn1mCNLYiB8xxOrJO9WjDDF7tYAV3iS7kbJsq0",
+          "og_title": "Russia accuses Ukraine of trying to spread war to Mediterranean and Baltic seas after attack on Russian ships in Libya",
+          "og_desc": "Russia accuses Ukraine of expanding the war into the Mediterranean and Baltic seas following attacks on Russian vessels in Libya",
+          "og_image": "https://ocdn.eu/pulscms-transforms/1/aA_ktkpTURBXy9iYmZjZDI0Mjg5MjhmOTJjOTYyNDk1YWIwODFmMmRiOS5qcGeSlQMALs0EAM0CQJMFzQSwzQJ2",
+          "ok": true
         },
         {
-          "title": "New Pokémon TCG Release Is Already The Most Valuable Of All Time",
-          "url": "https://screenrant.com/pokemon-tcg-pure-gold-cards-expensive/",
-          "source": "ScreenRant",
-          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRioSVdNytMmmRoYnQm8UXx36_WknzdFsla_fX2xU7CrPnntI8A-hREVuY-ezs",
-          "og_title": "New Pokémon TCG Release Is Already The Most Valuable Of All Time",
-          "og_desc": "Pokémon TCG has literally set a new gold standard.",
-          "og_image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/pokemon-tcg-van-gogh-pikachu-card.jpg?w=1600&h=900&fit=crop",
+          "title": "sindh-govt-suspends-deo-former-deputy-secretary-for-90-days-over-fake-teacher-recruitments Archives",
+          "url": "https://tvoneusa.com/tag/sindh-govt-suspends-deo-former-deputy-secretary-for-90-days-over-fake-teacher-recruitments/",
+          "source": "TV ONE USA",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtvTFukyU-tHEdzgwyNLp4bvmgjUgHV4IMISr8gSj21p6DjHCi6flTNeHzQo8",
+          "og_title": "sindh-govt-suspends-deo-former-deputy-secretary-for-90-days-over-fake-teacher-recruitments Archives - TV ONE USA",
+          "og_desc": "",
+          "og_image": "",
           "ok": true
         }
       ],
       "geos": [
         "US"
       ],
-      "category": "عام",
-      "icon": "🌐",
-      "color": "#9aa4b2",
+      "category": "دول وأماكن",
+      "icon": "🗺️",
+      "color": "#79c0ff",
       "reason": "حجم بحث أقل من 10000",
       "publishable": false,
-      "card": "cards/world-2026-11-30-pokemon-30th-anniversary.png",
-      "published_at": "2026-11-30T05:31:39.375859+00:00"
+      "card": "cards/world-2026-11-30-russia-news.png",
+      "published_at": "2026-11-30T06:01:40.774996+00:00"
     },
     {
-      "title": "shane steichen",
+      "title": "target cyber monday deals",
       "traffic": "200+",
       "traffic_num": 200,
       "published": "Sun, 29 Nov 2026 21:00:00 -0800",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVW67Upfbs2OcRkVH4RXt2-HyIQyW7Y7mLW2khMWS8RpRgIQKNFQuA3h-Ie1A",
-      "image_source": "IndyStar",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUbNu5NMQAJsJ6VgHnHIAGMH-2T3ULpvuepYkvwuOB3vsQxzSxLiUKdPv4tbU",
+      "image_source": "The New York Times",
       "news": [
         {
-          "title": "Why Colts coach Shane Steichen punted on fourth-and-1 in fourth quarter vs Giants",
-          "url": "https://www.indystar.com/story/sports/nfl/colts/2026/11/29/what-colts-coach-shane-steichen-said-about-punting-on-fourth-and-1-vs-giants/93010955007/",
-          "source": "IndyStar",
-          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVW67Upfbs2OcRkVH4RXt2-HyIQyW7Y7mLW2khMWS8RpRgIQKNFQuA3h-Ie1A",
+          "title": "All the Best Cyber Monday Discounts at Target",
+          "url": "https://www.nytimes.com/wirecutter/money/target-cyber-monday-deals-2026/",
+          "source": "The New York Times",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUbNu5NMQAJsJ6VgHnHIAGMH-2T3ULpvuepYkvwuOB3vsQxzSxLiUKdPv4tbU",
+          "og_title": "All the Best Cyber Monday Discounts at Target",
+          "og_desc": "Time for a Target run? We gathered the best Cyber Monday deals on Wirecutter-approved products.",
+          "og_image": "https://cdn.thewirecutter.com/wp-content/media/2026/11/ROUNDUP-TARGET-CW-2026-2x1-V9.jpg?auto=webp&quality=75&crop=1.91:1&width=1200",
+          "ok": true
+        },
+        {
+          "title": "The best Cyber Monday deals on gifts and experiences at Twin Cities businesses in 2026",
+          "url": "https://bringmethenews.com/minnesota-lifestyle/the-best-cyber-monday-deals-on-gifts-and-experiences-at-twin-cities-businesses-in-2026",
+          "source": "Bring Me The News",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUtv4xhmxDOa-thg_okT7-ST3CXc1mH0l5tXd3gm022_4ChglbpS5Ioz63JG0",
           "og_title": "",
           "og_desc": "",
           "og_image": "",
@@ -970,76 +1354,14 @@
           "error": "HTTPError"
         },
         {
-          "title": "Shane Steichen deserves to be fired tomorrow after what Anthony Richardson just did",
-          "url": "https://horseshoeheroes.com/shane-steichen-deserves-be-fired-tomorrow-after-what-anthony-richardson-just-did",
-          "source": "Horseshoe Heroes",
-          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMMsAhXmCon1adQ2cCtKmCir5ejAsmr3V4dzd3oov-U6i__9Z2aXa7UtvrmXs",
-          "og_title": "Shane Steichen deserves to be fired tomorrow after what Anthony Richardson just did",
-          "og_desc": "The Indianapolis Colts lost again in Week 12, but the way Anthony Richardson played should be an issue for head coach Shane Steichen.",
-          "og_image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_201,y_0,w_1784,h_1003/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/47/01m8mjxk7ba499vpfq6r.jpg",
-          "ok": true
-        },
-        {
-          "title": "COLTS SQUAD SHOW: Colts CRUMBLE Late | Richardson Flashes in Return, But Steichen's Punt Call Costly",
-          "url": "https://www.localmemphis.com/video/sports/locked-on/lo-indiana/colts-squad/colts-squad-show-colts-crumble-late-richardson-flashes-in-return-but-steichens-punt-call-costly/535-bfb5c596-e612-4a12-9e01-36004008caa7",
-          "source": "localmemphis.com",
-          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCC10YY-5gQR5RjYIx6p14jHzP8j8IweHBVdq5EF_pCohChwOuohQotWDjYe4",
-          "og_title": "",
+          "title": "Video - Digital Holiday Gifting at Target",
+          "url": "https://corporate.target.com/media/video/2026/11/digital-holiday-gifting-at-target",
+          "source": "Target Corporation",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQna-yWITJqVsAzzUKmJWWkcPyz-5lmlEqhsYs62LFRMcnpQ71U_HE8DXimdEY",
+          "og_title": "Video - Digital Holiday Gifting at Target",
           "og_desc": "",
-          "og_image": "",
-          "ok": false,
-          "error": "HTTPError"
-        }
-      ],
-      "geos": [
-        "US"
-      ],
-      "category": "رياضة",
-      "icon": "⚽",
-      "color": "#3ddc97",
-      "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
-      "publishable": false,
-      "card": "cards/world-2026-11-30-shane-steichen.png",
-      "published_at": "2026-11-30T05:31:39.375859+00:00"
-    },
-    {
-      "title": "when is spotify wrapped coming out",
-      "traffic": "200+",
-      "traffic_num": 200,
-      "published": "Sun, 29 Nov 2026 21:00:00 -0800",
-      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRnGKx89I3q-xZ-ILMtcAet4rZiwmfBvJym6_ZA4Z2e9JAYZPKZQEx4VngIfI",
-      "image_source": "Mashable",
-      "news": [
-        {
-          "title": "Is Spotify still tracking your listening for Wrapped 2026? Here's what we know.",
-          "url": "https://mashable.com/life/spotify-wrapped-tracking-cutoff-date",
-          "source": "Mashable",
-          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRnGKx89I3q-xZ-ILMtcAet4rZiwmfBvJym6_ZA4Z2e9JAYZPKZQEx4VngIfI",
-          "og_title": "Is Spotify still tracking your listening for Wrapped 2026? Here's what we know.",
-          "og_desc": "There's still time to influence your Spotify Wrapped. Or is there?",
-          "og_image": "https://helios-i.mashable.com/imagery/articles/03m7qH5O7zAYhR6BDrc9pBC/hero-image.fill.size_1200x675.v1795462601.jpg",
+          "og_image": "https://corporate.target.com/getmedia/9f222fc3-b402-45f7-b6d2-5fa769c9af2e/holiday-digital-tech.png",
           "ok": true
-        },
-        {
-          "title": "Spotify Wrapped 2026: The Ultimate Guide To Your Music Taste",
-          "url": "https://www.vanityteen.com/what-your-spotify-wrapped-2026-says-about-you/",
-          "source": "Vanity Teen",
-          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKcsD7IwejNCXJ0baIcsXgB7Gv3wZcmoUjlD1yICYISf680wHRyLo8Ck_x2OM",
-          "og_title": "Spotify Wrapped 2026: The Ultimate Guide To Your Music Taste",
-          "og_desc": "What does your Spotify Wrapped 2026 say about you? From Ariana Grande to Charli XCX, we're judging your top artists, genres and listening habits.",
-          "og_image": "https://www.vanityteen.com/wp-content/uploads/2026/11/me-when-its-Spotify-🥀.jpg",
-          "ok": true
-        },
-        {
-          "title": "Spotify Wrapped 2026 Is Near: Sound Town, AI Podcasts and Other Past Twists",
-          "url": "https://aroundprague.cz/en/news/technology/spotify-wrapped-2026-is-near-sound-town-ai-podcasts-and-other-past-twists",
-          "source": "Around Prague",
-          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaITNCE48Ze5v1xE2rLoJz5rBioBef7FSLisWTupMd1RGU6Yw56MrS4QksoAw",
-          "og_title": "",
-          "og_desc": "",
-          "og_image": "",
-          "ok": false,
-          "error": "HTTPError"
         }
       ],
       "geos": [
@@ -1050,58 +1372,8 @@
       "color": "#5aa9ff",
       "reason": "حجم بحث أقل من 10000",
       "publishable": false,
-      "card": "cards/world-2026-11-30-when-is-spotify-wrapped-coming-out.png",
-      "published_at": "2026-11-30T05:31:39.375859+00:00"
-    },
-    {
-      "title": "michael soroka",
-      "traffic": "200+",
-      "traffic_num": 200,
-      "published": "Sun, 29 Nov 2026 20:50:00 -0800",
-      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_SMj9vzIu1cRvLW8nbi4SBfxUfVP1sRUySlWxi02ktAeRtnm1G0U5E8UY0mo",
-      "image_source": "Dodgers Digest",
-      "news": [
-        {
-          "title": "Dodgers should look to RHP Michael Soroka to fill SP/RP vacancy",
-          "url": "https://dodgersdigest.com/2026/11/29/dodgers-should-look-to-rhp-michael-soroka-to-fill-the-sp-rp-vacancy/",
-          "source": "Dodgers Digest",
-          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_SMj9vzIu1cRvLW8nbi4SBfxUfVP1sRUySlWxi02ktAeRtnm1G0U5E8UY0mo",
-          "og_title": "Dodgers should look to RHP Michael Soroka to fill SP/RP vacancy - Dodgers Digest",
-          "og_desc": "We know the Dodgers haven't gotten involved in the starting pitcher market so far -- or free agency",
-          "og_image": "https://dodgersdigest.com/wp-content/uploads/2026/11/MichaelSorokaDiamondbacks.webp",
-          "ok": true
-        },
-        {
-          "title": "Dodgers Target Michael Soroka for Rotation and Bullpen Depth",
-          "url": "https://cwibc.co.id/en/dodgers-target-michael-soroka",
-          "source": "cwibc.co.id",
-          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYFPfG6819OlPWHE32IBNsrBwCzoHWDPw2n4ccMmjHB6UZ7C0Aa4R4dftjXUo",
-          "og_title": "Dodgers Target Michael Soroka for Rotation and Bullpen Depth",
-          "og_desc": "The Dodgers could pursue Michael Soroka as a versatile pitching option capable of starting games and providing long relief in 2027.",
-          "og_image": "https://cdn.cwibc.co.id/media/images/2026/11/Wygu99mZqN.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
-          "ok": true
-        },
-        {
-          "title": "Dodgers Consider Michael Soroka for Starting and Relief Role",
-          "url": "https://peradaban.id/en/dodgers-michael-soroka-pitching-option",
-          "source": "Peradaban.id",
-          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYFPfG6819OlPWHE32IBNsrBwCzoHWDPw2n4ccMmjHB6UZ7C0Aa4R4dftjXUo",
-          "og_title": "Dodgers Consider Michael Soroka for Starting and Relief Role",
-          "og_desc": "The Dodgers could target Michael Soroka as a versatile pitcher capable of filling starting rotation and long-relief duties in 2027.",
-          "og_image": "https://cdn.peradaban.id/media/images/2026/11/FlxmK8ZRUZ.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
-          "ok": true
-        }
-      ],
-      "geos": [
-        "US"
-      ],
-      "category": "عام",
-      "icon": "🌐",
-      "color": "#9aa4b2",
-      "reason": "حجم بحث أقل من 10000",
-      "publishable": false,
-      "card": "cards/world-2026-11-30-michael-soroka.png",
-      "published_at": "2026-11-30T05:31:39.375859+00:00"
+      "card": "cards/world-2026-11-30-target-cyber-monday-deals.png",
+      "published_at": "2026-11-30T06:01:40.774996+00:00"
     }
   ]
 }

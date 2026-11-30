@@ -7713,13 +7713,13 @@
         "date": "2026-11-30",
         "country": "world",
         "country_name": "عالمي (Worldwide)",
-        "traffic": "+25500",
-        "traffic_num": 25500,
+        "traffic": "20000+",
+        "traffic_num": 20000,
         "category": "طقس",
-        "publishable": true,
+        "publishable": false,
         "headlines": [
-          "Ludhiana: IMD extends dense fog alert for two more days | Hindustan Times",
-          "Weather forecast: Dense fog in Delhi, thunderstorms likely in J&K, Tamil Nadu",
+          "Dense Fog To Continue Over Delhi-NCR Till December 2; Rain Likely On Dec 5",
+          "IMD forecast says rainfall and thunderstorms in TN and Keralam; Delhi may get showers on Dec...",
           "Orange alert issued for very dense fog in Punjab tomorrow; Dense fog conditions to persist over Haryana, Himachal Pradesh for next two days | Akashvani News"
         ]
       }
@@ -9860,8 +9860,8 @@
         "date": "2026-11-30",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "+105000",
-        "traffic_num": 105000,
+        "traffic": "+210000",
+        "traffic_num": 210000,
         "category": "طقس",
         "publishable": true,
         "headlines": [
@@ -9877,7 +9877,7 @@
       "eg",
       "sa"
     ],
-    "peak_traffic": 110700,
+    "peak_traffic": 210000,
     "category": "طقس"
   },
   "weather": {
@@ -10551,9 +10551,9 @@
         "category": "طقس",
         "publishable": false,
         "headlines": [
-          "Enjoy Sunday's sunshine before rain and gusty winds arrive",
-          "Windy & wet overnight, Drier for Cyber Monday before storm chances return Friday",
-          "First Alert Weather: Fast-moving rainstorm to hit Tri-State Area early Monday"
+          "Thanksgiving storm lashes East with major coastal flooding, high winds",
+          "Post-holiday travelers could face rough ride home as stormy weather hits parts of US",
+          "Thanksgiving travel rush ends with rain warnings, 6,400 flight delays across US"
         ]
       }
     ],
@@ -42876,10 +42876,25 @@
           "US Strikes Iranian Targets in the Strait of Hormuz, Official Says",
           "US military conducts strikes on Iran’s Qeshm Island in defensive operation, officials say"
         ]
+      },
+      {
+        "key": "2026-11-30|world",
+        "date": "2026-11-30",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "US says it destroyed an Iranian mine-laying vessel in the Strait of Hormuz",
+          "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz",
+          "US destroys Iranian unmanned vessel attempting to lay mines in Strait of Hormuz, CENTCOM says"
+        ]
       }
     ],
-    "last_seen": "2026-11-03",
-    "total": 3,
+    "last_seen": "2026-11-30",
+    "total": 4,
     "countries": [
       "sa",
       "world"
@@ -123704,14 +123719,14 @@
         "date": "2026-11-30",
         "country": "world",
         "country_name": "عالمي (Worldwide)",
-        "traffic": "200+",
-        "traffic_num": 200,
-        "category": "عام",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "رياضة",
         "publishable": false,
         "headlines": [
           "Pokémon Celebrates 30th Anniversary With 11 New Retro-Inspired Releases",
-          "Pokemon's Mew and Mewtwo Officially Get New Designs",
-          "New Pokémon TCG Release Is Already The Most Valuable Of All Time"
+          "Pokemon Card Game Card Illustration Figure Collection: 30th CELEBRATION Revealed",
+          "Pokemon's Mew and Mewtwo Officially Get New Designs"
         ]
       }
     ],
@@ -123721,7 +123736,7 @@
       "world"
     ],
     "peak_traffic": 500,
-    "category": "عام"
+    "category": "رياضة"
   },
   "portland-trail-blazers": {
     "slug": "portland-trail-blazers",
@@ -217217,7 +217232,7 @@
         "headlines": [
           "تركي آل الشيخ يوجه رسالة ساخرة إلى جون إدوارد بشأن استثمار الإسماعيلي",
           "من كروزيرو إلى ميلان.. كيف أنقذ الاستثمار أندية وهل يكررها الإسماعيلي؟",
-          "وزارة الشباب والرياضة تعلن دعمها الكامل لاستثمار تركي آل الشيخ في الإسماعيلي"
+          "الإسماعيلي: نسبة المستثمر قد تصل إلى 80% ولا مساس بهوية النادي"
         ]
       }
     ],
@@ -299563,8 +299578,8 @@
         "date": "2026-11-30",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "2000+",
-        "traffic_num": 2000,
+        "traffic": "5000+",
+        "traffic_num": 5000,
         "category": "شخصية",
         "publishable": false,
         "headlines": [
@@ -336102,16 +336117,31 @@
           "روسيا تعزز قوتها تحت الماء بالغواصة النووية \"بيرم\"",
           "بوتين يدشّن غواصة نووية جديدة.. ماذا نعلم عن قدرات \"بيرم\"؟"
         ]
+      },
+      {
+        "key": "2026-11-30|sa",
+        "date": "2026-11-30",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "حوادث وقضايا",
+        "publishable": false,
+        "headlines": [
+          "روسيا تقصف \"مصنع تبغ\" ينتج ذخيرة للجيش الأوكراني",
+          "مقتل 7 أشخاص بضربة روسية شمال أوكرانيا وموسكو تعترض أكثر من 1000 طائرة مسيّرة بأحدث هجمات",
+          "فيديو. هجمات روسية على زابوريجيا وأوديسا تقتل امرأتين وتصيب 10 على الأقل"
+        ]
       }
     ],
-    "last_seen": "2026-11-28",
-    "total": 5,
+    "last_seen": "2026-11-30",
+    "total": 6,
     "countries": [
       "eg",
       "sa"
     ],
-    "peak_traffic": 100,
-    "category": "دول وأماكن"
+    "peak_traffic": 200,
+    "category": "حوادث وقضايا"
   },
   "tyler-bass": {
     "slug": "tyler-bass",
@@ -364489,8 +364519,8 @@
         "date": "2026-11-30",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "200+",
-        "traffic_num": 200,
+        "traffic": "500+",
+        "traffic_num": 500,
         "category": "شخصية",
         "publishable": false,
         "headlines": [
@@ -439529,13 +439559,12 @@
         "date": "2026-11-30",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "200+",
-        "traffic_num": 200,
+        "traffic": "500+",
+        "traffic_num": 500,
         "category": "حوادث وقضايا",
         "publishable": false,
         "headlines": [
-          "\"رأيت الناس تحترق أمامي\".. شهادات عن \"جحيم الوراق\"",
-          "مصر.. تحقيقات النيابة تكشف تفاصيل جديدة بشأن قائد السيارة المتهم في كارثة \"دائري الوراق\"",
+          "الصحة المصرية ترد بالأرقام على مزاعم إخفاء أعداد ضحايا الوراق",
           "التعرف على هوية آخر جثمان فى حادث الوراق وتسليم جميع الضحايا لذويهم"
         ]
       }
@@ -439546,7 +439575,7 @@
       "eg",
       "sa"
     ],
-    "peak_traffic": 200,
+    "peak_traffic": 500,
     "category": "حوادث وقضايا"
   },
   "محمد-شحاتة": {
@@ -705151,8 +705180,8 @@
         "date": "2026-11-30",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "200+",
-        "traffic_num": 200,
+        "traffic": "500+",
+        "traffic_num": 500,
         "category": "تعليم",
         "publishable": false,
         "headlines": [
@@ -838322,10 +838351,25 @@
           "Russia warns Ukraine of ‘dangerous trend’ after Libya and Baltic attacks",
           "Zelenskyy praises ‘exemplary’ drone operation that sank Russian warship in a Libyan port"
         ]
+      },
+      {
+        "key": "2026-11-30|world",
+        "date": "2026-11-30",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "دول وأماكن",
+        "publishable": false,
+        "headlines": [
+          "Russia warns of Ukrainian strike from NATO soil as military convoy reverses, Libya blockades port",
+          "Russia accuses Ukraine of trying to spread war to Mediterranean and Baltic seas after attack on Russian ships in Libya",
+          "sindh-govt-suspends-deo-former-deputy-secretary-for-90-days-over-fake-teacher-recruitments Archives"
+        ]
       }
     ],
-    "last_seen": "2026-11-23",
-    "total": 1,
+    "last_seen": "2026-11-30",
+    "total": 2,
     "countries": [
       "world"
     ],
@@ -892280,8 +892324,8 @@
         "date": "2026-11-30",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "100+",
-        "traffic_num": 100,
+        "traffic": "200+",
+        "traffic_num": 200,
         "category": "شخصية",
         "publishable": false,
         "headlines": [
@@ -892296,7 +892340,7 @@
     "countries": [
       "sa"
     ],
-    "peak_traffic": 100,
+    "peak_traffic": 200,
     "category": "شخصية"
   },
   "تليجرام": {
@@ -892316,7 +892360,7 @@
         "headlines": [
           "\"تلغرام\" يحذر مستخدمي آيفون من إصدارات iOS القديمة: مجرد فتح موقع قد يعرض بياناتك للاختراق",
           "مؤسس «تلغرام»: مجرد فتح موقع يمكن أن يخترق «آيفونك».. كيف تحميه؟",
-          "بياناتك في خطر.. تحذير من بافيل دوروف مؤسس تليغرام لأصحاب أيفون"
+          "تحذير أمني من تيليجرام لمستخدمي آيفون.. حدّث نظامك"
         ]
       }
     ],
@@ -892367,14 +892411,14 @@
         "date": "2026-11-30",
         "country": "world",
         "country_name": "عالمي (Worldwide)",
-        "traffic": "500+",
-        "traffic_num": 500,
+        "traffic": "1000+",
+        "traffic_num": 1000,
         "category": "تقنية",
         "publishable": false,
         "headlines": [
-          "Our Latest Hyperfixation: Blind Boxes & Pokémon Cards!",
+          "Don't Miss Your Chance to Score Pokemon TCG: 30th Celebration and Delta Reign at Walmart Today",
           "Walmart's Cyber Monday Pokemon Collection Drops Tonight",
-          "Where to Buy Pokemon Cards 2026 - Pokemon Card Packs Online Guide"
+          "Walmart Schedules Pokemon Cyber Monday Drop for November 30"
         ]
       }
     ],
@@ -892383,7 +892427,7 @@
     "countries": [
       "world"
     ],
-    "peak_traffic": 500,
+    "peak_traffic": 1000,
     "category": "تقنية"
   },
   "shane-steichen": {
@@ -892396,14 +892440,14 @@
         "date": "2026-11-30",
         "country": "world",
         "country_name": "عالمي (Worldwide)",
-        "traffic": "200+",
-        "traffic_num": 200,
-        "category": "رياضة",
-        "publishable": false,
+        "traffic": "20000+",
+        "traffic_num": 20000,
+        "category": "اقتصاد",
+        "publishable": true,
         "headlines": [
-          "Why Colts coach Shane Steichen punted on fourth-and-1 in fourth quarter vs Giants",
-          "Shane Steichen deserves to be fired tomorrow after what Anthony Richardson just did",
-          "COLTS SQUAD SHOW: Colts CRUMBLE Late | Richardson Flashes in Return, But Steichen's Punt Call Costly"
+          "Anthony Richardson Sr. makes most of starting nod, ignites Colts' offense in loss",
+          "‘Fire This Dude,’ ‘Beginning of the End’ — NFL Fans Call Out Shane Steichen for ‘Contradicting Himself’ Over Question on Daniel Jones",
+          "Week 12 Stock Up, Stock Down: Anthony Richardson saves Taylor and Warren"
         ]
       }
     ],
@@ -892412,8 +892456,8 @@
     "countries": [
       "world"
     ],
-    "peak_traffic": 200,
-    "category": "رياضة"
+    "peak_traffic": 20000,
+    "category": "اقتصاد"
   },
   "when-is-spotify-wrapped-coming-out": {
     "slug": "when-is-spotify-wrapped-coming-out",
@@ -892425,8 +892469,8 @@
         "date": "2026-11-30",
         "country": "world",
         "country_name": "عالمي (Worldwide)",
-        "traffic": "200+",
-        "traffic_num": 200,
+        "traffic": "500+",
+        "traffic_num": 500,
         "category": "تقنية",
         "publishable": false,
         "headlines": [
@@ -892441,7 +892485,7 @@
     "countries": [
       "world"
     ],
-    "peak_traffic": 200,
+    "peak_traffic": 500,
     "category": "تقنية"
   },
   "michael-soroka": {
@@ -892454,13 +892498,13 @@
         "date": "2026-11-30",
         "country": "world",
         "country_name": "عالمي (Worldwide)",
-        "traffic": "200+",
-        "traffic_num": 200,
+        "traffic": "500+",
+        "traffic_num": 500,
         "category": "عام",
         "publishable": false,
         "headlines": [
           "Dodgers should look to RHP Michael Soroka to fill SP/RP vacancy",
-          "Dodgers Target Michael Soroka for Rotation and Bullpen Depth",
+          "Dodgers Consider Michael Soroka for Rotation and Bullpen Depth",
           "Dodgers Consider Michael Soroka for Starting and Relief Role"
         ]
       }
@@ -892470,7 +892514,7 @@
     "countries": [
       "world"
     ],
-    "peak_traffic": 200,
+    "peak_traffic": 500,
     "category": "عام"
   },
   "afc-playoff-standings": {
@@ -892517,7 +892561,7 @@
         "category": "رياضة",
         "publishable": false,
         "headlines": [
-          "Brutal Enzo Maresca reveals why he has axed Cherki from Man City squad to face Arsenal",
+          "Enzo Maresca did not miss Rayan Cherki but Man City teammate is proving to be major problem",
           "Man City XI vs Arsenal: Starting lineup, confirmed team news today",
           "One player must start for Manchester City today against Arsenal to add a match-winning element to City’s play"
         ]
@@ -892530,5 +892574,92 @@
     ],
     "peak_traffic": 100,
     "category": "رياضة"
+  },
+  "aftershock": {
+    "slug": "aftershock",
+    "name": "aftershock",
+    "first_seen": "2026-11-30",
+    "appearances": [
+      {
+        "key": "2026-11-30|world",
+        "date": "2026-11-30",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "10000+",
+        "traffic_num": 10000,
+        "category": "حوادث وقضايا",
+        "publishable": false,
+        "headlines": [
+          "5.0-magnitude earthquake, aftershocks rattle SoCal: USGS",
+          "Earthquakes continue to shake Los Angeles as 3.6-magnitude quake strikes off the coast",
+          "Strong aftershock rattles LAX while ABC7 reporter gets ready for live shot"
+        ]
+      }
+    ],
+    "last_seen": "2026-11-30",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 10000,
+    "category": "حوادث وقضايا"
+  },
+  "kenley-jansen": {
+    "slug": "kenley-jansen",
+    "name": "kenley jansen",
+    "first_seen": "2026-11-30",
+    "appearances": [
+      {
+        "key": "2026-11-30|world",
+        "date": "2026-11-30",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "فن ومشاهير",
+        "publishable": false,
+        "headlines": [
+          "Giants To Sign Kenley Jansen",
+          "Kenley Jansen returns to National League West, signs with Dodgers’ longtime rivals",
+          "BREAKING: San Francisco Giants Sign 4-Time All-Star Closer"
+        ]
+      }
+    ],
+    "last_seen": "2026-11-30",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 500,
+    "category": "فن ومشاهير"
+  },
+  "target-cyber-monday-deals": {
+    "slug": "target-cyber-monday-deals",
+    "name": "target cyber monday deals",
+    "first_seen": "2026-11-30",
+    "appearances": [
+      {
+        "key": "2026-11-30|world",
+        "date": "2026-11-30",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "تقنية",
+        "publishable": false,
+        "headlines": [
+          "All the Best Cyber Monday Discounts at Target",
+          "The best Cyber Monday deals on gifts and experiences at Twin Cities businesses in 2026",
+          "Video - Digital Holiday Gifting at Target"
+        ]
+      }
+    ],
+    "last_seen": "2026-11-30",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 200,
+    "category": "تقنية"
   }
 }

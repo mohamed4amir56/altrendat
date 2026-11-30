@@ -2581,14 +2581,14 @@
         "date": "2026-11-30",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "100+",
-        "traffic_num": 100,
-        "category": "شخصية",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "حوادث وقضايا",
         "publishable": false,
         "headlines": [
-          "أمير جازان يوجّه بفتح طريق القهر أمام الحركة المرورية",
-          "عام / فتح طريق جبل القهر بجازان يعزز التنمية ويرفع كفاءة الربط بين القرى",
-          "الهيئة العامة للطرق تفتتح طريق جبل القهر بالريث لتعزيز الربط بين قرى جازان"
+          "\"تألمت شخصياً\".. السيسي يعلق على مأساة الوراق ويُحذر",
+          "وجه رسالة للمصريين.. السيسي يكشف تفاصيل منظومة نقل الوقود بعد حادثة الطريق الدائري",
+          "السيسي: حادث الطريق الدائري مؤلم وعلينا استخلاص الدروس لمنع تكراره"
         ]
       }
     ],
@@ -2599,7 +2599,7 @@
       "sa"
     ],
     "peak_traffic": 500,
-    "category": "شخصية"
+    "category": "حوادث وقضايا"
   },
   "gulf-cup": {
     "slug": "gulf-cup",
@@ -7774,8 +7774,8 @@
         "date": "2026-11-30",
         "country": "world",
         "country_name": "عالمي (Worldwide)",
-        "traffic": "+122000",
-        "traffic_num": 122000,
+        "traffic": "+130000",
+        "traffic_num": 130000,
         "category": "طقس",
         "publishable": true,
         "headlines": [
@@ -68711,10 +68711,25 @@
           "تعرف علي خطوات المشاركة في «هاكاثون الذكاء الاصطناعي» لتطوير إدارة المالية العامة",
           "كجوك: 5 ملايين جنيه جائزة أولى لمسابقة وزارة المالية لابتكار حلول لتطوير الخدمات"
         ]
+      },
+      {
+        "key": "2026-11-30|sa",
+        "date": "2026-11-30",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "شخصية",
+        "publishable": false,
+        "headlines": [
+          "الإمارات: صدور مرسوم بقانون اتحادي في شأن المناطق الحرة المالية",
+          "الإمارات تتجه لفتح السوق المحلية أمام شركات المناطق المالية الحرة",
+          "الإمارات تدمج المناطق الحرة والبر الرئيسي.. الرهان على مراكز الخزينة والتكنولوجيا المالية"
+        ]
       }
     ],
-    "last_seen": "2026-11-27",
-    "total": 9,
+    "last_seen": "2026-11-30",
+    "total": 10,
     "countries": [
       "eg",
       "sa"
@@ -78749,8 +78764,8 @@
         "date": "2026-11-30",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "1000+",
-        "traffic_num": 1000,
+        "traffic": "2000+",
+        "traffic_num": 2000,
         "category": "حوادث وقضايا",
         "publishable": false,
         "headlines": [
@@ -206960,8 +206975,8 @@
         "publishable": false,
         "headlines": [
           "الزمالك يترقب نتيجة فحوصات عدي الدباغ لحسم موقفه من السفر للجزائر",
-          "موقف ثلاثي الزمالك من المشاركة أمام مولودية الجزائر في دوري أبطال أفريقيا",
-          "وفد إداري يسبق بعثة الزمالك إلى الجزائر استعدادا لمواجهة المولودية"
+          "وفد إداري يسبق بعثة الزمالك إلى الجزائر استعدادا لمواجهة المولودية",
+          "الدباغ يتعرض للإصابة في مباراة الزمالك والأفريقي (صورة)"
         ]
       }
     ],
@@ -240036,15 +240051,30 @@
           "Columbus-based Aplos Data earns Palantir’s top partner designation",
           "Palantir Technologies (PLTR) Expands Sovereign AI Reach With New Secure Deployment Partners"
         ]
+      },
+      {
+        "key": "2026-11-30|world",
+        "date": "2026-11-30",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "اقتصاد",
+        "publishable": false,
+        "headlines": [
+          "Palantir's Sales Multiple Has Nearly Halved This Year. Revenue, Not the Stock, Did the Work.",
+          "Analysts Raise Palantir's Revenue, FCF and Stock Price Targets - Is PLTR Too Cheap?",
+          "Palantir Shares Face Resistance After Third-Quarter Earnings Beat"
+        ]
       }
     ],
-    "last_seen": "2026-11-02",
-    "total": 4,
+    "last_seen": "2026-11-30",
+    "total": 5,
     "countries": [
       "world"
     ],
     "peak_traffic": 500,
-    "category": "تقنية"
+    "category": "اقتصاد"
   },
   "dylan-larkin-detroit-red-wings": {
     "slug": "dylan-larkin-detroit-red-wings",
@@ -302528,7 +302558,7 @@
         "headlines": [
           "منى زكي تنشر صورة نادرة من طفولتها: قالوا عني وحشة وحولة",
           "منى زكي تقبل تحدي \"حدوتة حلمي\" وتنشر صورة من طفولتها: قالوا عني وحشة وحوله",
-          "كافيه شو - فيلم «حدوتة» مع الدكتورة والمعالجة النفسية هانيا نعيم عبيد"
+          "أكرم حسني: \"كانوا بيقولولي يا أراجوز عشان بحب أهزر طول الوقت\""
         ]
       }
     ],
@@ -358642,14 +358672,14 @@
         "date": "2026-11-30",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "1000+",
-        "traffic_num": 1000,
-        "category": "شخصية",
+        "traffic": "5000+",
+        "traffic_num": 5000,
+        "category": "حوادث وقضايا",
         "publishable": false,
         "headlines": [
-          "وزيرة الإسكان: بدء تسليم 1097قطعة أرض بمشروعات «بيت الوطن» والإسكان المتميز و«مسكن»",
-          "نائب رئيس «المجتمعات العمرانية» يتابع مرافق العاشر واستعدادات تسليم أراضي «بيت الوطن»",
-          "بدء تسليم أراضي \"بيت الوطن\" في بني سويف الجديدة 6 ديسمبر"
+          "بعد كارثة الوراق.. لماذا يصعب تقييد حركة شاحنات الوقود بمصر؟",
+          "فخامة الرئيس للمتقدمين لأكاديمية الشرطة: هل تابعتم المؤتمر الصحفى للحكومة بشأن حادث الدائرى؟",
+          "\"تألمت شخصياً\".. السيسي يعلق على مأساة الوراق ويُحذر"
         ]
       }
     ],
@@ -358659,8 +358689,8 @@
       "eg",
       "sa"
     ],
-    "peak_traffic": 1000,
-    "category": "شخصية"
+    "peak_traffic": 5000,
+    "category": "حوادث وقضايا"
   },
   "ipad-mini": {
     "slug": "ipad-mini",
@@ -539264,7 +539294,7 @@
         "headlines": [
           "Saudi Stock Exchange Main Index Closes Higher at 10,009.22 Points",
           "MBC: Review of operating segments, guidance as of Q3 2026",
-          "Closing Bell: Insurance companies lead Saudi market’s return above 10,000"
+          "Closing Bell: Saudi stocks rise 1.13% as trading value quadruples to $2.13bn"
         ]
       }
     ],
@@ -826488,10 +826518,25 @@
           "مصر تنعش آمالها في كأس العالم تحت 17 عاماً بالفوز على قطر",
           "\"اتفرج ببلاش\".. قناة مفتوحة تنقل مباراة مصر وبنما في كأس العالم للناشئين"
         ]
+      },
+      {
+        "key": "2026-11-30|sa",
+        "date": "2026-11-30",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "المغرب يواجه تشيلي والسعودية ضد بلجيكا فى مونديال الناشئين اليوم",
+          "مواجهات الـ32 بمونديال الناشئين تنطلق اليوم",
+          "القنطاري: أشبال الأطلس عازمون على الفوز أمام الشيلي وانتزاع بطاقة التأهل"
+        ]
       }
     ],
-    "last_seen": "2026-11-25",
-    "total": 2,
+    "last_seen": "2026-11-30",
+    "total": 3,
     "countries": [
       "sa"
     ],
@@ -894562,14 +894607,14 @@
         "date": "2026-11-30",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "500+",
-        "traffic_num": 500,
+        "traffic": "1000+",
+        "traffic_num": 1000,
         "category": "شخصية",
         "publishable": false,
         "headlines": [
           "ألاسكا.. تحذير من تسونامي في بعض الجزر بعد زلزال بقوة 7.5 درجة",
           "هيئة: زلزال بقوة 7.5 درجة ضرب قرب ألاسكا وتحذير من تسونامي",
-          "زلزال بقوة 7.5 درجة يضرب ألاسكا الأمريكية وتحذير من تسونامي"
+          "زلزال بقوة 7.5 درجة قرب ألاسكا.. وأميركا تحذر من تسونامي"
         ]
       }
     ],
@@ -894578,7 +894623,7 @@
     "countries": [
       "eg"
     ],
-    "peak_traffic": 500,
+    "peak_traffic": 1000,
     "category": "شخصية"
   },
   "ஏர-இநதய": {
@@ -894872,9 +894917,9 @@
         "category": "رياضة",
         "publishable": true,
         "headlines": [
-          "منتخب مصر للناشئين يواصل تدريباته استعدادًا لمواجهة دور الـ32 بكأس العالم",
-          "عبداللطيف يؤكد: «الطرد» حرمنا من الصدارة.. ناشئو «الفراعنة» يترقبون منافس دور الـ32 بالمونديال",
-          "لقطات من مباراة منتخب بنما ومصر في كأس العالم للناشئين (صور)"
+          "حسين عبد اللطيف: حققنا الهدف الأول في المونديال.. وأغلقنا صفحة مرحلة المجموعات",
+          "لقطات من مباراة منتخب بنما ومصر في كأس العالم للناشئين (صور)",
+          "«عبداللطيف» يحفز لاعبى المنتخب قبل موقعة دور الـ 32 فى مونديال الناشئين"
         ]
       }
     ],
@@ -895520,8 +895565,8 @@
         "date": "2026-11-30",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "100+",
-        "traffic_num": 100,
+        "traffic": "200+",
+        "traffic_num": 200,
         "category": "رياضة",
         "publishable": false,
         "headlines": [
@@ -895643,8 +895688,8 @@
         "publishable": false,
         "headlines": [
           "SAT, college aid hub probes possible cyberattack",
-          "College Board says hackers likely used AI to access student accounts",
-          "College Board financial aid profiles, student registration hit by cyberattack during college application season, company says"
+          "College Board says possible AI cyberattack exposed user data",
+          "College Board says hackers likely used AI to access student accounts"
         ]
       }
     ],
@@ -895724,10 +895769,10 @@
         "date": "2026-11-30",
         "country": "world",
         "country_name": "عالمي (Worldwide)",
-        "traffic": "5000+",
-        "traffic_num": 5000,
+        "traffic": "10000+",
+        "traffic_num": 10000,
         "category": "رياضة",
-        "publishable": false,
+        "publishable": true,
         "headlines": [
           "GTA 6 'blackouts begin' on PS5 as consoles shut down amid silence from Sony and Rockstar",
           "PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update",
@@ -895740,7 +895785,7 @@
     "countries": [
       "world"
     ],
-    "peak_traffic": 5000,
+    "peak_traffic": 10000,
     "category": "رياضة"
   },
   "will-arnett": {
@@ -895898,13 +895943,13 @@
         "date": "2026-11-30",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "500+",
-        "traffic_num": 500,
+        "traffic": "1000+",
+        "traffic_num": 1000,
         "category": "رياضة",
         "publishable": false,
         "headlines": [
-          "الفيصل يحفز «الصقور» قبل بلجيكا",
           "المونديال.. الأخضر تغيير واحد أمام بلجيكا",
+          "الفيصل يحفز «الصقور» قبل بلجيكا",
           "ما القنوات الناقلة لمباراة المنتخب السعودي وبلجيكا في كأس العالم للناشئين تحت 17 عامًا 2026؟ وكيف تشاهدها عبر الإنترنت؟"
         ]
       }
@@ -895914,7 +895959,7 @@
     "countries": [
       "sa"
     ],
-    "peak_traffic": 500,
+    "peak_traffic": 1000,
     "category": "رياضة"
   },
   "حرب-السودان": {
@@ -895958,12 +896003,12 @@
         "country_name": "عالمي (Worldwide)",
         "traffic": "2000+",
         "traffic_num": 2000,
-        "category": "رياضة",
+        "category": "عام",
         "publishable": false,
         "headlines": [
-          "México vs. Argentina por el Mundial masculino Sub 17 de fútbol 2026: Cuándo juega, a qué hora, dónde ver y alineaciones",
-          "Mundial Sub 17: México ante Argentina en dieciseisavos",
-          "Selección Mexicana Sub-17 pone el ejemplo de cómo dominar a Argentina en Mundiales"
+          "¡EN VIVO! Argentina se enfrenta a México en los 16avos de final del Mundial Sub 17",
+          "Selección Mexicana Sub-17 pone el ejemplo de cómo dominar a Argentina en Mundiales",
+          "México se enfrentará a Argentina en 16vos de final del Mundial tras empatar con Venezuela"
         ]
       }
     ],
@@ -895973,7 +896018,7 @@
       "world"
     ],
     "peak_traffic": 2000,
-    "category": "رياضة"
+    "category": "عام"
   },
   "rsa": {
     "slug": "rsa",
@@ -895992,7 +896037,7 @@
         "headlines": [
           "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
           "AI Encryption Fears Explained: Why Rapid Mathematical Advancement Is Fueling Concerns",
-          "Cryptographers form review group in the midst of rumors over encryption discoveries"
+          "Former OpenAI researcher says the Riemann proof matters less than the fact that an AI system can produce it"
         ]
       }
     ],
@@ -896014,14 +896059,14 @@
         "date": "2026-11-30",
         "country": "world",
         "country_name": "عالمي (Worldwide)",
-        "traffic": "2000+",
-        "traffic_num": 2000,
+        "traffic": "5000+",
+        "traffic_num": 5000,
         "category": "دول وأماكن",
         "publishable": false,
         "headlines": [
           "6.8-magnitude earthquake strikes southern Mexico",
-          "Magnitude 6.8 quake hits southern Mexico, triggering seismic alarm in capital",
-          "Powerful 6.8-magnitude earthquake rocks Chiapas in southern Mexico, US Geological Survey says"
+          "Strong quake hits southern Mexico, no immediate reports of damage",
+          "Powerful 6.8 earthquake strikes Mexico after big quakes in California and Alaska"
         ]
       }
     ],
@@ -896030,7 +896075,7 @@
     "countries": [
       "world"
     ],
-    "peak_traffic": 2000,
+    "peak_traffic": 5000,
     "category": "دول وأماكن"
   },
   "mexico-u-17-vs-argentina-u-17": {
@@ -896043,8 +896088,8 @@
         "date": "2026-11-30",
         "country": "world",
         "country_name": "عالمي (Worldwide)",
-        "traffic": "500+",
-        "traffic_num": 500,
+        "traffic": "1000+",
+        "traffic_num": 1000,
         "category": "رياضة",
         "publishable": false,
         "headlines": [
@@ -896052,14 +896097,30 @@
           "Mexico U17 vs Argentina U17 prediction: score prediction and win probability",
           "Argentina-Mexico clash headlines knockouts"
         ]
+      },
+      {
+        "key": "2026-11-30|sa",
+        "date": "2026-11-30",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Argentina-Mexico clash headlines knockouts",
+          "Argentina vs Mexico at U17 World Cup: time, TV, streaming, likely line-ups",
+          "Argentina v Mexico at U17 World Cup: kick-off, TV, streaming, likely XIs"
+        ]
       }
     ],
     "last_seen": "2026-11-30",
-    "total": 1,
+    "total": 2,
     "countries": [
+      "sa",
       "world"
     ],
-    "peak_traffic": 500,
+    "peak_traffic": 1000,
     "category": "رياضة"
   },
   "justin-hartley-tracker-cast-changes": {
@@ -896078,8 +896139,8 @@
         "publishable": false,
         "headlines": [
           "CBS’ Answer to ‘Reacher’ Makes an Old-School Crime TV Formula Feel New Again",
-          "Tracker season 4 on Disney Plus: Colter Shaw returns with new cases",
-          "Tracker's First Big 2026 Win Pays Off Justin Hartley's Season 4 Risk"
+          "Justin Hartley Tracker Cast Changes: born to play Colter Shaw",
+          "Tracker season 4 on Disney Plus: Colter Shaw returns with new cases"
         ]
       }
     ],
@@ -896101,8 +896162,8 @@
         "date": "2026-11-30",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "200+",
-        "traffic_num": 200,
+        "traffic": "1000+",
+        "traffic_num": 1000,
         "category": "رياضة",
         "publishable": false,
         "headlines": [
@@ -896116,7 +896177,181 @@
     "countries": [
       "sa"
     ],
-    "peak_traffic": 200,
+    "peak_traffic": 1000,
     "category": "رياضة"
+  },
+  "france-beats-south-africa-rugby": {
+    "slug": "france-beats-south-africa-rugby",
+    "name": "france beats south africa rugby",
+    "first_seen": "2026-11-30",
+    "appearances": [
+      {
+        "key": "2026-11-30|world",
+        "date": "2026-11-30",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "50000+",
+        "traffic_num": 50000,
+        "category": "دول وأماكن",
+        "publishable": true,
+        "headlines": [
+          "Last gasp Attissogbe try denies Springboks glory in Twickenham thriller",
+          "Eight reasons why France-South Africa was the very best rugby has to offer",
+          "Controversial scrum caps thrilling Nations Championship finale"
+        ]
+      }
+    ],
+    "last_seen": "2026-11-30",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 50000,
+    "category": "دول وأماكن"
+  },
+  "dunkin-donuts-free-coffee": {
+    "slug": "dunkin-donuts-free-coffee",
+    "name": "dunkin donuts free coffee",
+    "first_seen": "2026-11-30",
+    "appearances": [
+      {
+        "key": "2026-11-30|world",
+        "date": "2026-11-30",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "5000+",
+        "traffic_num": 5000,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "Is there a Dunkin' free coffee giveaway code coming on Monday, Nov. 30?",
+          "Dunkin’ Donuts Is Giving Away 1 Million Free Coffees on November 30—Here’s How to Claim Yours",
+          "Dunkin free coffee offer today: When will promo code drop?"
+        ]
+      }
+    ],
+    "last_seen": "2026-11-30",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 5000,
+    "category": "عام"
+  },
+  "the-summer-i-turned-pretty-movie": {
+    "slug": "the-summer-i-turned-pretty-movie",
+    "name": "the summer i turned pretty movie",
+    "first_seen": "2026-11-30",
+    "appearances": [
+      {
+        "key": "2026-11-30|world",
+        "date": "2026-11-30",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "category": "فن ومشاهير",
+        "publishable": false,
+        "headlines": [
+          "‘The Summer I Turned Pretty’ Finale Movie Sets Title and 2027 Theatrical Release Date",
+          "Prime Video's 3-Season Steamy Series Confirms June 2027 Return With a New Format",
+          "‘The Summer I Turned Pretty: The Movie’ to Release in Theaters in Summer 2027"
+        ]
+      }
+    ],
+    "last_seen": "2026-11-30",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 1000,
+    "category": "فن ومشاهير"
+  },
+  "michelle-yeoh": {
+    "slug": "michelle-yeoh",
+    "name": "michelle yeoh",
+    "first_seen": "2026-11-30",
+    "appearances": [
+      {
+        "key": "2026-11-30|world",
+        "date": "2026-11-30",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "فن ومشاهير",
+        "publishable": false,
+        "headlines": [
+          "How Michelle Yeoh overpowered Hunter Schafer in 'Blade Runner 2099'",
+          "Why 'Blade Runner 2099' needed this Oscar winner: 'There's no one but Michelle Yeoh'",
+          "Licensable video: Ridley Scott's franchise adds female-led 'Blade Runner 2099' TV series"
+        ]
+      }
+    ],
+    "last_seen": "2026-11-30",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 500,
+    "category": "فن ومشاهير"
+  },
+  "today-show-steals-and-deals": {
+    "slug": "today-show-steals-and-deals",
+    "name": "today show steals and deals",
+    "first_seen": "2026-11-30",
+    "appearances": [
+      {
+        "key": "2026-11-30|world",
+        "date": "2026-11-30",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "تقنية",
+        "publishable": false,
+        "headlines": [
+          "Best Walmart Cyber Monday Deals: Up to 58% off Shark, Birdfy, More",
+          "The 83+ best Walmart deals for Cyber Monday",
+          "Walmart Cyber Monday deals: Save up to 60% on vacuums, slow cookers, headphones, coffee makers and more"
+        ]
+      }
+    ],
+    "last_seen": "2026-11-30",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 500,
+    "category": "تقنية"
+  },
+  "رؤية-السعودية-2030": {
+    "slug": "رؤية-السعودية-2030",
+    "name": "رؤية السعودية 2030",
+    "first_seen": "2026-11-30",
+    "appearances": [
+      {
+        "key": "2026-11-30|sa",
+        "date": "2026-11-30",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "دول وأماكن",
+        "publishable": false,
+        "headlines": [
+          "هكذا صنعت رؤية 2030 جيلاً جديداً من المليارديرات في السعودية",
+          "عقدٌ أعاد بناء أمة",
+          "*انزاغي دائما يتراجع في الشوط الثاني"
+        ]
+      }
+    ],
+    "last_seen": "2026-11-30",
+    "total": 1,
+    "countries": [
+      "sa"
+    ],
+    "peak_traffic": 100,
+    "category": "دول وأماكن"
   }
 }

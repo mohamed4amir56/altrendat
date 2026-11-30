@@ -4,17 +4,47 @@
   "name_en": "Saudi Arabia",
   "lang": "ar",
   "flag": "🇸🇦",
-  "generated_at": "2026-11-30T04:31:34.025618+00:00",
+  "generated_at": "2026-11-30T05:02:24.438099+00:00",
   "day": "2026-11-30",
   "trends": [
     {
-      "title": "الطقس",
-      "traffic": "+60200",
-      "traffic_num": 60200,
+      "title": "weather",
+      "traffic": "+80200",
+      "traffic_num": 80200,
       "published": "Sun, 29 Nov 2026 19:30:00 -0800",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqnvHNFrDiZ49reostV4l06uHxeC79foMHrBlLxXstRQug8MTegr5zW_IXPqQ",
-      "image_source": "بوابة الشروق",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrtn1Iurvuei6M4DYOfYSw2agEC3pjebhCL9BTSDE2DXB4XzJmkZugYw0OpZs",
+      "image_source": "وكالة الأنباء السعودية",
       "news": [
+        {
+          "title": "Weather Forecast for Monday",
+          "url": "https://www.spa.gov.sa/en/N2739318",
+          "source": "وكالة الأنباء السعودية",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrtn1Iurvuei6M4DYOfYSw2agEC3pjebhCL9BTSDE2DXB4XzJmkZugYw0OpZs",
+          "og_title": "Weather Forecast for Monday",
+          "og_desc": "Riyadh, November 30, 2026, SPA -- According to the National Center for Meteorology, moderate to heavy thunderstorms accompanied by hail and dust-stirring winds are expected to cause flash floods in parts of Makkah, Madinah, Tabuk, Hail, Al-Jouf, and Northern Borders regions, as well as in northern parts of Eastern Region.\n    Winds over the Red Sea will be southeasterly to southwesterly at speeds of 18–40 km/h in the northern part, southerly to southeasterly at 18–40 km/h in the central part, and southeasterly to easterly at 18–45 km/h in the southern part. Wind speeds may exceed 60 km/h in the northern and central parts and 50 km/h in the southern part. Waves will range from one to two meters; the sea will be moderate to choppy.\n    In the Arabian Gulf, winds will be southerly to southeasterly at speeds of 10–25 km/h in the northern part and southeasterly to easterly at 8–20 km/h in the southern part. Waves will range from half a meter to one meter; the sea will be calm.\n    -- SPA\r\n07:03 Local Time 04:03 GMT\r\n0019",
+          "og_image": "https://portalcdn.spa.gov.sa/backend/original/202611/M11346322.jpg",
+          "ok": true
+        },
+        {
+          "title": "Civil Defense urges caution amid forecast of thunderstorms across most Saudi regions through Thursday",
+          "url": "https://saudigazette.com.sa/article/666595/saudi-arabia/civil-defense-urges-caution-amid-forecast-of-thunderstorms-across-most-saudi-regions-through-thursday",
+          "source": "Saudi Gazette",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEOQHnTsDJNifPAo-qc_XNSmLF0hi9MXWC0-QS4auxgiy-W0Mr2a1fIls9J58",
+          "og_title": "Civil Defense urges caution amid forecast of thunderstorms across most Saudi regions through Thursday",
+          "og_desc": "The General Directorate of Civil Defense has urged the public to exercise caution and remain in safe places amid forecasts of thunderstorms across most Saudi regions from Sunday through Thursday.",
+          "og_image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/11/29/2801228.webp",
+          "ok": true
+        },
+        {
+          "title": "NCM Warns of Moderate to Heavy Rainfall in Madinah Region Starting Sunday",
+          "url": "https://www.spa.gov.sa/en/N2737885",
+          "source": "وكالة الأنباء السعودية",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQccgp-vDNBRAeVBAlI_gZ51iKFU2f7zWogrKEj-6zLQy7Ow5QpMa1FEDoP9fY",
+          "og_title": "NCM Warns of Moderate to Heavy Rainfall in Madinah Region Starting Sunday",
+          "og_desc": "Madinah, November 27, 2026, SPA -- The National Center for Meteorology (NCM) warned of moderate to heavy thunderstorms across Madinah Region from Sunday through Wednesday, affecting the city of Madinah and the governorates of Khaybar, Al-Hanakiyah, Al-Mahd, Badr, Wadi Al-Fara, Yanbu, Al-Ais, and AlUla at varying intervals.\n    The center said rainfall is expected to intensify on Monday and Tuesday, while rainfall forecasts for several regions of the Kingdom extend through Thursday. It urged everyone to exercise caution and follow its updates and alerts.\n    -- SPA\r\n22:19 Local Time 19:19 GMT\r\n0078",
+          "og_image": "https://portalcdn.spa.gov.sa/backend/original/202611/M11334186.jpeg",
+          "ok": true
+        },
         {
           "title": "الأرصاد: أمطار رعدية وانخفاض الحرارة ونشاط الرياح من الغد وحتى الجمعة",
           "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=29112026&id=8217852c-ed92-481d-92d4-4fd1a9727525",
@@ -114,11 +144,150 @@
       "category": "طقس",
       "icon": "🌤️",
       "color": "#7fd8ff",
-      "reason": "موضوع محلي ومصادره عن بلد آخر، ولا أخبار محلية كافية",
-      "publishable": false,
+      "reason": "العنوان يطابق: weather",
+      "publishable": true,
       "local_only": true,
-      "card": "cards/sa-2026-11-30-الطقس.png",
-      "published_at": "2026-11-30T04:01:55.472067+00:00"
+      "article": {
+        "headline": "سيول ورعد وبرد: تحذيرات من تقلبات جوية تضرب معظم مناطق السعودية",
+        "summary": "حذرت المديرية العامة للدفاع المدني من عواصف رعدية وأمطار متوسطة إلى غزيرة تشهدها معظم مناطق المملكة من الأحد وحتى الخميس.",
+        "body": "تتأهب عدة مناطق سعودية لموجة من الطقس المضطرب، حيث تشير توقعات المركز الوطني للأرصاد إلى هطول أمطار رعدية متوسطة إلى غزيرة مصحوبة بزخات من البرد ورياح نشطة مثيرة للأتربة والغبار، مما قد يؤدي إلى جريان السيول. وتتأثر بهذا المنخفض الجوي مناطق مكة المكرمة، المدينة المنورة، تبوك، حائل، الجوف، الحدود الشمالية، القصيم، والرياض، إضافة إلى الأجزاء الشمالية من المنطقة الشرقية.\n\nتكمن أهمية هذه التحذيرات في الحفاظ على سلامة المواطنين والمقيمين من مخاطر السيول المفاجئة، حيث دعت المديرية العامة للدفاع المدني جميع السكان إلى ضرورة توخي الحيطة والحذر والبقاء في أماكن آمنة بعيداً عن مجاري الأودية والمناطق المعرضة لتجمعات المياه. ويأتي هذا التنبيه لضمان تقليل المخاطر المرتبطة بالتقلبات الجوية التي تستمر حتى يوم الخميس المقبل، مع التأكيد على أهمية متابعة التعليمات الوقائية الصادرة عبر وسائل الإعلام الرسمية ومنصات التواصل الاجتماعي لضمان السلامة العامة.\n\nوفي سياق الحالة الجوية على المسطحات المائية، يتوقع المركز الوطني للأرصاد أن يشهد البحر الأحمر رياحاً تتراوح سرعتها بين 18 و45 كيلومتراً في الساعة، مع احتمالية تجاوزها حاجز 60 كيلومتراً في الأجزاء الشمالية والوسطى، مما يجعل البحر متوسط الموج إلى مائج، بارتفاع يراوح بين متر ومترين. بينما يتسم الوضع في الخليج العربي بالهدوء نسبياً، حيث تكون الرياح جنوبية إلى جنوبية شرقية تتراوح سرعتها بين 8 و25 كيلومتراً في الساعة، مع ارتفاع للموج لا يتجاوز متراً واحداً.\n\nتظل هذه التحذيرات سارية المفعول طوال الأيام المقبلة، حيث يراقب المركز الوطني للأرصاد تطورات الحالة الجوية لتقديم التحديثات المستمرة للجهات المعنية والجمهور، مع التشديد على الابتعاد عن المناطق التي قد تشهد سيولاً منقولة نتيجة الأمطار الغزيرة المتوقعة في المرتفعات والمناطق المفتوحة.",
+        "facts": [
+          {
+            "label": "فترة التحذير",
+            "value": "من الأحد حتى الخميس"
+          },
+          {
+            "label": "المناطق المتأثرة",
+            "value": "مكة المكرمة، المدينة المنورة، تبوك، حائل، الجوف، الحدود الشمالية، الشرقية، الرياض، القصيم"
+          },
+          {
+            "label": "سرعة الرياح في البحر الأحمر",
+            "value": "تصل إلى 60 كم/س في الأجزاء الشمالية والوسطى"
+          },
+          {
+            "label": "حالة البحر",
+            "value": "البحر الأحمر متوسط إلى مائج والخليج العربي هادئ"
+          }
+        ],
+        "tags": [
+          "طقس السعودية",
+          "الدفاع المدني",
+          "سيول",
+          "توقعات الأرصاد",
+          "أمطار"
+        ],
+        "_v": 4,
+        "_by": "gemini",
+        "written_at": "2026-11-30T05:02:43.713839+00:00",
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Cloud_cumulonimbus_at_baltic_sea%281%29.jpg/1280px-Cloud_cumulonimbus_at_baltic_sea%281%29.jpg",
+          "width": 1280,
+          "height": 960,
+          "artist": "Arnold Paul",
+          "license": "CC BY-SA 2.5",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+          "file_page": "https://commons.wikimedia.org/wiki/File:Cloud_cumulonimbus_at_baltic_sea(1).jpg",
+          "stock": true,
+          "topic": "weather"
+        },
+        "photo_v": 8,
+        "_had_data": false,
+        "_localized": false
+      },
+      "card": "cards/sa-2026-11-30-weather.png",
+      "published_at": "2026-11-30T05:02:24.438099+00:00"
+    },
+    {
+      "title": "منصه",
+      "traffic": "2000+",
+      "traffic_num": 2000,
+      "published": "Sun, 29 Nov 2026 20:30:00 -0800",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWwwRaGW3h0SvSQdvxVvx05maVfpBpLx6TNuEU2jB3ToLGLVDAGQeR6paya8w",
+      "image_source": "صحيفة سبق الإلكترونية",
+      "news": [
+        {
+          "title": "\"سير\" و\"تموّل\" تطلقان منصة رقمية متكاملة لتمويل السيارات",
+          "url": "https://sabq.org/article/gyfwyor",
+          "source": "صحيفة سبق الإلكترونية",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWwwRaGW3h0SvSQdvxVvx05maVfpBpLx6TNuEU2jB3ToLGLVDAGQeR6paya8w",
+          "og_title": "\"سير\" و\"تموّل\" تطلقان منصة رقمية متكاملة لتمويل السيارات | سبق",
+          "og_desc": "شركة سير توقّع اتفاقية مع \"تموّل\" لإطلاق منصة رقمية متكاملة لتمويل السيارات، تتيح أتمتة إجراءات التمويل وربط العملاء مباشرة بالمؤسسات المالية.",
+          "og_image": "https://media.sabq.org/news/2026/11/7811bb2d-f525-4ca2-9b9e-a5114ba66698/w1280.webp",
+          "ok": true
+        },
+        {
+          "title": "\"سير\" السعودية تطلق منصة رقمية لتمويل السيارات",
+          "url": "https://arabic.arabianbusiness.com/arab-world-news/saudi-arabia-news/%D8%B3%D9%8A%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B7%D9%84%D9%82-%D9%85%D9%86%D8%B5%D8%A9-%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84-%D8%A7",
+          "source": "أريبيان بزنس",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrwEAVY3ZZ-5zKjGIgEZBcoQB2bjyhidjzyQE0lnqGzYgUuyTlHBLa8gV6AHc",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        },
+        {
+          "title": "«سير» و«تموّل» تطلقان منصة رقمية موحدة لتمويل السيارات في المملكة",
+          "url": "https://jeddah24.net/ecconomy/2911/110945/",
+          "source": "صحيفة جدة 24",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhjoQULMkDHkBOdHLv0GZ43Vjsi9V81SlolFf_x-7thF9buIHVxD0BIWRhNuM",
+          "og_title": "«سير» و«تموّل» تطلقان منصة رقمية موحدة لتمويل السيارات في المملكة » صحيفة جدة 24",
+          "og_desc": "أبرمت شركة «سير» الوطنية للسيارات اتفاقية شراكة استراتيجية مع شركة «تموّل» للوساطة الرقمية، المتخصصة في الحلول التمويلية الإلكترونية، بهدف تدشين وتشغيل منصة",
+          "og_image": "https://jeddah24.net/wp-content/uploads/2026/11/article-644154.webp",
+          "ok": true
+        }
+      ],
+      "category": "شخصية",
+      "icon": "👤",
+      "color": "#ffd166",
+      "reason": "شخصية: 2 مصادر تذكر الاسم بلا ألفاظ حسّاسة",
+      "publishable": true,
+      "person": true,
+      "article": {
+        "headline": "سير وتموّل تطلقان منصة رقمية موحدة لتمويل السيارات في المملكة",
+        "summary": "وقعت شركة سير اتفاقية مع تموّل لإطلاق منصة رقمية تتيح للعملاء الحصول على عروض تمويل السيارات إلكترونيًا دون زيارة الفروع.",
+        "body": "أطلقت شركة سير الوطنية للسيارات بالتعاون مع شركة تموّل للوساطة الرقمية منصة تقنية متكاملة تهدف إلى رقمنة وأتمتة إجراءات تمويل السيارات بشكل كامل. وتعمل هذه المنصة وفق نموذج التقنية كخدمة (TaaS)، حيث تندمج مباشرةً مع موقع سير الإلكتروني لتتيح للمشترين استعراض خيارات التمويل المتاحة لهم والتحقق من أهليتهم الائتمانية دون الحاجة إلى زيارة فروع البنوك أو شركات التمويل بشكل منفصل. وتأتي هذه الخطوة لتعزز التوجه الوطني نحو التحول الرقمي في القطاع المالي.\n\nتكمن أهمية هذه المنصة في اختصار الزمن والجهد على عملاء سير؛ إذ تتيح لهم مقارنة العروض التنافسية المقدمة من مختلف الجهات التمويلية في مكان واحد، مع إمكانية متابعة حالة طلباتهم في كافة المراحل. وبحسب المصادر، توفر المنصة منظومة رقمية مؤتمتة لعمليات الامتثال والتحقق الفوري من الهوية والدخل وتقييم الجدارة الائتمانية عبر الربط مع المنصات الوطنية، كما تتضمن إجراءات تدقيق لمكافحة غسل الأموال وكشف الاحتيال.\n\nوذكر يورغ شويسلر، الرئيس التنفيذي للقطاع المالي في سير، أن التعاون يهدف إلى توفير خيارات تمويل موثوقة وموحدة تواكب نمو أعمال الشركة، وتدعم انضمام المزيد من المؤسسات المالية إلى منظومة سير الرقمية. ومن جهته، أشار محمد الهاضل العنزي، الرئيس التنفيذي لشركة تموّل، إلى أن الشراكة تهدف إلى تبسيط تجربة العميل عبر توظيف تقنيات مالية ذكية تضمن الوصول إلى أسعار تمويل تنافسية.\n\nتضطلع شركة تموّل، بصفتها وسيطًا رقميًا مرخصًا وخاضعًا لرقابة البنك المركزي السعودي ساما، بدور الربط المباشر بين العملاء والمؤسسات المالية لضمان الحصول على موافقات مسبقة، مما يرسخ معيارًا جديدًا لسهولة وسرعة الحصول على التمويل داخل المملكة.",
+        "facts": [
+          {
+            "label": "الجهة المنفذة",
+            "value": "شركة سير وشركة تموّل"
+          },
+          {
+            "label": "طبيعة الخدمة",
+            "value": "منصة رقمية متكاملة لتمويل السيارات"
+          },
+          {
+            "label": "الجهة الرقابية",
+            "value": "البنك المركزي السعودي (ساما)"
+          }
+        ],
+        "tags": [
+          "سير",
+          "تموّل",
+          "تمويل سيارات",
+          "السعودية",
+          "تقنية مالية"
+        ],
+        "_v": 4,
+        "_by": "gemini",
+        "written_at": "2026-11-30T05:03:27.721258+00:00",
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Riyadh_Skyline_showing_the_King_Abdullah_Financial_District_%28KAFD%29_and_the_famous_Kingdom_Tower_.jpg/1280px-Riyadh_Skyline_showing_the_King_Abdullah_Financial_District_%28KAFD%29_and_the_famous_Kingdom_Tower_.jpg",
+          "width": 1280,
+          "height": 853,
+          "artist": "B.alotaby",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "file_page": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline_showing_the_King_Abdullah_Financial_District_(KAFD)_and_the_famous_Kingdom_Tower_.jpg",
+          "stock": true,
+          "topic": null
+        },
+        "photo_v": 8,
+        "_had_data": false,
+        "_localized": false
+      },
+      "card": "cards/sa-2026-11-30-منصه.png",
+      "published_at": "2026-11-30T05:02:24.438099+00:00"
     },
     {
       "title": "como 1907 vs juventus fc standings",
@@ -1079,6 +1248,16 @@
           "ok": false
         },
         {
+          "title": "Fantastic Finish: Gui Santos prevents overtime in the Bay on the buzzer-beater",
+          "url": "https://www.nba.com/watch/video/fantastic-finish-gui-santos-prevents-overtime-in-the-bay-on-the-buzzer-beater",
+          "source": "NBA.com",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlDjSUezZM8QTyRNgxshi9_FJuwL9QpIau1JJvSfC2P30Jkp8zZRIQ2Q82Kmo",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "https://cdn.nba.com/logos/nba/fallback/NBA.Com-National-Basketball-Association.png",
+          "ok": false
+        },
+        {
           "title": "Yaxel Lendeborg has 26/8/6 line in win over Clips",
           "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/yaxel-lendeborg-has-26-8-6-line-in-win-over-clips",
           "source": "NBC Sports",
@@ -1087,17 +1266,6 @@
           "og_desc": "Yaxel Lendeborg had 26 points (10-of-18 FGs, 3-of-4 FTs), eight rebounds, six assists and three three-pointers in the Warriors' 105-103 victory over the Clippers on Sunday.",
           "og_image": "https://nbcsports.brightspotcdn.com/dims4/default/5732f72/2147483647/strip/true/crop/800x450+0+315/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F24%2Ff3%2Fd125f3854f598def693a8455802f%2Fyaxel-lendeborg-800-1080-0b985e80c67e250b.png",
           "ok": true
-        },
-        {
-          "title": "Los Angeles Clippers at Golden State Warriors - NBA Game Summary - Nov 29, 2026",
-          "url": "https://www.usatoday.com/sports/nba/event/2026/3018484/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NBA&tile=10",
-          "source": "USA Today",
-          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStpeYGYs1su7dLt92G9EWXeow0yhhMg3BMEA-hiH5F5rXluF4b5IasnDibL8c",
-          "og_title": "",
-          "og_desc": "",
-          "og_image": "",
-          "ok": false,
-          "error": "HTTPError"
         }
       ],
       "category": "رياضة",
@@ -1365,6 +1533,16 @@
           "ok": true
         },
         {
+          "title": "Aaj Ka Mausam: अंडमान में भारी बारिश, पंजाब-UP समेत 10 राज्यों में कोहरे का अलर्ट; जानें देशभर का मौसम",
+          "url": "https://navbharatlive.com/india/weather-today-30-november-andaman-rain-fog-alert-delhi-up-punjab-bengal-india-pjs00",
+          "source": "Navbharat Live",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScysdn18Y3KK7bdWoZGCbi44rdGT1LHb5ldV1XhGOmDtUYA5sEBnTn66F6DmU",
+          "og_title": "Aaj Ka Mausam: अंडमान में भारी बारिश, पंजाब-UP समेत 10 राज्यों में कोहरे का अलर्ट; जानें देशभर का मौसम",
+          "og_desc": "Highlights:निकोबार द्वीप समूह में 30 नवंबर को कहीं-कहीं भारी बारिश की चेतावनी।पंजाब में बहुत घना कोहरा, जबकि यूपी, दिल्ली, हरियाणा।ओडिशा और पूर्वोत्तर के राज्यो",
+          "og_image": "https://media.assettype.com/navbharatlive%2F2026-11-30%2Flnty7pjb%2Faaj-ka-mausam-kaisa-rahega.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+          "ok": true
+        },
+        {
           "title": "एनसीआर में मौसम का ट्रिपल अटैक, ठंड, कोहरे और प्रदूषण ने दी दस्तक",
           "url": "https://hindi.ianslive.in/ncr-mein-mausam-ka-triple-attack-thand-kohre-aur-pradushan-ne-di-dastak--20261130091730",
           "source": "IANS LIVE",
@@ -1372,16 +1550,6 @@
           "og_title": "एनसीआर में मौसम का ट्रिपल अटैक, ठंड, कोहरे और प्रदूषण ने दी दस्तक",
           "og_desc": "नोएडा, 30 नवंबर (आईएएनएस)। दिल्ली- एनसीआर में इन दिनों मौसम का &#039;ट्रिपल अटैक&#039; देखने को मिल रहा है। एक तरफ जहां सुबह-सुबह घने कोहरे ने दस्तक दे दी है, वहीं दूसरी तरफ ठंड बढ़ने लगी है और हवा की गुणवत्ता भी लगातार खराब होती जा रही है। मौसम विभाग के अनुसार, रविवार को एनसीआर का न्यूनतम तापमान 10.7 डिग्री सेल्सियस दर्ज किया गया, जो सामान्य से 0.4 डिग्री अधिक रहा। वहीं, अधिकतम तापमान 26.6 डिग्री सेल्सियस रहा, जो सामान्य से 0.6 डिग्री अधिक है।",
           "og_image": "https://d2lnbwhcsmj8tp.cloudfront.net/ianslive_watermark/20261124004F.jpg",
-          "ok": true
-        },
-        {
-          "title": "Kal Ka Mausam: 30 नवंबर को कहां होगी बारिश और कहां छाएगा कोहरा? IMD ने जारी किया मौसम का अलर्ट",
-          "url": "https://navbharatlive.com/india/kal-ka-mausam-30-november-2026-imd-fog-rain-alert-delhi-up-andaman-ars24",
-          "source": "Navbharat Live",
-          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1RzwIme4oQlAZiH9VpcdOB6Low-1GaSW0FE5KCWq3Lk8_4-zjaGaE729C1rM",
-          "og_title": "Kal Ka Mausam: 30 नवंबर को कहां होगी बारिश और कहां छाएगा कोहरा? IMD ने जारी किया मौसम का अलर्ट",
-          "og_desc": "Highlightsदिल्ली-NCR, यूपी, पंजाब और हरियाणा में सुबह घने कोहरे की चेतावनी।अंडमान-निकोबार में 30 नवंबर और 1 दिसंबर को कहीं-कहीं भारी बारिश का अनुमान।हिमाचल, उत्",
-          "og_image": "https://media.assettype.com/navbharatlive%2F2026-11-29%2F2fw8t1r7%2Fweather-update-30-november.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
           "ok": true
         }
       ],
@@ -1442,6 +1610,151 @@
       "person": true,
       "card": "cards/sa-2026-11-30-موسم.png",
       "published_at": "2026-11-30T04:31:34.025618+00:00"
+    },
+    {
+      "title": "محام",
+      "traffic": "100+",
+      "traffic_num": 100,
+      "published": "Sun, 29 Nov 2026 20:40:00 -0800",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSbRtSwyVmfxp_vkgtYyb5OYJJu52VBmpcaVQh_yemnFgT94BArtt7iRo0OOtw",
+      "image_source": "عكاظ",
+      "news": [
+        {
+          "title": "وزارة العدل: إيقاف محامٍ لنشره معلومات مضللة بشأن مزاد علني",
+          "url": "https://www.okaz.com.sa/local/na/2277991",
+          "source": "عكاظ",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSbRtSwyVmfxp_vkgtYyb5OYJJu52VBmpcaVQh_yemnFgT94BArtt7iRo0OOtw",
+          "og_title": "وزارة العدل: إيقاف محامٍ لنشره معلومات مضللة بشأن مزاد علني",
+          "og_desc": "رصدت وزارة العدل منشوراً لأحد المحامين المرخصين عبر حسابه الشخصي الموثق على منصة «X»، تضمّن معلومات مضللة بشأن إجراءات بيع عقار في مزاد علني.",
+          "og_image": "https://www.okaz.com.sa/okaz/uploads/images/2026/11/29/2801645.webp",
+          "ok": true
+        },
+        {
+          "title": "وزارة العدل توقف محاميًا وتحيله للتحقيق بسبب منشور مضلل بشأن مزاد علني",
+          "url": "https://ajel.sa/local/2ol8ao4ri",
+          "source": "صحيفة عاجل",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZk8XOdNURixpZtPcrLhGO52yS_J8XMnydjv6cJr-pXOsHNaPvgw4XXU6yUL8",
+          "og_title": "وزارة العدل توقف محاميًا وتحيله للتحقيق بسبب منشور مضلل بشأن مزاد علني",
+          "og_desc": "وزارة العدل أعلنت إيقاف أحد المحامين المرخصين عن مزاولة المهنة وإحالته إلى التحقيق، بعد نشره معلومات مضللة حول بيع عقار في مزاد علني عبر منصة «X»، مؤكدة ضرورة التزام المحامين بالأنظمة وعدم التهاون مع المخالفات.",
+          "og_image": "https://ajel.sa/cdn-cgi/image/width=1200,height=675,fit=cover,gravity=auto,format=jpeg/https://cdn.ajel.sa/articles/2026-07/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D8%AF%D9%84-5PMJTODj.jpg",
+          "ok": true
+        },
+        {
+          "title": "وزارة العدل: إيقاف محامٍ لنشره معلومات مضللة بشأن مزاد علني",
+          "url": "https://sabq.org/article/4wvozqa",
+          "source": "صحيفة سبق الإلكترونية",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWGqRi8bh7qqja-mDEgThV2o9RrJv99DNje7iY7Xvoiw7Mb26AqESktw8oDGQ",
+          "og_title": "وزارة العدل: إيقاف محامٍ لنشره معلومات مضللة بشأن مزاد علني | سبق",
+          "og_desc": "أوقفت وزارة العدل محامياً عن المهنة وأحالته للتحقيق، بعد رصد منشور مضلل عن مزاد علني نشره على حسابه الموثق في «X»، وأكدت عدم التهاون مع المخالفات المهنية.",
+          "og_image": "https://media.sabq.org/news/2026/11/f334a32b-9cfe-4347-866b-2f0b82fd6faa/w1200.webp",
+          "ok": true
+        }
+      ],
+      "category": "شخصية",
+      "icon": "👤",
+      "color": "#ffd166",
+      "reason": "حجم بحث أقل من 2000",
+      "publishable": false,
+      "person": true,
+      "card": "cards/sa-2026-11-30-محام.png",
+      "published_at": "2026-11-30T05:02:24.438099+00:00"
+    },
+    {
+      "title": "تليجرام",
+      "traffic": "100+",
+      "traffic_num": 100,
+      "published": "Sun, 29 Nov 2026 20:30:00 -0800",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3TdEuw-zmBOnnOfu5MG_KFVyZOz4jcfLoLwfXg7LSD6MuctRGE8aR0me5P3M",
+      "image_source": "العربية",
+      "news": [
+        {
+          "title": "\"تلغرام\" يحذر مستخدمي آيفون من إصدارات iOS القديمة: مجرد فتح موقع قد يعرض بياناتك للاختراق",
+          "url": "https://www.alarabiya.net/technology/applications/2026/11/29/%D8%AA%D9%84%D8%BA%D8%B1%D8%A7%D9%85-%D9%8A%D8%AD%D8%B0%D8%B1-%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85%D9%8A-%D8%A7%D9%8A%D9%81%D9%88%D9%86-%D9%85%D9%86-%D8%A7%D8%B5%D8%AF%D8%A7%D8%B1%D8%A7%D8%AA-ios-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9-%D9%85%D8%AC%D8%B1%D8%AF-%D9%81%D8%AA%D8%AD-%D9%85%D9%88%D9%82%D8%B9-%D9%82%D8%AF-%D9%8A%D8%B9%D8%B1%D8%B6-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA%D9%83-%D9%84%D9%84%D8%A7%D8%AE%D8%AA%D8%B1%D8%A7%D9%82",
+          "source": "العربية",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3TdEuw-zmBOnnOfu5MG_KFVyZOz4jcfLoLwfXg7LSD6MuctRGE8aR0me5P3M",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        },
+        {
+          "title": "مؤسس «تلغرام»: مجرد فتح موقع يمكن أن يخترق «آيفونك».. كيف تحميه؟",
+          "url": "https://www.okaz.com.sa/variety/na/2277944",
+          "source": "عكاظ",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKuRuf1YKV1z39upb_4eID8c5--1pBY0G8KeqcHbMOvHSEPExXMiDEJ1lXO8w",
+          "og_title": "مؤسس «تلغرام»: مجرد فتح موقع يمكن أن يخترق «آيفونك».. كيف تحميه؟",
+          "og_desc": "لم يعد اختراق هاتف آيفون يتطلب تحميل ملف مشبوه أو الضغط على رابط غريب كما في السابق، إذ...",
+          "og_image": "https://www.okaz.com.sa/okaz/uploads/images/2026/11/29/2801413.webp",
+          "ok": true
+        },
+        {
+          "title": "بياناتك في خطر.. تحذير من بافيل دوروف مؤسس تليغرام لأصحاب أيفون",
+          "url": "https://www.eremnews.com/sciences-technology/scdycfj",
+          "source": "إرم نيوز",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRawwv77iIc_Vh8AH0DNIyYRF_hsZmKqru6iq29r4rSRQa2U9u4glUxlTUJiAs",
+          "og_title": "بياناتك في خطر.. تحذير من بافيل دوروف مؤسس تليغرام لأصحاب أيفون | إرم نيوز",
+          "og_desc": "قال بافيل دوروف، مؤسس الشركة ورئيسها التنفيذي، في منشور عبر منصاته الرسمية، إن المنصة ترسل التحذير إلى جميع مستخدميها الذين يشغّلون إصدارات قديمة من ا",
+          "og_image": "https://cdn.eremnews.com/media/fd838fb3-4e49-45e1-91eb-995e7fe39466_v3",
+          "ok": true
+        }
+      ],
+      "category": "شخصية",
+      "icon": "👤",
+      "color": "#ffd166",
+      "reason": "شخصية لا يرد اسمها في مصدرين",
+      "publishable": false,
+      "card": "cards/sa-2026-11-30-تليجرام.png",
+      "published_at": "2026-11-30T05:02:24.438099+00:00"
+    },
+    {
+      "title": "আবহাওয়া",
+      "traffic": "100+",
+      "traffic_num": 100,
+      "published": "Sun, 29 Nov 2026 19:20:00 -0800",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKbL_qWb-kSQyUL-uMUfkadAao2wI3ajNaTYl26dQ2feDOfPuAKywnGNi60-Q",
+      "image_source": "দৈনিক ইনকিলাব",
+      "news": [
+        {
+          "title": "বৃষ্টি নিয়ে যা জানাল আবহাওয়া অধিদপ্তর",
+          "url": "https://dailyinqilab.com/national/news/968416",
+          "source": "দৈনিক ইনকিলাব",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKbL_qWb-kSQyUL-uMUfkadAao2wI3ajNaTYl26dQ2feDOfPuAKywnGNi60-Q",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        },
+        {
+          "title": "সাগরে লঘুচাপের আভাস",
+          "url": "https://www.thenews24.com/environment-and-climate/news/96067",
+          "source": "thenews24.com",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROZDqD99Nt1b6Nrd0p2WwQJ6qTVT_c2b1tngIrS_VK-CIYw9164-N97B6uxOk",
+          "og_title": "সাগরে লঘুচাপের আভাস",
+          "og_desc": "দক্ষিণ বঙ্গোপসাগরে মৌসুমের স্বাভাবিক লঘুচাপ অবস্থান করার পূর্বাভাস দিয়েছে আবহাওয়া অধিদপ্তর। এর বর্ধিতাংশ উত্তর বঙ্গোপসাগর পর্যন্ত বিস্তৃত থাকতে পারে। তবে এ সময় দেশের আবহাওয়ায় বড় কোনো পরিবর্তনের সম্ভাব...",
+          "og_image": "https://sgp1.digitaloceanspaces.com/tn24.s3/media/imgAll/2026November/untitled-1796011809.jpg",
+          "ok": true
+        },
+        {
+          "title": "সড়ক নিরাপত্তায় তরুণ নেতৃত্ব গড়তে নিরাপদ সড়ক আন্দোলনের কর্মশালা",
+          "url": "https://www.kalerkantho.com/online/dhaka/2026/11/29/1774466",
+          "source": "কালের কণ্ঠ",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0Ww1uQ99ArazXD_E-HZjTtO-X51rYhuISkTohRwCX_nXHuV1WudbSeJCVMRQ",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        }
+      ],
+      "category": "شخصية",
+      "icon": "👤",
+      "color": "#ffd166",
+      "reason": "شخصية بأقل من مصدرين",
+      "publishable": false,
+      "card": "cards/sa-2026-11-30-আবহওয.png",
+      "published_at": "2026-11-30T05:02:24.438099+00:00"
     }
   ]
 }

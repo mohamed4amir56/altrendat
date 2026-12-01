@@ -5,7 +5,7 @@
     "name_en": "Worldwide",
     "lang": "en",
     "flag": "🌐",
-    "generated_at": "2026-12-01T06:31:22.377180+00:00",
+    "generated_at": "2026-12-01T07:01:40.457297+00:00",
     "day": "2026-12-01",
     "trends": [
       {
@@ -104,13 +104,23 @@
         "card": "cards/world-2026-12-01-immigration-news.png"
       },
       {
-        "title": "ai cyber attacks",
+        "title": "cyber attack canada",
         "traffic": "10000+",
         "traffic_num": 10000,
-        "published": "Mon, 30 Nov 2026 21:20:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqrycvb-xQhTWSq9zSinN0bpzxgKgnDREE5YR9NWVree6HWmuvk3oEpsHvRv4",
-        "image_source": "CBC",
+        "published": "Mon, 30 Nov 2026 20:20:00 -0800",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_lXoJH1MaICvq3UBCfkm3FFV4_c1oYDd6GHQ7CI2vjg7w_UMr9MOIpavkNT0",
+        "image_source": "The Guardian",
         "news": [
+          {
+            "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+            "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+            "source": "The Guardian",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_lXoJH1MaICvq3UBCfkm3FFV4_c1oYDd6GHQ7CI2vjg7w_UMr9MOIpavkNT0",
+            "og_title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+            "og_desc": "Intrusion into the country’s digital networks was found over the past several weeks and comes amid a surge in AI-driven hacking disclosures",
+            "og_image": "https://i.guim.co.uk/img/media/093d1b73f6a8d1a2e74ebecf217b4962d16a5c1e/115_0_5270_4214/master/5270.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=95fb1a42d8a5f4ce11f4116d6e76a8a0",
+            "ok": true
+          },
           {
             "title": "Federal government says it has detected suspected AI-assisted cyberattack, may take some services offline",
             "url": "https://www.cbc.ca/news/canada/federal-government-suspected-ai-cyberattack-9.7442795",
@@ -122,26 +132,14 @@
             "ok": true
           },
           {
-            "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
-            "url": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
-            "source": "The New York Times",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmVQGPp-V0jvGZCQ-Xkc1WlwN4FsKmvIzbjGCubchV60tYVt2GGj0776ScV1Y",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "Canada detects AI-enabled cyber intrusion, may take public websites offline",
-            "url": "https://www.reuters.com/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/",
-            "source": "Reuters",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRRXMXWGdomxj-B2yGOdaMHbiwIJFwhJUDrWj9jTL_uvN1n67--iifGtArOQg",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
+            "title": "Canadian government detects suspected AI-assisted cyberattack, warns some services may go offline",
+            "url": "https://toronto.citynews.ca/2026/11/30/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
+            "source": "CityNews Toronto",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNR18g4vtoyPNvhEMfOrVR4eZQUBLVzTOps67vxa0AAbH15vrDMcfW7y9boMw",
+            "og_title": "Canadian government detects suspected AI-assisted cyberattack, warns some services may go offline",
+            "og_desc": "The federal government said Monday it had detected unauthorized activity in its networks apparently involving artificial intelligence tools.",
+            "og_image": "https://toronto.citynews.ca/wp-content/blogs.dir/sites/10/2026/11/50e6a3d8ed52c66ee2277d8c9209d626ef5acbf3f26021889ff1e38fb5538487.jpg",
+            "ok": true
           }
         ],
         "geos": [
@@ -150,46 +148,89 @@
         "category": "تقنية",
         "icon": "💻",
         "color": "#5aa9ff",
-        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
-        "publishable": false,
-        "card": "cards/world-2026-12-01-ai-cyber-attacks.png"
+        "reason": "العنوان يطابق: cyber",
+        "publishable": true,
+        "article": {
+          "headline": "Canada detects AI-assisted cyberattack forcing public services offline for security patches",
+          "summary": "The federal government reported unauthorized network activity using AI-enabled tools, leading to temporary precautionary website shutdowns across recent weeks.",
+          "body": "Hackers utilized AI-enabled tools to identify and exploit vulnerabilities, a development that has already forced the temporary closure of the NEXCOL export permit system. While global reports indicate a surge in AI-driven breaches—a trend currently labeled as \"Black October\" by the cybersecurity community—the Canadian government has not confirmed whether specific information was stolen during these intrusions.\n\nThis incident highlights a major shift in digital threats where attackers leverage automated tools to link and repeat stages of an intrusion across multiple targets. For the public, this means an increased likelihood of facing temporary website outages as officials rush to install security patches and bolster defense systems against these accelerated cyber exploits. The Canadian Centre for Cyber Security warns that these AI models significantly reduce the response time available to organizations, as they ferret out previously obscure flaws in widely used software.\n\nAccording to the Office of the Chief Information Officer, the unauthorized activity was identified over the past several weeks. Foreign Affairs Minister Anita Anand confirmed that a breach involving the NEXCOL system was discovered on Nov. 25, leading to a system shutdown that lasted until the services were safely restored on Nov. 28. The government has not identified the specific attackers involved or which internal departments were compromised beyond those mentioned.\n\nDepartments are currently tasked with identifying any affected individuals or organizations. The government has committed to notifying any impacted parties as quickly as possible while investigations into the extent of the unauthorized access continue.",
+          "facts": [
+            {
+              "label": "Incident duration",
+              "value": "Past several weeks"
+            },
+            {
+              "label": "NEXCOL breach discovery",
+              "value": "Nov. 25"
+            },
+            {
+              "label": "NEXCOL restoration date",
+              "value": "Nov. 28"
+            }
+          ],
+          "tags": [
+            "Canada",
+            "Cybersecurity",
+            "Artificial Intelligence",
+            "Government",
+            "Data Breach"
+          ],
+          "_v": 4,
+          "_by": "gemini",
+          "written_at": "2026-12-01T05:31:47.461518+00:00",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/NASA_astronaut_Scott_Kelly_took_this_aurora_image_over_Canada_on_Jan._21%2C_2016_01.jpg/1280px-NASA_astronaut_Scott_Kelly_took_this_aurora_image_over_Canada_on_Jan._21%2C_2016_01.jpg",
+            "width": 1280,
+            "height": 852,
+            "artist": "NASA",
+            "license": "Public domain",
+            "license_url": "",
+            "file_page": "https://commons.wikimedia.org/wiki/File:NASA_astronaut_Scott_Kelly_took_this_aurora_image_over_Canada_on_Jan._21,_2016_01.jpg",
+            "wiki_title": "Canada",
+            "wiki_lang": "en"
+          },
+          "photo_v": 8,
+          "_had_data": false,
+          "_localized": false
+        },
+        "card": "cards/world-2026-12-01-cyber-attack-canada.png"
       },
       {
-        "title": "dc studios executive leadership change",
-        "traffic": "2000+",
-        "traffic_num": 2000,
-        "published": "Mon, 30 Nov 2026 21:30:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTT7Gg_qcz82r2a3f-csmFFj6oEYDDBtDdEZ-H8KCx8UBqY-OEPLWcuLNiZtgw",
-        "image_source": "IMDb",
+        "title": "kate flannery",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "published": "Mon, 30 Nov 2026 22:30:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9dQkJVd2LbIbyatV3xTuN1NR3FTqPJ_2El3DiXUVO-NTP2EsYyBvYFC2wlMc",
+        "image_source": "Page Six",
         "news": [
           {
-            "title": "Jeremy Latcham Becomes DC Studios CEO Tomorrow: These Are The 5 Announcements He Must Make",
-            "url": "https://www.imdb.com/news/ni66133933/?ref_=int_nwr_1",
-            "source": "IMDb",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTT7Gg_qcz82r2a3f-csmFFj6oEYDDBtDdEZ-H8KCx8UBqY-OEPLWcuLNiZtgw",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false
-          },
-          {
-            "title": "James Gunn and Peter Safran's Last Day as the Bosses of DC Studios Is Today, So How Well Did They Do in the Job?",
-            "url": "https://www.ign.com/articles/james-gunn-and-peter-safrans-last-day-as-the-bosses-of-dc-studios-is-today-so-how-well-did-they-do-in-the-job",
-            "source": "IGN",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREYk6EN_bTmNf0u7GgFyrje3YKVxIwxgcy_nSgjAxg0h1Cc76Znm08-tYe7Zs",
-            "og_title": "James Gunn and Peter Safran's Last Day as the Bosses of DC Studios Is Today, So How Well Did They Do in the Job?",
-            "og_desc": "James Gunn and Peter Safran's last day as the bosses of DC is today, so how well did they do in the job?",
-            "og_image": "https://assets-prd.ignimgs.com/2026/11/09/james-gunn-peter-safran-1794244910487.jpg?width=1280&format=jpg&auto=webp&quality=80",
+            "title": "‘The Office’ star Kate Flannery reveals secret fling with iconic ’60s musician",
+            "url": "https://pagesix.com/2026/11/29/celebrity-news/the-office-star-kate-flannery-reveals-secret-fling-with-iconic-60s-musician/",
+            "source": "Page Six",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9dQkJVd2LbIbyatV3xTuN1NR3FTqPJ_2El3DiXUVO-NTP2EsYyBvYFC2wlMc",
+            "og_title": "Exclusive | ‘The Office’ star Kate Flannery reveals secret fling with iconic ’60s musician",
+            "og_desc": "Flannery revealed she had a fling with one of the Monkees — and she’s leaving little mystery as to which one.",
+            "og_image": "https://pagesix.com/wp-content/uploads/sites/3/2026/11/149955278.jpg?quality=75&strip=all&w=1200",
             "ok": true
           },
           {
-            "title": "DC Fans Are Expecting Huge Batman & Wonder Woman Movie Updates Tomorrow, Here’s Why",
-            "url": "https://www.yahoo.com/entertainment/movies/articles/dc-fans-expecting-huge-batman-184436386.html",
+            "title": "The Office’s Meredith Admitted She Hooked Up With One Of The Monkees, And Fans Have The Same Comment",
+            "url": "https://www.yahoo.com/entertainment/celebrity/articles/office-meredith-admitted-she-hooked-000100579.html",
             "source": "Yahoo",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRa6OdmyGKjRlKiIc_vhn041_u25TL7fkgRBTELdKDXLwx5UrqXsdYD0Bj3eQo",
-            "og_title": "DC Fans Are Expecting Huge Batman & Wonder Woman Movie Updates Tomorrow, Here’s Why",
-            "og_desc": "DC fans are bracing for a major shake-up in the Batman and Wonder Woman movie landscape as new leadership takes charge. Jeremy Latcham officially steps in as DC Studios‘ president and chief creative o...",
-            "og_image": "https://s.yimg.com/lo/mysterio/api/5ba8364dcf92e7ec4dcdeda70772ba1073bcc68ec68f85e42053b4b43f794ad3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsuperherohype_979%2Ffbc8faf36c76d9bfb71514b1605f2cd5.jpg",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_DE2T9p7q4xqB352aNKOeK9SLZaOMe6Q2ocgQoO8pbB6gGJUARG39djM8gJY",
+            "og_title": "The Office’s Meredith Admitted She Hooked Up With One Of The Monkees, And Fans Have The Same Comment",
+            "og_desc": "Now I'm a believer!",
+            "og_image": "https://s.yimg.com/lo/mysterio/api/1ef7023922e31e8ad3c75a5804b76eee2664cab358139061ca722be93ae3c7e9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcinemablend_388%2Fdace7d2f4df5641593866ce4579c323b.jpg",
+            "ok": true
+          },
+          {
+            "title": "Kate Flannery Reveals Secret Romance With 1960s Music Star in New Memoir: ‘He Made Me Giddy’",
+            "url": "https://speaks.co.in/entertainment/kate-flannery-secret-romance-monkees-memoir/",
+            "source": "Speaks Media",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRaFq1wi1mH3X1pk7Z4Vp_0I_Ly6MLdUZuOUPPPNO8Oy87yF6JohbouZ80Ewjk",
+            "og_title": "Kate Flannery Reveals Secret Romance With 1960s Music Star in New Memoir: ‘He Made Me Giddy’",
+            "og_desc": "Kate Flannery reveals a secret 1994 romance with a member of The Monkees in her new memoir. Discover the surprising story behind her childhood crush.",
+            "og_image": "https://speaks.co.in/wp-content/uploads/2026/11/kate-flannery.jpg",
             "ok": true
           }
         ],
@@ -201,7 +242,7 @@
         "color": "#c77dff",
         "reason": "حجم بحث أقل من 10000",
         "publishable": false,
-        "card": "cards/world-2026-12-01-dc-studios-executive-leadership-change.png"
+        "card": "cards/world-2026-12-01-kate-flannery.png"
       },
       {
         "title": "supreme court assault weapons ban",
@@ -254,56 +295,6 @@
         "card": "cards/world-2026-12-01-supreme-court-assault-weapons-ban.png"
       },
       {
-        "title": "advent calendar",
-        "traffic": "1000+",
-        "traffic_num": 1000,
-        "published": "Mon, 30 Nov 2026 21:30:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTM8LfJmzuyChTWjcPKVmOnFkNl2xUhG1ihsn-Fh1lHLQi_oa8xLBj4YS43EpI",
-        "image_source": "The State Journal-Register",
-        "news": [
-          {
-            "title": "Jacksonville's giant Advent calendar to return for fifth year",
-            "url": "https://www.sj-r.com/story/news/local/2026/11/30/jacksonville-giant-advent-calendar-returns-america-250-downtown-illinois/93021041007/",
-            "source": "The State Journal-Register",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTM8LfJmzuyChTWjcPKVmOnFkNl2xUhG1ihsn-Fh1lHLQi_oa8xLBj4YS43EpI",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "Photo: Inside and out",
-            "url": "https://www.myjournalcourier.com/news/article/photo-inside-22550352.php",
-            "source": "Jacksonville Journal-Courier",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCCY9lTIKmr8L5XM6RUq-Rlpd8dZBuNQvNxEkSFyYKLX8sX0d6ZJkPsgBiM70",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false
-          },
-          {
-            "title": "Advent calendar reveal to kick off with ceremony in downtown Jacksonville",
-            "url": "https://www.myjournalcourier.com/news/article/advent-calendar-reveal-kick-dec-1-ceremony-square-22556621.php",
-            "source": "Jacksonville Journal-Courier",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVA3wOBLeWvDIaCqCCqDLNkLDCSsr-yQMhajBObMmgNxWtz1nUk53G8e_zAao",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "عام",
-        "icon": "🌐",
-        "color": "#9aa4b2",
-        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
-        "publishable": false,
-        "card": "cards/world-2026-12-01-advent-calendar.png"
-      },
-      {
         "title": "phony hulu",
         "traffic": "500+",
         "traffic_num": 500,
@@ -354,156 +345,9 @@
         "card": "cards/world-2026-12-01-phony-hulu.png"
       },
       {
-        "title": "disneyland",
+        "title": "floyd mayweather",
         "traffic": "500+",
         "traffic_num": 500,
-        "published": "Mon, 30 Nov 2026 21:30:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSlVAP_Rk48tJKWQPz-i4LUvHF2X50inAFSG8j7et8xnRjaTSKCQxRB25z3dWY",
-        "image_source": "ABC7 Los Angeles",
-        "news": [
-          {
-            "title": "Enter for your chance to win a 4-pack of DISNEYLAND® Resort 1-Day, 1-Park tickets!",
-            "url": "https://abc7.com/post/enter-chance-win-4-pack-disneyland-resort-1-day-park-tickets/20059694/",
-            "source": "ABC7 Los Angeles",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSlVAP_Rk48tJKWQPz-i4LUvHF2X50inAFSG8j7et8xnRjaTSKCQxRB25z3dWY",
-            "og_title": "Enter for your chance to win a 4-pack of DISNEYLAND® Resort 1-Day, 1-Park tickets!",
-            "og_desc": "Want to enjoy The Holidays at DISNEYLAND® Resort? ABC7 is giving you the chance to win a family 4-pack of tickets by watching Eyewitness News at 11 a.m.",
-            "og_image": "https://cdn.abcotvs.com/dip/images/20077367_6a0ba118-9b5b-46a1-8719-ff9ed8eaa0e8.png?w=1600",
-            "ok": true
-          },
-          {
-            "title": "The Holidays Begin Here",
-            "url": "https://www.audacy.com/kfrog/contests/the-holidays-begin-here-2678422251",
-            "source": "Audacy",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNRxzcy1FRji0pTX9Zn1ImbXCyt1YZLH4PxdSELih2sPL_mcbg9M78Cck3ZMc",
-            "og_title": "The Holidays Begin Here | KFROG",
-            "og_desc": "<h2>Enter for your chance to win a visit to the <em>Disneyland®</em> Resort from K-FROG!</h2> | KFROG",
-            "og_image": "https://www.audacy.com/media-library/image.png?id=68696227&width=1200&height=600&coordinates=0%2C60%2C0%2C60",
-            "ok": true
-          },
-          {
-            "title": "Reward Details",
-            "url": "https://www.movin925.com/rewards/242192",
-            "source": "MOViN 92.5",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvbHwAydt8ukCDAGkw6zv2ZaOO3JCdL9d2DXpD9__lDHwotawseyZU75gUAzM",
-            "og_title": "MOViN 92.5",
-            "og_desc": "",
-            "og_image": "https://www.movin925.com/wp-content/uploads/2020/04/99-image-1746208788-scaled.jpg",
-            "ok": true
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "عام",
-        "icon": "🌐",
-        "color": "#9aa4b2",
-        "reason": "حجم بحث أقل من 10000",
-        "publishable": false,
-        "card": "cards/world-2026-12-01-disneyland.png"
-      },
-      {
-        "title": "la times",
-        "traffic": "200+",
-        "traffic_num": 200,
-        "published": "Mon, 30 Nov 2026 22:10:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-eMVWvwny5W0eUF8DZjTIWGGTX3lMRrxXfWookpaikROtM5UHxEyKwRxVwhY",
-        "image_source": "Yakima Herald-Republic",
-        "news": [
-          {
-            "title": "LA Times Crossword answers: Nov. 29, 2026",
-            "url": "https://www.yakimaherald.com/crosswords/la-times-crossword-answers-nov-29-2026/pdf_349f1a10-e8e6-4e01-b00a-d6bdcf761e3a.html",
-            "source": "Yakima Herald-Republic",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-eMVWvwny5W0eUF8DZjTIWGGTX3lMRrxXfWookpaikROtM5UHxEyKwRxVwhY",
-            "og_title": "LA Times Crossword answers: Nov. 29, 2026",
-            "og_desc": "Click here to view this item from yakimaherald.com.",
-            "og_image": "https://bloximages.newyork1.vip.townnews.com/yakimaherald.com/content/tncms/assets/v3/editorial/3/49/349f1a10-e8e6-4e01-b00a-d6bdcf761e3a/6b0737e4de7fc.preview.png?crop=612%2C321%2C0%2C235",
-            "ok": true
-          },
-          {
-            "title": "LA Times Crossword: Nov. 21, 2026",
-            "url": "https://www.yakimaherald.com/crosswords/la-times-crossword-nov-21-2026/pdf_2cba5357-4042-4d34-b95c-532d4b48fd46.html",
-            "source": "Yakima Herald-Republic",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIrfjmOGeBlpCvGIbbDug5PPTpXi_R5xx3Jk7XJSIzUWRBHE2a31wbbabkTqA",
-            "og_title": "LA Times Crossword: Nov. 21, 2026",
-            "og_desc": "Click here to view this item from yakimaherald.com.",
-            "og_image": "https://bloximages.newyork1.vip.townnews.com/yakimaherald.com/content/tncms/assets/v3/editorial/2/cb/2cba5357-4042-4d34-b95c-532d4b48fd46/6af4b116a750c.preview.jpg?crop=1265%2C664%2C0%2C486&resize=1200%2C630&order=crop%2Cresize",
-            "ok": true
-          },
-          {
-            "title": "LA Times Crossword answers: Nov. 22, 2026",
-            "url": "https://www.yakimaherald.com/crosswords/la-times-crossword-answers-nov-22-2026/pdf_9bf74bb2-96ec-4e82-8520-279181833a6d.html",
-            "source": "Yakima Herald-Republic",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT38CzwtC2YXveBJd1LbgdKZAyEw-NNWP_jvx4N8l3qUohgTtYNpv_26a0N964",
-            "og_title": "LA Times Crossword answers: Nov. 22, 2026",
-            "og_desc": "Click here to view this item from yakimaherald.com.",
-            "og_image": "https://bloximages.newyork1.vip.townnews.com/yakimaherald.com/content/tncms/assets/v3/editorial/9/bf/9bf74bb2-96ec-4e82-8520-279181833a6d/6afdf6da33827.preview.png?crop=612%2C321%2C0%2C235",
-            "ok": true
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "عام",
-        "icon": "🌐",
-        "color": "#9aa4b2",
-        "reason": "حجم بحث أقل من 10000",
-        "publishable": false,
-        "card": "cards/world-2026-12-01-la-times.png"
-      },
-      {
-        "title": "attack on titan",
-        "traffic": "200+",
-        "traffic_num": 200,
-        "published": "Mon, 30 Nov 2026 22:10:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSusXqCN6KInSxuru9mQLh2QotJmlQfpDto4VdkyrB2qrPvZ_BdesAhMU2_JTY",
-        "image_source": "ScreenRant",
-        "news": [
-          {
-            "title": "Attack On Titan Is Officially Back This December",
-            "url": "https://screenrant.com/attack-on-titan-3-demo-december-2026/",
-            "source": "ScreenRant",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSusXqCN6KInSxuru9mQLh2QotJmlQfpDto4VdkyrB2qrPvZ_BdesAhMU2_JTY",
-            "og_title": "Attack On Titan Is Officially Back This December",
-            "og_desc": "You can relive the story all over again.",
-            "og_image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/attack-on-titan-promotional-picture-for-season-3-1.jpg?w=1600&h=900&fit=crop",
-            "ok": true
-          },
-          {
-            "title": "A.O.T. 3 arrives on December 10 with PC requirements and new gameplay video",
-            "url": "https://foro3d.com/en/2026/noviembre/aot-3-llega-el-10-de-diciembre-con-requisitos-de-pc-y-nuevo-video-de-g.html",
-            "source": "Foro3D",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzZpL6HDBoPTwD8JSQwGcbroFooy0TZqW1CTswWrA8dL8WwkrN_NCBSHHvgCk",
-            "og_title": "A.O.T. 3 arrives on December 10 with PC requirements and new gameplay video",
-            "og_desc": "A.O.T. 3 arrives on December 10, 2026, on PS5, Switch 2, Xbox Series X|S, and PC. Koei Tecmo publishes the PC requirements and a new gameplay video about activities on the walls, weapon modification, and minigames.",
-            "og_image": "https://foro3d.com/2026/noviembre/imagenes/aot-3-llega-el-10-de-diciembre-con-requisitos-de-pc-y-nuevo-video-de-g.webp",
-            "ok": true
-          },
-          {
-            "title": "Attack on Titan 3 getting a demo on Nintendo Switch 2",
-            "url": "https://nintendoeverything.com/attack-on-titan-3-getting-a-demo-on-nintendo-switch-2/",
-            "source": "Nintendo Everything",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQoke5NcMmhFrQQep58kosGklhdFuglJwETsrdyxJyeEBJhpslDoSWeeuIkJt8",
-            "og_title": "Attack on Titan 3 getting a demo on Nintendo Switch 2",
-            "og_desc": "Today, Koei Tecmo and Omega Force confirmed that they’re releasing a demo for Attack on Titan 3 on Nintendo Switch 2. The trial can already be downloaded in certain regions such as Japan and Australia. It’ll roll out in North America and Europe tomorrow, December 1. Attack on Titan 3 launches on Nintendo Switch 2 next week. Before that, though,...",
-            "og_image": "https://nintendoeverything.com/wp-content/uploads/Attack-on-Titan-3-demo.jpg",
-            "ok": true
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "عام",
-        "icon": "🌐",
-        "color": "#9aa4b2",
-        "reason": "حجم بحث أقل من 10000",
-        "publishable": false,
-        "card": "cards/world-2026-12-01-attack-on-titan.png"
-      },
-      {
-        "title": "floyd mayweather",
-        "traffic": "200+",
-        "traffic_num": 200,
         "published": "Mon, 30 Nov 2026 21:40:00 -0800",
         "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIhN7azZM1uOJAMTLt3fn48T11zLEJewZk0a6SECvTcJYFbvqO1ZKdEexs8iI",
         "image_source": "ESPN",
@@ -548,6 +392,254 @@
         "reason": "ورد لفظ حسّاس: lawsuit",
         "publishable": false,
         "card": "cards/world-2026-12-01-floyd-mayweather.png"
+      },
+      {
+        "title": "home alone mcdonalds meal",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "published": "Mon, 30 Nov 2026 22:40:00 -0800",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS64AI-8LfWx6DghmEUjoUm8UQ9pT004g3mv0V1bX8IIksDFTahimd5E76Jlb4",
+        "image_source": "USA Today",
+        "news": [
+          {
+            "title": "'Home Alone' Meal comes to McDonald's with collectible socks",
+            "url": "https://www.usatoday.com/story/food/dining/fast-food/2026/12/01/home-alone-meal-mcdonalds-socks/93020225007/",
+            "source": "USA Today",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS64AI-8LfWx6DghmEUjoUm8UQ9pT004g3mv0V1bX8IIksDFTahimd5E76Jlb4",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "You’re Invited To McDonald’s Home Alone Challenge",
+            "url": "https://sporked.com/article/youre-invited-to-mcdonalds-home-alone-challenge/",
+            "source": "Sporked",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTi_DttdViIxV2r1kOvc032A1596vzNveXCZ0gOrnNhipOusPPAzVvkJbtzwo4",
+            "og_title": "You're Invited To McDonald's Home Alone Challenge  | Sporked",
+            "og_desc": "If you’ve always dreamed of living out your very own version of the classic Christmas movie Home Alone, McDonald’s has you covered this year.",
+            "og_image": "https://sporked.com/wp-content/uploads/2026/11/NEWS-MCDONALDS-HOME-ALONE-MEAL-MENU-2026_HEADER.jpg",
+            "ok": true
+          },
+          {
+            "title": "McDonald’s redesigns drive-thru for Home Alone tie-up",
+            "url": "https://qsrmedia.com.au/design/news/mcdonalds-redesigns-drive-thru-home-alone-tie",
+            "source": "QSR Media Australia",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvUbfi_rzHyr0_MtSiZyegYac9pzofl27nwmiTKdfCHDeEuG8IqSXr4ngSVns",
+            "og_title": "McDonald’s redesigns drive-thru for Home Alone tie-up",
+            "og_desc": "",
+            "og_image": "https://qsrmedia.com.au/s3/files/styles/opengraph/public/2026-12/maccas-merry-drive-thru-7.jpg?h=6bfe34d7&itok=xCWWZywr",
+            "ok": true
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "عام",
+        "icon": "🌐",
+        "color": "#9aa4b2",
+        "reason": "حجم بحث أقل من 10000",
+        "publishable": false,
+        "card": "cards/world-2026-12-01-home-alone-mcdonalds-meal.png"
+      },
+      {
+        "title": "cricket",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "published": "Mon, 30 Nov 2026 22:40:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmB1W5OQf0s_3nUENrWrN0lydj9WW6qak5q_QMj3Su3Q06VNm3kdaxz0Wyg4s",
+        "image_source": "Yahoo Sports",
+        "news": [
+          {
+            "title": "'Don't value their opinions in the dressing room': Gautam Gambhir fires back at critics and commentators after Test series draw in New Zealand",
+            "url": "https://sports.yahoo.com/cricket/articles/dont-value-opinions-dressing-room-042307654.html",
+            "source": "Yahoo Sports",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmB1W5OQf0s_3nUENrWrN0lydj9WW6qak5q_QMj3Su3Q06VNm3kdaxz0Wyg4s",
+            "og_title": "'Don't value their opinions in the dressing room': Gautam Gambhir fires back at critics and commentators after Test series draw in New Zealand",
+            "og_desc": "India head coach Gautam Gambhir has fired back at critics and commentators after Test series draw in New Zealand.",
+            "og_image": "https://s.yimg.com/lo/mysterio/api/a39b3b1839add7df13499138b618d55d3c8353b6f85ee39b41e929e56e8b7e8f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2Fa653f2c321345feb59b2d2b4fb8d46b2",
+            "ok": true
+          },
+          {
+            "title": "'There are certain things we won't explain': India coach on Mohammed Siraj's exclusion",
+            "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/there-are-certain-things-we-wont-explain-india-coach-on-mohammed-sirajs-exclusion/articleshow/136288047.cms",
+            "source": "The Times of India",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKBYwM81iXjM9JH-udG00hOljyyP0aBSGJBckBnHbWwSrmvtwvP7u9WvZ-ZRg",
+            "og_title": "'There are certain things we won't explain': India coach on Mohammed Siraj's exclusion",
+            "og_desc": "India batting coach Sitanshu Kotak has defended the team management's decision to keep Mohammed Siraj out of the playing XI in the ongoing Test series against New Zealand.",
+            "og_image": "https://static.toiimg.com/thumb/msid-136288316,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+            "ok": true
+          },
+          {
+            "title": "Question my decision, never my intention: Gambhir hits back at detractors",
+            "url": "https://www.thehindu.com/sport/cricket/question-my-decision-never-my-intention-gambhir-hits-back-at-detractors/article71763910.ece",
+            "source": "The Hindu",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-nNuiKDjWNpuTPUF4Jl1zEVnNzqJFL0odUjZ2uFPMjKdCr6PwSjPrRdJmFAs",
+            "og_title": "Question my decision, never my intention: Gambhir hits back at detractors",
+            "og_desc": "Gambhir defends selections and intentions, blasts critics, and praises India's balanced NZ tour performance in a feisty press conference.",
+            "og_image": "https://th-i.thgim.com/public/incoming/folsxm/article71763914.ece/alternates/LANDSCAPE_1200/_KMK1540.JPG",
+            "ok": true
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "رياضة",
+        "icon": "⚽",
+        "color": "#3ddc97",
+        "reason": "حجم بحث أقل من 10000",
+        "publishable": false,
+        "card": "cards/world-2026-12-01-cricket.png"
+      },
+      {
+        "title": "canoga park accident",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "published": "Mon, 30 Nov 2026 22:30:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGpARHXH0AO_0R7OBUX04etCZRyojyYkhwd3RIOvfTFKVzh619jv_LYYK_Su4",
+        "image_source": "ABC7 Los Angeles",
+        "news": [
+          {
+            "title": "3 people killed, 1 hospitalized after multi-vehicle crash in Canoga Park, officials say",
+            "url": "https://abc7.com/post/multiple-killed-3-vehicle-crash-canoga-park-lafd-says/20104347/",
+            "source": "ABC7 Los Angeles",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGpARHXH0AO_0R7OBUX04etCZRyojyYkhwd3RIOvfTFKVzh619jv_LYYK_Su4",
+            "og_title": "3 people killed, 1 hospitalized after multi-vehicle crash in Canoga Park, officials say",
+            "og_desc": "At least three people were killed following a violent wreck involving multiple vehicles in Canoga Park on Monday, officials said.",
+            "og_image": "https://cdn.abcotvs.com/dip/images/20104381_113026-wreck-new-img.jpg?w=1600",
+            "ok": true
+          },
+          {
+            "title": "Multiple fatalities in brutal three-car crash in Canoga Park",
+            "url": "https://www.latimes.com/california/story/2026-11-30/multiple-fatalities-in-three-car-crash-in-canoga-park",
+            "source": "Los Angeles Times",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHqc0f9nLOyVmBF8iL2E8J6EcUafMc7u0ehaJwkNFIxj2vTUZAm30htcgcM-k",
+            "og_title": "Multiple fatalities in brutal three-car crash in Canoga Park",
+            "og_desc": "The incident involved three vehicles and four victims, three of whom were pronounced dead at the scene, officials said.",
+            "og_image": "https://ca-times.brightspotcdn.com/dims4/default/16adfc3/2147483647/strip/true/crop/532x279+0+19/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F8b%2F79%2F524d44774700a1951891b8236c75%2Fcrash.jpg",
+            "ok": true
+          },
+          {
+            "title": "Three dead following multi-vehicle crash in Canoga Park",
+            "url": "https://www.foxla.com/news/canoga-park-car-crash-multiple-dead",
+            "source": "FOX 11 Los Angeles",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYnPPPB3NmSXlCEAXCjIyqrFb_xhD3PIxiHfq_hkq9_WpbJkPClkpyNPUdQls",
+            "og_title": "Three dead following high speed multi-vehicle crash in Canoga Park",
+            "og_desc": "Security video shows a Jeep Cherokee speeding through the intersection, slamming into two vehicles.",
+            "og_image": "https://images.foxtv.com/static.foxla.com/www.foxla.com/content/uploads/2026/11/1200/630/screenshot-2026-11-30-205102.png?ve=1&tl=1",
+            "ok": true
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "حوادث وقضايا",
+        "icon": "⛔",
+        "color": "#ff6b6b",
+        "reason": "ورد لفظ حسّاس: dead",
+        "publishable": false,
+        "card": "cards/world-2026-12-01-canoga-park-accident.png"
+      },
+      {
+        "title": "attack on titan",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "published": "Mon, 30 Nov 2026 22:10:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSusXqCN6KInSxuru9mQLh2QotJmlQfpDto4VdkyrB2qrPvZ_BdesAhMU2_JTY",
+        "image_source": "ScreenRant",
+        "news": [
+          {
+            "title": "Attack On Titan Is Officially Back This December",
+            "url": "https://screenrant.com/attack-on-titan-3-demo-december-2026/",
+            "source": "ScreenRant",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSusXqCN6KInSxuru9mQLh2QotJmlQfpDto4VdkyrB2qrPvZ_BdesAhMU2_JTY",
+            "og_title": "Attack On Titan Is Officially Back This December",
+            "og_desc": "You can relive the story all over again.",
+            "og_image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/10/attack-on-titan-promotional-picture-for-season-3-1.jpg?w=1600&h=900&fit=crop",
+            "ok": true
+          },
+          {
+            "title": "Attack on Titan 3 getting a demo on Nintendo Switch 2",
+            "url": "https://nintendoeverything.com/attack-on-titan-3-getting-a-demo-on-nintendo-switch-2/",
+            "source": "Nintendo Everything",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQoke5NcMmhFrQQep58kosGklhdFuglJwETsrdyxJyeEBJhpslDoSWeeuIkJt8",
+            "og_title": "Attack on Titan 3 getting a demo on Nintendo Switch 2",
+            "og_desc": "Today, Koei Tecmo and Omega Force confirmed that they’re releasing a demo for Attack on Titan 3 on Nintendo Switch 2. The trial can already be downloaded in certain regions such as Japan and Australia. It’ll roll out in North America and Europe tomorrow, December 1. Attack on Titan 3 launches on Nintendo Switch 2 next week. Before that, though,...",
+            "og_image": "https://nintendoeverything.com/wp-content/uploads/Attack-on-Titan-3-demo.jpg",
+            "ok": true
+          },
+          {
+            "title": "Attack on Titan 3 demo launches December 1, Gematsu reports",
+            "url": "https://digg.com/gaming/djkopxa2",
+            "source": "Digg",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyjr7dJYOkNJ2TaqW5g_pZIwzh94mJhSERnoDgZ5uN1hlZW_AlJnInLdC_E9M",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "عام",
+        "icon": "🌐",
+        "color": "#9aa4b2",
+        "reason": "حجم بحث أقل من 10000",
+        "publishable": false,
+        "card": "cards/world-2026-12-01-attack-on-titan.png"
+      },
+      {
+        "title": "la times",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "published": "Mon, 30 Nov 2026 22:10:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjP3HaeQz3nT794CDJF2HdGeIXlVTV81doK-kd6m-nU3vUfPair41R0gSeVA8",
+        "image_source": "Reuters",
+        "news": [
+          {
+            "title": "Apple taps news publishers to power responses from Siri AI",
+            "url": "https://www.reuters.com/business/retail-consumer/apple-taps-news-publishers-power-responses-siri-ai-2026-11-30/",
+            "source": "Reuters",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjP3HaeQz3nT794CDJF2HdGeIXlVTV81doK-kd6m-nU3vUfPair41R0gSeVA8",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "Apple’s Rotten Source",
+            "url": "https://www.status.news/p/apple-newsmax-siri-ai-partnership-deal",
+            "source": "Status",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLUv20gNL4jswCojqXawh_xA4vOPIVHicWBb6d7QpVhyd0wMxvGGOjeeKZVoI",
+            "og_title": "Apple’s Rotten Source",
+            "og_desc": "The Cupertino giant’s decision to partner with Newsmax outraged news executives, one of whom told Status the company is “rotten to the core.” And a former Apple executive joined in the criticism, delivering a scathing assessment.",
+            "og_image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/54823518-d2fe-4aab-9957-01389e93cf2d/jternus2.jpg?t=1796073393",
+            "ok": true
+          },
+          {
+            "title": "Apple Pays Publishers From a Revenue Pool to Improve its Siri AI News Answers",
+            "url": "https://www.theinformation.com/briefings/apple-pays-publishers-revenue-pool-improve-siri-ai-news-answers",
+            "source": "The Information",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJ2UFlCi_l47qHQGIYW5rETvyPVH5aFggXQQhr2XKyoVJ6X6P2RbWcxgLJq5s",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "اقتصاد",
+        "icon": "💰",
+        "color": "#f5c542",
+        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+        "publishable": false,
+        "card": "cards/world-2026-12-01-la-times.png"
       },
       {
         "title": "salli newman",
@@ -598,55 +690,6 @@
         "reason": "ورد لفظ حسّاس: dies",
         "publishable": false,
         "card": "cards/world-2026-12-01-salli-newman.png"
-      },
-      {
-        "title": "dylan cardwell",
-        "traffic": "200+",
-        "traffic_num": 200,
-        "published": "Mon, 30 Nov 2026 21:20:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkUNlbFUyRSCvtV7eV-YWLiMTppeGjYlazj2h9J4EmB778gCctNgYvkaYExfA",
-        "image_source": "A Royal Pain",
-        "news": [
-          {
-            "title": "3 teams that would benefit from adding the Kings' Dylan Cardwell",
-            "url": "https://aroyalpain.com/3-teams-that-would-benefit-from-adding-kings-dylan-cardwell",
-            "source": "A Royal Pain",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkUNlbFUyRSCvtV7eV-YWLiMTppeGjYlazj2h9J4EmB778gCctNgYvkaYExfA",
-            "og_title": "3 teams that would benefit from adding the Kings' Dylan Cardwell",
-            "og_desc": "If the Kings aren't going to put Cardwell to work, they might as well trade him to a team who will.",
-            "og_image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_280,y_699,w_4971,h_2796/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/88/01m8man7p57aqh0qgc3v.jpg",
-            "ok": true
-          },
-          {
-            "title": "The Kings giving up on Dylan Cardwell would devastate the fans",
-            "url": "https://aroyalpain.com/kings-giving-up-on-dylan-cardwell-would-devastate-fans",
-            "source": "A Royal Pain",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj5M689hh0eWcwG8oL7sxAIHTUgen4ihVE6rwKOdEx4wX_26JYusO1tMpl0Mw",
-            "og_title": "The Kings giving up on Dylan Cardwell would devastate the fans",
-            "og_desc": "Dylan Cardwell is not getting the minutes or usage he needs to continue his development from the Kings, something that should concern their fans.",
-            "og_image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_360,y_70,w_4287,h_2411/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/88/01m88c7ztqvfck72bspt.jpg",
-            "ok": true
-          },
-          {
-            "title": "Linda Vance Breeden",
-            "url": "https://www.dnronline.com/obituaries/linda-vance-breeden/article_fb07ea0d-9051-5e97-a56a-f61dcd692c28.html",
-            "source": "Daily News-Record",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUhH5Z81Y4n5a7c1l8Pe0zu52BO2JupJ0voYaseLz77lnB6_jx_XHaLvO0tA",
-            "og_title": "Linda Vance Breeden",
-            "og_desc": "Linda Vance Breeden, of Shenandoah, died Saturday, November 28, 2026. Arrangements are by Kyger Funeral Home, Elkton.",
-            "og_image": "https://bloximages.newyork1.vip.townnews.com/dnronline.com/content/tncms/custom/image/ae8f3396-db26-11e5-a83d-ef562e6d2a53.jpg?resize=600%2C315",
-            "ok": true
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "عام",
-        "icon": "🌐",
-        "color": "#9aa4b2",
-        "reason": "حجم بحث أقل من 10000",
-        "publishable": false,
-        "card": "cards/world-2026-12-01-dylan-cardwell.png"
       }
     ]
   },
@@ -656,7 +699,7 @@
     "name_en": "Egypt",
     "lang": "ar",
     "flag": "🇪🇬",
-    "generated_at": "2026-12-01T06:31:25.892299+00:00",
+    "generated_at": "2026-12-01T07:01:43.701100+00:00",
     "day": "2026-12-01",
     "trends": [
       {
@@ -688,44 +731,43 @@
             "ok": true
           },
           {
-            "title": "الأرصاد تُحذر من أمطار متفاوتة الشدة وانخفاض درجات الحرارة حتى السبت",
-            "url": "https://gate.ahram.org.eg/News/5994640.aspx",
-            "source": "بوابة الأهرام",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFx9Dnh3Hi2NeyWHCsAUPel2KIw7n9WE4-LLzHDvuW2qhb2wpa1MMp7lkFNrA",
+            "title": "الأرصاد: طقس اليوم الثلاثاء معتدل الحرارة نهاراً ومائلاً للبرودة ليلاً",
+            "url": "https://www.nogoumfm.net/2026/12/%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF-%D8%B7%D9%82%D8%B3-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1-%D9%85%D8%B9%D8%AA%D8%AF%D9%84-%D8%A7%D9%84%D8%AD%D8%B1/",
+            "source": "نجوم إف إم",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbJ3kAvPJlHfUq1eWM69JulpbEU3zR1nc5viIzKG0llOjIfx_gMdaeramqmc4",
             "og_title": "",
+            "og_desc": "أعلنت هيئة الأرصاد الجوية، عبر الحساب الرسمي على «فيسبوك»، توقعاتها لحالة الطقس اليوم الثلاثاء 1 ديسمبر 2026.",
+            "og_image": "https://www.nogoumfm.net/wp-content/uploads/2026/12/b618d6cb-lic_freepik_rain_01212026_web.jpg",
+            "ok": true
+          },
+          {
+            "title": "Hawaii County Weather Forecast for December 01, 2026",
+            "url": "https://bigislandnow.com/2026/11/30/hawaii-county-weather-forecast-for-december-01-2026/",
+            "source": "Big Island Now",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThPDzeH9pSqt_VfbYlx4asDVwKp1Ex4IZjq8JVblbrhTVd-OGni2WQaKTshWk",
+            "og_title": "Hawaii County Weather Forecast for December 01, 2026 | Big Island Now",
             "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "FORECAST: Warmer temperatures before storm system moves in",
-            "url": "https://www.yahoo.com/news/weather-news/articles/forecast-warmer-temperatures-storm-system-180300131.html",
-            "source": "Yahoo",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ372eAZlKUCfPj9aAkVlxbtknQnSTMWH6ryEZZWIgvOSLjffBkFmh71UocAvk",
-            "og_title": "FORECAST: Warmer temperatures before storm system moves in",
-            "og_desc": "The rest of Monday will be mostly dry – a sprinkle or light rain shower cannot be ruled out in the snowbelt.",
-            "og_image": "https://s.yimg.com/lo/mysterio/api/f26bab27154bb3cade2fe8c9f60edbc97c40a4191b2feed7ac2cfc86a3f7fc7f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwjw_articles_784%2F23671e7735f89387a445793bd6c86c55.png",
+            "og_image": "https://cdn.bigislandnow.com/file/bigislandnow/2021/02/w16.jpg",
             "ok": true
           },
           {
-            "title": "Northeast Ohio Weather: Warming",
-            "url": "https://www.cleveland19.com/2026/12/01/northeast-ohio-weather-warming/",
-            "source": "Cleveland 19 News",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoCj1KHvqst_Nyro9MOdC3VC6Tddg9wR9mtU2Y5NPlgaPk_jrgFmN_kq7H8ZQ",
-            "og_title": "Northeast Ohio Weather: Warming",
-            "og_desc": "High pressure overhead across the area this morning.",
-            "og_image": "https://gray-woio-prod.gtv-cdn.com/resizer/v2/WTX2U3JUKFBQVCM45J7KDYVS7I.png?auth=86eb35c334727e6fc2b223ae0124a8e9c89ab1c01449c104b5b7dc4520253711&width=1200&height=600&smart=true",
+            "title": "December to begin with freezing temperatures in Latvia, but sharp weather changes expected by midweek",
+            "url": "https://bnn-news.com/social/december-to-begin-with-freezing-temperatures-in-latvia-but-sharp-weather-changes-expected-by-midweek-ca9bg5e",
+            "source": "Baltic News Network",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQoizeklKPUl4muoM_XsU_6h9kmaXlSf6IP4gk9Apez3WAXJBpUYRCd1w8wm4",
+            "og_title": "December to begin with freezing temperatures in Latvia, but sharp weather changes expected by midweek",
+            "og_desc": "December will begin with freezing temperatures in Latvia, followed by milder conditions, freezing rain and temperatures reaching plus seven degrees by midweek.",
+            "og_image": "https://media.bnn.lv/WhatsApp%20Image%202026-12-01%20at%2007.38.10-1200x675.jpg",
             "ok": true
           },
           {
-            "title": "Cleveland Weather Rain Ends Monday Before Midweek Warmup",
-            "url": "https://hoodline.com/2026/11/cleveland-dries-out-as-lake-erie-churns-ahead-of-midweek-warmup/",
-            "source": "Hoodline",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTztZ6ceL5ziEV4bdEM5KRGPflBiNl6gK8-c9RfqoqxDU8Ye_E2GT4XT2afUKo",
-            "og_title": "Cleveland Weather Rain Ends Monday Before Midweek Warmup",
-            "og_desc": "Cleveland gets a blustery Monday, then a surprising run of 50-degree days before Friday rain returns.",
-            "og_image": "https://img.hoodline.com/2026/11/cleveland-dries-out-as-lake-erie-churns-ahead-of-midweek-warmup-1.webp",
+            "title": "From minus eight to plus seven degrees – temperatures set to fluctuate in Latvia next week",
+            "url": "https://bnn-news.com/social/from-minus-eight-to-plus-seven-degrees-temperatures-set-to-fluctuate-in-latvia-next-week-6xnmkat",
+            "source": "Baltic News Network",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReVarC15h8K7y0rcUo3rVlEoXfw40G_EHJ9X4QJpd4E_J7EWc2W8eLxmR_V0M",
+            "og_title": "From minus eight to plus seven degrees – temperatures set to fluctuate in Latvia next week",
+            "og_desc": "Latvia will experience temperature fluctuations next week, ranging from minus eight to plus seven degrees, with occasional rain, sleet and freezing rain.",
+            "og_image": "https://media.bnn.lv/WhatsApp%20Image%202026-11-30%20at%2008.06.44-1200x675.jpg",
             "ok": true
           },
           {
@@ -739,13 +781,13 @@
             "ok": true
           },
           {
-            "title": "الحرارة 25 درجة.. طقس معتدل الحرارة بشمال سيناء",
-            "url": "https://www.almasryalyoum.com/news/details/4424380",
+            "title": "معتدل الحرارة نهارًا.. تعرف على حالة الطقس اليوم الثلاثاء بشمال سيناء",
+            "url": "https://www.almasryalyoum.com/news/details/4425401",
             "source": "المصري اليوم",
             "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgZCJeCPL0Pjh177CiCUM6HItxl2k8fLMasvcuOSXWlWjHcDQHrebEyrESpBE",
-            "og_title": "الحرارة 25 درجة.. طقس معتدل الحرارة بشمال سيناء  | المصري اليوم",
-            "og_desc": "يسود مدن محافظة شمال سيناء، اليوم الاثنين، طقس خريفي معتدل الحرارة نهارًا، مائل للبرودة إلى بارد ليلا، وفي الصباح الباكر، مع تعرض مدن المحافظة لشبورة مائية صباحية كثيفة، وسط...",
-            "og_image": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/11/30/2141866.webp",
+            "og_title": "معتدل الحرارة نهارًا.. تعرف على حالة الطقس اليوم الثلاثاء بشمال سيناء | المصري اليوم",
+            "og_desc": "يسود مدن محافظة شمال سيناء، اليوم الثلاثاء، طقس خريفي معتدل الحرارة نهاراً، ومائل للبرودة إلى بارد ليلا وفي الصباح الباكر، مع تعرض مدن المحافظة لشبورة مائية صباحية كثيفة،...",
+            "og_image": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/01/2143643.webp",
             "ok": true
           },
           {
@@ -798,56 +840,9 @@
         "card": "cards/eg-2026-12-01-الطقس.png"
       },
       {
-        "title": "منخفض جوي",
+        "title": "كأس العالم دور ال16",
         "traffic": "1000+",
         "traffic_num": 1000,
-        "published": "Mon, 30 Nov 2026 20:00:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIdUT2x5-laKeEppADorusX4RyDzq9eog012Sw6AyI7BZNGQeMH9v6JZjJaIU",
-        "image_source": "新华网",
-        "news": [
-          {
-            "title": "(وسائط متعددة) إعلان حالة الاستنفار في غزة تحسبا لمنخفض جوي",
-            "url": "http://arabic.news.cn/20261130/29d96d8dc4fa46bbbaa68010dfb9945e/c.html",
-            "source": "新华网",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIdUT2x5-laKeEppADorusX4RyDzq9eog012Sw6AyI7BZNGQeMH9v6JZjJaIU",
-            "og_title": "(وسائط متعددة) إعلان حالة الاستنفار في غزة تحسبا لمنخفض جوي",
-            "og_desc": "",
-            "og_image": "",
-            "ok": true
-          },
-          {
-            "title": "اللجنة المصرية بغزة: تخصيص أرقام هاتفية لتلقى الاستغاثات على مدار الساعة",
-            "url": "https://www.youm7.com/story/2026/11/29/%D8%A7%D9%84%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A8%D8%BA%D8%B2%D8%A9-%D8%AA%D8%AE%D8%B5%D9%8A%D8%B5-%D8%A3%D8%B1%D9%82%D8%A7%D9%85-%D9%87%D8%A7%D8%AA%D9%81%D9%8A%D8%A9-%D9%84%D8%AA%D9%84%D9%82%D9%89-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%BA%D8%A7%D8%AB%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D9%85%D8%AF%D8%A7%D8%B1/7637127",
-            "source": "اليوم السابع",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbN4cWPFBwPb5qJPL4WF0CYXCFlWjaeA26FFkYfOIHiXVSj2eF6274i1LWQtY",
-            "og_title": "اللجنة المصرية بغزة: تخصيص أرقام هاتفية لتلقى الاستغاثات على مدار الساعة - اليوم السابع",
-            "og_desc": "محمد منصور يكشف عن تفعيل خطة طوارئ لمواجهة تداعيات المنخفض الجوي في قطاع غزة، وتجهيز المعدات وفرق العمل الميدانية للتدخل السريع وإنقاذ الأسر المتضررة.",
-            "og_image": "https://img.youm7.com/xlarge/202510221039283928.jpg",
-            "ok": true
-          },
-          {
-            "title": "المنخفض الجوي المرتقب يربك غزة",
-            "url": "https://www.alquds.co.uk/%D8%A7%D9%84%D9%85%D9%86%D8%AE%D9%81%D8%B6-%D8%A7%D9%84%D8%AC%D9%88%D9%8A-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D9%82%D8%A8-%D9%8A%D8%B1%D8%A8%D9%83-%D8%BA%D8%B2%D8%A9/",
-            "source": "القدس العربي",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-EiEfi88WPyjIeA2dXXu0T50VwLg16JoiUNvAkSipBi0UOx_VrlVSZKqD3mI",
-            "og_title": "المنخفض الجوي المرتقب يربك غزة",
-            "og_desc": "غزة – «القدس العربي»: يسابق سكان غزة الزمن بإمكانات بسيطة فرضتها ظروف الحرب والحصار، استعداداً لمنخفض جوي عميق يصل المنطقة خلال الأيام القليلة المقبلة، خاصة في ظل التجارب السابقة مع ما بات يُطلق عليه السكان «منخفضات الحرب»، التي ضاعفت من تشردهم بعد أن قضت على خيام نزوحهم وتسربت مياهها إلى المنازل التي أصابها الضرر خلال […]",
-            "og_image": "https://www.alquds.co.uk/wp-content/uploads/2026/11/1-167.jpg",
-            "ok": true
-          }
-        ],
-        "category": "شخصية",
-        "icon": "👤",
-        "color": "#ffd166",
-        "reason": "حجم بحث أقل من 2000",
-        "publishable": false,
-        "person": true,
-        "card": "cards/eg-2026-12-01-منخفض-جوي.png"
-      },
-      {
-        "title": "كأس العالم دور ال16",
-        "traffic": "500+",
-        "traffic_num": 500,
         "published": "Mon, 30 Nov 2026 21:30:00 -0800",
         "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTU_dF8Ip76y2yX5WMVwzo6VBP4ncxfqjYTBfWWuBv1jmKgY4BVyEVlcR9opsE",
         "image_source": "CNN Arabic",
@@ -873,13 +868,13 @@
             "ok": true
           },
           {
-            "title": "قبل مواجهة المغرب.. كابوس يرعب تشيلي في مونديال الناشئين",
-            "url": "https://al-ain.com/article/morocco-chili-nightmare-worldcup",
-            "source": "العين الإخبارية",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHh-ZFLrwIGvtLgNdTascn7Ff5fYJsIhb1O_o_AcDJLCS6PStFhUNxyvbjTZQ",
-            "og_title": "قبل مواجهة المغرب.. كابوس يرعب تشيلي في مونديال الناشئين",
-            "og_desc": "يخوض منتخب المغرب، الثلاثاء، مواجهة قوية أمام تشيلي سيكون رهانها التأهل إلى ثمن نهائي كأس العالم للناشئين تحت 17 عاما.",
-            "og_image": "https://cdn.al-ain.com/images/2026/11/30/100-135756-morocco-chili-nightmare-worldcup_700x400.jpg",
+            "title": "نجم منتخب المغرب يتوعد البرازيل ويكشف حلم الأشبال في المونديال",
+            "url": "https://www.eremnews.com/sports/snk6ilh",
+            "source": "إرم نيوز",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjWwjNvwdRarJmCuKQJsOGVSPIoXHYF-usSovQcLxlMRsySKWry5uj-Dgwyks",
+            "og_title": "نجم منتخب المغرب يتوعد البرازيل ويكشف حلم الأشبال في المونديال | إرم نيوز",
+            "og_desc": "إسماعيل العود نجم منتخب المغرب للناشئين يتحدث لـ\"إرم نيوز\" عن الفوز على تشيلي، ومواجهة البرازيل، وحلم التتويج بكأس العالم تحت 17 عامًا.",
+            "og_image": "https://cdn.eremnews.com/media/b09c5ee7-cf2b-491a-961f-fa7cc0d41e72_v3",
             "ok": true
           }
         ],
@@ -891,18 +886,64 @@
         "card": "cards/eg-2026-12-01-كأس-العالم-دور-ال16.png"
       },
       {
+        "title": "погода",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "published": "Mon, 30 Nov 2026 20:50:00 -0800",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7e3F2Bfr5rYKvwrQvnV3vOvCxv2uVGlNwxoBbNR3pc6_6ZF6VVMhEoOqQD3s",
+        "image_source": "Погода Mail",
+        "news": [
+          {
+            "title": "1 декабря в Москве: какая стояла погода 100 лет назад",
+            "url": "https://pogoda.mail.ru/news/73300781/",
+            "source": "Погода Mail",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7e3F2Bfr5rYKvwrQvnV3vOvCxv2uVGlNwxoBbNR3pc6_6ZF6VVMhEoOqQD3s",
+            "og_title": "1 декабря в Москве: какая стояла погода 100 лет назад",
+            "og_desc": "Какая погода была в Москве 100 лет назад: архивные сведения. Рассказываем о рекордах температуры и осадков, что ожидается 1 декабря 2026.",
+            "og_image": "https://resizer.mail.ru/p/c396cfdc-fcdf-56d9-ae83-aa3a2cf9a036/AQAGFtskflsXx0ZeeDhln9T92LGDNi3densl2FqdaHf-5Sfqs_XXjEBbi408VT9FakRsN8mYdjqkaTtRKF5LCgzJpyc.jpg",
+            "ok": true
+          },
+          {
+            "title": "Из архива московской погоды",
+            "url": "https://www.hmn.ru/index.php?index=1&ts=261201083621",
+            "source": "Метеоновости",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfB9WjOd2mVx4bRUnp0fg_T6BKU2pLQzcqjZt5SNTlMYF9oCkWSDKMde-m4U4",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "https://www.hmn.ru/img/meteonovosti.png",
+            "ok": false
+          },
+          {
+            "title": "Аномально теплая зима: чем удивит погода в Приморье — прогноз на декабрь",
+            "url": "https://vostokmedia.com/news/2026-12-01/anomalno-teplaya-zima-chem-udivit-pogoda-v-primorie-prognoz-na-dekabr-5745935",
+            "source": "vostokmedia.com",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROpLqWJ6SXWnB2pK9r7y05azkvXnKeA1LwczYQ7nXi42JSPLkPgN2-o266ylk",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false
+          }
+        ],
+        "category": "عام",
+        "icon": "🌐",
+        "color": "#9aa4b2",
+        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+        "publishable": false,
+        "card": "cards/eg-2026-12-01-погода.png"
+      },
+      {
         "title": "wetter",
         "traffic": "200+",
         "traffic_num": 200,
         "published": "Mon, 30 Nov 2026 21:50:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoMasANBDnRI90pZKVKhdDYib-taSXhqIj-7uBBQ1AI75S5zUB2TxUn3VIo_U",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoaUO_awr3gA-VjDLI8Z0v_XDhXttLGudjBLZvD1wNnfOPZ73un0L8aI4EGfo",
         "image_source": "DIE ZEIT",
         "news": [
           {
-            "title": "Wetter: Trübe Aussichten in Hessen",
-            "url": "https://www.zeit.de/news/2026-12/01/truebe-aussichten-in-hessen",
+            "title": "Wetter: Erst Frost und Glätte, dann mildere Temperaturen und Regen",
+            "url": "https://www.zeit.de/news/2026-12/01/erst-frost-und-glaette-dann-mildere-temperaturen-und-regen",
             "source": "DIE ZEIT",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoMasANBDnRI90pZKVKhdDYib-taSXhqIj-7uBBQ1AI75S5zUB2TxUn3VIo_U",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoaUO_awr3gA-VjDLI8Z0v_XDhXttLGudjBLZvD1wNnfOPZ73un0L8aI4EGfo",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
@@ -910,23 +951,23 @@
             "error": "HTTPError"
           },
           {
-            "title": "hessenschauwetter im TV Programm: 01.12. - 07:53 - HR",
-            "url": "https://www.hoerzu.de/tv-programm/hessenschauwetter/bid_205485000/",
-            "source": "HÖRZU",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTymLiiKagxBq-s5Vxc1K5qASP3QWpQdhRGNvybJfhtb6aaArnZSSqf4k06mRc",
-            "og_title": "",
-            "og_desc": "hessenschauwetter Wetterbericht D/2026 am 01.12.26 um 07:53 Uhr im TV-PROGRAMM: alle Infos, alle Sendetermine",
-            "og_image": "",
+            "title": "Wetterbericht für Niedersachsen/Bremen (01.12.2026)",
+            "url": "https://www.oldenburger-onlinezeitung.de/bremen/wetterbericht-fuer-niedersachsen-bremen-01-12-2026-254053.html",
+            "source": "Oldenburger Online Zeitung",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJzEO3AzRw9_7UBbQ68A3GBB-wvKRn0nstnoq5RdupDWNcdarm1wiMIHMgi1U",
+            "og_title": "Wetterbericht für Niedersachsen/Bremen (01.12.2026)",
+            "og_desc": "Heute bleibt es in Niedersachsen und Bremen überwiegend trocken. Es ist teils wolkig, teils heiter.",
+            "og_image": "https://www.oldenburger-onlinezeitung.de/wp-content/uploads/2026/12/dts_image_89984_njiitihfab_03441_1450_966.jpg",
             "ok": true
           },
           {
-            "title": "Hessen, News, Regional: Wetterbericht für Hessen (30.11.2026)",
-            "url": "https://www.tixio.de/1377518-wetterbericht-fuer-hessen-30-11-2026.html",
+            "title": "Für die Stadt Braunschweig, die Stadt Salzgitter und weitere Gebiete: Warnung vor leichtem Frost",
+            "url": "https://www.tixio.de/1377837-fuer-die-stadt-braunschweig-die-stadt-salzgitter-und-weitere-gebiete-warnung-vor-leichtem-frost-2.html",
             "source": "tixio - Nachrichten",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlu2eZ4O-xmIC2qQxvCQDIId0lZqCvuCOQ3ERyK-ss9G4vP6kZcMrZbD-p6Zs",
-            "og_title": "Hessen, News, Regional: Wetterbericht für Hessen (30.11.2026) - tixio",
-            "og_desc": "Wetter in Hessen Wiesbaden () - In Hessen zeigt sich das Wetter heute meist bedeckt. Anfangs ist es teils neblig-trüb; im Osten kann am Vormittag noch etwas Sprühregen fallen, örtlich … | Mehr unter: https://www.tixio.de/?p=1377518",
-            "og_image": "https://www.tixio.de/wp-content/uploads/2026/11/Wetterbericht-fuer-Hessen-30112026.jpg",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxH5dECgaRxFQu8nWuQ8_4jTlKgeBINcUcgfc93SjgW4u46jccnJR5IERrPCQ",
+            "og_title": "Für die Stadt Braunschweig, die Stadt Salzgitter und weitere Gebiete: Warnung vor leichtem Frost",
+            "og_desc": "Für Braunschweig, Salzgitter, Wolfsburg, den Kreis Gifhorn und weitere Gebiete warnt der Deutsche Wetterdienst (DWD) vor leichtem Frost. Die Warnung …",
+            "og_image": "https://www.tixio.de/wp-content/uploads/2026/11/Wetter-9.jpg",
             "ok": true
           }
         ],
@@ -986,50 +1027,50 @@
         "card": "cards/eg-2026-12-01-سبات-شتوي.png"
       },
       {
-        "title": "погода",
-        "traffic": "200+",
-        "traffic_num": 200,
-        "published": "Mon, 30 Nov 2026 20:50:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4dqR-pNxZBc-82yRcz313RRYr0smTRHFUsShInGK8Ub_FvTGDlUW73zWCPuw",
-        "image_source": "nashgorod.ru",
+        "title": "دار الإفتاء المصرية",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "published": "Mon, 30 Nov 2026 22:50:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5EeKWVFkatTcJXy6E-ykxlFIkSGIEO5wIWZmYBG5WH5-1Mf5zE4OY-d_MeEM",
+        "image_source": "اليوم السابع",
         "news": [
           {
-            "title": "В Тюменской области сегодня ударят морозы",
-            "url": "https://nashgorod.ru/news/2026-12-01/v-tyumenskoy-oblasti-segodnya-udaryat-morozy-5745852",
-            "source": "nashgorod.ru",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4dqR-pNxZBc-82yRcz313RRYr0smTRHFUsShInGK8Ub_FvTGDlUW73zWCPuw",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false
-          },
-          {
-            "title": "Беспощадный холод или нетипичное тепло? Синоптик — о том, какой будет в Тюмени эта зима",
-            "url": "https://72.ru/text/winter/2026/11/30/76801389/",
-            "source": "72.ру",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAOBU9xLqRm5XdXIQBNl5wCa7-ZrhuxEMgcotl5w2Q100UOimR1Y2Cu2hY_Ko",
-            "og_title": "Беспощадный холод или нетипичное тепло? Синоптик — о том, какой будет в Тюмени эта зима",
-            "og_desc": "Делимся прогнозом, который понравится не всем",
-            "og_image": "https://72.ru/html-to-img/og/12ZuudJluWPVpYoBbehEPw/article-id76801389-16x9.jpg?1796056479",
+            "title": "دار الإفتاء توضح حكم إخراج الزكاة على دفعات شهرية طوال العام",
+            "url": "https://www.youm7.com/story/2026/12/1/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%A5%D9%81%D8%AA%D8%A7%D8%A1-%D8%AA%D9%88%D8%B6%D8%AD-%D8%AD%D9%83%D9%85-%D8%A5%D8%AE%D8%B1%D8%A7%D8%AC-%D8%A7%D9%84%D8%B2%D9%83%D8%A7%D8%A9-%D8%B9%D9%84%D9%89-%D8%AF%D9%81%D8%B9%D8%A7%D8%AA-%D8%B4%D9%87%D8%B1%D9%8A%D8%A9-%D8%B7%D9%88%D8%A7%D9%84/7638051",
+            "source": "اليوم السابع",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5EeKWVFkatTcJXy6E-ykxlFIkSGIEO5wIWZmYBG5WH5-1Mf5zE4OY-d_MeEM",
+            "og_title": "دار الإفتاء توضح حكم إخراج الزكاة على دفعات شهرية طوال العام - اليوم السابع",
+            "og_desc": "أكدت دار الإفتاء المصرية أنه يجوز شرعًا إخراج الزكاة مقسطةً على دفعات شهرية على مدار العام، بعد مرور الحول على المال الذي بلغ النصاب.",
+            "og_image": "https://img.youm7.com/xlarge/202611121120542054_41.jpg",
             "ok": true
           },
           {
-            "title": "В Тюмени 2 декабря будет облачно и морозно",
-            "url": "https://abnews.ru/ural/news/tyumen/2026/12/1/v-tyumeni-2-dekabrya-budet-oblachno-i-morozno",
-            "source": "АБН24",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMidJHs6Cjl_wX7avfBg3Zr_-qDtawfzK8iHkLRcyv5yuSXSjJ6MvXV4h-LKI",
-            "og_title": "В Тюмени 2 декабря будет облачно и морозно - АБН 24",
-            "og_desc": "АБН 24 - В Тюмени 2 декабря будет облачная погода. Также ожидается до -13 градусов тепла.",
-            "og_image": "https://cdn.abnews.ru/storage/wp-content/uploads/2026/01/photo_2026-01-23_08-39-37.jpg__0_0x0.jpg",
+            "title": "ما نصاب زكاة الزروع والثمار؟.. أمين الفتوى يوضح النسبة الواجبة وموعد إخراجها",
+            "url": "https://www.masrawy.com/islameyat/others-islamic_ppl_news/details/2026/11/30/3087048/%D9%85%D8%A7-%D9%86%D8%B5%D8%A7%D8%A8-%D8%B2%D9%83%D8%A7%D8%A9-%D8%A7%D9%84%D8%B2%D8%B1%D9%88%D8%B9-%D9%88%D8%A7%D9%84%D8%AB%D9%85%D8%A7%D8%B1-%D8%A3%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D9%81%D8%AA%D9%88%D9%89-%D9%8A%D9%88%D8%B6%D8%AD-%D8%A7%D9%84%D9%86%D8%B3%D8%A8%D8%A9-%D8%A7%D9%84%D9%88%D8%A7%D8%AC%D8%A8%D8%A9-%D9%88%D9%85%D9%88%D8%B9%D8%AF-%D8%A5%D8%AE%D8%B1%D8%A7%D8%AC%D9%87%D8%A7",
+            "source": "Masrawy",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTc0OscEpHuvokcjQ8So6vsvdgvGJ2rqs52GbZJsGSupJfYYzOOKQBeT9WckJg",
+            "og_title": "شروط ونصاب زكاة الزروع والثمار والفرق بينها وبين زكاة المال | مصراوي",
+            "og_desc": "تعرف على أحكام زكاة الزروع والثمار كما أوضحها الدكتور محمود شلبي شاملة نصاب المحصول ونسبة الإخراج حسب طريقة الري وأبرز الفروق بينها وبين زكاة الأموال النقدية | مصراوي",
+            "og_image": "https://media.gemini.media/img/large/2026/11/30/2026_11_30_19_47_4_821.webp",
+            "ok": true
+          },
+          {
+            "title": "فتاوى تشغل الأذهان| هل تجب الزكاة على أرباح البنوك المستخدمة في نفقات المنزل؟.. حكم صبغ شعر الرأس باللون الأسود.. هل يجوز حساب الديون القديمة بسعر الذهب لتعويض الدائن؟",
+            "url": "https://www.elbalad.news/7199366",
+            "source": "صدى البلد",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcKL57MQxnvrYZtgXpZvkUxFtiwTwJst_P6Q69_9N36ydzLtgYpXlzkL_vbkQ",
+            "og_title": "فتاوى تشغل الأذهان| هل تجب الزكاة على أرباح البنوك المستخدمة في نفقات المنزل؟.. حكم صبغ شعر الرأس باللون الأسود.. هل يجوز حساب الديون القديمة بسعر الذهب لتعويض الدائن؟",
+            "og_desc": "نشر \"صدى البلد\" على مدار الساعات الماضية، عددا من الفتاوى والأحكام الفقهية التي تشغل الأذهان وأجابت عنها دار الإفتاء .. المزيد",
+            "og_image": "https://media.elbalad.news/2024/10/large/977/2/809.jpeg",
             "ok": true
           }
         ],
-        "category": "عام",
-        "icon": "🌐",
-        "color": "#9aa4b2",
-        "reason": "حجم بحث أقل من 2000",
+        "category": "شخصية",
+        "icon": "👤",
+        "color": "#ffd166",
+        "reason": "شخصية لا يرد اسمها في مصدرين",
         "publishable": false,
-        "card": "cards/eg-2026-12-01-погода.png"
+        "card": "cards/eg-2026-12-01-دار-الإفتاء-المصرية.png"
       },
       {
         "title": "ياسر إبراهيم",
@@ -1086,7 +1127,7 @@
     "name_en": "Saudi Arabia",
     "lang": "ar",
     "flag": "🇸🇦",
-    "generated_at": "2026-12-01T06:31:31.926262+00:00",
+    "generated_at": "2026-12-01T07:01:45.509362+00:00",
     "day": "2026-12-01",
     "trends": [
       {
@@ -1094,145 +1135,53 @@
         "traffic": "2000+",
         "traffic_num": 2000,
         "published": "Mon, 30 Nov 2026 20:30:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThcg0O3j-qwi-k40DlGEyvxALcfnmFPEpZ0_l4sbHXD4_1fNz0CpoujiiCu2k",
-        "image_source": "Vietnam.vn",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-zGoVQspkRa0FWOSOlr9lKM7Hpzt91LGzYpQlYwmRACZc8KcDWMi1EsBFSFI",
+        "image_source": "موقع الموقع",
         "news": [
           {
-            "title": "تشق الذكريات الثقافية طريقها إلى منصة عرض أزياء خريف/شتاء 2026.",
-            "url": "https://www.vietnam.vn/ar/dau-an-tu-nhung-ky-uc-van-hoa-buoc-len-san-dien-thoi-trang-thu-dong-2026",
-            "source": "Vietnam.vn",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThcg0O3j-qwi-k40DlGEyvxALcfnmFPEpZ0_l4sbHXD4_1fNz0CpoujiiCu2k",
-            "og_title": "تشق الذكريات الثقافية طريقها إلى منصة عرض أزياء خريف/شتاء 2026.",
-            "og_desc": "أحيت المصممة ها لينه ثو التراث الموسيقي للأمير بدرجات ساحرة من اللون الأرجواني، بينما أحضرت المصممة ماي لام الصحف الفيتنامية واللوحات الشعبية إلى منصة العرض، مما خلق بصمة فنية لموسم أزياء خريف/شتاء 2026.",
-            "og_image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/11/30/1796011792270_1796011141248-jpg.webp",
+            "title": "الذكاء الاصطناعي لحماية الأطفال من مخاطر الإنترنت.. لجنة برلمانية توافق على مقترح إنشاء منصة وطنية للرصد المبكر",
+            "url": "https://almawq3.com/%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D9%85%D9%86-%D9%85%D8%AE/",
+            "source": "موقع الموقع",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-zGoVQspkRa0FWOSOlr9lKM7Hpzt91LGzYpQlYwmRACZc8KcDWMi1EsBFSFI",
+            "og_title": "الذكاء الاصطناعي لحماية الأطفال من مخاطر الإنترنت.. لجنة برلمانية توافق على مقترح إنشاء منصة وطنية للرصد المبكر - موقع الموقع",
+            "og_desc": "وافقت لجنة الاقتراحات والشكاوى بمجلس النواب على الاقتراح برغبة المقدم من النائبة المهندسة زينب بشير، بشأن إنشاء منصة وطنية",
+            "og_image": "https://almawq3.com/wp-content/uploads/2026/11/65555.webp",
             "ok": true
           },
           {
-            "title": "جمال المغنية الجذابة المتخصصة في موسيقى الفولك المعاصرة.",
-            "url": "https://www.vietnam.vn/ar/ve-goi-cam-cua-nu-ca-si-chuyen-hat-nhac-dan-gian-duong-dai",
-            "source": "Vietnam.vn",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrXhXRucFdEAl0ROPSvRisx9z0-OYSyluckuqIk3NtsO36-HHu2RjhQdj9ZPg",
-            "og_title": "جمال المغنية الجذابة المتخصصة في موسيقى الفولك المعاصرة.",
-            "og_desc": "على عكس الصورة التي ظهرت بها في مقاطع الفيديو الموسيقية المعاصرة المستوحاة من الفلكلور، اختارت دين هين آنه تصميمًا أبرز أنوثتها عند ظهورها في حدث الموضة.",
-            "og_image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/11/29/1795944124128_1-dinh-hien-anh-17959396936631017539388-221-0-1268-2000-crop-1795940560138472285496.jpeg",
-            "ok": true
+            "title": "البرلمان يوافق على مقترح النائبة زينب بشير لتدشين منصة ذكية لحماية الأطفال رقميًا",
+            "url": "https://alalamelyoum.co/298294/",
+            "source": "العالم اليوم",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQV4nmhzXZnpZ-SYa2BXk4XWLhpRjTpOSpAaRXjnYsB2PiDoIt5YYF63nF17fY",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
           },
           {
-            "title": "37 تصميمًا من تصميم طلاب جامعة فيتنام الوطنية تركت بصمتها في أسبوع الموضة الدولي في فيتنام لخريف/شتاء 2026.",
-            "url": "https://www.vietnam.vn/ar/37-thiet-ke-cua-sinh-vien-dhqghn-ghi-dau-an-tai-tuan-le-thoi-trang-quoc-te-viet-nam-thu-dong-2026",
-            "source": "Vietnam.vn",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT96__Y60_155uvD55JfShI48ErwwGAuNMywrwo8QMSKy46e38Xobsk54lJtf8",
-            "og_title": "37 تصميمًا من تصميم طلاب جامعة فيتنام الوطنية تركت بصمتها في أسبوع الموضة الدولي في فيتنام لخريف/شتاء 2026.",
-            "og_desc": "في أول ظهور لهم في أسبوع أكوافينا فيتنام الدولي للأزياء (AVIFW) لخريف/شتاء 2026، أبهر طلاب قسم الأزياء والفنون الإبداعية، كلية العلوم والفنون متعددة التخصصات، جامعة فيتنام الوطنية، هانوي (VNU-SIS)، الحضور بـ 37 تصميمًا تجريبيًا لأزياء الشارع. وقد أبرز ظهور لاي ماي هوا، الفائزة بلقب \"أفضل عارضة أزياء في فيتنام\" لعام 2025، كأول وجه للعرض، وهويينه تو آنه، الفائزة بلقب \"أفضل وجه في فيتنام\" لعام 2023، كخاتمة، الروح الجريئة والإبداعية لهذا الجيل الشاب من المصممين.",
-            "og_image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/11/30/1796029667374_i.png",
+            "title": "تنظيم الاتصالات» يعرض بالبرلمان آليات التكامل التقني للمنصة الذكية لحماية النشء وضوابط الخوارزميات",
+            "url": "https://elghad.news/313663/",
+            "source": "بوابة الغد",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSbIJSwg4JU44qbsnqhI56K7uSbWjar-WSYOv2Cb-1iJ9GEiFeE2bqz4HFBAis",
+            "og_title": "​«تنظيم الاتصالات» يعرض بالبرلمان آليات التكامل التقني للمنصة الذكية لحماية النشء وضوابط الخوارزميات",
+            "og_desc": "​استعرض ممثلو الجهاز القومي لتنظيم الاتصالات، أمام لجنة الاقتراحات والشكاوى بمجلس النواب، الرؤية الفنية لدمج الخدمات القائمة مع المنصة الوطنية الذكية المقترحة لحماية الأطفال رقميًا،",
+            "og_image": "https://elghad.news/wp-content/uploads/2026/11/IMG-20261130-WA0498.jpg",
             "ok": true
           }
         ],
         "category": "شخصية",
         "icon": "👤",
         "color": "#ffd166",
-        "reason": "شخصية لا يرد اسمها في مصدرين",
-        "publishable": false,
+        "reason": "شخصية: 2 مصادر تذكر الاسم بلا ألفاظ حسّاسة",
+        "publishable": true,
+        "person": true,
         "card": "cards/sa-2026-12-01-منصة.png"
       },
       {
-        "title": "teams",
+        "title": "ضمان اجتماعي",
         "traffic": "1000+",
         "traffic_num": 1000,
-        "published": "Mon, 30 Nov 2026 20:30:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXMT1cDE1MlwTGOgmDK07V0vmEIVl3CdyZdADOkRKau-gpY61diPqX8ePqnts",
-        "image_source": "The New York Times",
-        "news": [
-          {
-            "title": "Re-ranking 138 college football teams after the 2026 regular season: Good luck, CFP committee",
-            "url": "https://www.nytimes.com/athletic/7824333/2026/11/30/college-football-fbs-team-rankings-alabama/",
-            "source": "The New York Times",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXMT1cDE1MlwTGOgmDK07V0vmEIVl3CdyZdADOkRKau-gpY61diPqX8ePqnts",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "Alabama drops to No. 13 in AP poll after costly loss; BYU, Indiana rejoin top 10",
-            "url": "https://www.espn.com/college-football/story/_/id/50635506/alabama-drops-no-13-ap-poll-costly-loss",
-            "source": "ESPN",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr-2IJjA8sDeSFvPQFaTuXMoxhPgxDbiNUZCpMthyvYfaILBLHIHaHqmvsRG0",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false
-          },
-          {
-            "title": "Alabama's hollow resume deafening ahead of penultimate CFP rankings: What that means for Iowa, USC",
-            "url": "https://www.cbssports.com/college-football/news/alabama-college-football-playoff-resume-bubble-rankings-iowa-usc/",
-            "source": "CBS Sports",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9Uj03jZ-aV4E2Iv9TOdcM66crN8ygKtA8DTSXmZoy3n7gRc4chtGDnqoL36g",
-            "og_title": "Alabama's hollow resume deafening ahead of penultimate CFP rankings: What that means for Iowa, USC",
-            "og_desc": "Kalen DeBoer and the Crimson Tide should be sweating before Tuesday night's penultimate CFP top-25",
-            "og_image": "https://sportshub.cbsistatic.com/i/r/2026/11/29/5f5f8daf-2d82-4bf6-9f6e-5cabd66a5ab0/thumbnail/1200x675/347c207c3467f79ccc54c91d7daaabe6/bama.png",
-            "ok": true
-          }
-        ],
-        "category": "رياضة",
-        "icon": "⚽",
-        "color": "#3ddc97",
-        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
-        "publishable": false,
-        "card": "cards/sa-2026-12-01-teams.png"
-      },
-      {
-        "title": "saudi arabia houthis",
-        "traffic": "500+",
-        "traffic_num": 500,
-        "published": "Mon, 30 Nov 2026 22:00:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrYtYS6Z1L0SKOHUpiLhGPCgWT2N0aZc2pOPbKXoMjpgUb4Cg_3IkZHnbsang",
-        "image_source": "Arab News",
-        "news": [
-          {
-            "title": "Houthi drone attack sparks fire at Saudi gas plant",
-            "url": "https://www.arabnews.com/saudi-arabia/houthi-drone-attack-sparks-fire-at-saudi-gas-plant-3014662",
-            "source": "Arab News",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrYtYS6Z1L0SKOHUpiLhGPCgWT2N0aZc2pOPbKXoMjpgUb4Cg_3IkZHnbsang",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "Coalition: Air Defense Intercepts and Destroys Two Cruise Missiles Launched by Terrorist Houthi Militia toward Riyadh Region",
-            "url": "https://www.spa.gov.sa/en/N2740196",
-            "source": "وكالة الأنباء السعودية",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGXYDl-uBFU7xEvC85KaICsYUxM2Lmums0hts6zRNNObXkiUAwXF0ynexw518",
-            "og_title": "Coalition: Air Defense Intercepts and Destroys Two Cruise Missiles Launched by Terrorist Houthi Militia toward Riyadh Region",
-            "og_desc": "Riyadh, December 1, 2026, SPA -- Official Spokesperson for the Coalition to Restore Legitimacy in Yemen Major General Turki Al-Malki stated that air defense intercepted and destroyed two cruise missiles launched by the terrorist Houthi militia toward Riyadh Region. He added that air defenses also intercepted and destroyed six UAVs in Eastern Region.\n    Al-Malki stated that attempts to target civilians and civilian objects will be met with a firm response.\n    -- SPA\r\n06:33 Local Time 03:33 GMT\r\n0011",
-            "og_image": "https://portalcdn.spa.gov.sa/backend/original/202612/M11354443.jpg",
-            "ok": true
-          },
-          {
-            "title": "Coalition Destroys 16 Houthi Military Targets in Sanaa, Saada and Amran in Response to Threats Against Western Region",
-            "url": "https://sabq.org/en/article/coalition-destroys-16-houthi-military-targets-in-sanaa-saada-and-amran-in",
-            "source": "صحيفة سبق الإلكترونية",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLuhqAeh8RQPF2-Tv3TU2Gc_bxiiF3ND9zL9r3XzXNiJ6XpksnbtolHJ-9oEw",
-            "og_title": "Coalition Destroys 16 Houthi Military Targets in Sanaa, Saada and Amran in Response to Threats Against Western Region | Sabq",
-            "og_desc": "The Coalition announced a military response to a Houthi attempt to target the Western Region, destroying 16 military targets in Sanaa, Saada and Amran, plus a Houthi commanders' headquarters in Saada.",
-            "og_image": "https://media.sabq.org/news/2026/11/c14daccb-bc08-43cc-9ab8-fde6fa83f0f8/w960.webp",
-            "ok": true
-          }
-        ],
-        "category": "عام",
-        "icon": "🌐",
-        "color": "#9aa4b2",
-        "reason": "حجم بحث أقل من 2000",
-        "publishable": false,
-        "card": "cards/sa-2026-12-01-saudi-arabia-houthis.png"
-      },
-      {
-        "title": "ضمان اجتماعي",
-        "traffic": "500+",
-        "traffic_num": 500,
         "published": "Mon, 30 Nov 2026 20:50:00 -0800",
         "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS15Yow4BG8aZ_8oTmhsXIzb8RBYwzcRVv4xUsnQpww5uXUeJhZ9JG7XVjkbpQ",
         "image_source": "قناة المملكة",
@@ -1275,6 +1224,146 @@
         "publishable": false,
         "person": true,
         "card": "cards/sa-2026-12-01-ضمان-اجتماعي.png"
+      },
+      {
+        "title": "teams",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "published": "Mon, 30 Nov 2026 20:30:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr-2IJjA8sDeSFvPQFaTuXMoxhPgxDbiNUZCpMthyvYfaILBLHIHaHqmvsRG0",
+        "image_source": "ESPN",
+        "news": [
+          {
+            "title": "Alabama drops to No. 13 in AP poll after costly loss; BYU, Indiana rejoin top 10",
+            "url": "https://www.espn.com/college-football/story/_/id/50635506/alabama-drops-no-13-ap-poll-costly-loss",
+            "source": "ESPN",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr-2IJjA8sDeSFvPQFaTuXMoxhPgxDbiNUZCpMthyvYfaILBLHIHaHqmvsRG0",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false
+          },
+          {
+            "title": "Re-ranking 138 college football teams after the 2026 regular season: Good luck, CFP committee",
+            "url": "https://www.nytimes.com/athletic/7824333/2026/11/30/college-football-fbs-team-rankings-alabama/",
+            "source": "The New York Times",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXMT1cDE1MlwTGOgmDK07V0vmEIVl3CdyZdADOkRKau-gpY61diPqX8ePqnts",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "Alabama's hollow resume deafening ahead of penultimate CFP rankings: What that means for Iowa, USC",
+            "url": "https://www.cbssports.com/college-football/news/alabama-college-football-playoff-resume-bubble-rankings-iowa-usc/",
+            "source": "CBS Sports",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9Uj03jZ-aV4E2Iv9TOdcM66crN8ygKtA8DTSXmZoy3n7gRc4chtGDnqoL36g",
+            "og_title": "Alabama's hollow resume deafening ahead of penultimate CFP rankings: What that means for Iowa, USC",
+            "og_desc": "Kalen DeBoer and the Crimson Tide should be sweating before Tuesday night's penultimate CFP top-25",
+            "og_image": "https://sportshub.cbsistatic.com/i/r/2026/11/29/5f5f8daf-2d82-4bf6-9f6e-5cabd66a5ab0/thumbnail/1200x675/347c207c3467f79ccc54c91d7daaabe6/bama.png",
+            "ok": true
+          }
+        ],
+        "category": "رياضة",
+        "icon": "⚽",
+        "color": "#3ddc97",
+        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+        "publishable": false,
+        "card": "cards/sa-2026-12-01-teams.png"
+      },
+      {
+        "title": "chess com",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "published": "Mon, 30 Nov 2026 22:50:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuKlLprhR0LqDRVzSAFAxn0UB0xWjH5s1moZIPwqLEFTNh3Z7gbUvkbZAL9aQ",
+        "image_source": "Chess.com",
+        "news": [
+          {
+            "title": "FIDE World Championship 2026 Game 6: Sindarov Wins Brilliancy With Black, Takes 2-Point Lead",
+            "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-6",
+            "source": "Chess.com",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuKlLprhR0LqDRVzSAFAxn0UB0xWjH5s1moZIPwqLEFTNh3Z7gbUvkbZAL9aQ",
+            "og_title": "FIDE World Championship 2026 Game 6: Sindarov Wins Brilliancy With Black, Takes 2-Point Lead",
+            "og_desc": "Challenger GM Javokhir Sindarov has taken a two-point lead, 4-2 against World Champion Gukesh Dommaraju, after winning game six of the Salesforce FIDE World Championship 2026",
+            "og_image": "https://images.chesscomfiles.com/uploads/v1/news/2284767.007869e6.5000x5000o.7f747eefd0e6.png",
+            "ok": true
+          },
+          {
+            "title": "Daniel King analyses Sindarov's second consecutive win in Geneva",
+            "url": "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-6",
+            "source": "Chess News | ChessBase",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMh7tMv6GF3Pb2-QKfCCfKgtjUmt2vclU2gJ7r0og1BO_mYIwn7uNpFkB_844",
+            "og_title": "Daniel King analyses Sindarov's second consecutive win in Geneva",
+            "og_desc": "The sixth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Hyper-Accelerated Dragon. Daniel King shows the key moments of Game 6 in his video analysis.",
+            "og_image": "https://en.chessbase.com/thumb/133535_l200",
+            "ok": true
+          },
+          {
+            "title": "Sindarov puts world chess title match in chokehold with second win over Gukesh",
+            "url": "https://www.theguardian.com/sport/2026/nov/30/world-chess-championship-game-6-gukesh-sindarov-win",
+            "source": "The Guardian",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSPPS_q9rucuzZQSpl3lYokaoNaW1BD99PMwC13kiTro9TzmcsZVVU5YHCcBM",
+            "og_title": "Sindarov puts world chess title match in chokehold with second win over Gukesh",
+            "og_desc": "Javokhir Sindarov sacrificed a rook and passed up a chance to repeat moves before beating defending champion Gukesh Dommaraju again in Geneva",
+            "og_image": "https://i.guim.co.uk/img/media/0751884e4a3a43b97462a79bd88e4d87f6f6fe02/418_0_4164_3333/master/4164.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c7504dd2c347d1e5a1eb8d1158c5be93",
+            "ok": true
+          }
+        ],
+        "category": "رياضة",
+        "icon": "⚽",
+        "color": "#3ddc97",
+        "reason": "حجم بحث أقل من 2000",
+        "publishable": false,
+        "card": "cards/sa-2026-12-01-chess-com.png"
+      },
+      {
+        "title": "saudi arabia houthis",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "published": "Mon, 30 Nov 2026 22:00:00 -0800",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrYtYS6Z1L0SKOHUpiLhGPCgWT2N0aZc2pOPbKXoMjpgUb4Cg_3IkZHnbsang",
+        "image_source": "Arab News",
+        "news": [
+          {
+            "title": "Houthi drone attack sparks fire at Saudi gas plant",
+            "url": "https://www.arabnews.com/saudi-arabia/houthi-drone-attack-sparks-fire-at-saudi-gas-plant-3014662",
+            "source": "Arab News",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrYtYS6Z1L0SKOHUpiLhGPCgWT2N0aZc2pOPbKXoMjpgUb4Cg_3IkZHnbsang",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "Coalition: Air Defense Intercepts and Destroys Two Cruise Missiles Launched by Terrorist Houthi Militia toward Riyadh Region",
+            "url": "https://www.spa.gov.sa/en/N2740196",
+            "source": "وكالة الأنباء السعودية",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGXYDl-uBFU7xEvC85KaICsYUxM2Lmums0hts6zRNNObXkiUAwXF0ynexw518",
+            "og_title": "Coalition: Air Defense Intercepts and Destroys Two Cruise Missiles Launched by Terrorist Houthi Militia toward Riyadh Region",
+            "og_desc": "Riyadh, December 1, 2026, SPA -- Official Spokesperson for the Coalition to Restore Legitimacy in Yemen Major General Turki Al-Malki stated that air defense intercepted and destroyed two cruise missiles launched by the terrorist Houthi militia toward Riyadh Region. He added that air defenses also intercepted and destroyed six UAVs in Eastern Region.\n    Al-Malki stated that attempts to target civilians and civilian objects will be met with a firm response.\n    -- SPA\r\n06:33 Local Time 03:33 GMT\r\n0011",
+            "og_image": "https://portalcdn.spa.gov.sa/backend/original/202612/M11354443.jpg",
+            "ok": true
+          },
+          {
+            "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+            "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000",
+            "source": "Al Jazeera",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT18KdXCfUOJCPi3SnkJIaoar03HvpkHmCdhxUsRdDCnuMedimQIp7tIu5Y5ro",
+            "og_title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+            "og_desc": "Drone attack on Khamis Mushait comes as displaced families in Yemen's Taiz face worsening food shortages.",
+            "og_image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-30T155926Z_1779417948_RC2DYOAAZ3M2_RTRMADP_3_IRAN-CRISIS-YEMEN-HOUTHIS-1796097072_450f47-1796097121.jpg?resize=1200%2C630&quality=80",
+            "ok": true
+          }
+        ],
+        "category": "عام",
+        "icon": "🌐",
+        "color": "#9aa4b2",
+        "reason": "حجم بحث أقل من 2000",
+        "publishable": false,
+        "card": "cards/sa-2026-12-01-saudi-arabia-houthis.png"
       },
       {
         "title": "جامعة ام القرى",
@@ -1421,9 +1510,29 @@
         "traffic": "100+",
         "traffic_num": 100,
         "published": "Mon, 30 Nov 2026 21:00:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmCSM7JDB74pMLhwa_U-Y_4cXRX8LtSSpDyyLdN9fKOLra0Fi2m6R1scNq7Kk",
-        "image_source": "CBS Sports",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmlS77d6TUU_8Dj5CKFSTqAHgxmBPcJY88FZ0XHJFNdDVmO2MjKkedoDHtqV4",
+        "image_source": "Bleacher Report",
         "news": [
+          {
+            "title": "Power Ranking Every NBA Team By Young Cores",
+            "url": "https://bleacherreport.com/articles/25537282-power-ranking-every-nba-team-young-cores",
+            "source": "Bleacher Report",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmlS77d6TUU_8Dj5CKFSTqAHgxmBPcJY88FZ0XHJFNdDVmO2MjKkedoDHtqV4",
+            "og_title": "Power Ranking Every NBA Team By Young Cores",
+            "og_desc": "It feels entirely fitting that in this day of instant gratification, NBA teams can see near-instant returns on their draft investments.",
+            "og_image": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-11/2242360518_large_cropped.jpg?w=1120&h=630",
+            "ok": true
+          },
+          {
+            "title": "Sources: Wizards pres. called players soft week before Keefe's firing",
+            "url": "https://www.espn.com/nba/story/_/id/50648045/wiz-pres-called-team-week-keefe-fired",
+            "source": "ESPN",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDpKyVfJZ82On_MSO727qCFxKeJ43zjql8SZTd816f1wDonP4tkmMj4p2PseE",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false
+          },
           {
             "title": "NBA hot seat rankings: Six coaches whose jobs could be in danger at quarter mark of season",
             "url": "https://www.cbssports.com/nba/news/nba-hot-seat-rankings-quarter-mark-kings-cavaliers-pelicans-raptors-nets-hornets/",
@@ -1433,31 +1542,11 @@
             "og_desc": "The Washington Wizards fired Brian Keefe over the weekend; who could be next?",
             "og_image": "https://sportshub.cbsistatic.com/i/r/2026/11/29/03bbcca3-b252-435a-8ae8-00fcacf021ef/thumbnail/1200x675/4db708c131947f8f5652c9d29cf82b0b/doug-christie-getty.png",
             "ok": true
-          },
-          {
-            "title": "Wizards fire coach Brian Keefe for 'sustained absence of effort' from players after 7-13 start in third season",
-            "url": "https://sports.yahoo.com/nba/breaking-news/article/wizards-fire-coach-brian-keefe-for-sustained-absence-of-effort-from-players-after-7-13-start-in-third-season-205227153.html",
-            "source": "Yahoo Sports",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwAE_QYqBC0sS5lxC2V_HW53rpdd-68h6AvtLlyQJJ4NkCIjx_-Fpxq61eYfo",
-            "og_title": "Wizards fire coach Brian Keefe for 'sustained absence of effort' from players after 7-13 start in third season",
-            "og_desc": "Washington came into the 2026-27 campaign as a breakout candidate, but the franchise is still mired in the dregs of the Eastern Conference standings.",
-            "og_image": "https://s.yimg.com/lo/mysterio/api/db1fb1dbb5ee5f1002bfd2a8cee1767ac57a545cfe5d7031660a947f01a5fe20/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2Fe65feb64-ab7a-4e11-a223-1c5b920cd629",
-            "ok": true
-          },
-          {
-            "title": "Wizards President Reportedly Called Players 'Soft' and Critiqued Anthony Davis, Trae Young",
-            "url": "https://bleacherreport.com/articles/25539738-wizards-president-reportedly-called-players-soft-and-critiqued-anthony-davis-trae-young",
-            "source": "Bleacher Report",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEkAstprhM_k5Eml_Z1cnMyv7xUv_CYV6HNWulUZtyMB2rt-9-P5-lxNRQckg",
-            "og_title": "Wizards President Reportedly Called Players 'Soft' and Critiqued Anthony Davis, Trae Young",
-            "og_desc": "Washington Wizards president Michael Winger reportedly ripped into the team two weeks ago during a rough start to the season before the organization made the decision to fire head coach Brian Keefe over the weekend.",
-            "og_image": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-11/2306272926_large_cropped.jpg?w=1120&h=630",
-            "ok": true
           }
         ],
-        "category": "سياسة",
-        "icon": "🏛️",
-        "color": "#ff5c7c",
+        "category": "رياضة",
+        "icon": "⚽",
+        "color": "#3ddc97",
         "reason": "حجم بحث أقل من 2000",
         "publishable": false,
         "card": "cards/sa-2026-12-01-team.png"
@@ -1482,23 +1571,23 @@
             "error": "HTTPError"
           },
           {
-            "title": "Report: Knicks won’t visit White House to celebrate championship",
-            "url": "https://www.cnn.com/2026/11/30/us/video/report-knicks-wont-visit-white-house-to-celebrate-championship-lcl",
-            "source": "CNN",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9QHqhLrp4EOQBMpwytmN2uPpbDezb7H3MWaevV7O1dj2PZdnsF1jXwr0R_u4",
-            "og_title": "Report: Knicks won’t visit White House to celebrate championship | CNN",
-            "og_desc": "",
-            "og_image": "https://media.cnn.com/api/v1/images/stellar/prod/11-30thumb.jpg?c=16x9&q=w_800,c_fill",
+            "title": "Jemele Hill Takes Aim At James Dolan Following Knicks’ Statement On White House Visit Cancellation",
+            "url": "https://sports.yahoo.com/nba/articles/jemele-hill-takes-aim-james-062435518.html",
+            "source": "Yahoo Sports",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-f0XYTNpRDl4n2pRTHBotwwv2ucLMDMx1Cxbgf8BRJCD_tpgq5C0UIODyf-Y",
+            "og_title": "Jemele Hill Takes Aim At James Dolan Following Knicks’ Statement On White House Visit Cancellation",
+            "og_desc": "The New York Knicks on Monday released a statement blasting The New York Times after The Athletic reported that the team would not be visiting the White House when they pass through Washington this month. The statement read: “The NY Times, which owns The Athletic, is a biased left-wing publication that cannot be trusted to tell the truth.",
+            "og_image": "https://s.yimg.com/lo/mysterio/api/0f307993ca1b32d7c05cc72c3b7012d1e6a5226f9d342990e779208d30a6b5d9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcollege_football_network_979%2F9a749763c6b427ac61ffa27aad5de8d5.jpg",
             "ok": true
           },
           {
-            "title": "NBA champion New York Knicks won’t visit White House, reports say",
-            "url": "https://www.nbcnews.com/sports/nba/nba-champion-new-york-knicks-white-house-james-dolan-donald-trump-rcna612066",
-            "source": "NBC News",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJ0Uye8CZxKpfsqSFCuUm862blEuppz9I4qzrx_TrTQUfG2wlXhZq1I_gPGBw",
-            "og_title": "NBA champion New York Knicks won’t visit White House, reports say",
-            "og_desc": "The first of two Knicks games in the nation’s capital this season is Dec. 18.",
-            "og_image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-06/260617-knicks-ww-1718-b016a1.jpg",
+            "title": "Report: Knicks won’t visit White House to celebrate championship",
+            "url": "https://www.cnn.com/2026/11/30/us/video/report-knicks-wont-visit-white-house-to-celebrate-championship-lcl",
+            "source": "CNN",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkI4LwuoojRdzH7_dagaLPf6g3FMnorEcIH_QaYnVNHQzu39MnkPAa7KTkrK4",
+            "og_title": "Report: Knicks won’t visit White House to celebrate championship | CNN",
+            "og_desc": "",
+            "og_image": "https://media.cnn.com/api/v1/images/stellar/prod/11-30thumb.jpg?c=16x9&q=w_800,c_fill",
             "ok": true
           }
         ],
@@ -1508,53 +1597,6 @@
         "reason": "حجم بحث أقل من 2000",
         "publishable": false,
         "card": "cards/sa-2026-12-01-t.png"
-      },
-      {
-        "title": "te",
-        "traffic": "100+",
-        "traffic_num": 100,
-        "published": "Mon, 30 Nov 2026 20:30:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQihA8DVHVtJ_oTBSgy4eQ3KKVn4NKR6u4L1JxaOm-RlR16ZLI9rIAbeahM89g",
-        "image_source": "AVS",
-        "news": [
-          {
-            "title": "Verbodsborden moeten bromfietsen uit de Gentse parken houden",
-            "url": "https://avs.be/nieuws/verbodsborden-moeten-bromfietsen-uit-de-gentse-parken-houden",
-            "source": "AVS",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQihA8DVHVtJ_oTBSgy4eQ3KKVn4NKR6u4L1JxaOm-RlR16ZLI9rIAbeahM89g",
-            "og_title": "Verbodsborden moeten bromfietsen uit de Gentse parken houden",
-            "og_desc": "De stad Gent heeft in het Rozebroekenpark, het Rabotpark en het Tondelierpark verbodsborden voor bromfietsers geplaatst. Geregeld krijgen de stad en…",
-            "og_image": "https://avs.be/public/transforms/_1200x630_crop_center-center_82_none_ns/borden.jpg?mtime=1796057423",
-            "ok": true
-          },
-          {
-            "title": "Extra verbodsborden om brommers uit parken te houden: “Wie betrapt wordt, riskeert 128 euro boete”",
-            "url": "https://www.hln.be/gent/extra-verbodsborden-om-brommers-uit-parken-te-houden-wie-betrapt-wordt-riskeert-128-euro-boete~a938d533/",
-            "source": "HLN",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQes_ij0Mg8tEPKGjNY1qc1x14rW_V4e9Q_8Ln6W6kDcWSUsYyFrw8mLRmJwQY",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "Bestuurder nergens te bekennen nadat auto onderaan dijk belandt",
-            "url": "https://www.gld.nl/nieuws/8553496/bestuurder-nergens-te-bekennen-nadat-auto-onderaan-dijk-belandt",
-            "source": "Omroep Gelderland",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvYVYO2NmicxptvuLcU7-pSRMnqFBVJxDeHRhCFcYLco2TjubZ8EaUghNTIbM",
-            "og_title": "Bestuurder nergens te bekennen nadat auto onderaan dijk belandt",
-            "og_desc": "Op de Van Heemstraweg (N322) bij Poederoijen is maandagavond een personenauto van de weg geraakt en onderaan de dijk terechtgekomen. Na aankomst van de politie bleek de bestuurder nergens te bekennen.",
-            "og_image": "https://i.regiogroei.cloud/0e8e192c-07d9-349d-bf48-c4d6b60f935c.jpg?width=1200&height=630&aspect_ratio=1200:630",
-            "ok": true
-          }
-        ],
-        "category": "عام",
-        "icon": "🌐",
-        "color": "#9aa4b2",
-        "reason": "حجم بحث أقل من 2000",
-        "publishable": false,
-        "card": "cards/sa-2026-12-01-te.png"
       }
     ]
   }

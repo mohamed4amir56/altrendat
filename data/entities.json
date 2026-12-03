@@ -2153,8 +2153,8 @@
         "category": "أبراج وفلك",
         "publishable": false,
         "headlines": [
-          "برج الجوزاء.. حظك اليوم الأربعاء 2 ديسمبر: ركّز فى هدفك",
           "أبراج - أبراج يوم الأربعاء 02 ديسمبر - كانون الأول 2026",
+          "برج الحمل.. حظك اليوم الخميس 3 ديسمبر: ادرس الخيارات المتاحة",
           "تعرف على برجك اليوم 2026/12/3"
         ]
       }
@@ -2635,16 +2635,31 @@
           "وجه رسالة للمصريين.. السيسي يكشف تفاصيل منظومة نقل الوقود بعد حادثة الطريق الدائري",
           "السيسي: حادث الطريق الدائري مؤلم وعلينا استخلاص الدروس لمنع تكراره"
         ]
+      },
+      {
+        "key": "2026-12-03|eg",
+        "date": "2026-12-03",
+        "country": "eg",
+        "country_name": "مصر",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "شخصية",
+        "publishable": false,
+        "headlines": [
+          "تدهور شاحنة يعيق المسرب الأيمن على طريق المفرق – الزرقاء",
+          "بالفيديو.. مراسل \"رؤيا\": سقوط مادة \"الجفت\" يعيق حركة السير على أوتوستراد المفرق – الزرقاء",
+          "تدهور ناقلة شحن يعيق حركة السير على طريق المفرق باتجاه الزرقاء"
+        ]
       }
     ],
-    "last_seen": "2026-11-30",
-    "total": 5,
+    "last_seen": "2026-12-03",
+    "total": 6,
     "countries": [
       "eg",
       "sa"
     ],
     "peak_traffic": 500,
-    "category": "حوادث وقضايا"
+    "category": "شخصية"
   },
   "gulf-cup": {
     "slug": "gulf-cup",
@@ -9867,9 +9882,9 @@
         "category": "عام",
         "publishable": false,
         "headlines": [
-          "Погода в Таганроге 1 декабря: солнечно, днем похолодает до −2°, средний северо-восточный ветер",
-          "В воскресенье в Неклиновском районе ожидается морозная и пасмурная погода",
-          "До -5 градусов похолодает в Таганроге в первую неделю декабря"
+          "Глубокая ложбина и активный фронт несут нам осадки разной интенсивности и агрегатного состояния",
+          "Мокрый снег и дожди ожидаются в Петербурге 3 декабря",
+          "«Желтый» уровень опасности будет действовать в Петербурге в четверг из-за дождей"
         ]
       }
     ],
@@ -10979,13 +10994,14 @@
         "date": "2026-12-03",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "+10200",
-        "traffic_num": 10200,
+        "traffic": "10000+",
+        "traffic_num": 10000,
         "category": "طقس",
         "publishable": true,
         "headlines": [
+          "أرصاد السعودية تحذر من انخفاض قوي بالحرارة بداية من اليوم",
           "«الأرصاد»: أمطار رعدية على 7 مناطق.. وانخفاض درجات الحرارة شمال المملكة",
-          "«الأرصاد»: أمطار خفيفة ورياح نشطة وصواعق رعدية على الباحة وبلجرشي و4 محافظات حتى السابعة مساءً"
+          "طقس السعودية اليوم.. ضباب يحدّ الرؤية ورياح على جدة والشرقية وانخفاض الحرارة شمالًا"
         ]
       }
     ],
@@ -13852,14 +13868,14 @@
         "date": "2026-12-03",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "1000+",
-        "traffic_num": 1000,
-        "category": "سياسة",
-        "publishable": false,
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "category": "عام",
+        "publishable": true,
         "headlines": [
           "Iran war live: Houthi missile debris hits Riyadh office tower; four injured",
           "Saudi Arabia Condemns Continued Houthi Attacks on Its Territory, Calls for Concrete Security Council Action",
-          "Saudi Arabia Urges UN Security Council to Designate Houthis a Terrorist Group and Cut Off Arms and Funding"
+          "Saudi Arabia: Four injured as missile debris strikes Riyadh office tower"
         ]
       }
     ],
@@ -13871,7 +13887,7 @@
       "world"
     ],
     "peak_traffic": 2000,
-    "category": "سياسة"
+    "category": "عام"
   },
   "تركيا": {
     "slug": "تركيا",
@@ -131716,10 +131732,25 @@
           "مستوى قياسي للدولار في مصر رغم التراجع",
           "مباشر | سعر الدولار مقابل الجنيه المصري يتراجع في البنوك اليوم الأحد"
         ]
+      },
+      {
+        "key": "2026-12-03|eg",
+        "date": "2026-12-03",
+        "country": "eg",
+        "country_name": "مصر",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "category": "اقتصاد",
+        "publishable": false,
+        "headlines": [
+          "سعر الدولار ينهى تعاملات اليوم على تراجع فى كافة البنوك",
+          "مباشر | سعر الدولار مقابل الجنيه المصري في 11 بنكاً مع بداية تعاملات الخميس",
+          "أسعار الريال والدرهم والدينار مستهل الخميس 3 ديسمبر 2026.. آخر تحديث"
+        ]
       }
     ],
-    "last_seen": "2026-11-29",
-    "total": 11,
+    "last_seen": "2026-12-03",
+    "total": 12,
     "countries": [
       "eg",
       "sa"
@@ -183425,7 +183456,7 @@
         "publishable": true,
         "headlines": [
           "الدفاع المدني: 4 إصابات بسقوط شظايا اعتراض صاروخ أطلقه الحوثيون باتجاه الرياض",
-          "السعودية.. الإعلان عن حصيلة المصابين بسبب سقوط الشظايا",
+          "السعودية تعلن اعتراض صاروخ حوثي باتجاه الرياض والحوثيون يتحدثون عن غارات على صنعاء",
           "عام / الدفاع المدني: سقوط شظايا اعتراض وتدمير صاروخ طواف (كروز) أطلقته الميليشيا الحوثية الإرهابية باتجاه مدينة الرياض على أحد الأبراج المكتبية نتج عنه (4) إصابات"
         ]
       }
@@ -233170,10 +233201,25 @@
           "Key facts: Coinbase Reports $3.4B Loans; 25% Fees; Blocks $4.7M Scam",
           "\"Send crypto and get double\" - Elon Musk deepfake scam warning"
         ]
+      },
+      {
+        "key": "2026-12-03|world",
+        "date": "2026-12-03",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "اقتصاد",
+        "publishable": false,
+        "headlines": [
+          "To Pay Off Debt, Trump Media Turns to Staunch Ally: Crypto Companies",
+          "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
+          "Trump Media Pays Off Nearly $900 Million In Debt With Bitcoin Financing And Cash Ahead Of Merger"
+        ]
       }
     ],
-    "last_seen": "2026-11-18",
-    "total": 4,
+    "last_seen": "2026-12-03",
+    "total": 5,
     "countries": [
       "world"
     ],
@@ -296104,10 +296150,25 @@
           "«مراكز إبداع مصر الرقمية» تطلق الدورة الخامسة من برنامج «كرياتيفا» بتمويل 10.8 مليون جنيه",
           "«إيتيدا» تختتم InnovEgypt 2026 بمشاركة 5300 طالب وخريج في 23 محافظة"
         ]
+      },
+      {
+        "key": "2026-12-03|sa",
+        "date": "2026-12-03",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "شخصية",
+        "publishable": false,
+        "headlines": [
+          "\"سبكيم\" تقرر إيقاف الإنتاج في مصنع الشركة العالمية للدايول حتى إشعار آخر",
+          "«سبكيم» تقرر إيقاف الإنتاج في مصنع «العالمية للدايول» حتى إشعار آخر",
+          "سبكيم: إيقاف عمليات الإنتاج في مصنع الشركة العالمية للدايول"
+        ]
       }
     ],
-    "last_seen": "2026-11-10",
-    "total": 4,
+    "last_seen": "2026-12-03",
+    "total": 5,
     "countries": [
       "eg",
       "sa"
@@ -371250,9 +371311,9 @@
         "category": "شخصية",
         "publishable": false,
         "headlines": [
-          "الأمم المتحدة تدعو إلى التحرك بشأن \"جرائم حرب\" إسرائيلية في لبنان",
-          "الأمم المتحدة: إسرائيل قد تكون ارتكبت جرائم حرب وجرائم ضد الإنسانية في لبنان",
-          "الأمم المتحدة: لدينا أسباب للاعتقاد بارتكاب إسرائيل جرائم حرب في لبنان"
+          "Israeli troops demolish six settler outposts, military says, in rare West Bank crackdown",
+          "Analysis • A Jewish far-right network wants holy war. Israel is doing little to stop it",
+          "Pope Leo XIV condemns Israeli settlers' attacks on West Bank churches, and other Mideast news"
         ]
       }
     ],
@@ -409589,16 +409650,31 @@
           "Why Anthropic’s VC Investors Aren’t Letting Go",
           "Almost all of Anthropic’s employees are now millionaires"
         ]
+      },
+      {
+        "key": "2026-12-03|world",
+        "date": "2026-12-03",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "VALORANT Patch Notes 13.11",
+          "Valorant Secure Boot Check by Rank: 12 Steps, 45 Min",
+          "Valorant patch 13.11 makes the Warden fire faster"
+        ]
       }
     ],
-    "last_seen": "2026-11-20",
-    "total": 4,
+    "last_seen": "2026-12-03",
+    "total": 5,
     "countries": [
       "eg",
       "world"
     ],
     "peak_traffic": 2000,
-    "category": "اقتصاد"
+    "category": "عام"
   },
   "denzel-washington": {
     "slug": "denzel-washington",
@@ -551758,8 +551834,8 @@
         "date": "2026-12-03",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "1000+",
-        "traffic_num": 1000,
+        "traffic": "2000+",
+        "traffic_num": 2000,
         "category": "حوادث وقضايا",
         "publishable": false,
         "headlines": [
@@ -588119,13 +588195,13 @@
         "date": "2026-12-03",
         "country": "world",
         "country_name": "عالمي (Worldwide)",
-        "traffic": "5000+",
-        "traffic_num": 5000,
+        "traffic": "10000+",
+        "traffic_num": 10000,
         "category": "اقتصاد",
         "publishable": false,
         "headlines": [
-          "BTC news: Below $58,000 as 50-basis-point Fed rate hike talk returns",
           "Bitcoin Fails To Hold $60,000 As AI Trade Slumps: Michaël Van De Poppe Says Accumulate In Bear Market To Be ‘A God In The Bull Market’",
+          "BTC news: Below $58,000 as 50-basis-point Fed rate hike talk returns",
           "Bitcoin Swings Around $60,000 as AI Trade Falters"
         ]
       }
@@ -588135,7 +588211,7 @@
     "countries": [
       "world"
     ],
-    "peak_traffic": 5500,
+    "peak_traffic": 10000,
     "category": "اقتصاد"
   },
   "blue-jackets-vs-hurricanes": {
@@ -616157,9 +616233,9 @@
         "category": "طقس",
         "publishable": false,
         "headlines": [
-          "الحرارة تصل لـ8 درجات مئوية وأمطار تضرب القاهرة.. ماذا يحدث في حالة الطقس غدا؟",
-          "طقس مصر غدًا الخميس 3 ديسمبر.. أمطار على السواحل الشمالية والقاهرة 20 درجة وتعليق الدراسة في مطروح",
-          "أمطار غزيرة ورعدية حتى الأسبوع المقبل.. الأرصاد تكشف خريطة الطقس وتحذر من الشبورة"
+          "طقس السبت والأحد في مصر.. أمطار على السواحل الشمالية وشبورة صباحية",
+          "الطقس اليوم.. أمطار متفاوتة الشدة غزيرة ببعض المناطق والصغرى بالقاهرة 12 درجة",
+          "طقس الجمعة في مصر.. استمرار الأمطار على السواحل وانخفاض ملموس في الحرارة"
         ]
       }
     ],
@@ -681206,9 +681282,9 @@
         "category": "شخصية",
         "publishable": false,
         "headlines": [
-          "सीकर में सुबह-शाम तेज सर्दी: दिन में धूप निकलने से राहत, अगले दो दिन न्यूनतम तापमान में गिरावट की संभावना",
-          "Video | Rajasthan Weather: राजस्थान के मौसम में बड़ा बदलाव माउंट आबू में सबसे ज्यादा ठंड । Top News",
-          "प्रदेश में अलनीनो का प्रभाव, दिन में तापमान सामान्य तो रात में सर्दी का दिख रहा असर"
+          "एमपी के 15 शहर देहरादून से ज्यादा ठंडे: हिमाचल-लद्दाख में बर्फबारी, तमिलनाडु-केरल में बारिश का अलर्ट; जानें...",
+          "पश्चिमी विक्षोभ से बिगड़ने वाला है उत्तर भारत का मौसम, बर्फबारी से बढ़ेगी ठंड; 5 राज्यों में आंधी-तूफान के",
+          "कोहरे की चादर में लिपटा उत्तर भारत, दिल्ली-NCR से यूपी-पंजाब तक धुंध"
         ]
       }
     ],
@@ -694787,9 +694863,9 @@
         "category": "عام",
         "publishable": false,
         "headlines": [
-          "Cała Polska pod lodem. IMGW ostrzega",
-          "\"Ostrzeżenia dla niemal całej Polski\". Najpierw gołoledź, potem pojawią się też gęste mgły",
-          "Marznące opady mogą się jeszcze utrzymywać!"
+          "Pogoda na jutro - Warszawa i inne miasta. Widoczność może znacznie spaść",
+          "Mróz na pasterkę? Nowe prognozy na Boże Narodzenie",
+          "Pogoda: IMGW pokazał prognozę do stycznia. Tydzień po Bożym Narodzeniu wyraźnie się odróżnia"
         ]
       }
     ],
@@ -711498,15 +711574,30 @@
           "أحمد حلمي يكشف أخيراً حقيقة تأليفه فيلم \"حدوتة\".. يعترف للجمهور بعد الإيرادات القياسية",
           "شقيقة أحمد حلمي تثير الجدل: \"فيلم حدوتة حقيقي يتدرس\""
         ]
+      },
+      {
+        "key": "2026-12-03|eg",
+        "date": "2026-12-03",
+        "country": "eg",
+        "country_name": "مصر",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "شخصية",
+        "publishable": false,
+        "headlines": [
+          "كواليس فيلم حدوتة",
+          "\"حدوتة\" أحمد حلمي يواصل تصدر السينما السعودية و\"جحيم العابرين\" يتفوق على \"ألعاب الجوع\"",
+          "هل يتمكن الماضي مصافحة الحاضر عبر التراكمات؟"
+        ]
       }
     ],
-    "last_seen": "2026-11-16",
-    "total": 6,
+    "last_seen": "2026-12-03",
+    "total": 7,
     "countries": [
       "eg",
       "sa"
     ],
-    "peak_traffic": 100,
+    "peak_traffic": 200,
     "category": "شخصية"
   },
   "حسام-عيد-وجيانا-عيد": {
@@ -921065,7 +921156,7 @@
         "headlines": [
           "Kentucky erases 15-point deficit, downs No. 2 Virginia in SEC/ACC Challenge",
           "Big Blue Preview: Kentucky at Virginia",
-          "No. 2 Virginia Hosts Kentucky in SEC/ACC Challenge"
+          "Five things you need to know from Kentucky’s 76-73 upset of No. 2 Virginia"
         ]
       }
     ],
@@ -921199,15 +921290,30 @@
           "Ian Machado Garry defends himself over criticism for Islam Makhachev loss: ‘I can respect someone and break their face’",
           "Ian Garry claims UFC didn't want him to ruin Michael Morales' stardom"
         ]
+      },
+      {
+        "key": "2026-12-03|world",
+        "date": "2026-12-03",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "Yaroslav Amosov Does Not Lack Motivation",
+          "Ian Machado Garry confident he can beat Islam Makhachev in future bouts",
+          "Ian Garry's 30-1 opponent says grappling's deep waters are his comfort zone"
+        ]
       }
     ],
-    "last_seen": "2026-12-02",
-    "total": 1,
+    "last_seen": "2026-12-03",
+    "total": 2,
     "countries": [
       "world"
     ],
     "peak_traffic": 200,
-    "category": "رياضة"
+    "category": "عام"
   },
   "zyon-pullin": {
     "slug": "zyon-pullin",
@@ -928695,9 +928801,9 @@
         "category": "رياضة",
         "publishable": false,
         "headlines": [
-          "Lakers battle back in fourth for gutsy win over Pelicans",
-          "Huge game for Luka Doncic to lift the Lakers to a …",
-          "Lakers Vs Pelicans: Lakers close road trip against Pelicans on Wednesday"
+          "Recap: Luka Doncic Has 45-Point Triple-Double To Lead Lakers To Win Over Pelicans",
+          "Doncic answers Zion, closes Pelicans: “Everybody needed a lift”",
+          "Player Grades: Lakers vs. Pelicans"
         ]
       }
     ],
@@ -929211,14 +929317,14 @@
         "date": "2026-12-03",
         "country": "world",
         "country_name": "عالمي (Worldwide)",
-        "traffic": "50000+",
-        "traffic_num": 50000,
+        "traffic": "10000+",
+        "traffic_num": 10000,
         "category": "عام",
         "publishable": true,
         "headlines": [
           "Here’s Everything That Makes 2026 Wrapped Your Most Personal Soundtrack Yet",
           "Spotify Wrapped: What this year's streaming stats tell us about the state of music",
-          "Bad Bunny tops Spotify list with nearly 20 billion streams in 2026"
+          "Bad Bunny Strips Down to His Boxers to Thank Fans for Fifth Spotify Crown"
         ]
       }
     ],
@@ -929227,7 +929333,7 @@
     "countries": [
       "world"
     ],
-    "peak_traffic": 50000,
+    "peak_traffic": 10000,
     "category": "عام"
   },
   "who-left-the-jungle-last-night": {
@@ -929334,7 +929440,7 @@
         "headlines": [
           "Bitcoin Could Hit $48,200 After Two Triggers, Says Bitfinex, as BlackRock's ETF Sheds $398M",
           "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows",
-          "Spot bitcoin (BTC) ETF outflow streak hits 10 days as price rebound fades: Crypto Markets Today"
+          "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say"
         ]
       }
     ],
@@ -929501,8 +929607,8 @@
         "date": "2026-12-03",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "2000+",
-        "traffic_num": 2000,
+        "traffic": "200+",
+        "traffic_num": 200,
         "category": "شخصية",
         "publishable": false,
         "headlines": [
@@ -929517,7 +929623,65 @@
     "countries": [
       "eg"
     ],
-    "peak_traffic": 2000,
+    "peak_traffic": 200,
     "category": "شخصية"
+  },
+  "skylrk-headphones": {
+    "slug": "skylrk-headphones",
+    "name": "skylrk headphones",
+    "first_seen": "2026-12-03",
+    "appearances": [
+      {
+        "key": "2026-12-03|world",
+        "date": "2026-12-03",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "Justin Bieber's SKYLRK AUDIO Is Officially Launching Nationwide",
+          "SKYLRK Launches USB C Earbuds at Target on December 6",
+          "Justin Bieber's SKYLRK Wired Earbuds: First Drop Looks Pink"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-03",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 1000,
+    "category": "عام"
+  },
+  "cloudflare-stock": {
+    "slug": "cloudflare-stock",
+    "name": "cloudflare stock",
+    "first_seen": "2026-12-03",
+    "appearances": [
+      {
+        "key": "2026-12-03|world",
+        "date": "2026-12-03",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "اقتصاد",
+        "publishable": false,
+        "headlines": [
+          "Cloudflare: My 2027 Cybersecurity Pick (Rating Upgrade)",
+          "Can Large-Customer Growth Sustain Cloudflare's Revenue Momentum?",
+          "Top 5 Cloud and Technology Stocks Rising: Cloudflare (NYSE:NET), Palo Alto Networks (NASDAQ:PANW) and More"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-03",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 100,
+    "category": "اقتصاد"
   }
 }

@@ -39573,12 +39573,12 @@
         "country_name": "مصر",
         "traffic": "200+",
         "traffic_num": 200,
-        "category": "حوادث وقضايا",
+        "category": "تعليم",
         "publishable": false,
         "headlines": [
-          "مصر.. اعتداء على أطفال بمدرسة دولية والنيابة العامة تكشف تفاصيل",
-          "كاميرات المراقبة تكشف الإيذاء البدني والنفسي لأطفال داخل مدرسة دولية بالمقطم",
-          "النيابة العامة تباشر التحقيقات في واقعة الاعتداء على أطفال إحدى المدارس الدولية بالمقطم"
+          "تعطيل الدارسة فى الإسكندرية غدا السبت بسبب سوء الأحوال الجوية",
+          "تعطيل الدراسة غدًا السبت بجميع مدارس ومعاهد البحيرة بسبب سوء الأحوال الجوية",
+          "تعطيل الدراسة في كفر الشيخ غدًا السبت نظرًا لسوء الأحوال الجوية"
         ]
       }
     ],
@@ -39589,7 +39589,7 @@
       "sa"
     ],
     "peak_traffic": 100000,
-    "category": "حوادث وقضايا"
+    "category": "تعليم"
   },
   "wi-vs-ind": {
     "slug": "wi-vs-ind",
@@ -41197,14 +41197,14 @@
         "date": "2026-12-05",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "200+",
-        "traffic_num": 200,
-        "category": "حوادث وقضايا",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "شخصية",
         "publishable": false,
         "headlines": [
           "فيصل كابلي إلى رحمة الله",
           "فيصل كابلي إلى رحمة الله",
-          "وفاة زياد آل الشيخ.. والصلاة عليه عصر اليوم في جامع الملك خالد بالرياض"
+          "العنود بنت إبراهيم آل إبراهيم في ذمة الله"
         ]
       }
     ],
@@ -41215,7 +41215,7 @@
       "sa"
     ],
     "peak_traffic": 5000,
-    "category": "حوادث وقضايا"
+    "category": "شخصية"
   },
   "كولومبيا": {
     "slug": "كولومبيا",
@@ -44930,10 +44930,25 @@
           "أسعار النفط تتراجع 1.5 بالمئة وسط مؤشرات على وفرة المعروض الأمريكي",
           "النفط يواصل ارتفاعه و\"برنت\" عند 95 دولارًا للبرميل"
         ]
+      },
+      {
+        "key": "2026-12-05|sa",
+        "date": "2026-12-05",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "شخصية",
+        "publishable": false,
+        "headlines": [
+          "سقوط مقاتلة أمريكية قرب مضيق هرمز وترمب يهدد بتحرك سريع ضد إيران",
+          "مصدران يكشفان لـCNN تفاصيل عملية إنقاذ طيار أمريكي بعد تحطم مقاتلته قرب مضيق هرمز",
+          "ترمب يعلن إنقاذ طيار بعد سقوط مقاتلة «إف-16» أميركية قرب إيران"
+        ]
       }
     ],
-    "last_seen": "2026-12-03",
-    "total": 16,
+    "last_seen": "2026-12-05",
+    "total": 17,
     "countries": [
       "eg",
       "sa"
@@ -110636,8 +110651,8 @@
         "date": "2026-12-05",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "100+",
-        "traffic_num": 100,
+        "traffic": "200+",
+        "traffic_num": 200,
         "category": "شخصية",
         "publishable": false,
         "headlines": []
@@ -190628,10 +190643,25 @@
           "اليمن.. القوات الجنوبية تصدر بيانا بشأن المعركة ضد الحوثي والجيش يعلق",
           "وزير الإعلام اليمني: إعادة تموضع القوات الجنوبية في ذوباب وباب المندب ضمن الأولويات الإستراتيجية"
         ]
+      },
+      {
+        "key": "2026-12-05|sa",
+        "date": "2026-12-05",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "شخصية",
+        "publishable": false,
+        "headlines": [
+          "\"فجر اليمن\" تدخل شهرها الثالث.. ملاحقة الحوثي متواصلة",
+          "اليمن.. محور تعز يعلن شن 5 غارات على مواقع للحوثيين وارتفاع كبير في أعداد النازحين",
+          "القوات المسلحة اليمنية تنفذ 1021 عملية استهداف ضد الحوثيين في إطار «فجر اليمن»"
+        ]
       }
     ],
-    "last_seen": "2026-11-15",
-    "total": 4,
+    "last_seen": "2026-12-05",
+    "total": 5,
     "countries": [
       "sa"
     ],
@@ -215259,7 +215289,7 @@
         "headlines": [
           "AM Best: شركات التأمين القطرية تحافظ على ربحيتها رغم التوترات الجيوسياسية",
           "تقرير Best’s Market Segment Report",
-          "30 مليون أمريكي بلا تأمين صحي خلال النصف الأول من 2026"
+          "التأمين الصحي الأمريكي يترك ملايين السكان دون رعاية طبية شاملة"
         ]
       }
     ],
@@ -246148,15 +246178,30 @@
           "Josh Brolin shows off ripped physique while renewing vows with wife Kathryn in Vegas for 10th wedding anniversary",
           "Josh Brolin, 58, marries wife Kathryn, 39, all over again in surprise Las Vegas ceremony"
         ]
+      },
+      {
+        "key": "2026-12-04|world",
+        "date": "2026-12-04",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "فن ومشاهير",
+        "publishable": false,
+        "headlines": [
+          "Josh Brolin’s ‘Band of Brothers’ Replacement Officially Debuts Today on Netflix",
+          "Josh Brolin Narrates Netflix Docuseries on the Army’s 101st Airborne From D-Day to Bastogne",
+          "‘World War II: Behind Enemy Lines’ Soundtrack Album Released"
+        ]
       }
     ],
-    "last_seen": "2026-11-07",
-    "total": 5,
+    "last_seen": "2026-12-04",
+    "total": 6,
     "countries": [
       "world"
     ],
     "peak_traffic": 2000,
-    "category": "عام"
+    "category": "فن ومشاهير"
   },
   "ashley-judd": {
     "slug": "ashley-judd",
@@ -268458,14 +268503,29 @@
           "Why's Cooper Flagg Eating A Sandwich During Dallas Mavs Game?",
           "Mavericks Star Cooper Flagg Gets Honest About Viral Eating And Weight Gain"
         ]
+      },
+      {
+        "key": "2026-12-04|world",
+        "date": "2026-12-04",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "+30000",
+        "traffic_num": 30000,
+        "category": "رياضة",
+        "publishable": true,
+        "headlines": [
+          "Spurs vs. Mavericks Injury Report: 5 Players Ruled Out",
+          "San Antonio Spurs vs. Dallas Mavericks Live NBA Cup Updates, Scores and Highlights",
+          "It’s time for NBA Cup Basketball: San Antonio Spurs vs Dallas Mavericks"
+        ]
       }
     ],
-    "last_seen": "2026-11-09",
-    "total": 7,
+    "last_seen": "2026-12-04",
+    "total": 8,
     "countries": [
       "world"
     ],
-    "peak_traffic": 2000,
+    "peak_traffic": 30000,
     "category": "رياضة"
   },
   "avianca-flight-turbulence-miami-landing": {
@@ -474129,10 +474189,25 @@
           "Spurs' Dylan Harper: Starting Wednesday",
           "Sixers mailbag: Adem Bona's ideal role and most valuable tradable draft picks"
         ]
+      },
+      {
+        "key": "2026-12-04|world",
+        "date": "2026-12-04",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Game Recap: Spurs 120, Raptors 109 (Dec. 2)",
+          "Dylan Harper isn’t surprised he’s great in the paint, just disappointed he’s not the best - The Athletic",
+          "Victor Wembanyama posts stellar 34/11/5/2/2 line"
+        ]
       }
     ],
-    "last_seen": "2026-12-02",
-    "total": 4,
+    "last_seen": "2026-12-04",
+    "total": 5,
     "countries": [
       "world"
     ],
@@ -474335,15 +474410,30 @@
           "Dylan Harper, De'Aaron Fox final injury status for Spurs vs Lakers revealed",
           "Dylan Harper will be available to play vs Lakers"
         ]
+      },
+      {
+        "key": "2026-12-04|world",
+        "date": "2026-12-04",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "حوادث وقضايا",
+        "publishable": false,
+        "headlines": [
+          "The Key to Ending a Shooting Slump? 'No Drastic Changes'",
+          "Is De'Aaron Fox turning a corner or was the Toronto game just a teaser for Spurs fans?",
+          "\"You want to replicate the same shot over and over,\" …"
+        ]
       }
     ],
-    "last_seen": "2026-11-28",
-    "total": 7,
+    "last_seen": "2026-12-04",
+    "total": 8,
     "countries": [
       "world"
     ],
     "peak_traffic": 1000,
-    "category": "رياضة"
+    "category": "حوادث وقضايا"
   },
   "keldon-johnson": {
     "slug": "keldon-johnson",
@@ -478777,14 +478867,14 @@
         "date": "2026-12-05",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "200+",
-        "traffic_num": 200,
+        "traffic": "500+",
+        "traffic_num": 500,
         "category": "حوادث وقضايا",
         "publishable": false,
         "headlines": [
-          "بعد توقف نبضه وتنفسه.. «أشواق العفتان» تنقذ طفلًا من الغرق في الخرج",
-          "أخصائية أشعة تنقذ طفلًا من الموت غرقًا بالخرج",
-          "فيديو متداول يوثق تدخلًا سريعًا من مواطنة لإنقاذ حياة طفل من الغرق داخل مسبح بالخرج"
+          "الصين.. حريق شاحنة داخل نفق يقتل 22 شخصا",
+          "مصرع 22 شخصاً جراء اندلاع حريق داخل نفق في شرق الصين",
+          "حريق نفق في الصين يقتل 26 شخصًا على الأقل في فوجيان"
         ]
       }
     ],
@@ -516994,7 +517084,7 @@
   },
   "pj-washington": {
     "slug": "pj-washington",
-    "name": "p.j. washington",
+    "name": "pj washington",
     "first_seen": "2026-10-23",
     "appearances": [
       {
@@ -517056,15 +517146,30 @@
           "Lakers can use P.J. Washington as template for their next forward acquisition",
           "Game Preview: San Antonio Spurs vs. Dallas Mavericks"
         ]
+      },
+      {
+        "key": "2026-12-04|world",
+        "date": "2026-12-04",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "P.J. Washington Jr. (19 PTS & 8 REB) vs. Orlando Magic | December 2, 2026",
+          "P.J. Washington Jr. scores 19 points Wednesday",
+          "Mavericks' P.J. Washington: Shifting back to bench Monday"
+        ]
       }
     ],
-    "last_seen": "2026-11-06",
-    "total": 4,
+    "last_seen": "2026-12-04",
+    "total": 5,
     "countries": [
       "world"
     ],
     "peak_traffic": 500,
-    "category": "حوادث وقضايا"
+    "category": "رياضة"
   },
   "سعر-الدهب-اليوم": {
     "slug": "سعر-الدهب-اليوم",
@@ -621605,10 +621710,25 @@
           "UFC Icon Jose Aldo Shares Sad Dana White Chat After Conor McGregor Loss",
           "Jose Aldo on Why He ‘Cried a Lot’ After Conor McGregor KO Loss"
         ]
+      },
+      {
+        "key": "2026-12-04|world",
+        "date": "2026-12-04",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Conor McGregor Still Haunted By ‘Heartbreaking’ UFC 329 Injury",
+          "Conor McGregor calls UFC 329 comeback flop ‘something I’m still dealing with traumatically’",
+          "Conor McGregor eyes a 2027 return, but admits his UFC 329 loss to Max Holloway still troubles him"
+        ]
       }
     ],
-    "last_seen": "2026-11-01",
-    "total": 1,
+    "last_seen": "2026-12-04",
+    "total": 2,
     "countries": [
       "world"
     ],
@@ -745824,9 +745944,9 @@
         "category": "شخصية",
         "publishable": false,
         "headlines": [
-          "تحذير خطير من إيلون ماسك.. 3 كوارث مرعبة تهدد بقاء البشر",
-          "إيلون ماسك: حرب نووية أو خروج الذكاء الاصطناعي عن السيطرة قد يدمران البشرية",
-          "إيلون ماسك يحذر من سيناريوهات محتملة لاندثار البشرية والأرض"
+          "بحلول 2027.. ماسك يراهن على \"ثورة تسلا\"",
+          "ماسك: سيارات \"تسلا\" ذاتية القيادة ستعمل بكل مكان على وجه الأرض العام المقبل",
+          "تسلا تستعد لإطلاق تحديث القيادة بمساعدة السائق في الصين"
         ]
       }
     ],
@@ -838746,10 +838866,25 @@
           "Victor Wembanyama has transformed the Spurs into Lob City 2.0",
           "Improvement in this key area taken Wembanyama to the next level"
         ]
+      },
+      {
+        "key": "2026-12-04|world",
+        "date": "2026-12-04",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Jalen Brunson defends Wemby, Spurs for ’emotional’ reaction to Game 7 West finals win over Thunder",
+          "Jalen Brunson gets honest about Victor Wembanyama 'over-celebrating' against OKC",
+          "Jalen Brunson wasn’t having any of the Wemby, Spurs playoff criticism"
+        ]
       }
     ],
-    "last_seen": "2026-11-27",
-    "total": 3,
+    "last_seen": "2026-12-04",
+    "total": 4,
     "countries": [
       "world"
     ],
@@ -878048,10 +878183,25 @@
           "LEGO Marvel Spider-Man Sets January 2027 With New Minifigures",
           "LEGO 67022 Spider-Man 3 Logo Revealed With 2-in-1 Emblem and Tobey Maguire Black Suit Minifigure"
         ]
+      },
+      {
+        "key": "2026-12-04|world",
+        "date": "2026-12-04",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "Tobey Maguire’s Spider-Man Officially Sets Return Ahead of ‘Avengers: Doomsday’",
+          "LEGO is finally giving us the minifigure I’ve wanted for 20 years – but not in the way I’d hoped",
+          "LEGO Marvel Spider-Man Sets January 2027 With New Minifigures"
+        ]
       }
     ],
-    "last_seen": "2026-12-03",
-    "total": 2,
+    "last_seen": "2026-12-04",
+    "total": 3,
     "countries": [
       "world"
     ],
@@ -949364,12 +949514,28 @@
           "حقيقة منع أبناء عادل إمام من ظهوره الإعلامي",
           "بعدما أثارت الجدل… توضيح من فنانة لبنانيّة يتعلّق بعادل إمام"
         ]
+      },
+      {
+        "key": "2026-12-05|sa",
+        "date": "2026-12-05",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "شخصية",
+        "publishable": false,
+        "headlines": [
+          "مادلين طبر تكشف سر غياب عادل إمام.. وحقيقة \"الإفراج عنه\"",
+          "بعدما أثارت الجدل… توضيح من فنانة لبنانيّة يتعلّق بعادل إمام",
+          "ازمة اختفاء عادل إمام تتصدر من جديد.. ما حقيقة منع اولاده له من الظهور الإعلامي؟"
+        ]
       }
     ],
-    "last_seen": "2026-12-04",
-    "total": 1,
+    "last_seen": "2026-12-05",
+    "total": 2,
     "countries": [
-      "eg"
+      "eg",
+      "sa"
     ],
     "peak_traffic": 500,
     "category": "شخصية"
@@ -950039,8 +950205,8 @@
         "publishable": false,
         "headlines": [
           "Al Nassr vs Al Qadsiah: Saudi Pro League stats & head-to-head",
-          "Licensable picture: Al Nassr v Al Qadsiah - Saudi Pro League",
-          "Ronaldo, Nacho, Felix, Quinones: Which battles decide Al Nassr title clash with Al Qadsiah?"
+          "After Al-Hilal, can Ronaldo end his curse against Al-Qadsiah?",
+          "Al Nassr FC vs Al-Qadisiya (1-0) – Full-Time Result, Highlights & Match Stats (Saudi PL) | All Football"
         ]
       }
     ],
@@ -950445,9 +950611,9 @@
         "category": "شخصية",
         "publishable": false,
         "headlines": [
-          "مجموعة الزمالك - مدرب يانج أفريكانز: سنقاتل بالعرق والدم للفوز على الإفريقي.. والصلاة أهم من كل شيء",
+          "مجموعة الزمالك.. الأفريقي يواجه يانج أفريكانز في لقاء تصحيح المسار",
           "منافسا الزمالك.. موعد مباراة الإفريقي ويانج أفريكانز في دوري أبطال أفريقيا",
-          "الشوالي معلّقا.. الموعد و القنوات الناقلة لمباراة الإفريقي ويانغ أفريكانز"
+          "مجموعة الزمالك - مدرب يانج أفريكانز: سنقاتل بالعرق والدم للفوز على الإفريقي.. والصلاة أهم من كل شيء"
         ]
       }
     ],
@@ -951417,9 +951583,9 @@
         "category": "رياضة",
         "publishable": false,
         "headlines": [
-          "NBA Cup live updates: Latest from 76ers vs. Hawks and Spurs vs. Mavericks quarterfinals today - The Athletic",
-          "Licensable picture: NBA: Philadelphia 76ers at Atlanta Hawks",
-          "Apps like Kalshi: Use Plus500 to trade on the NBA Cup tournament"
+          "Hawks 107-98 76ers (Dec 4, 2026) Game Recap",
+          "The Atlanta Hawks Earn the Win",
+          "Aaron Wiggins in the 4th quarter:"
         ]
       }
     ],
@@ -951766,8 +951932,8 @@
         "publishable": true,
         "headlines": [
           "What did AJ Odudu say about Mariella Frostrup? I’m A Celeb star addresses controversy",
-          "Mariella pulls out of TV interview after last min talks amid ‘race row’",
-          "Mariella Frostrup Breaks Silence On I'm A Celebrity Controversy Following Elimination"
+          "I'm A Celeb bosses fears for Mariella Frostrup after leaving show: why she won't do typical exit interviews",
+          "I'm A Celebrity star's TV appearances 'cancelled' over welfare concerns"
         ]
       }
     ],
@@ -951881,7 +952047,7 @@
         "category": "شخصية",
         "publishable": false,
         "headlines": [
-          "الفنان اللبنانى محمد الدايخ يعلن انفصاله عن ترف التقى: أنا رجل لا يُطاق",
+          "محمد الدايخ يعلن انفصاله عن ترف التقي: أنا رجل لا يُطاق",
           "محمد الدايخ وترف التقي.. من قصة حب خطفت الأنظار إلى إعلان الانفصال ونهاية حكاية أحبّها الجمهور",
           "تصرف ملفت من ترف التقي بعد إعلان إنفصالها عن محمد دايخ"
         ]
@@ -952316,8 +952482,8 @@
         "publishable": false,
         "headlines": [
           "Bundesliga LIVE: Bayern Munich vs Paderborn - team news, score, TV coverage, text updates & match stats",
-          "\"I had a second man in goal with me today who helped me make the saves\": Sven Ulreich dedicates Bayern Munich heroics to his late son",
-          "Bayern Munich’s Vincent Kompany details struggles of playing four games in nine days"
+          "Bayern Munich’s Vincent Kompany details struggles of playing four games in nine days",
+          "Bayern Munich ratings vs Paderborn: Karl's frustration, Ulreich like Neuer"
         ]
       },
       {
@@ -952343,6 +952509,93 @@
       "sa"
     ],
     "peak_traffic": 1000,
+    "category": "رياضة"
+  },
+  "sylvester-stallone-movie-theater-reduction": {
+    "slug": "sylvester-stallone-movie-theater-reduction",
+    "name": "sylvester stallone movie theater reduction",
+    "first_seen": "2026-12-04",
+    "appearances": [
+      {
+        "key": "2026-12-04|world",
+        "date": "2026-12-04",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "5000+",
+        "traffic_num": 5000,
+        "category": "فن ومشاهير",
+        "publishable": false,
+        "headlines": [
+          "Probing the ‘Soulful’ in ‘I Play Rocky’",
+          "'I Play Rocky' Producer Christian Baha Talks Betting On The Underdog",
+          "New Rocky Movie Officially Removed From 100+ Theaters"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-04",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 5000,
+    "category": "فن ومشاهير"
+  },
+  "new-mexico-state-football": {
+    "slug": "new-mexico-state-football",
+    "name": "new mexico state football",
+    "first_seen": "2026-12-04",
+    "appearances": [
+      {
+        "key": "2026-12-04|world",
+        "date": "2026-12-04",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "NM State Names Philip Vigil Head Football Coach",
+          "Philip Vigil is leaving CSU Pueblo for New Mexico State, but not before a Division II national title push",
+          "New Mexico State fires Tony Sanchez after five-game losing streak to end 2026"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-04",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 200,
+    "category": "رياضة"
+  },
+  "sheffield-united-vs-west-ham-standings": {
+    "slug": "sheffield-united-vs-west-ham-standings",
+    "name": "sheffield united vs west ham standings",
+    "first_seen": "2026-12-05",
+    "appearances": [
+      {
+        "key": "2026-12-05|sa",
+        "date": "2026-12-05",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Sheffield United",
+          "Licensable picture: Championship - Sheffield United v West Ham United",
+          "Parker | There were some good bits, and some others we know we have to improve"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-05",
+    "total": 1,
+    "countries": [
+      "sa"
+    ],
+    "peak_traffic": 500,
     "category": "رياضة"
   }
 }

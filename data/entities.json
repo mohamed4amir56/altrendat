@@ -6449,9 +6449,9 @@
         "category": "طقس",
         "publishable": false,
         "headlines": [
-          "أجواء مستقرة ومشمسة في عدد من المدن.. حالة الطقس في الإمارات اليوم 5 ديسمبر 2026",
-          "الأرصاد: أجواء غائمة حتى منتصف الأسبوع.. وأمطار مرتقبة الثلاثاء",
-          "طقس الغد غائم جزئياً رطب ليلاً مع احتمال تشكل الضباب"
+          "بيئي / حالة الطقس المتوقعة اليوم في المملكة",
+          "أمطار رعدية على مرتفعات 5 مناطق.. والغبار يضرب الرياض والقصيم وشمال الشرقية",
+          "الأرصاد: أمطار رعدية على مرتفعات جازان وعسير والباحة مع فرصة للضباب"
         ]
       }
     ],
@@ -10490,14 +10490,14 @@
         "date": "2026-12-05",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "+105000",
-        "traffic_num": 105000,
+        "traffic": "+210000",
+        "traffic_num": 210000,
         "category": "طقس",
-        "publishable": true,
+        "publishable": false,
         "headlines": [
-          "أمطار رعدية غزيرة تضرب 7 محافظات.. تحذير عاجل من الأرصاد بشأن حالة الطقس اليوم السبت في مصر",
-          "الأرصاد: درجات الحرارة في القاهرة تصل إلى 9 درجات الأسبوع المقبل",
-          "حالة الطقس غدًا السبت في مصر.. الأرصاد تحذر من الشبورة والأمطار وانخفاض درجات الحرارة"
+          "أمطار غزيرة تضرب مصر.. وتحذيرات من أعمدة الإنارة",
+          "الطقس غدا.. أمطار متفاوتة الشدة تمتد للقاهرة وانخفاض الحرارة والصغرى 12",
+          "تحذير عاجل من الأرصاد.. أمطار غزيرة وبرودة شديدة خلال ساعات الليل"
         ]
       }
     ],
@@ -38442,12 +38442,12 @@
         "country_name": "السعودية",
         "traffic": "100+",
         "traffic_num": 100,
-        "category": "سياسة",
+        "category": "عام",
         "publishable": false,
         "headlines": [
           "Coalition: Air Defenses Intercept and Destroy UAV Launched by Terrorist Houthi Militia toward Riyadh Region",
           "Widespread condemnation of Houthi missile attack on Riyadh",
-          "King Salman offers condolences to Syrian president over deaths of officers during joint naval training"
+          "Four injured in Riyadh after Houthi missile intercepted"
         ]
       }
     ],
@@ -38457,7 +38457,7 @@
       "sa"
     ],
     "peak_traffic": 5000,
-    "category": "سياسة"
+    "category": "عام"
   },
   "mr-olympia-winners": {
     "slug": "mr-olympia-winners",
@@ -196302,15 +196302,30 @@
           "Apple TV announces four-part documentary event “TIMBERLAKE”",
           "Justin Timberlake shares rare insight into bitter Britney Spears breakup: ‘Really hard to talk about’"
         ]
+      },
+      {
+        "key": "2026-12-05|world",
+        "date": "2026-12-05",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "Jessica Biel stopped doing glute exercises for strength alone - these are the smart upgrades her trainer swears by",
+          "Jessica Biel stopped doing glute exercises for strength alone - these are the smart upgrades her trainer swears by",
+          "Justin Timberlake And Jessica Biel’s ‘Shocking’ Documentary Could Leave Viewers Questioning Their Decision, Insider Claims"
+        ]
       }
     ],
-    "last_seen": "2026-11-27",
-    "total": 2,
+    "last_seen": "2026-12-05",
+    "total": 3,
     "countries": [
       "world"
     ],
     "peak_traffic": 2000,
-    "category": "تقنية"
+    "category": "عام"
   },
   "united-states-department-of-justice": {
     "slug": "united-states-department-of-justice",
@@ -222843,15 +222858,28 @@
           "طقس مصر اليوم الاثنين ودرجة الحرارة في القاهرة والمحافظات",
           "نشرة «المصري اليوم» الصباحية.. «جهزوا الجواكت».. الأرصاد تكشف حالة الطقس وخريطة الأمطار.. الرئيس ..."
         ]
+      },
+      {
+        "key": "2026-12-05|eg",
+        "date": "2026-12-05",
+        "country": "eg",
+        "country_name": "مصر",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "Météo à Fès et dans la région Fès-Meknès ce vendredi 4 décembre 2026 : froid et gelées sur les hauteurs"
+        ]
       }
     ],
-    "last_seen": "2026-10-12",
-    "total": 2,
+    "last_seen": "2026-12-05",
+    "total": 3,
     "countries": [
       "eg"
     ],
     "peak_traffic": 100,
-    "category": "طقس"
+    "category": "عام"
   },
   "تركي-آل-الشيخ": {
     "slug": "تركي-آل-الشيخ",
@@ -250166,8 +250194,8 @@
         "publishable": false,
         "headlines": [
           "Militants storm Barrick copper mine in Pakistan, take foreign hostages",
-          "Breaking: At least two Australians among hostages taken in attack at Pakistan mine",
-          "Militants storm Canadian-run gold mine in Pakistan, Australians among hostages"
+          "Gunmen attack copper and gold mine in Pakistan and take foreign hostages, including 2 Australians",
+          "At least two Australians among hostages taken in attack at Pakistan mine"
         ]
       }
     ],
@@ -273124,10 +273152,25 @@
           "مواعيد قطارات الصعيد اليوم الثلاثاء 1 ديسمبر 2026",
           "«31 رحلة يوميًا».. خريطة مواعيد القطارات اليوم الأحد 29 نوفمبر 2026 من الإسكندرية – القاهرة والصعيد"
         ]
+      },
+      {
+        "key": "2026-12-05|eg",
+        "date": "2026-12-05",
+        "country": "eg",
+        "country_name": "مصر",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "شخصية",
+        "publishable": false,
+        "headlines": [
+          "بعد موجة صعود قوية.. الذهب يتراجع في الإمارات مع ترقب اجتماع الفيدرالي",
+          "مباشر | أسعار الذهب ترتفع في الإمارات اليوم الخميس.. وعيار 21 يسجل 376.4 درهم",
+          "انخفاض طفيف لأسعار الذهب في الإمارات.. عيار 24 عند 440.25 درهم"
+        ]
       }
     ],
-    "last_seen": "2026-12-01",
-    "total": 6,
+    "last_seen": "2026-12-05",
+    "total": 7,
     "countries": [
       "eg",
       "sa"
@@ -461388,8 +461431,8 @@
         "date": "2026-12-05",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "200+",
-        "traffic_num": 200,
+        "traffic": "500+",
+        "traffic_num": 500,
         "category": "عام",
         "publishable": false,
         "headlines": [
@@ -479235,10 +479278,25 @@
           "أخصائية أشعة تنقذ طفلًا من الموت غرقًا بالخرج",
           "فيديو متداول يوثق تدخلًا سريعًا من مواطنة لإنقاذ حياة طفل من الغرق داخل مسبح بالخرج"
         ]
+      },
+      {
+        "key": "2026-12-05|eg",
+        "date": "2026-12-05",
+        "country": "eg",
+        "country_name": "مصر",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "حوادث وقضايا",
+        "publishable": false,
+        "headlines": [
+          "فيديو | رجل إطفاء في كازاخستان يسير وسط النيران ويتمكن من إنقاذ شخص وإجلاء 10 آخرين بينهم أطفال",
+          "عاجل: إطفائي يواجه الموت وسط النيران في أستانا.. تفاصيل لحظات النجاة الدرامية",
+          "الصين.. حريق شاحنة داخل نفق يقتل 26 شخصا"
+        ]
       }
     ],
     "last_seen": "2026-12-05",
-    "total": 9,
+    "total": 10,
     "countries": [
       "eg",
       "sa"
@@ -532046,9 +532104,9 @@
         "category": "رياضة",
         "publishable": false,
         "headlines": [
-          "Spurs Defense Challenges Max Christie in NBA Cup Quarterfinal",
-          "Spurs Mavericks Basketball",
-          "Wemby, Flagg trade blows in West Quarterfinal matchup"
+          "Spurs 129-122 Mavericks (Dec 4, 2026) Game Recap",
+          "NBA: San Antonio Spurs at Dallas Mavericks",
+          "Wemby, Flagg trade blows in NBA Cup duel"
         ]
       }
     ],
@@ -573210,10 +573268,25 @@
           "El Niño Delays First Measurable Snowfall in US Cities",
           "4 Snowiest U.S. Cities Face Historic Snow Records as First Measurable Snow Still Hasn't Arrived"
         ]
+      },
+      {
+        "key": "2026-12-05|world",
+        "date": "2026-12-05",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "طقس",
+        "publishable": false,
+        "headlines": [
+          "Raymond E Carr III",
+          "Tourists enjoy fresh snowfall at Sarthal hill station in Kathua",
+          "Fresh snow at higher reaches of Kashmir | Hindustan Times"
+        ]
       }
     ],
-    "last_seen": "2026-12-04",
-    "total": 5,
+    "last_seen": "2026-12-05",
+    "total": 6,
     "countries": [
       "world"
     ],
@@ -689332,10 +689405,25 @@
           "Mega Millions jackpot balloons to $555 million for tonight’s drawing",
           "Ohio Lottery Mega Millions, Pick 3 Midday winning numbers for Nov. 13, 2026"
         ]
+      },
+      {
+        "key": "2026-12-05|world",
+        "date": "2026-12-05",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "Winning Mega Millions numbers for the $700 million jackpot on Tuesday, Dec. 1, 2026: See all the prizes hit in Ohio",
+          "Mega Millions numbers: Are you the lucky winner of Friday’s $734 million jackpot?",
+          "$7M lottery ticket sold at Menlo Park gas station"
+        ]
       }
     ],
-    "last_seen": "2026-11-14",
-    "total": 2,
+    "last_seen": "2026-12-05",
+    "total": 3,
     "countries": [
       "world"
     ],
@@ -774205,14 +774293,14 @@
         "date": "2026-12-05",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "200+",
-        "traffic_num": 200,
+        "traffic": "500+",
+        "traffic_num": 500,
         "category": "شخصية",
         "publishable": false,
         "headlines": [
           "قانون التأمينات يحدد آلية سداد 238.55 مليار جنيه قسطا سنويا من الخزانة العامة",
           "238.55 مليار جنيه في القسط الأول.. تفاصيل الزيادات السنوية والتزامات الدولة للتأمينات",
-          "توسيع مستويات الاستحقاقات وتحسين حماية حقوق المشاركين في التأمين الاجتماعي."
+          "متى يُحرم المؤمن عليه من تعويض الإصابة؟ قانون التأمينات يوضح الحالات والاستثناءات"
         ]
       }
     ],
@@ -796653,8 +796741,8 @@
         "date": "2026-12-05",
         "country": "world",
         "country_name": "عالمي (Worldwide)",
-        "traffic": "500+",
-        "traffic_num": 500,
+        "traffic": "1000+",
+        "traffic_num": 1000,
         "category": "تقنية",
         "publishable": false,
         "headlines": [
@@ -838908,9 +838996,9 @@
         "category": "عام",
         "publishable": false,
         "headlines": [
+          "Pilot rescued after F-16 fighter jet goes down near Strait of Hormuz",
           "Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat",
-          "American pilot rescued near Strait of Hormuz by drone boat",
-          "Iran war live: US Air Force F-16 crashes near Strait of Hormuz"
+          "US F-16 fighter jet crashes near Strait of Hormuz; cause unknown"
         ]
       }
     ],
@@ -914736,10 +914824,25 @@
           "SAT, college aid hub probes possible cyberattack",
           "College Board financial aid profiles, student registration hit by cyberattack during college application season, company says"
         ]
+      },
+      {
+        "key": "2026-12-05|eg",
+        "date": "2026-12-05",
+        "country": "eg",
+        "country_name": "مصر",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "تعليم",
+        "publishable": false,
+        "headlines": [
+          "College Board says hackers likely used AI to access student accounts",
+          "Effects of College Board Hack Continue Into Dec. 1 Deadline",
+          "Students taking SAT this week must update accounts after hack, College Board says"
+        ]
       }
     ],
-    "last_seen": "2026-11-30",
-    "total": 1,
+    "last_seen": "2026-12-05",
+    "total": 2,
     "countries": [
       "eg"
     ],
@@ -925768,8 +925871,8 @@
         "date": "2026-12-05",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "100+",
-        "traffic_num": 100,
+        "traffic": "200+",
+        "traffic_num": 200,
         "category": "شخصية",
         "publishable": false,
         "headlines": [
@@ -927273,9 +927376,9 @@
         "category": "رياضة",
         "publishable": false,
         "headlines": [
-          "Connelly: Breaking down all 10 conference championship games",
-          "How conference championships will impact the final College Football Playoff rankings",
-          "What to watch: With CFP spots on the line, it's time for the last ACC, Big 12, Big Ten and SEC title games"
+          "How each conference title game will affect the CFP field",
+          "Analyzing conference championships' possible impacts on CFP rankings",
+          "How the conference championship games affect Ohio State and the College Football Playoff race"
         ]
       }
     ],
@@ -953847,8 +953950,8 @@
         "category": "عام",
         "publishable": false,
         "headlines": [
-          "2026 Short Course World Championships: Day 5 Prelims Live Recap",
           "U.S. sets 4 x 200m mark as more records fall at short-course swimming worlds",
+          "2026 Short Course World Championships: Day 5 Prelims Live Recap",
           "Kate Douglass gets another world record at short course worlds, nears record 50th global medal"
         ]
       }
@@ -953878,7 +953981,7 @@
         "headlines": [
           "Levan Chokheli: 'I'm Gonna Teach Him A Lesson' | UFC Saudi Arabia",
           "Islam Dulatov Returns in Riyadh After July Withdrawal, but Opponent Levan Chokheli Thinks He's Overhyped",
-          "Fight By Fight Preview | UFC Saudi Arabia"
+          "Die Geschichte des Models, das demnächst in der UFC Saudi Arabia kämpfen wird."
         ]
       }
     ],
@@ -954022,7 +954125,8 @@
         "publishable": false,
         "headlines": [
           "وثائق سرية تطيح بمستشار ترمب السابق.. السجن 6 أشهر لجون بولتون",
-          "الحكم على جون بولتون بالسجن 6 أشهر.. وترامب: شخص «وضيع» تماماً"
+          "من مستشار للأمن القومي إلى مدان بالاحتفاظ بمعلومات سرية.. 6 أشهر سجنا لجون بولتون",
+          "\"عرض أمريكا للخطر\".. ماذا نعرف عن قضية جون بولتون \"الصقر السابق\" في إدارة ترامب بعد سجنه 6 أشهر؟"
         ]
       }
     ],
@@ -954033,5 +954137,146 @@
     ],
     "peak_traffic": 100,
     "category": "حوادث وقضايا"
+  },
+  "lottery-euromillions-results": {
+    "slug": "lottery-euromillions-results",
+    "name": "lottery euromillions results",
+    "first_seen": "2026-12-05",
+    "appearances": [
+      {
+        "key": "2026-12-05|world",
+        "date": "2026-12-05",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "10000+",
+        "traffic_num": 10000,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "EuroMillions results: Winning lottery and Thunderball numbers for Friday 4 December",
+          "Euromillions results: Winning numbers for tonight's £109m super jackpot - Friday, December 4",
+          "Winning Set for Life numbers for Thursday which could win you £10,000 a month"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-05",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 10000,
+    "category": "عام"
+  },
+  "anvarbek-daniyalbekov": {
+    "slug": "anvarbek-daniyalbekov",
+    "name": "anvarbek daniyalbekov",
+    "first_seen": "2026-12-05",
+    "appearances": [
+      {
+        "key": "2026-12-05|world",
+        "date": "2026-12-05",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Anvarbek Daniyalbekov vs. Robert Bryczek prediction, odds, pick for UFC Saudi Arabia",
+          "UFC Newcomer Booked to Fight on Less Than 2 Weeks' Notice at UFC Saudi Arabia",
+          "Debuting Anvarbek Daniyalbekov plans to let fists talk at UFC Saudi Arabia"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-05",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 200,
+    "category": "رياضة"
+  },
+  "lamppost-pizza": {
+    "slug": "lamppost-pizza",
+    "name": "lamppost pizza",
+    "first_seen": "2026-12-05",
+    "appearances": [
+      {
+        "key": "2026-12-05|world",
+        "date": "2026-12-05",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "6 hospitalized after driver crashes into Lamppost Pizza in Torrance",
+          "8 people injured after alleged DUI driver crashes into Torrance pizza shop",
+          "8 injured, including 2 minors, after vehicle crashes into Torrance restaurant"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-05",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 200,
+    "category": "عام"
+  },
+  "akbar-abdullaev": {
+    "slug": "akbar-abdullaev",
+    "name": "akbar abdullaev",
+    "first_seen": "2026-12-05",
+    "appearances": [
+      {
+        "key": "2026-12-05|world",
+        "date": "2026-12-05",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "عام",
+        "publishable": false,
+        "headlines": []
+      }
+    ],
+    "last_seen": "2026-12-05",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 200,
+    "category": "عام"
+  },
+  "btc-to-usd": {
+    "slug": "btc-to-usd",
+    "name": "btc to usd",
+    "first_seen": "2026-12-05",
+    "appearances": [
+      {
+        "key": "2026-12-05|eg",
+        "date": "2026-12-05",
+        "country": "eg",
+        "country_name": "مصر",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "اقتصاد",
+        "publishable": false,
+        "headlines": [
+          "Bitcoin hits two-year low over AI encryption fears",
+          "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+          "Crypto’s AI Security Threat Could Hit Prices Before It Hits Wallets"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-05",
+    "total": 1,
+    "countries": [
+      "eg"
+    ],
+    "peak_traffic": 200,
+    "category": "اقتصاد"
   }
 }

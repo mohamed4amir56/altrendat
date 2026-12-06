@@ -145,12 +145,12 @@
         "country_name": "السعودية",
         "traffic": "200+",
         "traffic_num": 200,
-        "category": "دول وأماكن",
+        "category": "حوادث وقضايا",
         "publishable": false,
         "headlines": [
-          "8 ديسمبر.. ينطلق معرض «خيرات مكة المكرمة»",
-          "جدة تستضيف النسخة الخامسة من «معرض أجروفود الدولي» للزراعة والمنتجات الغذائية",
-          "نائب أمير مكة يرعى معرض الزراعة والمنتجات الغذائية"
+          "السعودية.. الأمن العام يعلن القبض على مقيم يمني ويكشف ما فعله",
+          "القبض على مواطن في مكة لترويجه أقراصًا خاضعة لتنظيم التداول الطبي",
+          "أمن الطرق بمكة يضبط مواطنًا بحوزته (8,975) قرصًا خاضعًا لتنظيم التداول الطبي"
         ]
       }
     ],
@@ -161,7 +161,7 @@
       "sa"
     ],
     "peak_traffic": 5000,
-    "category": "دول وأماكن"
+    "category": "حوادث وقضايا"
   },
   "سعر-الذهب-اليوم": {
     "slug": "سعر-الذهب-اليوم",
@@ -6504,14 +6504,14 @@
         "date": "2026-12-06",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "20000+",
-        "traffic_num": 20000,
+        "traffic": "+300",
+        "traffic_num": 300,
         "category": "طقس",
-        "publishable": true,
+        "publishable": false,
         "headlines": [
-          "تستمر حتى الإثنين.. القنصلية السعودية في إسطنبول تحذّر من طقس بارد وثلوج",
-          "طقس السعودية غدًا الأحد 6 ديسمبر: أمطار رعدية وسيول على مكة وجازان وإنذار برتقالي",
-          "أخبار عربية : الأرصاد السعودية: أمطار ورياح نشطة على منطقة الباحة"
+          "أمطار رعدية على 3 مناطق.. ورياح مثيرة للأتربة والغبار في الشرقية والرياض ونجران",
+          "الأرصاد: أمطار رعدية وبرد ورياح مثيرة للغبار على مرتفعات 5 مناطق تمتد إلى القصيم والرياض والشرقية",
+          "بيئي / حالة الطقس المتوقعة اليوم في المملكة"
         ]
       }
     ],
@@ -19579,14 +19579,14 @@
         "date": "2026-12-06",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "2000+",
-        "traffic_num": 2000,
+        "traffic": "500+",
+        "traffic_num": 500,
         "category": "رياضة",
         "publishable": false,
         "headlines": [
-          "Premier League LIVE: Build-up, team news, live text, radio & score updates as it happens from across the Premier League",
-          "Man Utd end winless run; Forest & Brighton draw; Chelsea beat Liverpool",
-          "Premier League LIVE: Build-up, team news, live text, radio & score updates as it happens from across the Premier League"
+          "Why there’s no need for Arsenal fans to panic as Premier League title chances revealed",
+          "Is Arsenal’s Mini-Wobble Going to Turn into Something More Damaging?",
+          "City and co all huffing and puffing to keep pace with the Arsenal title juggernaut | Jonathan Wilson"
         ]
       }
     ],
@@ -38833,7 +38833,7 @@
         "headlines": [
           "كسوف القرن .. موعد وأماكن أطول كسوف كلى للشمس بمصر.. تختفى 6 دقائق و 23 ثانية",
           "6 دقائق من الظلام نهارًا.. حدث فلكي نادر يضرب سماء مصر في 2027 بهذه المناطق",
-          "لماذا يُلقب كسوف الشمس 2027 بـ \"كسوف القرن\"؟"
+          "قبل غلق كتالوجات الموسم .. مصر تطرح على الأمريكيين سماء قابلة للتسعير"
         ]
       }
     ],
@@ -168392,16 +168392,31 @@
           "غرق آلاف الخيام في قطاع غزة جراء منخفض جوي وتحذيرات من تفاقم أزمة مئات الآلاف من الفلسطينيين",
           "بإمكانات شبه معدومة.. رفع الجاهزية القصوى لمواجهة منخفض جوي بغزة"
         ]
+      },
+      {
+        "key": "2026-12-06|sa",
+        "date": "2026-12-06",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "شخصية",
+        "publishable": false,
+        "headlines": [
+          "المنخفض الجوي يفاقم معاناة طلبة قطاع غزة",
+          "بعد تضرر 103 آلاف خيمة و36 ألف أسرة.. غزة ترفع الجاهزية لمنخفض جديد",
+          "المنخفض الجوي يحاصر آلاف النازحين في غزة وسط نقص مستلزمات الإيواء"
+        ]
       }
     ],
-    "last_seen": "2026-12-02",
-    "total": 9,
+    "last_seen": "2026-12-06",
+    "total": 10,
     "countries": [
       "eg",
       "sa"
     ],
     "peak_traffic": 20000,
-    "category": "حوادث وقضايا"
+    "category": "شخصية"
   },
   "kalyn-ponga": {
     "slug": "kalyn-ponga",
@@ -253813,9 +253828,9 @@
         "category": "شخصية",
         "publishable": false,
         "headlines": [
-          "صراع الليغا.. هل بدأت تتحدد ملامح هوية البطل؟",
-          "الليغا أصبحت ” دوري الهواة ” .. برشلونة يضيق الخناق على ريال مدريد",
-          "رافينيا يسجل هدفه رقم 100 مع برشلونة ويقوده لعبور سلتا فيغو"
+          "أتلتيك بيلباو ضد الريال.. استمرار غياب كوناتي وعودة إندريك لقائمة الملكي",
+          "مورينيو لم يكن يتوقعها.. تيرزيتش يفاجئ البرتغالي قبل مواجهة ريال مدريد!",
+          "عودة سريعة إلى الباسك.. ماذا ينتظر ريال مدريد في الجولة 15 من الدوري الإسباني؟"
         ]
       }
     ],
@@ -471850,9 +471865,9 @@
         "category": "رياضة",
         "publishable": false,
         "headlines": [
-          "Pistons' Cade Cunningham ruled out for NBA Cup game vs. Celtics",
-          "Boston Celtics (14-8) at Detroit Pistons (14-7) Game #23, Play-In Quarterfinals 12/5/26",
-          "Polymarket Promo Code SIBONUS: Get $25 Bonus for Celtics vs. Pistons NBA Cup"
+          "Celtics 117-103 Pistons (Dec 5, 2026) Game Recap",
+          "Jayson Tatum drops 27 points, 6 rebounds and 6 assists vs. Detroit Pistons",
+          "JB Bickerstaff said they're not worried about Cade …"
         ]
       }
     ],
@@ -599466,14 +599481,30 @@
           "Ja Morant suffers hamstring injury Thursday",
           "Ja Morant Injured in Revenge Game vs. Grizzlies, Box Score Stats, Highlights for Dame, Cam Boozer"
         ]
+      },
+      {
+        "key": "2026-12-05|world",
+        "date": "2026-12-05",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "10000+",
+        "traffic_num": 10000,
+        "category": "رياضة",
+        "publishable": true,
+        "headlines": [
+          "Boston Celtics vs Detroit Pistons Dec 5, 2026 Box Scores",
+          "Boston Celtics vs Atlanta Hawks Dec 8, 2026 Game Summary",
+          "LIVE | Celtics 4, Pistons 0"
+        ]
       }
     ],
-    "last_seen": "2026-10-30",
-    "total": 1,
+    "last_seen": "2026-12-05",
+    "total": 2,
     "countries": [
-      "sa"
+      "sa",
+      "world"
     ],
-    "peak_traffic": 200,
+    "peak_traffic": 10000,
     "category": "رياضة"
   },
   "alphabet-stock-drop-500-billion": {
@@ -616012,10 +616043,25 @@
           "‘Thank you, Canada:’ American anthem singer performs perfect ‘O Canada’ at Maple Leafs game",
           "The US singer who botched “O, Canada” got a do-over at Scotiabank Arena"
         ]
+      },
+      {
+        "key": "2026-12-05|world",
+        "date": "2026-12-05",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "5000+",
+        "traffic_num": 5000,
+        "category": "فن ومشاهير",
+        "publishable": false,
+        "headlines": [
+          "Billie Holiday Receives Posthumous Pardon From Trump",
+          "Trump pardons jazz singer Billie Holiday, dozens of others",
+          "Donald Trump posthumously pardons jazz great Billie Holiday"
+        ]
       }
     ],
-    "last_seen": "2026-12-01",
-    "total": 2,
+    "last_seen": "2026-12-05",
+    "total": 3,
     "countries": [
       "world"
     ],
@@ -623421,15 +623467,30 @@
           "7 way-too-early trade candidates to monitor for Heat",
           "LeBron makes first visit to Memphis with 76ers: Preview, Starters, Injuries, How to Watch"
         ]
+      },
+      {
+        "key": "2026-12-05|world",
+        "date": "2026-12-05",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Cam Spencer fined $25K for booting water bottle into stands after Grizzlies' loss",
+          "NBA Roundup: Grizzlies Star Hit With $25K Fine, 76ers Star's Career High Night, Luka Doncic’s NSFW Clash With Zion & More",
+          "Grizzlies' Cam Spencer fined $25K for kicking water bottle into stands"
+        ]
       }
     ],
-    "last_seen": "2026-12-01",
-    "total": 3,
+    "last_seen": "2026-12-05",
+    "total": 4,
     "countries": [
       "world"
     ],
     "peak_traffic": 500,
-    "category": "عام"
+    "category": "رياضة"
   },
   "blaise-taylor": {
     "slug": "blaise-taylor",
@@ -647784,9 +647845,9 @@
         "category": "حوادث وقضايا",
         "publishable": false,
         "headlines": [
-          "Olivia Munn Shares the 1 Question She Asked Every Doctor During Breast Cancer Treatment",
-          "Olivia Munn Shares the Crucial Question She Asks Doctors amid Her Breast Cancer Treatment Journey",
-          "John Mulaney and Olivia Munn Made One Hilarious Elf on the Shelf Mistake—and Parents Are Warning Them"
+          "Olivia Munn and John Mulaney Share a Peek at Their First Elf on the Shelf Creation",
+          "Olivia Munn Shares a Sweet Glimpse Inside Her Family Home",
+          "Olivia Munn Balances Family Life With Breast Cancer Advocacy"
         ]
       }
     ],
@@ -674920,14 +674981,14 @@
         "date": "2026-12-06",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "500+",
-        "traffic_num": 500,
+        "traffic": "1000+",
+        "traffic_num": 1000,
         "category": "شخصية",
         "publishable": false,
         "headlines": [
           "احتياطي تونس من النقد الأجنبي يهبط إلى أدنى مستوى منذ سنوات",
           "احتياطي تونس يغطي واردات ٨٦ يومًا بعدما كان يكفي ١٠٤ أيام",
-          "إحتياطي تونس من العملة الصعبة عند 86 يوم توريد.. وماذا تكشف أرقام البنك المركزي؟"
+          "عجز لم يسبق له مثيل..احتياطي نقد دولة عربية يكفي 86 يوماً"
         ]
       }
     ],
@@ -674937,7 +674998,7 @@
       "eg",
       "sa"
     ],
-    "peak_traffic": 500,
+    "peak_traffic": 1000,
     "category": "شخصية"
   },
   "milan-vs-ferencváros": {
@@ -689951,15 +690012,30 @@
           "Donovan Clingan posts 11 rebounds in win",
           "Trail Blazers' Donovan Clingan: Records double-double in win"
         ]
+      },
+      {
+        "key": "2026-12-05|world",
+        "date": "2026-12-05",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Put a Player in the Target for Trail Blazers Trade Analysis",
+          "Anthony Davis headlines 3 trade targets to fix Blazers' frontcourt",
+          "Opinion: Trail Blazers show trade interest, but Dundon will ruin it"
+        ]
       }
     ],
-    "last_seen": "2026-11-21",
-    "total": 3,
+    "last_seen": "2026-12-05",
+    "total": 4,
     "countries": [
       "world"
     ],
-    "peak_traffic": 500,
-    "category": "عام"
+    "peak_traffic": 1000,
+    "category": "رياضة"
   },
   "scoot-henderson": {
     "slug": "scoot-henderson",
@@ -690055,15 +690131,30 @@
           "Trail Blazers' Scoot Henderson: Posts 18 points in victory",
           "Scoot Henderson with the dunk"
         ]
+      },
+      {
+        "key": "2026-12-05|world",
+        "date": "2026-12-05",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Scoot Henderson is playing his way into Blazers' future at Shaedon Sharpe's expense",
+          "Trail Blazers' See Scott Henderson Receive Condemning NBA-Wide Criticism",
+          "Highlights From Scoot Henderson 26-Point Game"
+        ]
       }
     ],
-    "last_seen": "2026-12-03",
-    "total": 6,
+    "last_seen": "2026-12-05",
+    "total": 7,
     "countries": [
       "world"
     ],
     "peak_traffic": 500,
-    "category": "عام"
+    "category": "رياضة"
   },
   "angelina-jolie": {
     "slug": "angelina-jolie",
@@ -755263,14 +755354,29 @@
           "Gina Rinehart, Frank Lowy, Anthony Pratt and the other billionaires in line to pay the new private jet tax",
           "Labor wins Greens support for trust changes in exchange for scrapping jet fuel subsidies for the wealthy"
         ]
+      },
+      {
+        "key": "2026-12-05|world",
+        "date": "2026-12-05",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "Liz Weston: How can I help my survivors avoid long waits to access my accounts?",
+          "They'll Pay a Lawyer $3,000 for a Living Trust So the Kids Can Skip Probate. If the Deed to the House Is Never Retitled Into the Trust, the House Can Still End Up in Probate",
+          "How Trust Can Be Earned in Digital Spaces"
+        ]
       }
     ],
-    "last_seen": "2026-11-26",
-    "total": 2,
+    "last_seen": "2026-12-05",
+    "total": 3,
     "countries": [
       "world"
     ],
-    "peak_traffic": 100,
+    "peak_traffic": 500,
     "category": "عام"
   },
   "laurence-fishburne": {
@@ -964639,8 +964745,8 @@
         "category": "شخصية",
         "publishable": false,
         "headlines": [
+          "حسام البدري يقود أهلي طرابلس للفوز على الجيش الملكي بثنائية في الكونفدرالية",
           "بقيادة البدري وبصمة ماييلي.. أهلي طرابلس يفوز على الجيش الملكي في الكونفدرالية",
-          "أهلي طرابلس يستهدف الفوز العاشر تواليًا مع حسام البدري أمام الجيش الملكي",
           "الأهلي طرابلس يواصل التألق وينتصر على الجيش الملكي"
         ]
       }
@@ -966227,10 +966333,10 @@
         "date": "2026-12-06",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "1000+",
-        "traffic_num": 1000,
+        "traffic": "2000+",
+        "traffic_num": 2000,
         "category": "رياضة",
-        "publishable": false,
+        "publishable": true,
         "headlines": [
           "ICC Men's Cricket World Cup Qualifier Playoff - All the squads",
           "Nepal need to defend 158 against Italy",
@@ -966243,7 +966349,7 @@
     "countries": [
       "sa"
     ],
-    "peak_traffic": 1000,
+    "peak_traffic": 2000,
     "category": "رياضة"
   },
   "auckland-lotto-powerball-30-million-winner": {
@@ -966459,13 +966565,13 @@
         "date": "2026-12-06",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "500+",
-        "traffic_num": 500,
+        "traffic": "200+",
+        "traffic_num": 200,
         "category": "عام",
         "publishable": false,
         "headlines": [
-          "Coalition launches military operation against Houthis amid escalating hostilities",
           "GCC Secretary-General Condemns Houthi Attack on Farasan Port",
+          "Coalition: Air defenses destroy Houthi drones targeting Riyadh",
           "Houthi ballistic missile strikes Farasan Port, causing limited damage"
         ]
       }
@@ -966475,7 +966581,152 @@
     "countries": [
       "sa"
     ],
-    "peak_traffic": 500,
+    "peak_traffic": 200,
     "category": "عام"
+  },
+  "vergil-ortiz": {
+    "slug": "vergil-ortiz",
+    "name": "vergil ortiz",
+    "first_seen": "2026-12-05",
+    "appearances": [
+      {
+        "key": "2026-12-05|world",
+        "date": "2026-12-05",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "Vergil Ortiz blames Jermell Charlo for fight not happening",
+          "Vergil Ortiz Blames Charlo for Fight Delay",
+          "Vergil Ortiz Jr on Potentially Facing Jermell Charlo: ‘Ive been Trying to Fight Him Forever’"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-05",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 2000,
+    "category": "عام"
+  },
+  "cherry-creek-football": {
+    "slug": "cherry-creek-football",
+    "name": "cherry creek football",
+    "first_seen": "2026-12-05",
+    "appearances": [
+      {
+        "key": "2026-12-05|world",
+        "date": "2026-12-05",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Valor Christian Varsity Football vs. Cherry Creek",
+          "Valor Christian vs. Cherry Creek Live Updates: Colorado High School Football",
+          "Cherry Creek Bruins CHSAA Class 5A high school football state championship Live updates"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-05",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 500,
+    "category": "رياضة"
+  },
+  "co-state-vs-colorado": {
+    "slug": "co-state-vs-colorado",
+    "name": "co state vs colorado",
+    "first_seen": "2026-12-05",
+    "appearances": [
+      {
+        "key": "2026-12-05|world",
+        "date": "2026-12-05",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "حوادث وقضايا",
+        "publishable": false,
+        "headlines": [
+          "Jim Mora sues Colorado State, alleges school used false claims to fire him",
+          "Keeler: Jim Mora lawsuit makes CSU Rams football job look radioactive. Tony Frank explains why he blew it up.",
+          "‘Sham investigation’: Fired CSU coach Jim Mora accuses school of manufacturing narrative in lawsuit"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-05",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 200,
+    "category": "حوادث وقضايا"
+  },
+  "illinois-volleyball": {
+    "slug": "illinois-volleyball",
+    "name": "illinois volleyball",
+    "first_seen": "2026-12-05",
+    "appearances": [
+      {
+        "key": "2026-12-05|world",
+        "date": "2026-12-05",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Illinois Cruises to NCAA Tournament First-Round Sweep Over Colorado",
+          "Fayetteville native Phelan helps Illinois reach NCAA volleyball tournament",
+          "Aguayo helps Illinois sweep Colorado in NCAA tournament opener"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-05",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 200,
+    "category": "رياضة"
+  },
+  "يزيد-الراجحي": {
+    "slug": "يزيد-الراجحي",
+    "name": "يزيد الراجحي",
+    "first_seen": "2026-12-06",
+    "appearances": [
+      {
+        "key": "2026-12-06|sa",
+        "date": "2026-12-06",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "شخصية",
+        "publishable": false,
+        "headlines": [
+          "رياضي / العطية يحسم لقب بطولة السعودية تويوتا للباها 2026 من بوابة القصيم",
+          "فهد العنزي يختتم مشاركته في رالي القصيم ويستعد لرالي حائل",
+          "يزيد الراجحي… هل أخفق في إدارة السباق والخسارة؟"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-06",
+    "total": 1,
+    "countries": [
+      "sa"
+    ],
+    "peak_traffic": 100,
+    "category": "شخصية"
   }
 }

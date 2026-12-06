@@ -6504,14 +6504,14 @@
         "date": "2026-12-06",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "+300",
-        "traffic_num": 300,
+        "traffic": "20000+",
+        "traffic_num": 20000,
         "category": "طقس",
-        "publishable": false,
+        "publishable": true,
         "headlines": [
-          "أمطار رعدية على 3 مناطق.. ورياح مثيرة للأتربة والغبار في الشرقية والرياض ونجران",
-          "الأرصاد: أمطار رعدية وبرد ورياح مثيرة للغبار على مرتفعات 5 مناطق تمتد إلى القصيم والرياض والشرقية",
-          "بيئي / حالة الطقس المتوقعة اليوم في المملكة"
+          "«الأرصاد»: أمطار رعدية على 8 مناطق وضباب على 12",
+          "تستمر حتى الإثنين.. القنصلية السعودية في إسطنبول تحذّر من طقس بارد وثلوج",
+          "طقس السعودية غدًا الأحد 6 ديسمبر: أمطار رعدية وسيول على مكة وجازان وإنذار برتقالي"
         ]
       }
     ],
@@ -17794,16 +17794,31 @@
           "349 قتيلًا في مالي.. خسائر روسية أكبر مما كان معلنًا في صفوف فاغنر والفيلق الأفريقي",
           "تسريب روسي يكشف حصيلة قتلى فاجنر والفيلق الإفريقي في مالي"
         ]
+      },
+      {
+        "key": "2026-12-06|sa",
+        "date": "2026-12-06",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "شخصية",
+        "publishable": false,
+        "headlines": [
+          "بيئي / \"الأرصاد\": موجة ضباب كثيف ورياح شديدة على المنطقة الشرقية",
+          "الأرصاد: أمطار رعدية وبرد ورياح مثيرة للغبار على مرتفعات 5 مناطق تمتد إلى القصيم والرياض والشرقية",
+          "أمطار رعدية ورياح نشطة مرتفعات جازان وعسير والباحة ومكة والمدينة"
+        ]
       }
     ],
-    "last_seen": "2026-11-26",
-    "total": 12,
+    "last_seen": "2026-12-06",
+    "total": 13,
     "countries": [
       "eg",
       "sa"
     ],
     "peak_traffic": 10000,
-    "category": "حوادث وقضايا"
+    "category": "شخصية"
   },
   "وقود": {
     "slug": "وقود",
@@ -22326,11 +22341,27 @@
           "Bill Gates warns AI is 'powerful enough to drive events that cause a billion deaths'",
           "Bill Gates warns that AI is powerful enough to cause 'a billion deaths'"
         ]
+      },
+      {
+        "key": "2026-12-06|eg",
+        "date": "2026-12-06",
+        "country": "eg",
+        "country_name": "مصر",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "تقنية",
+        "publishable": false,
+        "headlines": [
+          "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "Inside the ‘horrible game of telephone’ that set off panic on AI and encryption",
+          "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems"
+        ]
       }
     ],
-    "last_seen": "2026-09-25",
-    "total": 1,
+    "last_seen": "2026-12-06",
+    "total": 2,
     "countries": [
+      "eg",
       "world"
     ],
     "peak_traffic": 100,
@@ -168398,14 +168429,14 @@
         "date": "2026-12-06",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "200+",
-        "traffic_num": 200,
+        "traffic": "500+",
+        "traffic_num": 500,
         "category": "شخصية",
         "publishable": false,
         "headlines": [
-          "المنخفض الجوي يفاقم معاناة طلبة قطاع غزة",
-          "بعد تضرر 103 آلاف خيمة و36 ألف أسرة.. غزة ترفع الجاهزية لمنخفض جديد",
-          "المنخفض الجوي يحاصر آلاف النازحين في غزة وسط نقص مستلزمات الإيواء"
+          "استراحة جوية لساعات.. هذا ما ينتظرنا اعتباراً من الغد",
+          "عاصفة ثلجية.. سلسلة منخفضات قطبية تضرب لبنان والحرارة 4 تحت الصفر",
+          "انحناء الظهر: معركة مع كلفة العلاج ووزارة الصحة تحلّ المعضلة -..."
         ]
       }
     ],
@@ -180995,15 +181026,30 @@
           "“Bout To Be Trouble Down the Stretch”: Ryan Clark Warns NFL Teams About Patrick Mahomes With “Real Old School” Chiefs QB Back",
           "‘Taylor Swift is happier’ – Russell Wilson shares his thoughts on Chiefs amid Patrick Mahomes’ form"
         ]
+      },
+      {
+        "key": "2026-12-05|world",
+        "date": "2026-12-05",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "Renck: Sign Aaron Rodgers? Stop. But Broncos must end Bo Nix’s regression or exit early in postseason.",
+          "Russell Wilson Admitted Something About Bo Nix That Everybody Missed",
+          "Dianna Russini Spills the Truth About Aaron Rodgers Joining the Denver Broncos"
+        ]
       }
     ],
-    "last_seen": "2026-11-26",
-    "total": 5,
+    "last_seen": "2026-12-05",
+    "total": 6,
     "countries": [
       "world"
     ],
     "peak_traffic": 5000,
-    "category": "رياضة"
+    "category": "عام"
   },
   "marshalls-season-2": {
     "slug": "marshalls-season-2",
@@ -253828,9 +253874,9 @@
         "category": "شخصية",
         "publishable": false,
         "headlines": [
-          "أتلتيك بيلباو ضد الريال.. استمرار غياب كوناتي وعودة إندريك لقائمة الملكي",
-          "مورينيو لم يكن يتوقعها.. تيرزيتش يفاجئ البرتغالي قبل مواجهة ريال مدريد!",
-          "عودة سريعة إلى الباسك.. ماذا ينتظر ريال مدريد في الجولة 15 من الدوري الإسباني؟"
+          "مورينيو بطل الحكاية.. ريال مدريد يواجه أتلتيك بيلباو بسلاح التاريخ الليلة",
+          "عودة سريعة إلى الباسك.. ماذا ينتظر ريال مدريد في الجولة 15 من الدوري الإسباني؟",
+          "عودة بيلينجهام.. مورينيو يعلن قائمة ريال مدريد لمواجهة أتلتيك بلباو بالليجا"
         ]
       }
     ],
@@ -263964,10 +264010,25 @@
           "Anya Taylor-Joy says she went mute after Meeting Ian McKellen on The Lord Of The Rings: The Hunt for Goll",
           "Anya Taylor-Joy recalls going silent when Ian McKellen appeared as Gandalf on set"
         ]
+      },
+      {
+        "key": "2026-12-05|world",
+        "date": "2026-12-05",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "Zendaya Wore 2 Custom Looks at the ‘Dune: Part Three’ L.A. Premiere",
+          "‘Dune: Part Three’ Berlin Premiere Photos: Zendaya, Anya Taylor-Joy, Timothée Chalamet, Florence Pugh & More",
+          "Zendaya Ditches Her Pants While Posing in Nothing but Thigh-High Leather Boots and Edgy Black Jacket"
+        ]
       }
     ],
-    "last_seen": "2026-11-24",
-    "total": 3,
+    "last_seen": "2026-12-05",
+    "total": 4,
     "countries": [
       "world"
     ],
@@ -309774,10 +309835,25 @@
           "مؤسسة بينالي الدرعية تعلن إطلاق منصة \"صُنّاع جاكس\" الثقافية",
           "بشير السرحاني يستعد لتصوير فيلم وثائقي في وادي رم بالأردن.. تجربة سينمائية تستكشف سحر الطبيعة والتاريخ"
         ]
+      },
+      {
+        "key": "2026-12-06|sa",
+        "date": "2026-12-06",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "category": "شخصية",
+        "publishable": true,
+        "headlines": [
+          "حضر رئيس الوزراء الحفل الذي تم خلاله الإعلان عن 3 منصات استراتيجية للبنية التحتية الرقمية.",
+          "تم إطلاق ثلاث منصات لتمكين الناس من تبادل البيانات وتتبع أصل البضائع.",
+          "تُساهم إدارة البيانات الآمنة والفعالة في خلق زخم جديد لتطوير الاقتصاد الرقمي والمجتمع الرقمي."
+        ]
       }
     ],
-    "last_seen": "2026-11-30",
-    "total": 13,
+    "last_seen": "2026-12-06",
+    "total": 14,
     "countries": [
       "sa"
     ],
@@ -311153,10 +311229,25 @@
           "هيئة السوق المالية توافق على تقديم \"كناوف إنترناشيونال\" عرضا إلزاميا لمساهمي \"المتحدة للصناعات التعدينية\"",
           "هيئة السوق تُوافق على تقديم شركة كناوف عرضاً إلزامياً لشراء أسهم المتحدة للتعدين المتبقية"
         ]
+      },
+      {
+        "key": "2026-12-06|sa",
+        "date": "2026-12-06",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "شخصية",
+        "publishable": false,
+        "headlines": [
+          "عام / 6 ملايين ساعة تطوعية تحققها مؤسسة تكافل الخيرية بمشاركة أكثر من 55 ألف معلم ومعلمة",
+          "«الشؤون الإسلامية» تتيح أكثر من 425 ألف فرصة تطوعية",
+          "عطاء سعودي يتجاوز الحدود.. 85,144 متطوعًا ومتطوعة يزرعون الأمل في 61 دولة"
+        ]
       }
     ],
-    "last_seen": "2026-12-01",
-    "total": 3,
+    "last_seen": "2026-12-06",
+    "total": 4,
     "countries": [
       "sa"
     ],
@@ -333099,10 +333190,25 @@
           "سيارته دارت 360 درجة.. عادل حقي يكشف تفاصيل نجاته من حادث",
           "لحظات رعب على دائري المعادي.. عادل حقي يروي تفاصيل نجاته من حادث كاد ينهي حياته"
         ]
+      },
+      {
+        "key": "2026-12-06|sa",
+        "date": "2026-12-06",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "حوادث وقضايا",
+        "publishable": false,
+        "headlines": [
+          "مصرع شخص وإصابة آخر إثر تصادم تريلا بدراجة نارية في المنوفية",
+          "مصرع شخصين من عائلة واحدة بحادث تصادم سيارة نقل بدراجة نارية فى المنوفية",
+          "«لحق بشقيقه».. وفاة مصطفى وعبدالفتاح حنطور في حادث كوبري زاوية الناعورة بالمنوفية"
+        ]
       }
     ],
-    "last_seen": "2026-12-02",
-    "total": 9,
+    "last_seen": "2026-12-06",
+    "total": 10,
     "countries": [
       "eg",
       "sa"
@@ -334011,14 +334117,14 @@
         "date": "2026-12-06",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "100+",
-        "traffic_num": 100,
+        "traffic": "200+",
+        "traffic_num": 200,
         "category": "فضول عام",
         "publishable": false,
         "headlines": [
           "EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say",
           "Chinese satellite offers clues to Beijing’s space weapons ambitions",
-          "China tested a space-based interceptor: Report"
+          "China tested a new space weapon, Pentagon says"
         ]
       }
     ],
@@ -368000,10 +368106,25 @@
           "Game Preview - LAK vs. VGK",
           "Projected Lineups: Kings vs. Golden Knights – Laviolette Thoughts, Pregame Notes, and How to Watch"
         ]
+      },
+      {
+        "key": "2026-12-05|world",
+        "date": "2026-12-05",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Mammoth at Kings projected lineups",
+          "12/5 Preview - Kings Straddling The Comeback Line + \"Speed & Attitude\", Turcotte & Forsberg In, 31 On First Win",
+          "Utah Mammoth vs Los Angeles Kings Prediction, Picks & Odds | 05 Dec 2026"
+        ]
       }
     ],
-    "last_seen": "2026-12-02",
-    "total": 3,
+    "last_seen": "2026-12-05",
+    "total": 4,
     "countries": [
       "world"
     ],
@@ -471865,8 +471986,8 @@
         "category": "رياضة",
         "publishable": false,
         "headlines": [
-          "Celtics 117-103 Pistons (Dec 5, 2026) Game Recap",
-          "Jayson Tatum drops 27 points, 6 rebounds and 6 assists vs. Detroit Pistons",
+          "Pistons' Cade Cunningham ruled out for NBA Cup game vs. Celtics",
+          "Jayson Tatum scores game-high 27 points vs. DET",
           "JB Bickerstaff said they're not worried about Cade …"
         ]
       }
@@ -492909,15 +493030,30 @@
           "Micah Potter (illness) listed questionable for Wednesday",
           "Micah Potter Injury: Questionable for Wednesday"
         ]
+      },
+      {
+        "key": "2026-12-05|world",
+        "date": "2026-12-05",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Trail Blazers 118-109 Jazz (Dec 3, 2026) Game Recap",
+          "Game Recap: Trail Blazers 118, Jazz 109 (Dec. 3)",
+          "The 3 big takeaways from the Blazers' absurd win over the Jazz"
+        ]
       }
     ],
-    "last_seen": "2026-10-21",
-    "total": 1,
+    "last_seen": "2026-12-05",
+    "total": 2,
     "countries": [
       "world"
     ],
     "peak_traffic": 200,
-    "category": "عام"
+    "category": "رياضة"
   },
   "darius-acuff-jr": {
     "slug": "darius-acuff-jr",
@@ -550168,10 +550304,25 @@
           "Paul Reed is already vindicating Pistons for polarizing Isaiah Stewart trade",
           "Memphis Grizzlies vs Portland Trail Blazers Oct 29, 2026 Game Summary"
         ]
+      },
+      {
+        "key": "2026-12-05|world",
+        "date": "2026-12-05",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Isaiah Stewart's return to face Detroit Pistons highlights the imprint he left",
+          "Pistons spoil Isaiah Stewart’s emotional return in win vs. Grizzlies",
+          "Jalen Duren will have to wait for his chance to fight Isaiah Stewart"
+        ]
       }
     ],
-    "last_seen": "2026-10-31",
-    "total": 2,
+    "last_seen": "2026-12-05",
+    "total": 3,
     "countries": [
       "world"
     ],
@@ -599487,14 +599638,14 @@
         "date": "2026-12-05",
         "country": "world",
         "country_name": "عالمي (Worldwide)",
-        "traffic": "10000+",
-        "traffic_num": 10000,
+        "traffic": "+15000",
+        "traffic_num": 15000,
         "category": "رياضة",
         "publishable": true,
         "headlines": [
           "Boston Celtics vs Detroit Pistons Dec 5, 2026 Box Scores",
-          "Boston Celtics vs Atlanta Hawks Dec 8, 2026 Game Summary",
-          "LIVE | Celtics 4, Pistons 0"
+          "LIVE | Celtics 4, Pistons 0",
+          "LIVE | Grizzlies 29, Trail Blazers 28"
         ]
       }
     ],
@@ -599504,7 +599655,7 @@
       "sa",
       "world"
     ],
-    "peak_traffic": 10000,
+    "peak_traffic": 15000,
     "category": "رياضة"
   },
   "alphabet-stock-drop-500-billion": {
@@ -674981,14 +675132,14 @@
         "date": "2026-12-06",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "1000+",
-        "traffic_num": 1000,
+        "traffic": "2000+",
+        "traffic_num": 2000,
         "category": "شخصية",
         "publishable": false,
         "headlines": [
           "احتياطي تونس من النقد الأجنبي يهبط إلى أدنى مستوى منذ سنوات",
-          "احتياطي تونس يغطي واردات ٨٦ يومًا بعدما كان يكفي ١٠٤ أيام",
-          "عجز لم يسبق له مثيل..احتياطي نقد دولة عربية يكفي 86 يوماً"
+          "عجز لم يسبق له مثيل..احتياطي نقد دولة عربية يكفي 86 يوماً",
+          "احتياطي تونس يغطي واردات ٨٦ يومًا بعدما كان يكفي ١٠٤ أيام"
         ]
       }
     ],
@@ -674998,7 +675149,7 @@
       "eg",
       "sa"
     ],
-    "peak_traffic": 1000,
+    "peak_traffic": 2000,
     "category": "شخصية"
   },
   "milan-vs-ferencváros": {
@@ -800111,7 +800262,7 @@
   },
   "the-hunger-games-sunrise-on-the-reaping": {
     "slug": "the-hunger-games-sunrise-on-the-reaping",
-    "name": "the hunger games: sunrise on the reaping",
+    "name": "the hunger games sunrise on the reaping",
     "first_seen": "2026-11-17",
     "appearances": [
       {
@@ -800158,16 +800309,31 @@
           "Weekend Preview: HUNGER GAMES Headed for Three-Peat at #1",
           "'Hunger Games' feasts at lackluster Thanksgiving box office"
         ]
+      },
+      {
+        "key": "2026-12-06|eg",
+        "date": "2026-12-06",
+        "country": "eg",
+        "country_name": "مصر",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "فن ومشاهير",
+        "publishable": false,
+        "headlines": [
+          "'Sunrise on the Reaping' Holds at No. 1, 'Violent Night 2' Follows",
+          "'Hunger Games' Leads Slow Box Office Weekend as 'Hexed,' 'Focker-in-Law' Take Steep Drops",
+          "Percy Daggs IV Almost Missed The Hunger Games. Now He's Ampert, and He's Thinking About Legacy. | INTERVIEW"
+        ]
       }
     ],
-    "last_seen": "2026-12-05",
-    "total": 3,
+    "last_seen": "2026-12-06",
+    "total": 4,
     "countries": [
       "eg",
       "world"
     ],
     "peak_traffic": 10000,
-    "category": "تقنية"
+    "category": "فن ومشاهير"
   },
   "playstation-plus-games": {
     "slug": "playstation-plus-games",
@@ -915735,10 +915901,25 @@
           "¿Cómo van las votaciones de La Mansión VIP hoy 29 de noviembre 2026?",
           "La Mansión VIP 2026: ¿Quiénes son las participantes que ya tienen su lugar en la gran final?"
         ]
+      },
+      {
+        "key": "2026-12-05|world",
+        "date": "2026-12-05",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "La Mansión VIP 2: así va la tabla de posiciones y quién está en el fondo hoy miércoles 2 de diciembre",
+          "¿Cómo van las votaciones de La Mansión VIP hoy 4 de diciembre 2026?",
+          "Filtran al posible cuarto eliminado de La Mansión VIP 2; ¿quién saldría?"
+        ]
       }
     ],
-    "last_seen": "2026-11-29",
-    "total": 1,
+    "last_seen": "2026-12-05",
+    "total": 2,
     "countries": [
       "world"
     ],
@@ -964745,8 +964926,8 @@
         "category": "شخصية",
         "publishable": false,
         "headlines": [
-          "حسام البدري يقود أهلي طرابلس للفوز على الجيش الملكي بثنائية في الكونفدرالية",
           "بقيادة البدري وبصمة ماييلي.. أهلي طرابلس يفوز على الجيش الملكي في الكونفدرالية",
+          "حسام البدري يكشف لـ في الجول\" سبب بكائه بعد الفوز على الجيش الملكي بالكونفدرالية",
           "الأهلي طرابلس يواصل التألق وينتصر على الجيش الملكي"
         ]
       }
@@ -966542,8 +966723,7 @@
         "publishable": false,
         "headlines": [
           "الجيش الأمريكي ينفذ حكم الإعدام بحق نضال حسن، فما هي قصة أول إعدام ينفّذ منذ عام 1961؟",
-          "(وسائط متعددة) الجيش الأمريكي ينفذ حكم الإعدام رميا بالرصاص بحق منفذ هجوم فورت هود عام 2009",
-          "أول تعليق من ترامب بعد إعدام نضال حسن رمياً بالرصاص"
+          "(وسائط متعددة) الجيش الأمريكي ينفذ حكم الإعدام رميا بالرصاص بحق منفذ هجوم فورت هود عام 2009"
         ]
       }
     ],
@@ -966572,7 +966752,7 @@
         "headlines": [
           "GCC Secretary-General Condemns Houthi Attack on Farasan Port",
           "Coalition: Air defenses destroy Houthi drones targeting Riyadh",
-          "Houthi ballistic missile strikes Farasan Port, causing limited damage"
+          "Coalition: Houthi Ballistic Missile Targets Pier at Farasan Port"
         ]
       }
     ],
@@ -966728,5 +966908,121 @@
     ],
     "peak_traffic": 100,
     "category": "شخصية"
+  },
+  "tornado-watch-arkansas": {
+    "slug": "tornado-watch-arkansas",
+    "name": "tornado watch arkansas",
+    "first_seen": "2026-12-05",
+    "appearances": [
+      {
+        "key": "2026-12-05|world",
+        "date": "2026-12-05",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "category": "طقس",
+        "publishable": false,
+        "headlines": [
+          "Arkansas Storm Team Alert Day Late Today & Overnight",
+          "SEVERE STORMS possible for parts of the ArkLaTex Saturday night",
+          "Severe storms possible this evening and overnight - KHBS"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-05",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 1000,
+    "category": "طقس"
+  },
+  "delisted-games": {
+    "slug": "delisted-games",
+    "name": "delisted games",
+    "first_seen": "2026-12-05",
+    "appearances": [
+      {
+        "key": "2026-12-05|world",
+        "date": "2026-12-05",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "Nine Xbox Delistings & Server Closures Are Planned For December 2026",
+          "Eight Xbox Delistings & Server Closures Are Planned For December 2026",
+          "These 15+ PS5 Games Will Be Delisted in December 2026"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-05",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 500,
+    "category": "عام"
+  },
+  "gonzaga-vs-ucla-prediction": {
+    "slug": "gonzaga-vs-ucla-prediction",
+    "name": "gonzaga vs ucla prediction",
+    "first_seen": "2026-12-05",
+    "appearances": [
+      {
+        "key": "2026-12-05|world",
+        "date": "2026-12-05",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "UCLA Men's Basketball: Gonzaga Preview",
+          "Gonzaga goes way back with emerging UCLA point guard Trent Perry | Key matchup",
+          "How to watch Gonzaga vs UCLA: Live stream NCAA Men’s College Basketball, TV channel"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-05",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 200,
+    "category": "رياضة"
+  },
+  "برينتفورد-مانشستر-سيتى": {
+    "slug": "برينتفورد-مانشستر-سيتى",
+    "name": "برينتفورد – مانشستر سيتى",
+    "first_seen": "2026-12-06",
+    "appearances": [
+      {
+        "key": "2026-12-06|eg",
+        "date": "2026-12-06",
+        "country": "eg",
+        "country_name": "مصر",
+        "traffic": "5000+",
+        "traffic_num": 5000,
+        "category": "رياضة",
+        "publishable": true,
+        "headlines": [
+          "بالفيديو.. مانشستر سيتي يتعثر بهدف هزلي قبل موقعة برشلونة",
+          "خطأ دفاعي يحرم سيتي من نقاط برنتفورد",
+          "برينتفورد ضد مان سيتي.. هالاند يقود هجوم السيتيزنز في الدوري الإنجليزي"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-06",
+    "total": 1,
+    "countries": [
+      "eg"
+    ],
+    "peak_traffic": 5000,
+    "category": "رياضة"
   }
 }

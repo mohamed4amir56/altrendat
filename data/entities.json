@@ -10838,11 +10838,11 @@
         "traffic": "+210200",
         "traffic_num": 210200,
         "category": "طقس",
-        "publishable": true,
+        "publishable": false,
         "headlines": [
-          "أمطار قد تمتد إلى القاهرة الثلاثاء وبرودة ليلية في أغلب أنحاء مصر",
-          "طقس مصر غدًا الأربعاء 9 ديسمبر.. القاهرة 17 درجة وأمطار على السواحل والشبورة صباحا",
-          "انخفاض درجات الحرارة.. طقس المنيا ومحافظات مصر غدًا الثلاثاء 8 ديسمبر 2026"
+          "حالة الطقس اليوم الثلاثاء 8 ديسمبر 2026.. أمطار غزيرة ورعدية",
+          "الأرصاد المصرية تحذر من أسبوع قاسٍ.. أمطار رعدية وحبات برد",
+          "الأرصاد: أجواء شديدة البرودة وفرص لسقوط الأمطار على هذه المناطق"
         ]
       }
     ],
@@ -11660,8 +11660,8 @@
         "category": "طقس",
         "publishable": true,
         "headlines": [
-          "أرصاد السعودية تحذر من درجات حرارة تلامس الصفر وما دونه بداية من الغد",
-          "الأرصاد: رياح نشطة على منطقة حائل تحدّ الرؤية إلى 3-5 كيلومترات حتى السادسة مساءً"
+          "السعودية.. الأرصاد تحذر من موجة باردة تبدأ الأربعاء ودرجات حرارة تصل إلى الصفر وما دونه",
+          "طقس السعودية اليوم.. أمطار رعدية ورياح مثيرة للأتربة في هذه المناطق"
         ]
       }
     ],
@@ -192809,15 +192809,30 @@
           "Angela Rippon Maintains Fitness at 82 Without Gym Workouts",
           "Boxer Aadam Hamed's Fitness Routine Leaves No Room For Switching Off"
         ]
+      },
+      {
+        "key": "2026-12-08|world",
+        "date": "2026-12-08",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "حوادث وقضايا",
+        "publishable": false,
+        "headlines": [
+          "Use this 20-minute rowing workout to improve your all-round fitness",
+          "Local fitness center joins global challenge to crush cancer",
+          "Mountainside Fitness to add 6 centers with wellness amenities in 2027"
+        ]
       }
     ],
-    "last_seen": "2026-12-07",
-    "total": 12,
+    "last_seen": "2026-12-08",
+    "total": 13,
     "countries": [
       "world"
     ],
     "peak_traffic": 2000,
-    "category": "عام"
+    "category": "حوادث وقضايا"
   },
   "iheart": {
     "slug": "iheart",
@@ -197839,8 +197854,8 @@
         "publishable": false,
         "headlines": [
           "Steve Sarkisian should bring in Mike McDaniel as a consultant",
-          "Steve Sarkisian should bring Mike McDaniel in as a consultant",
-          "Steve Sarkisian Doesn’t Hold Back on Texas Players Hitting the Transfer Portal"
+          "Texas Weighs Offensive Changes Ahead of Boise State Playoff",
+          "McDaniel Emerges as Potential Texas Consultant Before CFP"
         ]
       }
     ],
@@ -230099,10 +230114,25 @@
           "Oil Prices Retreat as Traders Assess Supply Outlook, Middle East Risks",
           "Oil prices inch up as tanker disruptions offset surplus supply outlook"
         ]
+      },
+      {
+        "key": "2026-12-08|world",
+        "date": "2026-12-08",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "اقتصاد",
+        "publishable": false,
+        "headlines": [
+          "Current price of oil as of December 7, 2026",
+          "AG Squawk AM 12/7/2026 with Jed Sidwell | The ICE is Trading LIVESTOCK",
+          "Brent Stuck in Tug of War. Forecast as of 02.12.2026"
+        ]
       }
     ],
-    "last_seen": "2026-11-20",
-    "total": 2,
+    "last_seen": "2026-12-08",
+    "total": 3,
     "countries": [
       "world"
     ],
@@ -267468,15 +267498,30 @@
           "Alcaraz reflects on past 24 hours after Nitto ATP Finals injury scare",
           "Medvedev advances to semifinals with win over Tiafoe, Alcaraz beats Cobolli at ATP Finals: Live updates and reaction"
         ]
+      },
+      {
+        "key": "2026-12-08|world",
+        "date": "2026-12-08",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Alexandra Eala's homecoming to the Philippines includes tennis with President Marcos and encouragement from pole vault great EJ Obiena",
+          "Alex Eala, Janice Tjen hope match opens doors for young talents",
+          "‘SEAsters’ duel poised to break Federer-Nadal attendance record of 51,954"
+        ]
       }
     ],
-    "last_seen": "2026-11-21",
-    "total": 3,
+    "last_seen": "2026-12-08",
+    "total": 4,
     "countries": [
       "world"
     ],
     "peak_traffic": 5000,
-    "category": "حوادث وقضايا"
+    "category": "رياضة"
   },
   "kia-tigers": {
     "slug": "kia-tigers",
@@ -316929,12 +316974,12 @@
         "country_name": "عالمي (Worldwide)",
         "traffic": "100+",
         "traffic_num": 100,
-        "category": "اقتصاد",
+        "category": "عام",
         "publishable": false,
         "headlines": [
-          "Foreign investors return to India but its economy faces fresh challenges",
-          "The Indian Stock Market Is Suddenly Hot Again. Money Could Keep Pouring In.",
-          "The case for a better bargain on AI investments in India"
+          "Semiconductors: India's chipmaking ambitions are taking off, but the real challenge is ahead",
+          "JEE aspirants, here's an engineering career option you may not have considered",
+          "‘I Told 45 Global CEOs: Teach Us’ - Ashwini Vaishnaw Reveals How India Cracked Semiconductors"
         ]
       }
     ],
@@ -316945,7 +316990,7 @@
       "world"
     ],
     "peak_traffic": 2000,
-    "category": "اقتصاد"
+    "category": "عام"
   },
   "sony-playstation": {
     "slug": "sony-playstation",
@@ -329075,7 +329120,7 @@
         "publishable": false,
         "headlines": [
           "الولايات المتحدة \"ليست في مرحلة عمليات قتالية كبرى\" مع إيران، وطهران تعلن احتراق أربع ناقلات نفط في هرمز",
-          "مصادر تكشف لـCNN عن \"تكليف\" قائد أمريكي لضباطه يعكس ارتباك استراتيجية ترامب تجاه إيران",
+          "\"كأنها مصفاة معطوبة\".. تسريبات تكشف حيرة واشنطن في حرب إيران",
           "مسؤولون: واشنطن خططت مؤخرا لعمليات واسعة ضد إيران ثم تراجعت"
         ]
       },
@@ -329084,14 +329129,14 @@
         "date": "2026-12-08",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "100+",
-        "traffic_num": 100,
+        "traffic": "200+",
+        "traffic_num": 200,
         "category": "شخصية",
         "publishable": false,
         "headlines": [
           "الولايات المتحدة \"ليست في مرحلة عمليات قتالية كبرى\" مع إيران، وطهران تعلن احتراق أربع ناقلات نفط في هرمز",
-          "مسؤولون: واشنطن خططت مؤخرا لعمليات واسعة ضد إيران ثم تراجعت",
-          "مصادر تكشف لـCNN عن \"تكليف\" قائد أمريكي لضباطه يعكس ارتباك استراتيجية ترامب تجاه إيران"
+          "\"كأنها مصفاة معطوبة\".. تسريبات تكشف حيرة واشنطن في حرب إيران",
+          "سي إن إن: القوات الأمريكية تراجعت عن تنفيذ عمليات واسعة ضد إيران في اللحظات الأخيرة"
         ]
       }
     ],
@@ -395573,9 +395618,9 @@
         "category": "شخصية",
         "publishable": false,
         "headlines": [
-          "محافظ بورسعيد يصدق على إيقاف تشغيل مخبز شهير بحى الشرق لوجود خطر على الصحة",
-          "«كانت في طريقها للمطاعم ومحال التيك أواي».. ضبط 180 كيلو مصنعات دجاج منتهية الصلاحية ببورسعيد (صور)",
-          "بورسعيد.. ضبط دجاج متبل غير صالح للاستهلاك الآدمي ولحوم ودواجن مجهولة المصدر"
+          "ضبط 7 أطنان دجاج نافق ومتعفن قبل وصولها إلى مصنع مصنعات لحوم ببني سويف",
+          "ضبط 1381 لتر سولار قبل البيع في السوق السوداء بالفيوم",
+          "ضبط 6 أطنان و450 كيلو حمص مجهول المصدر و500 علبة سجائر صيني في حملات تموينية بالفيوم"
         ]
       }
     ],
@@ -615381,9 +615426,9 @@
         "category": "رياضة",
         "publishable": false,
         "headlines": [
-          "Rick Carlisle, Tyrese Haliburton and Pascal Siakam Discuss Win vs Heat | Postgame Media Availability",
-          "Haliburton's 33 Points Lift Pacers Past Heat",
-          "HLs: Haliburton drops 33 on Heat in 21 minutes"
+          "Carlisle on Haliburton: ‘Great players change the geometry of the game’",
+          "Giannis-less Heat blown out by Pacers on another bad night for Miami’s defense. Takeaways",
+          "Haliburton's 33 Points Lift Pacers Past Heat"
         ]
       }
     ],
@@ -735659,8 +735704,8 @@
         "date": "2026-12-08",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "100+",
-        "traffic_num": 100,
+        "traffic": "200+",
+        "traffic_num": 200,
         "category": "شخصية",
         "publishable": false,
         "headlines": [
@@ -808013,8 +808058,8 @@
         "date": "2026-12-08",
         "country": "world",
         "country_name": "عالمي (Worldwide)",
-        "traffic": "2000+",
-        "traffic_num": 2000,
+        "traffic": "1000+",
+        "traffic_num": 1000,
         "category": "رياضة",
         "publishable": false,
         "headlines": [
@@ -832421,10 +832466,25 @@
           "How to Play SNDK Stock After Sandisk’s 8-for-1 Stock Split",
           "Sandisk Stocks Jump 6.29% Hours Before 8-for-1 Split Takes Effect"
         ]
+      },
+      {
+        "key": "2026-12-08|world",
+        "date": "2026-12-08",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "اقتصاد",
+        "publishable": false,
+        "headlines": [
+          "SanDisk (SNDK) Lost its Steam. Here’s What to Expect in The Next Few Months",
+          "Is Sandisk Stock a Buy Right Now?",
+          "Sandisk: A $94 Billion AI Reckoning Is Coming (NASDAQ:SNDK)"
+        ]
       }
     ],
-    "last_seen": "2026-11-20",
-    "total": 1,
+    "last_seen": "2026-12-08",
+    "total": 2,
     "countries": [
       "world"
     ],
@@ -964891,15 +964951,30 @@
           "متحور جديد لكورونا ينتشر في 18 دولة.. ما خطورته؟",
           "متحور كورونا الجديد \"بيريجوف\" ينتشر في 21 دولة.. ما مدى خطورته؟"
         ]
+      },
+      {
+        "key": "2026-12-08|sa",
+        "date": "2026-12-08",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "حوادث وقضايا",
+        "publishable": false,
+        "headlines": [
+          "#نشرة_الخليج | 🔹 تطمينات طبية بشأن متحور كورونا الجديد في السعودية 🔹",
+          "متحور جديد من كورونا.. انتشار متزايد وترقب عالمي",
+          "متحور جديد من فيروس كورونا ينتشر في أمريكا.. ما الذي نعرفه عنه؟"
+        ]
       }
     ],
-    "last_seen": "2026-12-05",
-    "total": 1,
+    "last_seen": "2026-12-08",
+    "total": 2,
     "countries": [
       "sa"
     ],
     "peak_traffic": 200,
-    "category": "شخصية"
+    "category": "حوادث وقضايا"
   },
   "joanna-page": {
     "slug": "joanna-page",
@@ -992910,8 +992985,8 @@
         "date": "2026-12-08",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "200+",
-        "traffic_num": 200,
+        "traffic": "100+",
+        "traffic_num": 100,
         "category": "شخصية",
         "publishable": false,
         "headlines": []
@@ -992922,7 +992997,7 @@
     "countries": [
       "sa"
     ],
-    "peak_traffic": 200,
+    "peak_traffic": 100,
     "category": "شخصية"
   },
   "drew-lock-injury": {
@@ -993645,14 +993720,14 @@
         "date": "2026-12-08",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "100+",
-        "traffic_num": 100,
+        "traffic": "200+",
+        "traffic_num": 200,
         "category": "شخصية",
         "publishable": false,
         "headlines": [
           "রেকো ডিক খনিতে হামলার জের! আফগানিস্তানে ফের পাকিস্তানের বিমান হানা, নিহত ৩, বাড়ছে দুই দেশের সংঘাত | Hindustan Times Bangla",
           "আফগানিস্তানের নিমরোজে পাকিস্তানের বিমান হামলায় ৩ নিরাপত্তাকর্মী নিহত: মাওলানা মুজাহিদ",
-          "বিএনপির সঙ্গে আজ সংলাপে বসছে ইসি"
+          "আফগানিস্তানে ফের হামলা পাকিস্তানি বাহিনীর! বালোচিস্তান লাগোয়া প্রদেশে আকাশপথে অভিযান, নিহত অন্তত তিন"
         ]
       }
     ],
@@ -993661,7 +993736,7 @@
     "countries": [
       "sa"
     ],
-    "peak_traffic": 100,
+    "peak_traffic": 200,
     "category": "شخصية"
   },
   "dj-vlad": {

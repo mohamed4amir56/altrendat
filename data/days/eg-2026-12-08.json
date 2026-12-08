@@ -4,7 +4,7 @@
   "name_en": "Egypt",
   "lang": "ar",
   "flag": "🇪🇬",
-  "generated_at": "2026-12-08T02:01:39.714752+00:00",
+  "generated_at": "2026-12-08T02:31:51.068673+00:00",
   "day": "2026-12-08",
   "trends": [
     {
@@ -43,7 +43,8 @@
           "og_title": "",
           "og_desc": "",
           "og_image": "",
-          "ok": false
+          "ok": false,
+          "error": "TimeoutError"
         },
         {
           "title": "فى اجتماع عاجل مع سفراء الدول الأعضاء بمجلس الأمن وبوروندى.. تحذير مصرى من أى تصعيد عسكرى أو محاولة للاعتداء على سيادة السودان",
@@ -366,11 +367,10 @@
           "url": "https://elpais.com/deportes/futbol/2026-12-07/el-sevilla-destroza-al-colista-malaga-y-pone-en-peligro-el-puesto-de-funes.html",
           "source": "EL PAÍS",
           "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgpA3Bv7QutHlK2kNDJGe9_shoNBdSpoSeKYnxs0tbntaLPtr5BIiYT_e0cnM",
-          "og_title": "",
-          "og_desc": "",
-          "og_image": "",
-          "ok": false,
-          "error": "HTTPError"
+          "og_title": "El Sevilla destroza al colista Málaga y pone en peligro el puesto de Funes",
+          "og_desc": "Los de Luis García se consolidan en zona europea y duro varapalo (6-1) para el debilísimo cuadro malaguista. “A veces los cambios son necesarios para revertir la situación”, afirmó el propio Funes",
+          "og_image": "https://imagenes.elpais.com/resizer/v2/UU3HQJXFL5N5THZOWYHAFUF7TE.jpg?auth=265e258d6c520d84f03573219b3cb5ec273b1db919c7cf61d39aa75d2a4dbbe8&width=1200",
+          "ok": true
         },
         {
           "title": "Vargas, feliz por su doblete y los puntos: \"Quiero hacer goles y dar asistencias siempre\"",

@@ -6735,7 +6735,7 @@
         "publishable": false,
         "headlines": [
           "الأرصاد تنبّه من رياح نشطة على منطقة حائل تخفض مدى الرؤية إلى 3 كيلومترات حتى الثامنة مساءً",
-          "الأرصاد تنبّه من رياح شديدة تصل إلى 59 كم/ساعة على جدة ورابغ والليث والقنفذة وبحرة حتى التاسعة مساءً"
+          "الأرصاد تنبّه من رياح شديدة السرعة وأتربة مثارة على المنطقة الشرقية حتى التاسعة مساءً"
         ]
       }
     ],
@@ -8447,8 +8447,8 @@
         "date": "2026-12-09",
         "country": "world",
         "country_name": "عالمي (Worldwide)",
-        "traffic": "10000+",
-        "traffic_num": 10000,
+        "traffic": "+10100",
+        "traffic_num": 10100,
         "category": "طقس",
         "publishable": true,
         "headlines": [
@@ -10939,14 +10939,14 @@
         "date": "2026-12-09",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "+210100",
-        "traffic_num": 210100,
+        "traffic": "+210000",
+        "traffic_num": 210000,
         "category": "طقس",
         "publishable": true,
         "headlines": [
-          "طقس مصر غدًا الخميس 10 ديسمبر.. القاهرة 18 درجة وأمطار على السواحل وشبورة كثيفة صباحا",
-          "انخفاض حاد في الحرارة ليلا.. تفاصيل طقس اليوم الأربعاء 9 ديسمبر 2026 والأيام المقبلة",
-          "جهزوا الملابس التقيلة.. الأرصاد تحذر من طقس الغد وتكشف درجات الحرارة في مصر"
+          "أجواء شديدة البرودة .. تحذير عاجل من الأرصاد بسبب حالة الطقس لهذا السبب",
+          "«الأرصاد»: طقس مائل للبرودة وفرص سقوط أمطار خفيفة إلى متوسطة اليوم الأربعاء",
+          "الأرصاد: انخفاض الحرارة لـ16 درجة بالقاهرة غدا.. وأمطار غزيرة تصل لحد السيول بشمال سيناء"
         ]
       }
     ],
@@ -12004,9 +12004,9 @@
         "category": "شخصية",
         "publishable": false,
         "headlines": [
-          "تراجع سعر الدولار مقابل الجنيه فى نهاية تعاملات اليوم الثلاثاء",
-          "سعر الدولار اليوم الثلاثاء 8 ديسمبر في البنوك",
-          "ما أسعار العملات في البنك المركزي المصري اليوم الثلاثاء 8-12-2026؟"
+          "سعر الأسمنت اليوم الأربعاء 9 ديسمبر 2026 في مصر",
+          "الأربعاء 9 ديسمبر 2026.. أسعار الحديد والأسمنت بالمصانع المحلية اليوم",
+          "أسعار الحديد والأسمنت اليوم الثلاثاء في مصر.. طن عز والاستثماري والأسمنت الرمادي بكام؟"
         ]
       }
     ],
@@ -23390,10 +23390,25 @@
           "الضريبة التكميلية في السعودية 2027.. من الشركات المشمولة وكيف تُحسب؟",
           "الضريبة التكميلية في السعودية.. ما الشركات المشمولة؟"
         ]
+      },
+      {
+        "key": "2026-12-09|eg",
+        "date": "2026-12-09",
+        "country": "eg",
+        "country_name": "مصر",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "شخصية",
+        "publishable": false,
+        "headlines": [
+          "Finance Ministry eyes sweeping tax overhaul that would cut NIS 30B worth of benefits",
+          "Finance Ministry panel proposes ending tax credits for parents and women",
+          "Israel eyes scrapping tax exemptions in sweeping economic overhaul"
+        ]
       }
     ],
-    "last_seen": "2026-11-29",
-    "total": 7,
+    "last_seen": "2026-12-09",
+    "total": 8,
     "countries": [
       "eg",
       "sa"
@@ -38418,10 +38433,25 @@
           "ASX to open in red following Wall Street rout",
           "Sharemarket dips but ends week higher despite risks"
         ]
+      },
+      {
+        "key": "2026-12-09|world",
+        "date": "2026-12-09",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "category": "اقتصاد",
+        "publishable": false,
+        "headlines": [
+          "Stock futures slip as traders await Fed interest rate decision: Live updates",
+          "Stock Market Today: Dow, S&P 500 and Nasdaq set to open lower ahead of Fed's interest-rate outlook and Nvidia’s filing deadline; Broadcom results on tap: live updates",
+          "Wall Street indexes advance as tech rebounds, investors await Fed decision"
+        ]
       }
     ],
-    "last_seen": "2026-11-06",
-    "total": 6,
+    "last_seen": "2026-12-09",
+    "total": 7,
     "countries": [
       "world"
     ],
@@ -60227,11 +60257,11 @@
         "traffic": "2000+",
         "traffic_num": 2000,
         "category": "سياسة",
-        "publishable": true,
+        "publishable": false,
         "headlines": [
-          "بفارق صوت واحد.. اتفاق ترمب النووي مع السعودية يتجاوز مجلس الشيوخ",
-          "\"الشيوخ\" الأمريكي يرفض مشروع قرار\"ديمقراطي\" يعارض الاتفاق النووي مع السعودية",
-          "مجلس الشيوخ الأمريكي يعرقل مسعى لوقف اتفاق ترامب النووي مع السعودية"
+          "النائبة الديموقراطية أوكاسيو-كورتيز تعلن ترشحها لمجلس الشيوخ",
+          "أوكاسيو-كورتيز تحظى بدعم ديمقراطي في مجلس الشيوخ لخلافة شومر عام 2028",
+          "من يقود الديمقراطيين في 2028 بعد تخلي أوكاسيو كورتيز؟"
         ]
       }
     ],
@@ -148990,8 +149020,8 @@
         "publishable": false,
         "headlines": [
           "سعر البنزين والسولار فى محطات تموين السيارات اليوم الأربعاء 9 ديسمبر 2026",
-          "أسعار المواد البترولية اليوم الأربعاء 9 ديسمبر 2026",
-          "سعر أنبوبة البوتاجاز للمنازل اليوم الاثنين «المنزلية» و«التجارية».. هل ارتفعت؟"
+          "قبل تموين سيارتك أو تغيير الأنبوبة.. اعرف القائمة الرسمية لـ أسعار البنزين والسولار والبوتاجاز اليوم",
+          "أسعار المواد البترولية اليوم الأربعاء 9 ديسمبر 2026"
         ]
       }
     ],
@@ -193855,15 +193885,30 @@
           "Panama City Fitness Center Joins Global Cancer Fundraising Challenge",
           "Panama City Fitness Center Joins Global Cancer Fundraising Challenge"
         ]
+      },
+      {
+        "key": "2026-12-09|world",
+        "date": "2026-12-09",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "RPT Athletic Club Set to Open New Luxury Fitness Club in West Hollywood",
+          "Mountainside Fitness to add 6 centers with wellness amenities in 2027",
+          "Mountainside Fitness to add 6 centers with wellness amenities in 2027"
+        ]
       }
     ],
-    "last_seen": "2026-12-08",
-    "total": 13,
+    "last_seen": "2026-12-09",
+    "total": 14,
     "countries": [
       "world"
     ],
     "peak_traffic": 2000,
-    "category": "حوادث وقضايا"
+    "category": "رياضة"
   },
   "iheart": {
     "slug": "iheart",
@@ -195361,10 +195406,25 @@
           "اليمن.. محور تعز يعلن شن 5 غارات على مواقع للحوثيين وارتفاع كبير في أعداد النازحين",
           "القوات المسلحة اليمنية تنفذ 1021 عملية استهداف ضد الحوثيين في إطار «فجر اليمن»"
         ]
+      },
+      {
+        "key": "2026-12-09|sa",
+        "date": "2026-12-09",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "شخصية",
+        "publishable": false,
+        "headlines": [
+          "\"فجر اليمن\".. ضربات ضد تجمعات الحوثي في جبهات تعز",
+          "القوات المسلحة اليمنية: تحييد 249 من قيادات وعناصر ميليشيا الحوثي في ضرباتنا الأخيرة",
+          "507 عملية استهداف للحوثيين خلال ساعات وتحييد 92 عنصراً في عملية «فجر اليمن»"
+        ]
       }
     ],
-    "last_seen": "2026-12-05",
-    "total": 5,
+    "last_seen": "2026-12-09",
+    "total": 6,
     "countries": [
       "sa"
     ],
@@ -211443,15 +211503,30 @@
           "AI is changing the labor market — even if it’s not killing jobs",
           "Veteran Workers Are the Winners in America’s AI Economy"
         ]
+      },
+      {
+        "key": "2026-12-09|world",
+        "date": "2026-12-09",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "تقنية",
+        "publishable": false,
+        "headlines": [
+          "Spotify cuts 5% of its jobs",
+          "An Update on December 2026 Organizational Changes",
+          "Spotify to Cut at Least 5% of Workforce in Reorganization"
+        ]
       }
     ],
-    "last_seen": "2026-12-08",
-    "total": 6,
+    "last_seen": "2026-12-09",
+    "total": 7,
     "countries": [
       "world"
     ],
     "peak_traffic": 10000,
-    "category": "حوادث وقضايا"
+    "category": "تقنية"
   },
   "cycling": {
     "slug": "cycling",
@@ -463154,10 +463229,25 @@
           "What to Watch for in Broadcom Earnings as AI Jitters Pressure Shares",
           "Broadcom Reports Dec. 9. History Says What the Stock Usually Does the Month After Its December Report."
         ]
+      },
+      {
+        "key": "2026-12-09|world",
+        "date": "2026-12-09",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "اقتصاد",
+        "publishable": false,
+        "headlines": [
+          "Broadcom Q4 Preview: Analysts Expect Nearly Double Sales And Profit — But Will The Stock Shake Off AI Industry Weakness?",
+          "Broadcom's Stock May Surge Following Quarterly Results This Week (NASDAQ:AVGO)",
+          "Want Nvidia Without the Drama? Consider Broadcom."
+        ]
       }
     ],
-    "last_seen": "2026-12-08",
-    "total": 6,
+    "last_seen": "2026-12-09",
+    "total": 7,
     "countries": [
       "world"
     ],
@@ -692083,7 +692173,7 @@
         "publishable": false,
         "headlines": [
           "قبل نوة الفيضة الصغرى.. استعدادات لمواجهة الأمطار وتجمعات المياه بالإسكندرية",
-          "حالة الطقس في الإسكندرية اليوم الأربعاء.. فرص أمطار ورياح نشطة",
+          "تحرك مكثف بالأحياء وشركات المرافق لمواجهة الأمطار في الإسكندرية",
           "أمطار متفاوتة الشدة وانخفاض درجات الحرارة بالإسكندرية"
         ]
       }
@@ -828895,15 +828985,30 @@
           "12-year-old charged in Brooklyn D train attack",
           "Boy, 12, charged with attempted murder in brutal, unprovoked NYC subway beatdown"
         ]
+      },
+      {
+        "key": "2026-12-09|world",
+        "date": "2026-12-09",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "دول وأماكن",
+        "publishable": false,
+        "headlines": [
+          "All aboard: Santa is making a stop at this New Bern train show",
+          "Two Deadly Train Attacks, Two Different Responses From Beijing",
+          "Footage shows old demonstration against Japan PM, not anti-China protest"
+        ]
       }
     ],
-    "last_seen": "2026-11-29",
-    "total": 3,
+    "last_seen": "2026-12-09",
+    "total": 4,
     "countries": [
       "world"
     ],
     "peak_traffic": 200,
-    "category": "حوادث وقضايا"
+    "category": "دول وأماكن"
   },
   "sun": {
     "slug": "sun",
@@ -876878,15 +876983,30 @@
           "Box Office: 'Jumanji: Open World' Eyes $45M+ As 'Doomsday' Heads to $300M+",
           "Jumanji: Open World Director Explains How The Sequel Honors Robin Williams' Original Movie"
         ]
+      },
+      {
+        "key": "2026-12-09|world",
+        "date": "2026-12-09",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "British-Iranian National Charged in UK With Spying for Tehran",
+          "Man charged with spying on UK Foreign Office staff for Iran",
+          "UK police charge man with spying on Foreign Office staff for Iran"
+        ]
       }
     ],
-    "last_seen": "2026-12-04",
-    "total": 4,
+    "last_seen": "2026-12-09",
+    "total": 5,
     "countries": [
       "world"
     ],
     "peak_traffic": 1000,
-    "category": "فن ومشاهير"
+    "category": "عام"
   },
   "horse": {
     "slug": "horse",
@@ -877333,10 +877453,25 @@
           "7,000 flickering mirrors set a giant disco ball in motion on miami beach",
           "A 27-foot disco ball lights up the beach for Miami Art Week"
         ]
+      },
+      {
+        "key": "2026-12-09|world",
+        "date": "2026-12-09",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "Reese Witherspoon Admits She Doesn’t Have an ‘Anti-Aging Secret’ but Reveals Her Yearly Cosmetic Treatment",
+          "Reese Witherspoon Shares Her Annual Laser Treatment for Melasma at 50",
+          "Reese Witherspoon, 50, reveals her ‘anti-aging secret’: Don’t look in the mirror"
+        ]
       }
     ],
-    "last_seen": "2026-12-02",
-    "total": 4,
+    "last_seen": "2026-12-09",
+    "total": 5,
     "countries": [
       "world"
     ],
@@ -921158,10 +921293,25 @@
           "Wave Rolls Past Maine to Sweep Daytona Beach Classic",
           "Maine women’s basketball falls to Tulane"
         ]
+      },
+      {
+        "key": "2026-12-09|world",
+        "date": "2026-12-09",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Meadowdale boys basketball steals win from Mountlake Terrace",
+          "HS Girls Basketball: Downingtown West pulls away in division opener",
+          "UW men pull away in second half to defeat Southern Utah"
+        ]
       }
     ],
-    "last_seen": "2026-11-29",
-    "total": 1,
+    "last_seen": "2026-12-09",
+    "total": 2,
     "countries": [
       "world"
     ],
@@ -1006037,7 +1006187,7 @@
         "headlines": [
           "San Antonio Spurs vs Memphis Grizzlies Dec 8, 2026 Game Summary",
           "Spurs 109-91 Grizzlies (Dec 8, 2026) Game Recap",
-          "Scotty Pippen Jr. reveals back injury he must manage"
+          "Licensable picture: Grizzlies' Zach Edey (14) goes for a layup as Spurs' Victor Wembanyama (1) guards him during the NBA Cup semifinal game at"
         ]
       }
     ],
@@ -1006234,8 +1006384,8 @@
         "date": "2026-12-09",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "1000+",
-        "traffic_num": 1000,
+        "traffic": "2000+",
+        "traffic_num": 2000,
         "category": "رياضة",
         "publishable": false,
         "headlines": [
@@ -1006250,7 +1006400,7 @@
     "countries": [
       "sa"
     ],
-    "peak_traffic": 1000,
+    "peak_traffic": 2000,
     "category": "رياضة"
   },
   "aston-villa-vs-psg-standings": {
@@ -1006589,8 +1006739,7 @@
         "publishable": false,
         "headlines": [
           "JER 26/0 (3) vs UGA 291/8 (Julius Sumerauer 14(6) Patrick Gouge 10(12)) | Jersey vs Uganda, 10th Match, ICC Cricket World Cup Qualifier Play-off 2026 Live Cricket Stream, live scores, ball-by-ball commentary, highlights, videos, news, and more in USA & C",
-          "Latest News, Breaking News Today - Entertainment, Cricket, Business, Politics",
-          "Jersey vs Uganda 10th Match 2026 Full Scorecard & Updates"
+          "Latest News, Breaking News Today - Entertainment, Cricket, Business, Politics"
         ]
       }
     ],
@@ -1006791,9 +1006940,9 @@
         "category": "فن ومشاهير",
         "publishable": false,
         "headlines": [
-          "Maatrubhumi Box Office Collection Day 5: No Signs Of Growth For Salman Khan's Film Amid Eetha Supremacy",
-          "Mathrubhumi: May War Rest in Peace Offers Plenty of Comedy But Little Joy Even for Salman Khan’s Biggest Fans",
-          "Salman Khan-starrer 'Maatrubhumi' earns Rs 30 crore at box office"
+          "'This Is The Best Moment Of My Career': Shraddha Kapoor Calls Eetha Her '2.0' Phase",
+          "Eetha Vs Maatrubhumi Vs Vrushakarma: Shraddha Kapoor's Film Leads Box Office Race, How Are The Other Two Performing?",
+          "‘Salman Khan is not doing lavani, I am not a soldier’: Shraddha Kapoor on Eetha-Maatrubhumi clash"
         ]
       }
     ],
@@ -1006937,8 +1007086,8 @@
         "publishable": true,
         "headlines": [
           "Ultra Lotto 6/58, Super Lotto 6/49, Lotto 6/42 draw results on Dec. 8",
-          "LOTTO RESULTS: Disyembre 7, 2026",
-          "PCSO Lotto Results | December 8, 2026"
+          "PCSO Lotto Results | December 8, 2026",
+          "Ultra Lotto jackpot soars to P679 million"
         ]
       }
     ],
@@ -1007110,9 +1007259,9 @@
         "category": "رياضة",
         "publishable": false,
         "headlines": [
-          "Mandhana: Playing the longer format helps getting a lot of things right",
-          "India will benefit from unburdened Harmanpreet Kaur: Anjum Chopra",
-          "Wolvaardt: 'I feel like I would be well-suited to Test cricket'"
+          "India's red-ball experience meets South Africa's homecoming ambition",
+          "Wolvaardt looking forward to long-awaited Test return",
+          "India will benefit from unburdened Harmanpreet Kaur: Anjum Chopra"
         ]
       }
     ],
@@ -1007122,6 +1007271,35 @@
       "sa"
     ],
     "peak_traffic": 2000,
+    "category": "رياضة"
+  },
+  "playstation-games": {
+    "slug": "playstation-games",
+    "name": "playstation games",
+    "first_seen": "2026-12-09",
+    "appearances": [
+      {
+        "key": "2026-12-09|world",
+        "date": "2026-12-09",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "PlayStation gives publishers late 2027 cut-off for ordering discs for new games, but games can release in 2028",
+          "Brand-new PS5 games can ship on disc in 2028",
+          "Sony To Close Physical PlayStation Game Submissions in December 2027"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-09",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 200,
     "category": "رياضة"
   }
 }

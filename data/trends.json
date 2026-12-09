@@ -5,13 +5,13 @@
     "name_en": "Worldwide",
     "lang": "en",
     "flag": "🌐",
-    "generated_at": "2026-12-09T15:31:29.389707+00:00",
+    "generated_at": "2026-12-09T16:02:02.645365+00:00",
     "day": "2026-12-09",
     "trends": [
       {
         "title": "weather tomorrow",
-        "traffic": "+20500",
-        "traffic_num": 20500,
+        "traffic": "20000+",
+        "traffic_num": 20000,
         "published": "Tue, 8 Dec 2026 23:40:00 -0800",
         "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSjOdhN65uyTmj1f5ME9xzEV4PjrxkzLxFazFZ5vvS8f7sK2OSy8-7p5UHcd4",
         "image_source": "Big Island Now",
@@ -31,50 +31,22 @@
             "url": "https://bigislandnow.com/2026/12/07/hawaii-county-weather-forecast-for-december-08-2026/",
             "source": "Big Island Now",
             "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIjb0Tvits0K7nVFR13f6lTIVOAJaOUYur-O8ZgrJcCNKoCQqP8KqUcIVLUCM",
-            "og_title": "Hawaii County Weather Forecast for December 08, 2026 | Big Island Now",
+            "og_title": "",
             "og_desc": "",
-            "og_image": "https://cdn.bigislandnow.com/file/bigislandnow/2021/03/binWeather5.jpg",
-            "ok": true
+            "og_image": "",
+            "ok": false,
+            "error": "TimeoutError"
           },
           {
             "title": "Hawaii County Weather Forecast for December 01, 2026",
             "url": "https://bigislandnow.com/2026/11/30/hawaii-county-weather-forecast-for-december-01-2026/",
             "source": "Big Island Now",
             "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThPDzeH9pSqt_VfbYlx4asDVwKp1Ex4IZjq8JVblbrhTVd-OGni2WQaKTshWk",
-            "og_title": "Hawaii County Weather Forecast for December 01, 2026 | Big Island Now",
+            "og_title": "",
             "og_desc": "",
-            "og_image": "https://cdn.bigislandnow.com/file/bigislandnow/2021/02/w16.jpg",
-            "ok": true
-          },
-          {
-            "title": "Passing rain and snow showers possible across Nebraska on Wednesday",
-            "url": "https://www.1011now.com/2026/12/08/passing-rain-snow-showers-possible-across-nebraska-wednesday/",
-            "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4NBlbFHoWxMFiMv414o-oN6RUHcCovRsi-AFeQYCas3qsV7TQJ0ehhke4icw",
-            "og_title": "Passing rain and snow showers possible across Nebraska on Wednesday",
-            "og_desc": "We’re looking at mild temperatures in the 40s and 50s through Friday, with mostly sunny skies — just one day that deserves your attention.",
-            "og_image": "https://gray-koln-prod.gtv-cdn.com/resizer/v2/7G2PHMY6PFAWLOZZSBHQP4WGXA.gif?auth=aeb1355f2927a6c62567a842d4173a80b1831dc1a35fefe2ce70e4a9f34605e9&width=1200&height=600&smart=true",
-            "ok": true
-          },
-          {
-            "title": "Rain chances increase late Wednesday in Omaha area",
-            "url": "https://www.ketv.com/article/omaha-weather-forecast-wednesday-december-9-rain-chances-increase-late-wednesday-in-omaha-area/74649692",
-            "source": "KETV",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtgGPrGJQeBAICKyLUpDXHRgouXga4PzwgpARQRUCXPQ6wN38TgZWfgsvEfnA",
-            "og_title": "Rain chances increase late Wednesday in Omaha area",
-            "og_desc": "Rain chances increase late Wednesday in Omaha area",
-            "og_image": "https://kubrick.htvapps.com/vidthumb/83ef32ed-2cb0-4ebe-a70d-9741e40725ea/ff9294ed-5ddb-44f9-a36e-dd21ac587c3e.jpg?crop=1.00xw%3A1.00xh%3B0%2C0&resize=1200%3A*",
-            "ok": true
-          },
-          {
-            "title": "BEAUTIFUL Tuesday Before Winds Return",
-            "url": "https://www.klkntv.com/beautiful-tuesday-before-winds-return/",
-            "source": "KLKN-TV",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS84kDfxY7lKhWuTwbrKInfcjsz_yUSibAlnUtyQ0HgmfzlcbmoBpZhZfm13u8",
-            "og_title": "BEAUTIFUL Tuesday Before Winds Return",
-            "og_desc": "ENJOY today outside as winds will be light! Winds ramp up to near 35-40+ mph Wednesday, with light rain by the evening.",
-            "og_image": "https://www.klkntv.com/content/uploads/2026/12/z/k/state-forecast-highs-tomorrow-1024x576.png",
-            "ok": true
+            "og_image": "",
+            "ok": false,
+            "error": "TimeoutError"
           }
         ],
         "geos": [
@@ -83,8 +55,8 @@
         "category": "طقس",
         "icon": "🌤️",
         "color": "#7fd8ff",
-        "reason": "العنوان يطابق: weather",
-        "publishable": true,
+        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+        "publishable": false,
         "article": {
           "headline": "Windy Kauai Forecast Brings Gusts Up To 60 MPH Across The Island",
           "summary": "Kauai expects windy conditions with scattered showers and highs reaching 90 degrees this Wednesday, December 9, 2026.",
@@ -132,6 +104,266 @@
           "_localized": false
         },
         "card": "cards/world-2026-12-09-weather-tomorrow.png"
+      },
+      {
+        "title": "andrew tate",
+        "traffic": "11,000+",
+        "traffic_num": 11000,
+        "published": "Wed, 9 Dec 2026 07:30:00 -0800",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJejJfaC2z3MZjiMfJwVAF7_2rjoCQMsWku6Ba8J4AdMMzmI19tn8QrOjYsGQ",
+        "image_source": "Sky News",
+        "news": [
+          {
+            "title": "Andrew Tate charged with four counts of sexual activity with a child",
+            "url": "https://news.sky.com/story/andrew-tate-charged-with-four-counts-of-sexual-activity-with-a-child-13621943",
+            "source": "Sky News",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJejJfaC2z3MZjiMfJwVAF7_2rjoCQMsWku6Ba8J4AdMMzmI19tn8QrOjYsGQ",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "Andrew Tate charged with sexual offences against girl of 15",
+            "url": "https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo",
+            "source": "BBC",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEZa_H-OIO8G-OpLuZRLA3jSdwEhjF5yyYK4_XQDEFE77FR56CmxlNC8ZEVSY",
+            "og_title": "Andrew Tate charged in UK with sexual offences against a child",
+            "og_desc": "Prosecutors say there was sufficient evidence to bring charges against the former kickboxer who is in custody in the US.",
+            "og_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5254/live/49092600-f3e6-11f1-bdba-ebb1423ae681.jpg",
+            "ok": true
+          },
+          {
+            "title": "Andrew Tate Faces Further Sex Offence Charges in UK, Prosecutors Say",
+            "url": "https://www.usnews.com/news/world/articles/2026-12-09/andrew-tate-faces-further-sex-offence-charges-in-uk-prosecutors-say",
+            "source": "U.S. News & World Report",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_H-BpG1mj_RSTlEPgHapHykDLX5o39X8OKko9d27HaW_DDPjLOCkD4Y3dtrA",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "TimeoutError"
+          },
+          {
+            "title": "Andrew Tate charged with sexually abusing 15-year-old girl",
+            "url": "https://www.telegraph.co.uk/news/2026/12/09/andrew-tate-charged-cps-abuse-girl/",
+            "source": "The Telegraph",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxMaT3GlciJf1GibhzR8qKeAVoZlsML2OUaxt3KUT9slR-heEqXK2zwFdwUyw",
+            "og_title": "Andrew Tate charged with sexually abusing 15-year-old girl",
+            "og_desc": "Influencer, currently awaiting extradition to UK, faces four counts of sexual activity with child",
+            "og_image": "https://www.telegraph.co.uk/content/dam/news/2026/12/09/TELEMMGLPICT000370312262_17968294407620_trans_NvBQzQNjv4BqRkoob2OfD27kEWQQcHX40v4Xpit_DMGvdp2n7FDd82k.jpeg?impolicy=OG-Standard",
+            "ok": true
+          }
+        ],
+        "geos": [
+          "US",
+          "GB"
+        ],
+        "category": "حوادث وقضايا",
+        "icon": "⛔",
+        "color": "#ff6b6b",
+        "reason": "ورد لفظ حسّاس: sexual",
+        "publishable": false,
+        "card": "cards/world-2026-12-09-andrew-tate.png"
+      },
+      {
+        "title": "spaceballs 2 official trailer",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "published": "Wed, 9 Dec 2026 07:20:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_KY3nUHVpwjbjuyvroeC97UAbT_6GZ8J9tDJkJRKORX7Qvj-B2ZDzS2kREMA",
+        "image_source": "FirstShowing.net",
+        "news": [
+          {
+            "title": "Hilarious First Trailer for 'Spaceballs 2: The New One' Legacy Sequel",
+            "url": "https://www.firstshowing.net/2026/hilarious-first-trailer-for-spaceballs-2-the-new-one-legacy-sequel/",
+            "source": "FirstShowing.net",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_KY3nUHVpwjbjuyvroeC97UAbT_6GZ8J9tDJkJRKORX7Qvj-B2ZDzS2kREMA",
+            "og_title": "Hilarious First Trailer for 'Spaceballs 2: The New One' Legacy Sequel | FirstShowing.net",
+            "og_desc": "\"Look at us, sir. Back is the cosmic saddle after all these years! Nothing can stop us now.\" Amazon MGM Studios revealed their first official trailer for the wacky spoof comedy sequel Spaceballs: The New One, the highly anticipated legacy sequel making fun of Star Wars and every other serious sci-fi movie out there. Somehow,",
+            "og_image": "https://media2.firstshowing.net/firstshowing/img18/spaceballs2newonetrailer1bigtw1.jpg",
+            "ok": true
+          },
+          {
+            "title": "Spaceballs: The New One Trailer: The Long-Awaited Mel Brooks Sequel Awakens",
+            "url": "https://www.slashfilm.com/2340606/spaceballs-the-new-one-trailer/",
+            "source": "SlashFilm",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7966ExjzEjecyMsr-EmLq7l8i5PZuOMUgQxogeDoX1o3-XIMpyb8yUhbb_GU",
+            "og_title": "Spaceballs: The New One Trailer: The Long-Awaited Mel Brooks Sequel Awakens - SlashFilm",
+            "og_desc": "After 40 years, Spaceballs: The New One is finally letting us feel the Schwartz again, and the first trailer has been revealed. Watch it here!",
+            "og_image": "https://www.slashfilm.com/img/gallery/spaceballs-the-new-one-trailer-dark-helmet-and-rick-moranis-finally-returns/l-intro-1796826026.jpg",
+            "ok": true
+          },
+          {
+            "title": "Spaceballs: The New One Trailer Brings Back Dark Helmet!",
+            "url": "https://www.vitalthrills.com/spaceballs-the-new-one-trailer-brings-back-dark-helmet/",
+            "source": "Vital Thrills",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLiggN2lnMp2X6niFrD0_KPVuRDiRDMmD-B710DG_X8bo4xBP9iQ7yS5nhKfw",
+            "og_title": "Spaceballs: The New One Trailer Brings Back Dark Helmet!",
+            "og_desc": "Amazon MGM Studios has revealed the official trailer for Spaceballs: The New One, which will open in theaters on April 23, 2027.",
+            "og_image": "https://www.vitalthrills.com/wp-content/uploads/2026/12/spaceballstrailer1.jpg",
+            "ok": true
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "فن ومشاهير",
+        "icon": "🎬",
+        "color": "#c77dff",
+        "reason": "حجم بحث أقل من 10000",
+        "publishable": false,
+        "card": "cards/world-2026-12-09-spaceballs-2-official-trailer.png"
+      },
+      {
+        "title": "musk confirms gates shorting tesla",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "published": "Wed, 9 Dec 2026 06:50:00 -0800",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQi3d5iE1s4KQsrdWlhBPviHi0gUw7UGO0xBCYmcBVHKBJEOCpUgcfUw_XZfms",
+        "image_source": "Yahoo Finance",
+        "news": [
+          {
+            "title": "Leaked texts between Bill Gates and Elon Musk show Gates holds a $500M short position against Tesla — Musk confirms it",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/leaked-texts-between-bill-gates-133000433.html",
+            "source": "Yahoo Finance",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQi3d5iE1s4KQsrdWlhBPviHi0gUw7UGO0xBCYmcBVHKBJEOCpUgcfUw_XZfms",
+            "og_title": "Leaked texts between Bill Gates and Elon Musk show Gates holds a $500M short position against Tesla — Musk confirms it",
+            "og_desc": "It’s unclear whether the Microsoft cofounder is still betting against the company.",
+            "og_image": "https://s.yimg.com/lo/mysterio/api/f59353c1ae3e8aa9f814f885ea6038f06da6c66fa17489f411492d67abab1d90/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmoneywise_327%2F6ec3f9c7fdad7e3e8487d6ce61705b54.jpg",
+            "ok": true
+          },
+          {
+            "title": "Elon Musk’s Feud With Bill Gates Heats Up Again Over Disputes About USAID",
+            "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/06/elon-musks-feud-with-bill-gates-heats-up-again-over-disputes-over-usaid/",
+            "source": "Forbes",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFQRbiY4yldYGPioZ6FBoXu6OyW7gfDHblWEPdhU0D-5_I3c7euITSxLjVmM0",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "'Yeah, that's real': Elon Musk revives Bill Gates's $500 million Tesla short, days after Gates called his USAID claim 'a horrendous lie'",
+            "url": "https://fortune.com/2026/12/08/musk-bill-gates-tesla-short-texts-usaid-feud/",
+            "source": "Fortune",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7hnBNiDLZpM3LxTlLbIqMjqCki1S2duB3MARsaSzrmVqyN2Zbr5QL_JiNsgg",
+            "og_title": "'Yeah, that's real': Elon Musk revives Bill Gates's $500 million Tesla short, days after Gates called his USAID claim 'a horrendous lie' | Fortune",
+            "og_desc": "Gates called Musk's zero-deaths USAID claim \"a horrendous lie.\" Musk answered by resurfacing 2022 texts about a Tesla short no SEC filing would ever reveal.",
+            "og_image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2297775036-1.jpg?resize=1200,600",
+            "ok": true
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "عام",
+        "icon": "🌐",
+        "color": "#9aa4b2",
+        "reason": "حجم بحث أقل من 10000",
+        "publishable": false,
+        "card": "cards/world-2026-12-09-musk-confirms-gates-shorting-tesla.png"
+      },
+      {
+        "title": "matt brock",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "published": "Wed, 9 Dec 2026 06:50:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZQ2e7ne17lLWM-K89S0DYHTzWjXcdu4Jxg3TfRIr2mbxfwmfMW-UyaS52YN4",
+        "image_source": "247Sports",
+        "news": [
+          {
+            "title": "BREAKING: WVU has their new defensive coordinator",
+            "url": "https://247sports.com/college/west-virginia/article/breaking-wvu-has-their-new-defensive-coordinator-294151595/",
+            "source": "247Sports",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZQ2e7ne17lLWM-K89S0DYHTzWjXcdu4Jxg3TfRIr2mbxfwmfMW-UyaS52YN4",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "West Virginia is Targeting Mississippi State's Matt Brock as Next Defensive Coordinator",
+            "url": "https://www.si.com/college/westvirginia/football/west-virginia-is-targeting-mississippi-state-s-matt-brock-as-next-defensive-coordinator",
+            "source": "Sports Illustrated",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZPeBiIv0h4UjMCSm8csDDWjwUBSCGL2EVGRUgbvc-mictgiZLPtg_hbGH7c8",
+            "og_title": "West Virginia is Targeting Mississippi State's Matt Brock as Next Defensive Coordinator",
+            "og_desc": "Rich Rodriguez's search for a new defensive coordinator appears to be coming to a close as the Mountaineers are targeting Mississippi State's Matt Brock to repl",
+            "og_image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_23,w_1084,h_609/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/mountaineers_now/01m9dmtpjrna8xjd0kbj.png",
+            "ok": true
+          },
+          {
+            "title": "West Virginia's DC search becomes clearer with latest coaching carousel updates",
+            "url": "https://hailwv.com/west-virginia-s-dc-search-becomes-clearer-with-latest-coaching-carousel-updates",
+            "source": "Hail WV",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsQsZYd5PBBLC3A7IYMPjRczIa44lH5QsxioGsB46WSqNKoNqeGLJ-snmmZwI",
+            "og_title": "West Virginia's DC search becomes clearer with latest coaching carousel updates",
+            "og_desc": "The West Virginia Mountaineers are currently searching for a new defensive coordinator, and several names have been discussed for the position – including TCU d",
+            "og_image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_211,y_190,w_1958,h_1101/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/138/01m99c02g1skjxpqwg6a.jpg",
+            "ok": true
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "عام",
+        "icon": "🌐",
+        "color": "#9aa4b2",
+        "reason": "حجم بحث أقل من 10000",
+        "publishable": false,
+        "card": "cards/world-2026-12-09-matt-brock.png"
+      },
+      {
+        "title": "ua875",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "published": "Wed, 9 Dec 2026 06:40:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPboGBlGIiW2S7p6O4IosWO2ZDHDNvyctjE-G6sC9yFvc72cMMGQJgeP4Ii_I",
+        "image_source": "Simple Flying",
+        "news": [
+          {
+            "title": "Tokyo-Bound United Boeing 777 Diverts 3 Times Before Emergency Landing In Alaska",
+            "url": "https://simpleflying.com/united-airlines-boeing-777-tokyo-diverts-emergency-landing-alaska/",
+            "source": "Simple Flying",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPboGBlGIiW2S7p6O4IosWO2ZDHDNvyctjE-G6sC9yFvc72cMMGQJgeP4Ii_I",
+            "og_title": "Tokyo-Bound United Boeing 777 Diverts 3 Times Before Emergency Landing In Alaska",
+            "og_desc": "The jet faced three diversions during an engine emergency, followed by a long journey back to San Francisco.",
+            "og_image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/united-airlines-boeing-777-200er-close-up-on-the-runway.jpg?w=1600&h=900&fit=crop",
+            "ok": true
+          },
+          {
+            "title": "After considering King Salmon then Anchorage, United UA875 to Tokyo diverted to Fairbanks",
+            "url": "https://airlive.net/tracking/2026/12/09/after-considering-anchorage-united-ua875-to-tokyo-haneda-diverted-to-fairbanks/",
+            "source": "airlive",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZ4_Z0q9yOObkc43bBk94RKzL1Lb1jk4MvwS3g6JFIg2wTe8pMq1rYKIXDmjg",
+            "og_title": "After considering King Salmon then Anchorage, United UA875 to Tokyo diverted to Fairbanks",
+            "og_desc": "FAIRBANKS, Alaska — A United Airlines flight bound for Tokyo made an unscheduled diversion to Fairbanks International Airport on Tuesday afternoon after experiencing a maintenance issue over the Gulf of Alaska, ultimately selecting the interior Alaskan hub over closer coastal airports due to runway length requirements. United Airlines Flight 875, operated by a Boeing 777-200ER […]",
+            "og_image": "https://airlive.net/wp-content/uploads/2026/12/UA875.jpg",
+            "ok": true
+          },
+          {
+            "title": "Boeing 777 Makes Emergency Landing as Airlines Expand Fleets",
+            "url": "https://www.limapagi.id/en/boeing-777-aviation-developments",
+            "source": "Limapagi",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgiRY8373UMLABTSKXXZnP7_cLhZPHVzn1r2_lvexkyh2fH7cc9P0En1j3l7Q",
+            "og_title": "Boeing 777 Makes Emergency Landing as Airlines Expand Fleets",
+            "og_desc": "A United Boeing 777 diverts to Alaska, Korean Air leases two converted freighters, and Malaysia prepares to resume the MH370 search.",
+            "og_image": "https://cdn.limapagi.id/media/images/2026/12/ewGAMY33Ih.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+            "ok": true
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "شخصية",
+        "icon": "👤",
+        "color": "#ffd166",
+        "reason": "شخصية لا يرد اسمها في مصدرين",
+        "publishable": false,
+        "card": "cards/world-2026-12-09-ua875.png"
       },
       {
         "title": "gme",
@@ -186,69 +418,67 @@
         "card": "cards/world-2026-12-09-gme.png"
       },
       {
-        "title": "new covid variant pj 2.1",
-        "traffic": "1000+",
-        "traffic_num": 1000,
-        "published": "Wed, 9 Dec 2026 06:30:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6Wd_egMKLw_yWjSQaZHPm4q0xEVPoh88st9hDlTfmPteAWNqANu5WE4pX12Y",
-        "image_source": "Forbes",
+        "title": "chris weinke",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "published": "Wed, 9 Dec 2026 07:30:00 -0800",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTD_GETsJQOGUGOzAuaDXNzYjGDq0BbOzf6r97q0K0ETrfRZP-bxAszD3HzNfs",
+        "image_source": "247Sports",
         "news": [
           {
-            "title": "The New Covid Variant PJ.2.1 Appeared In A Single Evolutionary Leap",
-            "url": "https://www.forbes.com/sites/johndrake/2026/12/07/fast-spreading-covid-variant-arriving-for-the-holidays/",
-            "source": "Forbes",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6Wd_egMKLw_yWjSQaZHPm4q0xEVPoh88st9hDlTfmPteAWNqANu5WE4pX12Y",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
+            "title": "Florida State expected to hire Heisman winner Chris Weinke as quarterbacks coach",
+            "url": "https://247sports.com/college/florida-state/article/florida-state-hire-chris-weinke-quarterbacks-coach-294151134/",
+            "source": "247Sports",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTD_GETsJQOGUGOzAuaDXNzYjGDq0BbOzf6r97q0K0ETrfRZP-bxAszD3HzNfs",
+            "og_title": "Florida State expected to hire Heisman winner Chris Weinke as quarterbacks coach",
+            "og_desc": "The former Seminoles star returns to Tallahassee after five seasons on Georgia Tech's staff",
+            "og_image": "https://s3media.247sports.com/Uploads/Assets/347/864/14864347.jpg?width=1200&height=628&crop=1.91:1&fit=cover",
+            "ok": true
           },
           {
-            "title": "COVID surging across U.S.: What to know about new ‘perijove’ variant",
-            "url": "https://www.seattletimes.com/nation-world/covid-surging-across-u-s-what-to-know-about-new-perijove-variant/",
-            "source": "The Seattle Times",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSB4P9FGD54YYGtLrYktLk3etd_cnzRQE4eKJZ1qSpY9JI3oDxLMhcL9a0VYEc",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false
+            "title": "Florida State set to hire Heisman Trophy winner Chris Weinke as QBs coach",
+            "url": "https://www.on3.com/news/florida-state-set-to-hire-heisman-trophy-winner-chris-weinke-as-qbs-coach/",
+            "source": "On3",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTCee9QffWNvvD2OzhFe2evTlm68utQSRrAeWtPi9D2VMsRup2OOLROH-zFMag",
+            "og_title": "Florida State set to hire Heisman Trophy winner Chris Weinke as QBs coach",
+            "og_desc": ".",
+            "og_image": "https://on3static.com/cdn-cgi/image/height=675,width=1200,quality=90,fit=cover,gravity=0.5x0.5,format=auto,metadata=none/uploads/dev/assets/cms/2026/12/09091240/On3-Chris-Weinke-hookly.png",
+            "ok": true
           },
           {
-            "title": "“Mystery” cold, a new Covid-19 variant PJ.2.1, and flu coming early.",
-            "url": "https://yourlocalepidemiologist.substack.com/p/mystery-cold-a-new-covid-19-variant",
-            "source": "Your Local Epidemiologist",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGcvoTN0CDYYxwGBS8bAR5xsljxOazsm88wuju9kGwhnnumwLCVwlT90iIxfc",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
+            "title": "Florida State hiring former Heisman Trophy winner to coaching staff",
+            "url": "https://larrybrownsports.com/college-football/florida-state-hiring-former-heisman-trophy-winner-chris-weinke/781663",
+            "source": "Larry Brown Sports",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhE06YJHNWPpEuFjJEi2f4s3m4hZktXLkL4gqN_v9-Z2Qdfphvf3-PhJshOZg",
+            "og_title": "Florida State hiring former Heisman Trophy winner to coaching staff",
+            "og_desc": "The Florida State Seminoles football program is bringing in some new faces going into the 2027 season. Florida State hired Glenn Schumann as the new head",
+            "og_image": "https://larrybrownsports.com/wp-content/uploads/2023/12/florida-state-logo.jpg",
+            "ok": true
           }
         ],
         "geos": [
           "US"
         ],
-        "category": "عام",
-        "icon": "🌐",
-        "color": "#9aa4b2",
-        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+        "category": "رياضة",
+        "icon": "⚽",
+        "color": "#3ddc97",
+        "reason": "حجم بحث أقل من 10000",
         "publishable": false,
-        "card": "cards/world-2026-12-09-new-covid-variant-pj-21.png"
+        "card": "cards/world-2026-12-09-chris-weinke.png"
       },
       {
-        "title": "des bishop",
-        "traffic": "1000+",
-        "traffic_num": 1000,
-        "published": "Wed, 9 Dec 2026 06:20:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThuWCvWXkEdz_xucIGcSQttDiqkrCIZ6dtb9hzKcBSCd6Qhzb8lgscpG7B92E",
-        "image_source": "PIX11",
+        "title": "epstein files",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "published": "Wed, 9 Dec 2026 07:20:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwnE0XPsXMIbE-0TkzgXXZRoi1GQrG2ECDN3P_J2v-EOwTs5QwHYd8pJc0J0U",
+        "image_source": "The New York Times",
         "news": [
           {
-            "title": "Beloved NY teacher struck and killed by LIRR train",
-            "url": "https://pix11.com/news/local-news/long-island/beloved-ny-teacher-struck-and-killed-by-lirr-train/",
-            "source": "PIX11",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThuWCvWXkEdz_xucIGcSQttDiqkrCIZ6dtb9hzKcBSCd6Qhzb8lgscpG7B92E",
+            "title": "These Documents Are Missing From the Epstein Files",
+            "url": "https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html",
+            "source": "The New York Times",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwnE0XPsXMIbE-0TkzgXXZRoi1GQrG2ECDN3P_J2v-EOwTs5QwHYd8pJc0J0U",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
@@ -256,23 +486,23 @@
             "error": "HTTPError"
           },
           {
-            "title": "Michael Bishop, brother of comedian Des Bishop, killed by train in New York",
-            "url": "https://www.irishtimes.com/ireland/2026/12/09/brother-of-irish-comedian-des-bishop-killed-by-train-in-new-york/",
-            "source": "The Irish Times",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhLfUrHpbe2WGcFLPHltwqgkoZcI7-g6NgCq2gIfLkVKIbYCbKRz_UxUrScio",
-            "og_title": "Michael Bishop, brother of comedian Des Bishop, killed by train in New York",
-            "og_desc": "Michael Bishop (48) died on Tuesday",
-            "og_image": "https://www.irishtimes.com/resizer/v2/G7E3RXVHSBA4BLZTV53LQPJIMQ.jpg?smart=true&auth=ffe9a0af7a4beb2670cb43f88319f4395ea14137e4b5f69963fa512e9c84591a&width=1200&height=630",
+            "title": "Report: Missing Epstein Files Mention Trump, William Barr",
+            "url": "https://www.newser.com/story/401348/nyt-heres-whats-missing-from-epstein-files-release.html",
+            "source": "Newser",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyR3JhePeh59XyM1DYDZOp8L3ylOKnAXCyjp5A0L1PcyHxqvKWgvkejOijE5U",
+            "og_title": "Report: Missing Epstein Files Mention Trump, William Barr",
+            "og_desc": "NYT investigation suggests administration hasn't fully complied with law",
+            "og_image": "https://cdn.newser.com/image/1729334-12-20261209072118.jpeg",
             "ok": true
           },
           {
-            "title": "North Shore High School teacher, coach Mike Bishop killed on LIRR tracks",
-            "url": "https://www.newsday.com/long-island/transportation/lirr-fatal-glen-head-cdwcb03g",
-            "source": "Newsday",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaoosjBDevbzHm5IIbf3OBQ9UnxtBCFfad7-3d6wxhsY4P7yGGcw7ocZmVK2g",
-            "og_title": "North Shore High School teacher, coach Mike Bishop killed on LIRR tracks - Newsday",
-            "og_desc": "Mike Bishop, an English teacher and a track and soccer coach, was fatally struck by a Long Island Rail Road train, a letter to district families said.",
-            "og_image": "https://cdn.newsday.com/ace/c:NTUwYjk5ZjAtNDdjZS00:MmNhMmMzZDctMWUxZC00/landscape/1280",
+            "title": "WATCH: US AG Blanche admits hiding Epstein files of murder, torture",
+            "url": "https://skwawkbox.org/2026/12/08/watch-us-ag-blanche-admits-hiding-epstein-files-of-murder-torture/",
+            "source": "skwawkbox",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqVTJWeOGXaKv6CITYlCYIkv6Uny1Hj6xi4hiTOZ07EcGR6y_ZkCBHAMnu-5A",
+            "og_title": "WATCH: US AG Blanche admits hiding Epstein files of murder, torture",
+            "og_desc": "WATCH: US AG Todd Blanche admits he is withholding Epstein files showing murder, torture",
+            "og_image": "https://i0.wp.com/skwawkbox.org/wp-content/uploads/2026/12/image-29.png?fit=1200%2C675&ssl=1",
             "ok": true
           }
         ],
@@ -282,192 +512,93 @@
         "category": "حوادث وقضايا",
         "icon": "⛔",
         "color": "#ff6b6b",
-        "reason": "ورد لفظ حسّاس: killed",
+        "reason": "ورد لفظ حسّاس: murder",
         "publishable": false,
-        "card": "cards/world-2026-12-09-des-bishop.png"
+        "card": "cards/world-2026-12-09-epstein-files.png"
       },
       {
-        "title": "matt brock",
-        "traffic": "500+",
-        "traffic_num": 500,
-        "published": "Wed, 9 Dec 2026 06:50:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZPeBiIv0h4UjMCSm8csDDWjwUBSCGL2EVGRUgbvc-mictgiZLPtg_hbGH7c8",
-        "image_source": "Sports Illustrated",
+        "title": "france",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "published": "Wed, 9 Dec 2026 07:20:00 -0800",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZjy0ksCDkkKHZoXN92vZ1omSdpxphb3rAfr63g-FyXpd2TFlOREfeySfBYb4",
+        "image_source": "Le Monde.fr",
         "news": [
           {
-            "title": "West Virginia is Targeting Mississippi State's Matt Brock as Next Defensive Coordinator",
-            "url": "https://www.si.com/college/westvirginia/football/west-virginia-is-targeting-mississippi-state-s-matt-brock-as-next-defensive-coordinator",
-            "source": "Sports Illustrated",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZPeBiIv0h4UjMCSm8csDDWjwUBSCGL2EVGRUgbvc-mictgiZLPtg_hbGH7c8",
-            "og_title": "West Virginia is Targeting Mississippi State's Matt Brock as Next Defensive Coordinator",
-            "og_desc": "Rich Rodriguez's search for a new defensive coordinator appears to be coming to a close as the Mountaineers are targeting Mississippi State's Matt Brock to repl",
-            "og_image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_23,w_1084,h_609/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/mountaineers_now/01m9dmtpjrna8xjd0kbj.png",
-            "ok": true
-          },
-          {
-            "title": "West Virginia's DC search becomes clearer with latest coaching carousel updates",
-            "url": "https://hailwv.com/west-virginia-s-dc-search-becomes-clearer-with-latest-coaching-carousel-updates",
-            "source": "Hail WV",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsQsZYd5PBBLC3A7IYMPjRczIa44lH5QsxioGsB46WSqNKoNqeGLJ-snmmZwI",
-            "og_title": "West Virginia's DC search becomes clearer with latest coaching carousel updates",
-            "og_desc": "The West Virginia Mountaineers are currently searching for a new defensive coordinator, and several names have been discussed for the position – including TCU d",
-            "og_image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_211,y_190,w_1958,h_1101/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/138/01m99c02g1skjxpqwg6a.jpg",
-            "ok": true
-          },
-          {
-            "title": "Rodriguez will evaluate portal process: 'Let's try to be more accurate'",
-            "url": "https://247sports.com/college/west-virginia/article/rodriguez-will-evaluate-portal-process-lets-try-to-be-more-accurate-293878328/",
-            "source": "247Sports",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSK0esDsf_J2il1tASRItkOzRz4QktMRy5Knv5xR0YQJsz9yX1RFzvONjfqOI",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "عام",
-        "icon": "🌐",
-        "color": "#9aa4b2",
-        "reason": "حجم بحث أقل من 10000",
-        "publishable": false,
-        "card": "cards/world-2026-12-09-matt-brock.png"
-      },
-      {
-        "title": "musk confirms gates shorting tesla",
-        "traffic": "500+",
-        "traffic_num": 500,
-        "published": "Wed, 9 Dec 2026 06:50:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQi3d5iE1s4KQsrdWlhBPviHi0gUw7UGO0xBCYmcBVHKBJEOCpUgcfUw_XZfms",
-        "image_source": "Yahoo Finance",
-        "news": [
-          {
-            "title": "Leaked texts between Bill Gates and Elon Musk show Gates holds a $500M short position against Tesla — Musk confirms it",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/leaked-texts-between-bill-gates-133000433.html",
-            "source": "Yahoo Finance",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQi3d5iE1s4KQsrdWlhBPviHi0gUw7UGO0xBCYmcBVHKBJEOCpUgcfUw_XZfms",
-            "og_title": "Leaked texts between Bill Gates and Elon Musk show Gates holds a $500M short position against Tesla — Musk confirms it",
-            "og_desc": "It’s unclear whether the Microsoft cofounder is still betting against the company.",
-            "og_image": "https://s.yimg.com/lo/mysterio/api/f59353c1ae3e8aa9f814f885ea6038f06da6c66fa17489f411492d67abab1d90/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmoneywise_327%2F6ec3f9c7fdad7e3e8487d6ce61705b54.jpg",
-            "ok": true
-          },
-          {
-            "title": "Elon Musk’s Feud With Bill Gates Heats Up Again Over Disputes About USAID",
-            "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/06/elon-musks-feud-with-bill-gates-heats-up-again-over-disputes-over-usaid/",
-            "source": "Forbes",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFQRbiY4yldYGPioZ6FBoXu6OyW7gfDHblWEPdhU0D-5_I3c7euITSxLjVmM0",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "'Yeah, that's real': Elon Musk revives Bill Gates's $500 million Tesla short, days after Gates called his USAID claim 'a horrendous lie'",
-            "url": "https://fortune.com/2026/12/08/musk-bill-gates-tesla-short-texts-usaid-feud/",
-            "source": "Fortune",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7hnBNiDLZpM3LxTlLbIqMjqCki1S2duB3MARsaSzrmVqyN2Zbr5QL_JiNsgg",
-            "og_title": "'Yeah, that's real': Elon Musk revives Bill Gates's $500 million Tesla short, days after Gates called his USAID claim 'a horrendous lie' | Fortune",
-            "og_desc": "Gates called Musk's zero-deaths USAID claim \"a horrendous lie.\" Musk answered by resurfacing 2022 texts about a Tesla short no SEC filing would ever reveal.",
-            "og_image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2297775036-1.jpg?resize=1200,600",
-            "ok": true
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "عام",
-        "icon": "🌐",
-        "color": "#9aa4b2",
-        "reason": "حجم بحث أقل من 10000",
-        "publishable": false,
-        "card": "cards/world-2026-12-09-musk-confirms-gates-shorting-tesla.png"
-      },
-      {
-        "title": "ua875",
-        "traffic": "500+",
-        "traffic_num": 500,
-        "published": "Wed, 9 Dec 2026 06:40:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPboGBlGIiW2S7p6O4IosWO2ZDHDNvyctjE-G6sC9yFvc72cMMGQJgeP4Ii_I",
-        "image_source": "Simple Flying",
-        "news": [
-          {
-            "title": "Tokyo-Bound United Boeing 777 Diverts 3 Times Before Emergency Landing In Alaska",
-            "url": "https://simpleflying.com/united-airlines-boeing-777-tokyo-diverts-emergency-landing-alaska/",
-            "source": "Simple Flying",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPboGBlGIiW2S7p6O4IosWO2ZDHDNvyctjE-G6sC9yFvc72cMMGQJgeP4Ii_I",
-            "og_title": "Tokyo-Bound United Boeing 777 Diverts 3 Times Before Emergency Landing In Alaska",
-            "og_desc": "The jet faced three diversions during an engine emergency, followed by a long journey back to San Francisco.",
-            "og_image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/united-airlines-boeing-777-200er-close-up-on-the-runway.jpg?w=1600&h=900&fit=crop",
-            "ok": true
-          },
-          {
-            "title": "After considering King Salmon then Anchorage, United UA875 to Tokyo diverted to Fairbanks",
-            "url": "https://airlive.net/tracking/2026/12/09/after-considering-anchorage-united-ua875-to-tokyo-haneda-diverted-to-fairbanks/",
-            "source": "airlive",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZ4_Z0q9yOObkc43bBk94RKzL1Lb1jk4MvwS3g6JFIg2wTe8pMq1rYKIXDmjg",
-            "og_title": "After considering King Salmon then Anchorage, United UA875 to Tokyo diverted to Fairbanks",
-            "og_desc": "FAIRBANKS, Alaska — A United Airlines flight bound for Tokyo made an unscheduled diversion to Fairbanks International Airport on Tuesday afternoon after experiencing a maintenance issue over the Gulf of Alaska, ultimately selecting the interior Alaskan hub over closer coastal airports due to runway length requirements. United Airlines Flight 875, operated by a Boeing 777-200ER […]",
-            "og_image": "https://airlive.net/wp-content/uploads/2026/12/UA875.jpg",
-            "ok": true
-          },
-          {
-            "title": "United Boeing 777 Bound for Tokyo Diverts to Fairbanks After Engine-Related Mechanical Issue",
-            "url": "https://avi-go.com/news/articles/45897dc75abd2ab4506372db4ae5fbc7",
-            "source": "Avi-Go",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7GIez3HGAqaN2HOQQGITEY01Pf9iQtNy-cg4rW_z8fjj_uHuuBy1HJAjv3zg",
-            "og_title": "United Boeing 777 Bound for Tokyo Diverts to Fairbanks After Engine-Related Mechanical Issue | AviNews",
-            "og_desc": "Diversions after in-flight engine problems on remote Pacific routes expose how limited suitable alternates become, and how crew duty limits then drive recovery aircraft, long delays and total passenger travel time.",
-            "og_image": "https://avi-go.com/images/logo/share_icon.png",
-            "ok": true
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "شخصية",
-        "icon": "👤",
-        "color": "#ffd166",
-        "reason": "شخصية لا يرد اسمها في مصدرين",
-        "publishable": false,
-        "card": "cards/world-2026-12-09-ua875.png"
-      },
-      {
-        "title": "renaissance",
-        "traffic": "500+",
-        "traffic_num": 500,
-        "published": "Wed, 9 Dec 2026 06:20:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE43Or5cGSQYyxg2D2oUAiX-imSMEpLMu0tds15GF3aiOm3sPfWKhb4_pQmTs",
-        "image_source": "San Saba News & Star",
-        "news": [
-          {
-            "title": "Renaissance Festival returns to Kerrville in 2027",
-            "url": "https://www.sansabanews.com/news/renaissance-festival-returns-kerrville-2027",
-            "source": "San Saba News & Star",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE43Or5cGSQYyxg2D2oUAiX-imSMEpLMu0tds15GF3aiOm3sPfWKhb4_pQmTs",
-            "og_title": "Renaissance Festival returns to Kerrville in 2027",
-            "og_desc": "The Kerrville Renaissance Festival returns to the Texas Hill County for three big weekends of Renaissance-themed entertainment, food, crafts, games, and family fun January 16-31, 2027, at the River Star Arts and Events Park, on the grounds of the Hill Country Youth Event Center. Gates are open Saturdays and Sundays from 10 am–5 pm, rain, shine, or cold.",
-            "og_image": "https://www.sansabanews.com/sites/sansabanews.com/files/e1196340aa_Ar01203031.jpg",
-            "ok": true
-          },
-          {
-            "title": "Valley Renaissance Project aims to boost school, community pride with art",
-            "url": "https://triblive.com/local/valley-news-dispatch/valley-renaissance-project-aims-to-boost-school-community-pride-with-art/",
-            "source": "TribLIVE.com",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR74bP266NRuXE-YAedDKD4Z90CIWVdAwsjvgu6L74biH6-6bbwKBHNeRRZaGI",
+            "title": "Quand l’ambassadeur d’Ukraine en France tente de convaincre Marine Le Pen de revoir sa position sur l’aide à son pays",
+            "url": "https://www.lemonde.fr/international/article/2026/12/08/quand-l-ambassadeur-d-ukraine-en-france-tente-de-convaincre-marine-le-pen-de-revoir-sa-position-sur-l-aide-a-son-pays_6819538_3210.html",
+            "source": "Le Monde.fr",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZjy0ksCDkkKHZoXN92vZ1omSdpxphb3rAfr63g-FyXpd2TFlOREfeySfBYb4",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
             "ok": false
           },
           {
-            "title": "Renaissance to mark its four decades with concert, biography, album",
-            "url": "https://www.newagebd.net/post/music/326042/renaissance-to-mark-its-four-decades-with-concert-biography-album",
-            "source": "New Age BD",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvoiLSiQEXkVf20HgDVhpuHaU0Uyq_LjpHyF7nl38q5VJggRGywOEYTWznW4k",
+            "title": "Le RN \"a toujours condamné la violation de la souveraineté territoriale de l'Ukraine par la Russie\", répond Jordan Bardella à Volodymyr Zelensky",
+            "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html",
+            "source": "franceinfo",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQN6nhOS_TK-py2b-EpZQV5kE5bf-3ji4dRpt2GcFj6nsCMCVvKKAkquSgqj_Q",
+            "og_title": "Le RN \"a toujours condamné la violation de la souveraineté territoriale de l'Ukraine par la Russie\", répond Jordan Bardella à Volodymyr Zelensky",
+            "og_desc": "\"L'urgence n'est pas de financer la guerre, mais de mettre en place les conditions de la paix\", a encore considéré le président du parti d'extrême droite.",
+            "og_image": "https://www.franceinfo.fr/pictures/wL0uJcWRf2oRse5QfSjGS9dV4F8/0x261:5000x3073/1500x843/2026/12/07/6b16fecf1339f790638054.jpg",
+            "ok": true
+          },
+          {
+            "title": "Le Pen, Mélenchon, Lisnard… Quelle est la position des candidats sur l'Ukraine ?",
+            "url": "https://www.sudradio.fr/politique/le-pen-melenchon-lisnard-quelle-est-la-position-des-candidats-sur-lukraine",
+            "source": "Sud Radio",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXY-E5ZD_1oWlfRqeh1AJYEr2tScdxEtTCRUg-srB-pfZoVYcd8Irb6wntbN4",
+            "og_title": "Le Pen, Mélenchon, Lisnard: Quelle est leur position sur ...",
+            "og_desc": "Zelensky craint de voir arriver à l'Élysée une dirigeante qui veut « construire quelque chose avec la Russie », à savoir Marine Le Pen.",
+            "og_image": "https://www.sudradio.fr/wp-content/uploads/2026/12/08ce23389bdf9a75880cc007189f0d520461d55e.jpg",
+            "ok": true
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "دول وأماكن",
+        "icon": "🗺️",
+        "color": "#79c0ff",
+        "reason": "حجم بحث أقل من 10000",
+        "publishable": false,
+        "card": "cards/world-2026-12-09-france.png"
+      },
+      {
+        "title": "van rootselaar",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "published": "Wed, 9 Dec 2026 07:00:00 -0800",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6vjSvCwsHzIoSWaQNOO9Q6RvJlZuTIEy1pThB90CfmBgthSJaFylmD81Rurk",
+        "image_source": "NPR",
+        "news": [
+          {
+            "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
+            "url": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
+            "source": "NPR",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6vjSvCwsHzIoSWaQNOO9Q6RvJlZuTIEy1pThB90CfmBgthSJaFylmD81Rurk",
+            "og_title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
+            "og_desc": "Despite internal warnings, the company failed to alert the authorities to the shooter's plans, according to new court filings that quote chats between the chatbot and the alleged shooter.",
+            "og_image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6613x3720+0+345/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbb%2Faa%2Fda2b41c54ca38f1c8beea05b8264%2Fgettyimages-2261008686.jpg",
+            "ok": true
+          },
+          {
+            "title": "Canadian school shooter explored violent fantasies with ChatGPT and got little pushback",
+            "url": "https://apnews.com/article/jesse-van-rootselaar-chatgpt-school-shooting-canada-b53134f0fbe813d54530cbadb1141495",
+            "source": "AP News",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSh88-rVI38nVw8lE-baKEAvm2rw9KJ4xGUMv776u71xFuP6gJFBFehG3-Z4K0",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "ChatGPT Told Alleged BC Mass Shooter She’d Be ‘Worshipped’",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-08/chatgpt-told-alleged-canada-mass-shooter-she-d-be-worshipped",
+            "source": "Bloomberg.com",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_oRw2mP8JJBybu-uW7g7m0CMeyPUd9sxYGhn3_xJKHqmQkpsghTne_Y5ahbE",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
@@ -478,111 +609,12 @@
         "geos": [
           "US"
         ],
-        "category": "فن ومشاهير",
-        "icon": "🎬",
-        "color": "#c77dff",
+        "category": "تقنية",
+        "icon": "💻",
+        "color": "#5aa9ff",
         "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
         "publishable": false,
-        "card": "cards/world-2026-12-09-renaissance.png"
-      },
-      {
-        "title": "bitcoin near me",
-        "traffic": "200+",
-        "traffic_num": 200,
-        "published": "Wed, 9 Dec 2026 06:40:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScsm8JAxex9Rbg-ngkJVxWHtQy66r-Fclk7cpzNKiFv8yxudenCsJdbkfwBK4",
-        "image_source": "ABC News - Breaking News, Latest News and Videos",
-        "news": [
-          {
-            "title": "Why is bitcoin plunging? Experts explain",
-            "url": "https://abcnews.com/Business/bitcoin-plunging-experts-explain/story?id=138719836",
-            "source": "ABC News - Breaking News, Latest News and Videos",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScsm8JAxex9Rbg-ngkJVxWHtQy66r-Fclk7cpzNKiFv8yxudenCsJdbkfwBK4",
-            "og_title": "Why is bitcoin plunging? Experts explain",
-            "og_desc": "The price of bitcoin, world's largest cryptocurrency, plunged over the weekend to its lowest level in nearly three years.",
-            "og_image": "https://i.abcnewsfe.com/a/b94eaddc-42d6-456c-ba40-e8cd43536f4d/bitcoin-1-gty-er-261207_1796675773354_hpMain_16x9.jpg?w=1600",
-            "ok": true
-          },
-          {
-            "title": "Bitcoin's $1.6 trillion rout shows how its two greatest strengths became its biggest weaknesses",
-            "url": "https://finance.yahoo.com/markets/article/bitcoins-16-trillion-rout-shows-how-its-two-greatest-strengths-became-its-biggest-weaknesses-153456892.html",
-            "source": "Yahoo Finance",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuYQcHrRVoPJcpl4nvcLAH-4Mcv48DfVnH7m5BOlz4duMOBa9tijxWmLAwY-A",
-            "og_title": "Bitcoin's $1.6 trillion rout shows how its two greatest strengths became its biggest weaknesses",
-            "og_desc": "No one can order bitcoin's fix, and few can check its math, which is how a quantum scare turned into a fire sale.",
-            "og_image": "https://s.yimg.com/lo/mysterio/api/1bbb5eca81d09dac6557be05d6a71c83faf03f40a38f3f0ede462f04e19c8a42/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F26e9eb9f-3d3a-4ba4-9153-70c9c5265793",
-            "ok": true
-          },
-          {
-            "title": "Bitcoin briefly tops $48,000 as AI labs calm encryption panic, but choppy trading ahead",
-            "url": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
-            "source": "CNBC",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRszVKjR2ov3hRsb4VWgWjZAZ--j32c5s2wIshKyrL_1at1uQe6CBvbApIKCt4",
-            "og_title": "Bitcoin briefly tops $48,000 as AI labs calm encryption panic, but choppy trading ahead",
-            "og_desc": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week.",
-            "og_image": "https://image.cnbcfm.com/api/v1/image/108556431-1795182074431-gettyimages-2224450056-HONG_KONG_CRYPTO.jpeg?v=1795182089&w=1920&h=1080",
-            "ok": true
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "اقتصاد",
-        "icon": "💰",
-        "color": "#f5c542",
-        "reason": "حجم بحث أقل من 10000",
-        "publishable": false,
-        "card": "cards/world-2026-12-09-bitcoin-near-me.png"
-      },
-      {
-        "title": "bitcoins near me",
-        "traffic": "200+",
-        "traffic_num": 200,
-        "published": "Wed, 9 Dec 2026 06:40:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLiDHGj4vvDs9WH0CzzQa3M2hMD7dA01g2fUSIyZwwsSV7Pczr5LBIlC7AFdg",
-        "image_source": "Seeking Alpha",
-        "news": [
-          {
-            "title": "Goodbye Bitcoin, Glad That I Never Knew You (Cryptocurrency:BTC-USD)",
-            "url": "https://seekingalpha.com/article/4975728-goodbye-bitcoin-glad-that-i-never-knew-you",
-            "source": "Seeking Alpha",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLiDHGj4vvDs9WH0CzzQa3M2hMD7dA01g2fUSIyZwwsSV7Pczr5LBIlC7AFdg",
-            "og_title": "Goodbye Bitcoin, Glad That I Never Knew You",
-            "og_desc": "The bear case on Bitcoin: no yield, extreme volatility weakens its diversification case, and AI advances raise questions about its security.",
-            "og_image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/916792812/image_916792812.jpg?io=getty-c-og",
-            "ok": true
-          },
-          {
-            "title": "Saylor walks back lost-coins post, calls quantum selloff a ‘Quantum Panic’",
-            "url": "https://finance.yahoo.com/markets/crypto/articles/saylor-walks-back-lost-coins-133558503.html",
-            "source": "Yahoo Finance",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6MH5lZ2F1ojOqFVnH7nxpVcBoZ8ELQZWMJqZoIuEN5Wz0uRY7KLt8mziyaW8",
-            "og_title": "Saylor walks back lost-coins post, calls quantum selloff a ‘Quantum Panic’",
-            "og_desc": "Strategy Executive Chairman Michael Saylor on Tuesday branded the quantum-driven Bitcoin rout a “Quantum Panic” and a buying opportunity, as his company’s stock slid nearly 50% in a month. In a Friday post, Saylor wrote that coins lost for good would stay out of the supply, a line some read ...",
-            "og_image": "https://s.yimg.com/lo/mysterio/api/60aa6eb1651410f08037d038c3cfc2533c1ad2b878125aa0315d43ac51e5fe6b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F99bitcoins_us_315%2F27f913c0576f5dfffe8e9e0005f42c28.jpg_up.jpg",
-            "ok": true
-          },
-          {
-            "title": "Wall Street Joins Race to Save Crypto From Existential AI Threat",
-            "url": "https://www.bloomberg.com/news/articles/2026-12-08/wall-street-joins-race-to-save-crypto-from-existential-ai-threat",
-            "source": "Bloomberg.com",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmwUtnlrdn1z23_Fn5qXxZOHRjEM4bd2Mgjkl3wM96rBIul2IsHBmoYfXelp0",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "اقتصاد",
-        "icon": "💰",
-        "color": "#f5c542",
-        "reason": "حجم بحث أقل من 10000",
-        "publishable": false,
-        "card": "cards/world-2026-12-09-bitcoins-near-me.png"
+        "card": "cards/world-2026-12-09-van-rootselaar.png"
       }
     ]
   },
@@ -592,14 +624,14 @@
     "name_en": "Egypt",
     "lang": "ar",
     "flag": "🇪🇬",
-    "generated_at": "2026-12-09T15:31:31.421498+00:00",
+    "generated_at": "2026-12-09T16:02:04.766227+00:00",
     "day": "2026-12-09",
     "trends": [
       {
-        "title": "الزمالك ضد المصري",
+        "title": "موعد مباراه الزمالك",
         "traffic": "2000+",
         "traffic_num": 2000,
-        "published": "Wed, 9 Dec 2026 07:10:00 -0800",
+        "published": "Wed, 9 Dec 2026 07:40:00 -0800",
         "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTZS1vLpt-A3Zcyf24MdbkiQMXdv_49JYnC9M5-Gh3VAZFo7x3f2SOASBsBhM",
         "image_source": "يلاكورة",
         "news": [
@@ -614,6 +646,16 @@
             "ok": true
           },
           {
+            "title": "قبل مواجهة برج العرب.. القيمة التسويقية للزمالك تتفوق على المصري بـ2.55 مليون يورو",
+            "url": "https://www.youm7.com/story/2026/12/9/%D9%82%D8%A8%D9%84-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A8%D8%B1%D8%AC-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D8%A7%D9%84%D9%82%D9%8A%D9%85%D8%A9-%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D9%82%D9%8A%D8%A9-%D9%84%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D8%AA%D8%AA%D9%81%D9%88%D9%82-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A/7648349",
+            "source": "اليوم السابع",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREhG_a5EbF9g7s2TCQRCzTnihD3tfdWk5esfZ2iM0fDrTCqmQcEsyJMfxIppY",
+            "og_title": "قبل مواجهة برج العرب.. القيمة التسويقية للزمالك تتفوق على المصري بـ2.55 مليون يورو - اليوم السابع",
+            "og_desc": "الزمالك يلاقى المصري البورسعيدي، ضمن منافسات الجولة العاشرة من بطولة الدوري المصري الممتاز موسم 2026-2027",
+            "og_image": "https://img.youm7.com/xlarge/20260908091705175_400.jpg",
+            "ok": true
+          },
+          {
             "title": "خبر في الجول - حسام أشرف يغيب عن الزمالك أمام المصري.. ومحاولات لتجهيز إسماعيل",
             "url": "https://www.filgoal.com/articles/543713",
             "source": "FilGoal",
@@ -622,25 +664,14 @@
             "og_desc": "يفقد الزمالك خدمات حسام أشرف مهاجم الفريق خلال مواجهة المصري المرتقبة بالدوري.",
             "og_image": "https://media.filgoal.com/news/verylarge/381312_0.png",
             "ok": true
-          },
-          {
-            "title": "الزمالك يستهدف مطاردة بيراميدز أمام المصري في الدوري الممتاز",
-            "url": "https://gate.ahram.org.eg/News/6029709.aspx",
-            "source": "بوابة الأهرام",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQAF2Ej-6u-5vm9k7EGabhj0YBJMtbtK_H1V7LMVWaYPszyGeqn-6Kh3wP3eqQ",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
           }
         ],
         "category": "رياضة",
         "icon": "⚽",
         "color": "#3ddc97",
-        "reason": "العنوان يطابق: الزمالك",
+        "reason": "العنوان يطابق: مباراة",
         "publishable": true,
-        "card": "cards/eg-2026-12-09-الزمالك-ضد-المصري.png"
+        "card": "cards/eg-2026-12-09-موعد-مباراه-الزمالك.png"
       },
       {
         "title": "الدوري المصري",
@@ -671,14 +702,15 @@
             "ok": true
           },
           {
-            "title": "خبر في الجول - منصف بقرار يغيب عن الأهلي أمام غزل المحلة",
-            "url": "https://www.filgoal.com/articles/543716/%D8%AE%D8%A8%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D9%88%D9%84-%D9%85%D9%86%D8%B5%D9%81-%D8%A8%D9%82%D8%B1%D8%A7%D8%B1-%D9%8A%D8%BA%D9%8A%D8%A8-%D8%B9%D9%86-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%A3%D9%85%D8%A7%D9%85-%D8%BA%D8%B2%D9%84-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D8%A9",
-            "source": "FilGoal",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTRxIyjRLTHgD1EUoHWEbj41xD0Sc_iIm2K0ROm1qxCh52tZfcNsMnMrve7CMM",
-            "og_title": "خبر في الجول - منصف بقرار يغيب عن الأهلي أمام غزل المحلة",
-            "og_desc": "يفقد الجهاز الفني لفريق النادي الأهلي بقيادة سامي قمصان خدمات الجزائري منصف بقرار خلال مواجهة غزل المحلة. ويحل الأهلي ضيفا على غزل المحلة مساء الخميس",
-            "og_image": "https://media.filgoal.com/news/verylarge/383265_0.jpg",
-            "ok": true
+            "title": "الضغط المبكر وسرعة الهجوم.. الأهلي يبحث عن استعادة الانتصارات أمام غزل المحلة بتعليمات خاصة من قمصان",
+            "url": "https://gate.ahram.org.eg/News/6029765.aspx",
+            "source": "بوابة الأهرام",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSlUsBZ8O_6G6qzENo1A28_MHQAJIx0Vj7Fym-Sf5BMid4xvR_MbsV3-bADgy4",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
           }
         ],
         "category": "رياضة",
@@ -740,19 +772,9 @@
         "traffic": "2000+",
         "traffic_num": 2000,
         "published": "Wed, 9 Dec 2026 06:30:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTh5SR3YrDBDeOcZoFa5jqeOXdCs0CWZUxahFQ6n3a5yKTkJfmFvkKdi2yE2LY",
-        "image_source": "المصري اليوم",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCPZhHU40MkzwfknsIcXt3YoHD1XExpfdLLxONISSQO4ovT_-zkxVhM195yDU",
+        "image_source": "Masrawy",
         "news": [
-          {
-            "title": "أسعار لتر البنزين والسولار اليوم الأربعاء.. رسميًا بعد قرار لجنة التسعير",
-            "url": "https://www.almasryalyoum.com/news/details/4432898",
-            "source": "المصري اليوم",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTh5SR3YrDBDeOcZoFa5jqeOXdCs0CWZUxahFQ6n3a5yKTkJfmFvkKdi2yE2LY",
-            "og_title": "أسعار لتر البنزين والسولار اليوم الأربعاء.. رسميًا بعد قرار لجنة التسعير | المصري اليوم",
-            "og_desc": "تتصدر أسعار البنزين والسولار اليوم الأربعاء اهتمامات المواطنين، باعتبارها من الخدمات والسلع الأساسية المرتبطة بالإنفاق اليومي للأسر وتكاليف الانتقال ونقل المنتجات، ويأتي...",
-            "og_image": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/09/2158772.webp",
-            "ok": true
-          },
           {
             "title": "فيتش سوليوشنز تتوقع رفع مصر أسعار البنزين والسولار الشهر الجاري",
             "url": "https://www.masrawy.com/news/news_economy/details/2026/12/9/3091490/%D9%81%D9%8A%D8%AA%D8%B4-%D8%B3%D9%88%D9%84%D9%8A%D9%88%D8%B4%D9%86%D8%B2-%D8%AA%D8%AA%D9%88%D9%82%D8%B9-%D8%B1%D9%81%D8%B9-%D9%85%D8%B5%D8%B1-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%A8%D9%86%D8%B2%D9%8A%D9%86-%D9%88%D8%A7%D9%84%D8%B3%D9%88%D9%84%D8%A7%D8%B1-%D8%A7%D9%84%D8%B4%D9%87%D8%B1-%D8%A7%D9%84%D8%AC%D8%A7%D8%B1%D9%8A",
@@ -761,6 +783,16 @@
             "og_title": "فيتش سوليوشنز تتوقع رفع مصر أسعار البنزين والسولار الشهر الجاري | مصراوي",
             "og_desc": "توقعت مؤسسة فيتش سوليوشنز التابعة لفيتش العالمية رفع مصر أسعار الوقود خلال ديسمبر الجاري بعد أن أبقت عليه دون تغيير منذ مارس الماضي | مصراوي",
             "og_image": "https://media.gemini.media/img/large/2026/3/10/2026_3_10_13_47_30_706.webp",
+            "ok": true
+          },
+          {
+            "title": "أسعار لتر البنزين والسولار اليوم الأربعاء.. رسميًا بعد قرار لجنة التسعير",
+            "url": "https://www.almasryalyoum.com/news/details/4432898",
+            "source": "المصري اليوم",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTh5SR3YrDBDeOcZoFa5jqeOXdCs0CWZUxahFQ6n3a5yKTkJfmFvkKdi2yE2LY",
+            "og_title": "أسعار لتر البنزين والسولار اليوم الأربعاء.. رسميًا بعد قرار لجنة التسعير | المصري اليوم",
+            "og_desc": "تتصدر أسعار البنزين والسولار اليوم الأربعاء اهتمامات المواطنين، باعتبارها من الخدمات والسلع الأساسية المرتبطة بالإنفاق اليومي للأسر وتكاليف الانتقال ونقل المنتجات، ويأتي...",
+            "og_image": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/09/2158772.webp",
             "ok": true
           },
           {
@@ -835,41 +867,88 @@
         "card": "cards/eg-2026-12-09-سعر-البنزين-اليوم.png"
       },
       {
+        "title": "دعاء اول رجب",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "published": "Wed, 9 Dec 2026 07:00:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5EeKWVFkatTcJXy6E-ykxlFIkSGIEO5wIWZmYBG5WH5-1Mf5zE4OY-d_MeEM",
+        "image_source": "اليوم السابع",
+        "news": [
+          {
+            "title": "بعد صلاة المغرب.. دار الإفتاء تستطلع هلال شهر رجب 1448 هجريًا اليوم",
+            "url": "https://www.youm7.com/story/2026/12/9/%D8%A8%D8%B9%D8%AF-%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%A5%D9%81%D8%AA%D8%A7%D8%A1-%D8%AA%D8%B3%D8%AA%D8%B7%D9%84%D8%B9-%D9%87%D9%84%D8%A7%D9%84-%D8%B4%D9%87%D8%B1-%D8%B1%D8%AC%D8%A8-1448/7648810",
+            "source": "اليوم السابع",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5EeKWVFkatTcJXy6E-ykxlFIkSGIEO5wIWZmYBG5WH5-1Mf5zE4OY-d_MeEM",
+            "og_title": "بعد صلاة المغرب.. دار الإفتاء تستطلع هلال شهر رجب 1448 هجريًا اليوم - اليوم السابع",
+            "og_desc": "تستطلع دار الإفتاء المصرية، مساء اليوم الأربعاء 9 ديسمبر 2026، هلال شهر رجب لعام 1448 هجريًا، من خلال لجانها الشرعية المنتشرة بمختلف أنحاء الجمهورية.",
+            "og_image": "https://img.youm7.com/xlarge/202611121120542054_41.jpg",
+            "ok": true
+          },
+          {
+            "title": "القومي للبحوث الفلكية يحذر من نشر بيانات غير رسمية بشأن موعد بداية شهر رجب 1448هـ",
+            "url": "https://gate.ahram.org.eg/News/6029493.aspx",
+            "source": "بوابة الأهرام",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQj6Hbnl7tiTm1ARftuMQKO24p-XrJMQJbMdUAb5-ja7cv_4rYzs2hZm42zRog",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "أدعية شهر رجب 2026.. أفضل 10 أدعية للرزق والمغفرة واستجابة الدعاء",
+            "url": "https://www.almasryalyoum.com/news/details/4432938",
+            "source": "المصري اليوم",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvbizlyIvr3nNYk5eCC5wncwdUYB4qch5J9NuYm0r84c_4smQ4oY4TGyBGFI4",
+            "og_title": "أدعية شهر رجب 2026.. أفضل 10 أدعية للرزق والمغفرة واستجابة الدعاء | المصري اليوم",
+            "og_desc": "مع اقتراب حلول شهر رجب 2026، تتجه أنظار المسلمين إلى أحد الأشهر الحرم التي تحظى بمكانة عظيمة في الإسلام، لما يمثله من فرصة للتقرب إلى الله سبحانه وتعالى، والإكثار من الدعاء...",
+            "og_image": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/09/2158799.webp",
+            "ok": true
+          }
+        ],
+        "category": "ديني",
+        "icon": "🕌",
+        "color": "#4dd0b1",
+        "reason": "حجم بحث أقل من 2000",
+        "publishable": false,
+        "card": "cards/eg-2026-12-09-دعاء-اول-رجب.png"
+      },
+      {
         "title": "المغرب",
         "traffic": "1000+",
         "traffic_num": 1000,
         "published": "Wed, 9 Dec 2026 06:40:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQytxdyBeGtc-C6W2NXMXBDONC8GKhkJ3M4CIzh-DKpiSjqmeAa6_nfEAoBZZQ",
-        "image_source": "Kechpresse",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe0lMQQoeyGMLYP8_dig_GPI1FH3RVwbJDgFflKDn54Fh9Rz_S8ynS_tvCVKA",
+        "image_source": "Industrie du Maroc",
         "news": [
           {
-            "title": "المغرب يتصدر السياحة الإفريقية بـ19,8 مليون وافد خلال 2025.. ومصر تقترب من عتبة 19 مليون سائح",
-            "url": "https://www.kechpresse.com/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%8A%D8%AA%D8%B5%D8%AF%D8%B1-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A9-%D8%A8%D9%80198-%D9%85%D9%84/",
+            "title": "المغرب في المرتبة 42 عالميا بمؤشر صمود الوجهات السياحية لعام 2026",
+            "url": "https://ar.industries.ma/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D8%A8%D8%A9-42-%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A7-%D8%A8%D9%85%D8%A4%D8%B4%D8%B1-%D8%B5%D9%85%D9%88%D8%AF-%D8%A7/",
+            "source": "Industrie du Maroc",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe0lMQQoeyGMLYP8_dig_GPI1FH3RVwbJDgFflKDn54Fh9Rz_S8ynS_tvCVKA",
+            "og_title": "المغرب في المرتبة 42 عالميا بمؤشر صمود الوجهات السياحية لعام 2026 - Industrie Du Maroc المغرب في المرتبة 42 عالميا بمؤشر صمود الوجهات السياحية لعام 2026",
+            "og_desc": "سجل المغرب حضوره في المرتبة 42 عالميا ضمن مؤشر صمود الوجهات السياحية لعام 2026، من أصل 50 وجهة شملها التصنيف،",
+            "og_image": "https://ar.industries.ma/wp-content/uploads/2025/10/Le-Maroc-franchit-la-barre-des-135-millions-de-visiteurs-a-fin-aout-2025.jpg",
+            "ok": true
+          },
+          {
+            "title": "تحديات النقل الجوي تخفض ترتيب المغرب في مؤشر الصمود السياحي",
+            "url": "https://iktissadkom.ma/last-news-maroc/%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%82%D9%84-%D8%A7%D9%84%D8%AC%D9%88%D9%8A-%D8%AA%D8%AE%D9%81%D8%B6-%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%81%D9%8A-%D9%85%D8%A4%D8%B4%D8%B1-%D8%A7%D9%84%D8%B5%D9%85%D9%88%D8%AF-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A",
+            "source": "اقتصادكم",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRiQ5WOQTSrEG4q5c0p-dJiOflefvMkGAET30vyolThIge46oC2jOfByb70LwU",
+            "og_title": "تحديات النقل الجوي تخفض ترتيب المغرب في مؤشر الصمود السياحي",
+            "og_desc": "كشف مؤشر صمود الوجهات السياحية العالمي لعام 2026 عن احتلال المغرب المرتبة 42 من بين 50 وجهة سياحية شملها التصنيف، بمجموع 39 نقطة، متقدما بمركز واحد مقارنة بنتائج عام 2025 المعاد احتسابها وفق المنهجية الجديدة. كما سجلت المملكة أدنى ترتيب بين وجهات الشرق الأوسط وإفريقيا الواردة في المؤشر.",
+            "og_image": "https://iktissadkom.ma/uploads/actualite/937cc49d77997a35f9cebf06c0cf93e4618eb56e.webp",
+            "ok": true
+          },
+          {
+            "title": "المغرب يتذيل تصنيف صمود الوجهات السياحية عالمياً.. اختلالات النقل وكثافة السياحة تضعان تنافسية القطاع أمام اختبار جديد",
+            "url": "https://www.kechpresse.com/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%8A%D8%AA%D8%B0%D9%8A%D9%84-%D8%AA%D8%B5%D9%86%D9%8A%D9%81-%D8%B5%D9%85%D9%88%D8%AF-%D8%A7%D9%84%D9%88%D8%AC%D9%87%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7/",
             "source": "Kechpresse",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQytxdyBeGtc-C6W2NXMXBDONC8GKhkJ3M4CIzh-DKpiSjqmeAa6_nfEAoBZZQ",
-            "og_title": "المغرب يتصدر السياحة الإفريقية بـ19,8 مليون وافد خلال 2025.. ومصر تقترب من عتبة 19 مليون سائح - ‏كش ‏بريس - Kechpresse",
-            "og_desc": "كش بريس/التحرير ـ كرّس المغرب موقعه في صدارة الوجهات السياحية الإفريقية خلال سنة 2025، بعدما استقبل نحو 19,8 مليون وافد، متقدماً على مصر التي سجلت قرابة 19 مليون سائح، وجنوب إفريقيا بـ14 مليونا و183 ألفا و30 مسافراً أجنبياً، ثم تونس التي أحصت 11 مليونا و326 ألفا و711 دخولاً حدودياً. وتستند هذه الأرقام إلى قاعدة بيانات …",
-            "og_image": "https://www.kechpresse.com/wp-content/uploads/2022/06/السياحة.jpeg",
-            "ok": true
-          },
-          {
-            "title": "المغرب يستقطب استثمارات إيفوارية لإنجاز مشاريع فندقية استعدادا لمونديال 2030",
-            "url": "https://24saa.com/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%8A%D8%B3%D8%AA%D9%82%D8%B7%D8%A8-%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A5%D9%8A%D9%81%D9%88%D8%A7%D8%B1%D9%8A%D8%A9-%D9%84%D8%A5%D9%86/",
-            "source": "24saa.com",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJZUW1qOt4-sKLiKdiSIWaj20H-ae6oYliBTJgOYykgV10Cv3nTt_MGScuZUM",
-            "og_title": "المغرب يستقطب استثمارات إيفوارية لإنجاز مشاريع فندقية استعدادا لمونديال 2030",
-            "og_desc": "يكثف المغرب تحركاته لاستقطاب الاستثمارات الإيفوارية إلى قطاعه الفندقي، في إطار مبادرة يقودها سفير المملكة بأبيدجان عثمان الفردوس.",
-            "og_image": "https://24saa.com/wp-content/uploads/2026/12/المغرب-يستقطب-استثمارات-إيفوارية-لإنجاز-مشاريع-فندقية-استعدادا-لمونديال-2030-@.jpg",
-            "ok": true
-          },
-          {
-            "title": "مغربي يطور نظاما رقميا لخدمة الوكالات السياحية",
-            "url": "https://ecopress.ma/%D9%85%D8%BA%D8%B1%D8%A8%D9%8A-%D9%8A%D8%B7%D9%88%D8%B1-%D9%86%D8%B8%D8%A7%D9%85%D8%A7-%D8%B1%D9%82%D9%85%D9%8A%D8%A7-%D9%84%D8%AE%D8%AF%D9%85%D8%A9-%D8%A7%D9%84%D9%88%D9%83%D8%A7%D9%84%D8%A7%D8%AA/",
-            "source": "إيكوبريس",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFPCmOWTJ4hIDipLv18l7UOdUH-liB_jqU3o5EfxLHlGGIrSSOhqPxolDfP1U",
-            "og_title": "المغربي - أخبار المغرب اليوم",
-            "og_desc": "تتابع جريدة المغربي قرارات الحكومة وأعمال البرلمان والقضاء، وتشرح أثرها على المواطنين، مع تغطية للسياسة الخارجية والاقتصاد المغربي.",
-            "og_image": "https://almaghribi.ma/wp-content/uploads/2026/10/Logo-glossy-المغربي-Almaghribi.ma-copie-1.png",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqJGk4b9BM19MUlvp6KJPZAI_3pfKrxG3IHFr_5v0ZSPj0eH1SAWzMk4Esykc",
+            "og_title": "المغرب يتذيل تصنيف صمود الوجهات السياحية عالمياً.. اختلالات النقل وكثافة السياحة تضعان تنافسية القطاع أمام اختبار جديد - ‏كش ‏بريس - Kechpresse",
+            "og_desc": "كش بريس/التحرير ـ كشف مؤشر صمود الوجهات السياحية العالمي لسنة 2026 عن استمرار التحديات البنيوية التي تواجه السياحة المغربية، بعدما حلّت المملكة في المرتبة 42 من أصل 50 وجهة سياحية شملها التصنيف، محققة 39 نقطة في الترتيب الإجمالي. ورغم تقدمها بمركز واحد مقارنة بنتائج سنة 2025، وفق المنهجية المعدّلة للمؤشر، فإن موقع المغرب يظل ضمن …",
+            "og_image": "https://www.kechpresse.com/wp-content/uploads/2024/10/مراكش-السياحة.jpeg",
             "ok": true
           }
         ],
@@ -881,56 +960,9 @@
         "card": "cards/eg-2026-12-09-المغرب.png"
       },
       {
-        "title": "دعاء شهر رجب",
-        "traffic": "200+",
-        "traffic_num": 200,
-        "published": "Wed, 9 Dec 2026 06:50:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQArlJ0biAZw5gd3Me016wVeHdhnFBugR0PRedeIzEXxmjjJtFlweOgVgwt9Z8",
-        "image_source": "المصري اليوم",
-        "news": [
-          {
-            "title": "رسميًا دار الإفتاء تعلن موعد استطلاع هلال شهر رجب 1448 اليوم (الرؤية الشرعية)",
-            "url": "https://www.almasryalyoum.com/news/details/4433415",
-            "source": "المصري اليوم",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQArlJ0biAZw5gd3Me016wVeHdhnFBugR0PRedeIzEXxmjjJtFlweOgVgwt9Z8",
-            "og_title": "رسميًا دار الإفتاء تعلن موعد استطلاع هلال شهر رجب 1448 اليوم (الرؤية الشرعية) | المصري اليوم",
-            "og_desc": "أعلنت دار الإفتاء المصرية، عبر صفحتها الرسمية على موقع التواصل الاجتماعي «فيسبوك»، استطلاع هلال شهر رجب لعام 1448 هجريًا، مساء اليوم الأربعاء 9 ديسمبر 2026، الموافق 29 جمادى...",
-            "og_image": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/09/2159905.webp",
-            "ok": true
-          },
-          {
-            "title": "البحوث الفلكية يحذر من نشر مواعيد بداية الشهور الهجرية قبل البيانات الرسمية",
-            "url": "https://www.masrawy.com/news/news_egypt/details/2026/12/8/3091132/%D8%A7%D9%84%D8%A8%D8%AD%D9%88%D8%AB-%D8%A7%D9%84%D9%81%D9%84%D9%83%D9%8A%D8%A9-%D9%8A%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D9%86%D8%B4%D8%B1-%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D9%87%D9%88%D8%B1-%D8%A7%D9%84%D9%87%D8%AC%D8%B1%D9%8A%D8%A9-%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9",
-            "source": "Masrawy",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2qzPxmcdC0CNfG22K84sjXDvKD9saOcRo8-N4SBa9I2nMHl5uQme7NvpPZ3w",
-            "og_title": "بيان مهم من البحوث الفلكية بشأن موعد بداية الشهور العربية | مصراوي",
-            "og_desc": "المعهد القومي للبحوث الفلكية يحذر من نشر أخبار غير رسمية عن بداية شهر رجب 1448هـ مطالب ا وسائل الإعلام بالرجوع إلى بياناته المعتمدة وللتفاصيل من هنا | مصراوي",
-            "og_image": "https://media.gemini.media/img/large/2018/2/7/2018_2_7_11_45_42_861.webp",
-            "ok": true
-          },
-          {
-            "title": "60 يوماً على بدء شهر رمضان.. والصيام «فلكياً» في 8 فبراير",
-            "url": "https://www.alkhaleej.ae/2026-12-09/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-%D8%BA%D8%B1%D8%A9-%D8%B1%D8%AC%D8%A8-%D9%8860-%D9%8A%D9%88%D9%85%D8%A7-%D8%B9%D9%84%D9%89-%D8%A8%D8%AF%D8%A1-%D8%B1%D9%85%D8%B6%D8%A7%D9%86",
-            "source": "صحيفة الخليج",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcRP2jR9vUwyjH0-7i4gKmbt0a3LbWLCGitpqFwV6qv-VLIDa1AucCpZG-kWI",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          }
-        ],
-        "category": "ديني",
-        "icon": "🕌",
-        "color": "#4dd0b1",
-        "reason": "حجم بحث أقل من 2000",
-        "publishable": false,
-        "card": "cards/eg-2026-12-09-دعاء-شهر-رجب.png"
-      },
-      {
         "title": "شيرين",
-        "traffic": "200+",
-        "traffic_num": 200,
+        "traffic": "500+",
+        "traffic_num": 500,
         "published": "Wed, 9 Dec 2026 06:30:00 -0800",
         "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0BlOcsZaJorv1a853em0CoBw02onyyEumcRzJhhOAcoTGBUsjFgKCF_J3K3U",
         "image_source": "اليوم السابع",
@@ -974,51 +1006,98 @@
         "card": "cards/eg-2026-12-09-شيرين.png"
       },
       {
-        "title": "مورغان روجرز",
+        "title": "حرارة",
         "traffic": "200+",
         "traffic_num": 200,
-        "published": "Wed, 9 Dec 2026 06:20:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3bymPLV3Mzgs-QHDm41mbJKyu1eGfrxXPjfwRfZPPNh4v9-82GVTvrKB-3gc",
-        "image_source": "العربية",
+        "published": "Wed, 9 Dec 2026 07:40:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQrEF9O1UWwnRR_WfWC-Gab8XcdkfRbtbPP1xgGEcYUfTBY7Wl-y2zI2ae3O24",
+        "image_source": "اليوم السابع",
         "news": [
           {
-            "title": "برفقة 12 امرأة في الخامسة فجراً.. الشرطة تطرد نجمي تشيلسي من فندق فاخر",
-            "url": "https://www.alarabiya.net/sport/2026/12/09/%D8%A8%D8%B1%D9%81%D9%82%D8%A9-12-%D8%A7%D9%85%D8%B1%D8%A7%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3%D8%A9-%D9%81%D8%AC%D8%B1%D8%A7-%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D8%AA%D8%B7%D8%B1%D8%AF-%D8%A8%D8%A7%D9%84%D9%85%D8%B1-%D9%88%D8%B1%D9%88%D8%AC%D8%B1%D8%B2-%D9%85%D9%86-%D9%81%D9%86%D8%AF%D9%82-%D9%81%D8%A7%D8%AE%D8%B1",
-            "source": "العربية",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3bymPLV3Mzgs-QHDm41mbJKyu1eGfrxXPjfwRfZPPNh4v9-82GVTvrKB-3gc",
+            "title": "الصغرى 2.. الأرصاد تكشف مفاجأت درجات الحرارة بسانت كاترين",
+            "url": "https://www.youm7.com/story/2026/12/8/%D8%A7%D9%84%D8%B5%D8%BA%D8%B1%D9%89-2-%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF-%D8%AA%D9%83%D8%B4%D9%81-%D9%85%D9%81%D8%A7%D8%AC%D8%A3%D8%AA-%D8%AF%D8%B1%D8%AC%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D8%B1%D8%A9-%D8%A8%D8%B3%D8%A7%D9%86%D8%AA-%D9%83%D8%A7%D8%AA%D8%B1%D9%8A%D9%86/7647366",
+            "source": "اليوم السابع",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQrEF9O1UWwnRR_WfWC-Gab8XcdkfRbtbPP1xgGEcYUfTBY7Wl-y2zI2ae3O24",
+            "og_title": "الصغرى 2.. الأرصاد تكشف مفاجأت درجات الحرارة بسانت كاترين - اليوم السابع",
+            "og_desc": "كشفت النشرة الجوية التي تصدرها الهيئة العامة للأرصاد الجوية، أن أكثر المناطق برودة ، وهى سانت كاترين والتي تصل فيها درجات الحرارة الصغرى اليوم الثلاثاء 8 ديسمبر 2026 ، لـ 2 درجة صغرى.",
+            "og_image": "https://img.youm7.com/xlarge/202010170156305630.jpg",
+            "ok": true
+          },
+          {
+            "title": "متى ينتهي الطقس السيئ؟.. الأرصاد تحذر من حالة الطقس اليوم الثلاثاء (الصغرى تسجل 2 درجة مئوية في هذه المنطقة)",
+            "url": "https://www.almasryalyoum.com/news/details/4431867",
+            "source": "المصري اليوم",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2VgDvx5A0G4flSHEMtABTrfbe-uS8EQeu1Qk7TzhOrG94vxsNehi8tHoUaG0",
+            "og_title": "متى ينتهي الطقس السيئ؟.. الأرصاد تحذر من حالة الطقس اليوم الثلاثاء (الصغرى تسجل 2 درجة مئوية في هذه المنطقة) | المصري اليوم",
+            "og_desc": "تستمر حالة عدم الاستقرار في الأحوال الجوية اليوم الثلاثاء 8 ديسمبر 2026، وسط تحذيرات من الهيئة العامة للأرصاد الجوية بشأن انخفاض درجات الحرارة ونشاط الرياح واضطراب الملاحة...",
+            "og_image": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/08/2156834.webp",
+            "ok": true
+          },
+          {
+            "title": "الأرصاد: طقس بارد ليلًا.. وسانت كاترين تسجل درجتين ونخل 4 درجات",
+            "url": "https://www.masrawy.com/news/news_egypt/details/2026/12/8/3090724/%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF-%D8%B7%D9%82%D8%B3-%D8%A8%D8%A7%D8%B1%D8%AF-%D9%84%D9%8A%D9%84-%D8%A7-%D9%88%D8%B3%D8%A7%D9%86%D8%AA-%D9%83%D8%A7%D8%AA%D8%B1%D9%8A%D9%86-%D8%AA%D8%B3%D8%AC%D9%84-%D8%AF%D8%B1%D8%AC%D8%AA%D9%8A%D9%86-%D9%88%D9%86%D8%AE%D9%84-4-%D8%AF%D8%B1%D8%AC%D8%A7%D8%AA",
+            "source": "Masrawy",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh3WpPmn8rzMfX6tlEgi4tfaq2IjrwSG-Vp7NCv1CQj8hbPLWU4KWdVASSdNo",
+            "og_title": "الأرصاد: طقس بارد ليلًا.. وسانت كاترين تسجل درجتين ونخل 4 درجات | مصراوي",
+            "og_desc": "كشفت الهيئة العامة للأرصاد الجوية درجات الحرارة المتوقعة اليوم الثلاثاء مشيرة إلى أن الطقس يسود مائل ا للبرودة إلى بارد نهار ا على أغلب الأنحاء وبارد إلى شديد البرودة ليل ا وفي الص | مصراوي",
+            "og_image": "https://media.gemini.media/img/large/2026/12/6/2026_12_6_15_3_56_949.webp",
+            "ok": true
+          }
+        ],
+        "category": "طقس",
+        "icon": "🌤️",
+        "color": "#7fd8ff",
+        "reason": "حجم بحث أقل من 2000",
+        "publishable": false,
+        "local_only": true,
+        "card": "cards/eg-2026-12-09-حرارة.png"
+      },
+      {
+        "title": "المجلس الأعلى لتنظيم الإعلام",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "published": "Wed, 9 Dec 2026 07:50:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJkGiNvlT0iVU6t4pN7qTCYNsh_Liz2rJ4-kJe3TRC_c8HLgLL4IwFRjNg1PQ",
+        "image_source": "يلاكورة",
+        "news": [
+          {
+            "title": "\"دأب على الإساءة للنادي\".. الأهلي يشكو كريم شحاتة للمجلس الأعلى للإعلام",
+            "url": "https://www.yallakora.com/egyptian-league/3031/news/577183/-%D8%AF%D8%A3%D8%A8-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A5%D8%B3%D8%A7%D8%A1%D8%A9-%D9%84%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%8A%D8%B4%D9%83%D9%88-%D9%83%D8%B1%D9%8A%D9%85-%D8%B4%D8%AD%D8%A7%D8%AA%D8%A9-%D9%84%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85",
+            "source": "يلاكورة",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJkGiNvlT0iVU6t4pN7qTCYNsh_Liz2rJ4-kJe3TRC_c8HLgLL4IwFRjNg1PQ",
+            "og_title": "الأهلي يشكو كريم شحاتة للمجلس الأعلى للإعلام",
+            "og_desc": "أعلن النادي الأهلي تقدمه بشكوى رسمية ضد الإعلامي، كريم حسن شحاتة، وذلك بعد قيامه بتكرار حديثه عن معلومات تخص تواصل وائل جمعة، مدير الكرة بالأحمر، مع حكم مباراة الفريق أمام زد",
+            "og_image": "https://mediayk.gemini.media/img/yallakora/xlarge/2024/5/6/كريم-حسن-شحاتة2024_5_6_15_59.webp",
+            "ok": true
+          },
+          {
+            "title": "انتهاء أزمة كريم شحاتة مع الحكام بعد جلسة خاصة في الجبلاية.. صور",
+            "url": "https://www.youm7.com/story/2026/12/9/%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1-%D8%A3%D8%B2%D9%85%D8%A9-%D9%83%D8%B1%D9%8A%D9%85-%D8%B4%D8%AD%D8%A7%D8%AA%D8%A9-%D9%85%D8%B9-%D8%A7%D9%84%D8%AD%D9%83%D8%A7%D9%85-%D8%A8%D8%B9%D8%AF-%D8%AC%D9%84%D8%B3%D8%A9-%D8%AE%D8%A7%D8%B5%D8%A9-%D9%81%D9%8A/7649324",
+            "source": "اليوم السابع",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ49fBv8iRYwcRhbDL0k1xm29nn8q0fRG2tC3BtstgfJ6YrUVPzCR0s3mU_qTU",
+            "og_title": "انتهاء أزمة كريم شحاتة مع الحكام بعد جلسة خاصة في الجبلاية.. صور - اليوم السابع",
+            "og_desc": "توجه صباح اليوم الإعلامى كريم شحاتة إلي مقر اتحاد الكرة المصري وعقد جلسة مع عصام عبد الفتاح رئيس لجنة الحكام الرئيسية",
+            "og_image": "https://img.youm7.com/xlarge/202612090427422742_394.jpg",
+            "ok": true
+          },
+          {
+            "title": "الأعلى للإعلام يتلقى شكوى من الاتحاد المصري لكرة القدم ضد كريم حسن شحاتة",
+            "url": "https://gate.ahram.org.eg/News/6029878.aspx",
+            "source": "بوابة الأهرام",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRiEL8HH5WJ0axg7qQDEhVGfpWLPgImsfBFaBqXXI9jUCKpHUZITY3BKzWSx7Y",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
             "ok": false,
             "error": "HTTPError"
-          },
-          {
-            "title": "فضيحة في تشيلسي.. الشرطة تطرد بالمر وروجرز و12 امرأة من فندق فجرًا",
-            "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D8%B6%D9%8A%D8%AD%D8%A9-%D9%81%D9%8A-%D8%AA%D8%B4%D9%8A%D9%84%D8%B3%D9%8A--%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D8%AA%D8%B7%D8%B1%D8%AF-%D8%A8%D8%A7%D9%84%D9%85%D8%B1-%D9%88%D8%B1%D9%88%D8%AC%D8%B1%D8%B2-%D9%8812-%D8%A7%D9%85%D8%B1%D8%A7%D9%94%D8%A9-%D9%85%D9%86-%D9%81%D9%86%D8%AF%D9%82-%D9%81%D8%AC%D8%B1%D9%8B%D8%A7/blt0b189bc8dff5a39e",
-            "source": "Kooora",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTLcFcQIGaoLM-oRAkfKyNHjgAHUhOdD75atCZ6kE_2WMV41TEf3snPrG_v7Q",
-            "og_title": "فضيحة في تشيلسي.. الشرطة تطرد بالمر وروجرز و12 امرأة من فندق فجرًا | كووورة",
-            "og_desc": "وجد كول بالمر ومورجان روجرز، ثنائي تشيلسي، نفسيهما في موقف محرج خلال الساعات الأولى من صباح الإثنين الماضي، بعدما تدخلت الشرطة في أحد الفنادق الفاخرة بالعاصمة البريطانية لندن، إثر خلاف نشب بين المجموعة المرافقة لهما وموظفي الفندق.",
-            "og_image": "https://assets.kooora.com/images/v3/getty-2299537749/crop/MM5DKMBXGM5DEOBVGQ5G433XMU5DAORRGQ2A====/GettyImages-2299537749.jpg",
-            "ok": true
-          },
-          {
-            "title": "من السير على خطى ميسي إلى أزمة مع 12 امرأة.. حلم كول بالمر في تشيلسي يتحول إلى كابوس!",
-            "url": "https://www.goal.com/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D8%B1-%D8%B9%D9%84%D9%89-%D8%AE%D8%B7%D9%89-%D9%85%D9%8A%D8%B3%D9%8A-%D8%A7%D9%95%D9%84%D9%89-%D8%A7%D9%94%D8%B2%D9%85%D8%A9-%D9%85%D8%B9-12-%D8%A7%D9%85%D8%B1%D8%A7%D9%94%D8%A9--%D8%AD%D9%84%D9%85-%D9%83%D9%88%D9%84-%D8%A8%D8%A7%D9%84%D9%85%D8%B1-%D9%81%D9%8A-%D8%AA%D8%B4%D9%8A%D9%84%D8%B3%D9%8A-%D9%8A%D8%AA%D8%AD%D9%88%D9%84-%D8%A7%D9%95%D9%84%D9%89-%D9%83%D8%A7%D8%A8%D9%88%D8%B3/blt926a4dd3b76c4e91",
-            "source": "Goal.com",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2OFnJxNgJbImprgKciEMtDSkxvpppYVn9rfXgiK-Nfizid9NItzfR7HJGOAg",
-            "og_title": "من السير على خطى ميسي إلى أزمة مع 12 امرأة.. حلم كول بالمر في تشيلسي يتحول إلى كابوس! | العربية Goal.com",
-            "og_desc": "قبل عامين فقط كان كول بالمر وجه نهضة تشيلسي، ونجمًا يحسم النهائيات بمفرده تقريبًا، أما اليوم فيعيش ابن الـ24 عامًا صيامًا تهديفيًا وإبعادًا عن منتخب إنجلترا، قبل أن يعود اسمه إلى العناوين من بوابة ليلة صاخبة في لندن رفقة صديقه مورجان روجرز.",
-            "og_image": "https://assets.goal.com/images/v3/blt559082961fb882b6/Chelsea%20need%20Palmer%20now%20more%20than%20ever.jpg",
-            "ok": true
           }
         ],
-        "category": "حوادث وقضايا",
-        "icon": "⛔",
-        "color": "#ff6b6b",
-        "reason": "ورد لفظ حسّاس: فضيحة",
+        "category": "رياضة",
+        "icon": "⚽",
+        "color": "#3ddc97",
+        "reason": "حجم بحث أقل من 2000",
         "publishable": false,
-        "card": "cards/eg-2026-12-09-مورغان-روجرز.png"
+        "card": "cards/eg-2026-12-09-المجلس-الأعلى-لتنظيم-الإعلام.png"
       },
       {
         "title": "محمد عبد المنعم",
@@ -1066,52 +1145,6 @@
         "publishable": false,
         "person": true,
         "card": "cards/eg-2026-12-09-محمد-عبد-المنعم.png"
-      },
-      {
-        "title": "دعاء اول رجب",
-        "traffic": "100+",
-        "traffic_num": 100,
-        "published": "Wed, 9 Dec 2026 07:00:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOod-ypJyM9K5pKcor4s9A3ad3Hl43jiROp5O-WJT0O0k8emNMfBZPcMJZn_M",
-        "image_source": "اليوم السابع",
-        "news": [
-          {
-            "title": "دار الإفتاء تحسم حكم صيام شهر رجب كاملا.. هذا موقف جمهور الفقهاء",
-            "url": "https://www.youm7.com/story/2026/12/9/%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%A5%D9%81%D8%AA%D8%A7%D8%A1-%D8%AA%D8%AD%D8%B3%D9%85-%D8%AD%D9%83%D9%85-%D8%B5%D9%8A%D8%A7%D9%85-%D8%B4%D9%87%D8%B1-%D8%B1%D8%AC%D8%A8-%D9%83%D8%A7%D9%85%D9%84%D8%A7-%D9%87%D8%B0%D8%A7-%D9%85%D9%88%D9%82%D9%81/7648585",
-            "source": "اليوم السابع",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOod-ypJyM9K5pKcor4s9A3ad3Hl43jiROp5O-WJT0O0k8emNMfBZPcMJZn_M",
-            "og_title": "دار الإفتاء تحسم حكم صيام شهر رجب كاملا.. هذا موقف جمهور الفقهاء - اليوم السابع",
-            "og_desc": "مع اقتراب شهر رجب، يتزايد تساؤل المسلمين حول حكم صيام الشهر كاملًا، وما إذا كان ذلك من الأعمال المستحبة شرعًا أم أن الأفضل صيام بعض أيامه",
-            "og_image": "https://img.youm7.com/xlarge/20260517031300130_50.jpg",
-            "ok": true
-          },
-          {
-            "title": "ما حكم الصيام في شهر رجب؟.. المفتي يوضح رأي الفقهاء",
-            "url": "https://www.masrawy.com/islameyat/others-islamic_ppl_news/details/2026/12/9/3091515/%D9%85%D8%A7-%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%B5%D9%8A%D8%A7%D9%85-%D9%81%D9%8A-%D8%B4%D9%87%D8%B1-%D8%B1%D8%AC%D8%A8-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%8A-%D9%8A%D9%88%D8%B6%D8%AD-%D8%B1%D8%A3%D9%8A-%D8%A7%D9%84%D9%81%D9%82%D9%87%D8%A7%D8%A1-",
-            "source": "Masrawy",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDHDrn9Iseh9xC_UfYnfi3G-RdGpC3Q-pnInQqwl-v4ZT8KF_ACXEeGUdi7rg",
-            "og_title": "حكم الصيام في شهر رجب ورأي الفقهاء.. المفتي يوضح | مصراوي",
-            "og_desc": "ما حكم الصيام في شهر رجب سؤال تلقته دار الإفتاء المصرية أجاب عنه فضيلة المفتي موضح ا رأي الشرع في تلك المسألة | مصراوي",
-            "og_image": "https://media.gemini.media/img/large/2025/8/20/2025_8_20_11_55_5_208.webp",
-            "ok": true
-          },
-          {
-            "title": "هل يجوز صيام رجب وشعبان دون صيام نوافل باقي العام؟.. دار الإفتاء تجيب",
-            "url": "https://www.elbalad.news/7211282",
-            "source": "صدى البلد",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-AOPoeriNyQ5h81nDgWkNoVsJQJDgCUNHDtuZaPEztT8M_w2eFzqKQvt_9uk",
-            "og_title": "هل يجوز صيام رجب وشعبان دون صيام نوافل باقي العام؟.. دار الإفتاء تجيب",
-            "og_desc": "لا يلزم المسلم أن يكون مواظبًا على صيام النوافل طوال العام حتى يجوز له صيام أيام من شهري رجب وشعبان، كما لا يُشترط أن تكون له عادة سابقة في صيام التطوع، وهو",
-            "og_image": "https://media.elbalad.news/2024/10/large/952/7/77.jpg",
-            "ok": true
-          }
-        ],
-        "category": "ديني",
-        "icon": "🕌",
-        "color": "#4dd0b1",
-        "reason": "حجم بحث أقل من 2000",
-        "publishable": false,
-        "card": "cards/eg-2026-12-09-دعاء-اول-رجب.png"
       },
       {
         "title": "egyptian premier league",
@@ -1170,55 +1203,190 @@
     "name_en": "Saudi Arabia",
     "lang": "ar",
     "flag": "🇸🇦",
-    "generated_at": "2026-12-09T15:31:32.876335+00:00",
+    "generated_at": "2026-12-09T16:02:23.517130+00:00",
     "day": "2026-12-09",
     "trends": [
       {
-        "title": "نادي أركاداغ ضد الجزيرة",
-        "traffic": "1000+",
-        "traffic_num": 1000,
-        "published": "Wed, 9 Dec 2026 05:30:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTm8aycp58JYYjirc2tG8faVbmjnPYaDhYu4Qs8F0Do8kBbRs6sdaBLZDuyVPY",
-        "image_source": "صحيفة الخليج",
+        "title": "ريال مدريد ضد ارسنال",
+        "traffic": "5000+",
+        "traffic_num": 5000,
+        "published": "Wed, 9 Dec 2026 07:40:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUit2UL5s5gRFrXFeIqJUSlAs6dhTr9VuZ_Y7XApMY5JdhwdX29lKLB3vx8KA",
+        "image_source": "CNN Arabic",
         "news": [
           {
-            "title": "الجزيرة ضيفاً على أركاداغ في «آسيا 2»",
-            "url": "https://www.alkhaleej.ae/2026-12-09/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9-%D8%B6%D9%8A%D9%81%D8%A7-%D8%B9%D9%84%D9%89-%D8%A3%D8%B1%D9%83%D8%A7%D8%AF%D8%A7%D8%BA-%D9%81%D9%8A-%D8%A2%D8%B3%D9%8A%D8%A7-2",
-            "source": "صحيفة الخليج",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTm8aycp58JYYjirc2tG8faVbmjnPYaDhYu4Qs8F0Do8kBbRs6sdaBLZDuyVPY",
-            "og_title": "",
+            "title": "مورينيو يصف مدرب أرسنال بـ\"المحظوظ\" ويؤكد: في ريال مدريد لا أحن لناد آخر",
+            "url": "https://arabic.cnn.com/sport/article/2026/12/09/jose-mourinho-claims-mikel-arteta-lucky-to-get-six-years-at-arsenal-to-win",
+            "source": "CNN Arabic",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUit2UL5s5gRFrXFeIqJUSlAs6dhTr9VuZ_Y7XApMY5JdhwdX29lKLB3vx8KA",
+            "og_title": "مورينيو يصف مدرب أرسنال بـ\"المحظوظ\".. فما السبب؟ | CNN Arabic | CNN",
             "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "مباشر مباراة الجزيرة ضد أركاداج في الجولة 6 من دوري أبطال آسيا 2",
-            "url": "https://www.365scores.com/ar/news/magazine/%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9-%D8%B6%D8%AF-%D8%A3%D8%B1%D9%83%D8%A7%D8%AF%D8%A7%D8%AC-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC/",
-            "source": "365Scores",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-nYcUybc719oWyOzl9B3dkBqEJCWOdLkLB58Ib8BLYsKlSUc-XHCy2UGkL6Q",
-            "og_title": "مباشر مباراة الجزيرة ضد أركاداج في الجولة 6 من دوري أبطال آسيا 2 - 365Scores",
-            "og_desc": "مباشر مباراة الجزيرة ضد أركاداج في ختام منافسات المجموعة الثانية ببطولة دوري أبطال آسيا 2، حيث يلتقي الفريقان اليوم الأربعاء 9 ديسمبر 2026 على ملعب أركاداج في",
-            "og_image": "https://www.365scores.com/ar/news/magazine/wp-content/uploads/2026/11/6039332348753878527.webp",
+            "og_image": "https://media.cnn.com/api/v1/images/stellar/prod/352305.jpg?c=16x9&q=w_800,c_fill",
             "ok": true
           },
           {
-            "title": "الجزيرة يسعى للحفاظ على الصدارة أمام أركاداغ.. والوحدة يختتم دور المجموعات بمواجهة معنوية",
-            "url": "https://emirates24.net/sports/0912/148436/",
-            "source": "https://emirates24.net/",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIi1LW2UmPOvkHwmuLBhxDwxCGVa0nVjgZDeO-V4Lq4XADeP_GcvTFUmK8V78",
-            "og_title": "الجزيرة يسعى للحفاظ على الصدارة أمام أركاداغ.. والوحدة يختتم دور المجموعات بمواجهة معنوية » الإمارات 24",
-            "og_desc": "يستعد نادي الجزيرة لخوض مباراة حاسمة على أرض منافسه أركاداغ التركماني، تنطلق في تمام الساعة الخامسة وخمس وأربعين دقيقة مساءً اليوم، على ملعب أركاداغ، ضمن",
-            "og_image": "https://emirates24.net/wp-content/uploads/2026/12/article-695703.webp",
+            "title": "ريال مدريد يواجه دابته السوداء.. آرسنال عقدة أوروبية بلا حل للملكي",
+            "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AF%D8%B1%D9%8A%D8%AF-%D9%8A%D9%88%D8%A7%D8%AC%D9%87-%D8%AF%D8%A7%D8%A8%D8%AA%D9%87-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D8%A1--%D8%A7%D9%93%D8%B1%D8%B3%D9%86%D8%A7%D9%84-%D8%B9%D9%82%D8%AF%D8%A9-%D8%A7%D9%94%D9%88%D8%B1%D9%88%D8%A8%D9%8A%D8%A9-%D8%A8%D9%84%D8%A7-%D8%AD%D9%84-%D9%84%D9%84%D9%85%D9%84%D9%83%D9%8A/blt009940162d820458",
+            "source": "Kooora",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2-ft0KtPWATmqL9xriIFO7TWtiBEiQ0EkhZGu_IIgSxT9WtXQ6Ul7MoMSmrs",
+            "og_title": "ريال مدريد يواجه دابته السوداء.. آرسنال عقدة أوروبية بلا حل للملكي | كووورة",
+            "og_desc": "يخوض ريال مدريد اختبارًا أوروبيًا من العيار الثقيل، عندما يحل ضيفًا على آرسنال، مساء اليوم الأربعاء، في مواجهة تحمل أبعادًا تتجاوز الصراع على نقاط الجولة السادسة من مرحلة الدوري بدوري أبطال أوروبا، بالنظر إلى التاريخ الذي يجمع الفريقين، والذي يمنح النادي الإنجليزي أفضلية استثنائية أمام العملاق الإسباني.",
+            "og_image": "https://assets.kooora.com/images/v3/blt4aa2128b925e00e6/crop/MM5DCNZSHA5DSNZSHJXG653FHI4TMORQ/GOAL%20-%20Blank%20WEB%20-%20Facebook%20-%202026-11-30T121808.840.png",
+            "ok": true
+          },
+          {
+            "title": "مواجهة ثأرية بنكهة تكتيكية.. أرسنال يستضيف ريال مدريد في قمة أبطال أوروبا",
+            "url": "https://sabq.org/article/7oh36r5",
+            "source": "صحيفة سبق الإلكترونية",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSixaVwwNPMWo3P3wfC5NKRQGwQX52EoRAKEyzjLYMbb1zzoawpPpYLgjwxxO0",
+            "og_title": "مواجهة ثأرية بنكهة تكتيكية.. أرسنال يستضيف ريال مدريد في قمة أبطال أوروبا | سبق",
+            "og_desc": "يستضيف أرسنال ريال مدريد على ملعب الإمارات في الجولة السادسة من دوري أبطال أوروبا، ساعياً لإنهاء سلسلة من 5 تعادلات متتالية قبل القمة المرتقبة.",
+            "og_image": "https://media.sabq.org/news/2026/12/e8e39789-a9bc-4979-a61a-2d825f422c05/w912.webp",
+            "ok": true
+          }
+        ],
+        "category": "اقتصاد",
+        "icon": "💰",
+        "color": "#f5c542",
+        "reason": "العنوان يطابق: ريال",
+        "publishable": true,
+        "article": {
+          "headline": "عقدة أرسنال تطارد ريال مدريد في قمة الجولة السادسة لدوري أبطال أوروبا",
+          "summary": "يحل ريال مدريد ضيفًا على أرسنال مساء الأربعاء في الجولة السادسة من مرحلة الدوري بدوري أبطال أوروبا وسط سجل سلبي للفريق الملكي.",
+          "body": "يواجه ريال مدريد الليلة شبح الماضي في رحلته نحو ملعب الإمارات، حيث يطارد النادي الملكي فك عقدة تاريخية استعصت عليه في أربع مواجهات رسمية سابقة أمام أرسنال. المفارقة أن أبطال أوروبا بـ15 لقبًا لم ينجحوا في هز شباك الفريق اللندني إلا مرة واحدة فقط طوال تاريخ مواجهات الفريقين، بينما سجل الإنجليز 6 أهداف في مرمى الملكي، محققين 3 انتصارات وتعادلاً وحيدًا.\n\nتكتسب هذه المواجهة أهمية استثنائية لمشجعي الفريقين، فهي ليست مجرد صراع على نقاط الجولة السادسة من مرحلة الدوري، بل اختبار لهيبة العملاق الإسباني أمام منافس بات يمثل استثناءً مزعجًا في سجله الأوروبي. بالنسبة لريال مدريد، تمثل المباراة فرصة لكسر سلسلة من الإخفاقات التي بدأت منذ عام 2006، وتجاوز العجز الهجومي الذي جعل الفريق يسجل معدل 0.25 هدف فقط في المباراة الواحدة أمام أرسنال، وهو الرقم الأسوأ للملكي ضد أي منافس واجهه أكثر من مرتين في القارة العجوز.\n\nاستعرضت بيانات كووورة وتحليلات أوبتا التاريخ الحافل بالمعاناة؛ ففي موسم 2005-2006، أقصى أرسنال نجوم ريال مدريد بقيادة زيدان وبيكهام ورونالدو، وتكرر السيناريو القاسي في ربع نهائي نسخة 2024-2025 حين اكتسح أرسنال منافسه بثلاثية نظيفة في الذهاب، بفضل ثنائية ديكلان رايس وهدف ميكيل ميرينو، قبل أن يحسم الفريق اللندني مجموع اللقاءين بنتيجة 5-1.\n\nتأتي هذه المواجهة في وقت يشتد فيه الجدل حول استقرار الأجهزة الفنية، حيث صرح مورينيو واصفًا مدرب أرسنال بالمحظوظ لمنحه ست سنوات كاملة لبناء مشروعه وتحقيق الألقاب، بينما يظل السؤال معلقًا: هل ينجح ريال مدريد في قلب الطاولة الليلة أم تستمر لعنة أرسنال في حرمان الملكي من الانتصار؟",
+          "facts": [
+            {
+              "label": "المناسبة",
+              "value": "الجولة السادسة من مرحلة الدوري بدوري أبطال أوروبا"
+            },
+            {
+              "label": "سجل المواجهات المباشرة",
+              "value": "3 انتصارات لأرسنال وتعادل واحد"
+            },
+            {
+              "label": "معدل تهديف ريال مدريد",
+              "value": "0.25 هدف في المباراة"
+            }
+          ],
+          "tags": [
+            "ريال مدريد",
+            "أرسنال",
+            "دوري أبطال أوروبا",
+            "كرة القدم",
+            "نتائج المباريات"
+          ],
+          "_v": 4,
+          "_by": "gemini",
+          "written_at": "2026-12-09T16:02:27.723725+00:00",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/%C2%AE_S.D._MADRID_E.S.B._FACHADA_PRINCIPAL_-_panoramio.jpg/1280px-%C2%AE_S.D._MADRID_E.S.B._FACHADA_PRINCIPAL_-_panoramio.jpg",
+            "width": 1280,
+            "height": 852,
+            "artist": "Concepcion AMAT ORTA…",
+            "license": "CC BY 3.0",
+            "license_url": "https://creativecommons.org/licenses/by/3.0",
+            "file_page": "https://commons.wikimedia.org/wiki/File:%C2%AE_S.D._MADRID_E.S.B._FACHADA_PRINCIPAL_-_panoramio.jpg",
+            "wiki_title": "ريال مدريد",
+            "wiki_lang": "ar"
+          },
+          "photo_v": 8,
+          "_had_data": false,
+          "_localized": false
+        },
+        "card": "cards/sa-2026-12-09-ريال-مدريد-ضد-ارسنال.png"
+      },
+      {
+        "title": "real madrid vs arsenal",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "published": "Wed, 9 Dec 2026 07:50:00 -0800",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1rV_8ZLdQRhjxoxEMaIkYMxKa9abx1k8gYh_M92Sg4Q7uh15zVR1GOgADKOQ",
+        "image_source": "Arsenal.com",
+        "news": [
+          {
+            "title": "Every word from Arteta's pre-Real Madrid presser",
+            "url": "https://www.arsenal.com/news/every-word-from-artetas-pre-real-madrid-presser-aTswt2f9vhKT",
+            "source": "Arsenal.com",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1rV_8ZLdQRhjxoxEMaIkYMxKa9abx1k8gYh_M92Sg4Q7uh15zVR1GOgADKOQ",
+            "og_title": "Every word from Arteta's pre-Real Madrid presser",
+            "og_desc": "Read and watch Mikel Arteta's pre-Real Madrid press conference before a huge Champions League clash",
+            "og_image": "https://assets.arsenal.com/prod/images/gm_preview/6e5ccea6e5eb-london-colney-england-arsenal-manager-mikel-arteta-is-interviewed-during-a-prem.jpeg",
+            "ok": true
+          },
+          {
+            "title": "Champions League: Declan Rice and Jude Bellingham Go Head-to-Head as Arsenal Plays Real Madrid",
+            "url": "https://english.aawsat.com/sports/5350757-champions-league-declan-rice-and-jude-bellingham-go-head-head-arsenal-plays-real",
+            "source": "ASHARQ AL-AWSAT English",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_kM8P6FHzwoCBmvsIrmnMznmU4c5U7X-FjSjR-whkLiV2-7pvo48SBUtmyVw",
+            "og_title": "Champions League: Declan Rice and Jude Bellingham Go Head-to-Head as Arsenal Plays Real Madrid",
+            "og_desc": "Arsenal and Real Madrid meet again in the Champions League on Wednesday in a match that brings together two of the favorites to win European club football’s biggest prize. Record 15-time champion Madrid is the only unbeaten team in this year's league phase, while Arsenal was a beaten finalist last season, losing to back-to-back champion Paris Saint-Germain on penalties.",
+            "og_image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1906771.jpeg.webp?VersionId=X6VDFc_8NQkDpuY4dovwILGjK7cmH6sK",
+            "ok": true
+          },
+          {
+            "title": "Arsenal boss Mikel Arteta admits Champions League final defeat to PSG left 'irreparable wound' ahead of Real Madrid clash",
+            "url": "https://www.goal.com/en/news/mikel-arteta-arsenal-champions-league-final-psg-real-madrid/blt8b4041425316bf99",
+            "source": "Goal.com",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQxvWWk1H507kKmpH9qEv_qiaZCbiMDcmjW_8av4Rb6yKN2UuDnytmqvHqQqk",
+            "og_title": "Arsenal boss Mikel Arteta admits Champions League final defeat to PSG left 'irreparable wound' ahead of Real Madrid clash | Goal.com",
+            "og_desc": "Arsenal manager Mikel Arteta admits losing the Champions League final to Paris Saint-Germain left an irreparable wound ahead of Wednesday's match against Real Madrid.",
+            "og_image": "https://assets.goal.com/images/v3/getty-2307976097/crop/MM5DCNJWHA5DQOBSHJXG653FHI2DUMJU/GettyImages-2307976097.jpg",
             "ok": true
           }
         ],
         "category": "رياضة",
         "icon": "⚽",
         "color": "#3ddc97",
-        "reason": "حجم بحث أقل من 2000",
-        "publishable": false,
-        "card": "cards/sa-2026-12-09-نادي-أركاداغ-ضد-الجزيرة.png"
+        "reason": "العنوان يطابق: vs",
+        "publishable": true,
+        "article": {
+          "headline": "أرسنال يستضيف ريال مدريد في قمة دوري أبطال أوروبا يوم الأربعاء المقبل",
+          "summary": "يحتضن ملعب الإمارات مواجهة مرتقبة بين أرسنال وريال مدريد ضمن منافسات دوري أبطال أوروبا هذا الأسبوع.",
+          "body": "تتجه أنظار عشاق كرة القدم إلى ملعب الإمارات هذا الأسبوع، حيث يستعد أرسنال لاستضافة ريال مدريد في منافسات دوري أبطال أوروبا. اللقاء يحمل طابعًا خاصًا، إذ يجمع بين اثنين من أبرز المرشحين للفوز باللقب الأوروبي؛ حيث يدخل ريال مدريد المباراة بصفته الفريق الوحيد الذي لم يتلقَ أي هزيمة في مرحلة الدوري لهذا الموسم، بينما يسعى أرسنال لاستعادة ذكريات تألقه الأوروبي أمام النادي الملكي صاحب الرقم القياسي بـ 15 لقبًا.\n\nتكمن أهمية هذه المباراة في طبيعة الصراع التكتيكي بين الطرفين، خاصة أنها تأتي في وقت يتطلع فيه الفريقان لتعزيز مكانتهما في البطولة. أرسنال، الذي خسر نهائي الموسم الماضي بركلات الترجيح أمام باريس سان جيرمان، يطمح لتجاوز عقبة ريال مدريد، بعد أن التقيا في ربع النهائي قبل موسمين، حين تفوق أرسنال في مجموع المباراتين.\n\nأكد ميكيل أرتيتا، المدير الفني لأرسنال، في مؤتمره الصحفي، رغبته في تكرار الأجواء الحماسية التي شهدها ملعب الإمارات خلال مواجهة ربع النهائي قبل موسمين، والتي انتهت بفوز أرسنال بثلاثية نظيفة. ومن جانبه، أشاد جوزيه مورينيو، مدرب ريال مدريد، بقوة أرسنال الدفاعية، مشيرًا إلى خلو سجلهم من الهزائم في 20 مباراة سابقة بالبطولة. وعلى الصعيد الفردي، تتسلط الأضواء على المواجهة المرتقبة في منتصف الملعب بين زميلي المنتخب الإنجليزي ديكلان رايس، الذي مدد عقده مؤخرًا مع أرسنال، وجود بيلينجهام الذي وصفه مورينيو بأفضل لاعب وسط في العالم.\n\nأما عن الجاهزية الفنية، فقد استبعد أرتيتا مشاركة مارتن زوبيميندي في المباراة لعدم اكتمال لياقته البدنية، رغم مشاركته في جزء من التدريبات الجماعية. وتعد هذه المباراة اختبارًا حقيقيًا لطموحات أرسنال في التتويج بلقب البطولة للمرة الأولى في تاريخه.",
+          "facts": [
+            {
+              "label": "موعد المباراة",
+              "value": "الأربعاء"
+            },
+            {
+              "label": "ملعب المباراة",
+              "value": "ملعب الإمارات"
+            },
+            {
+              "label": "سجل ريال مدريد",
+              "value": "الفريق الوحيد غير المهزوم في مرحلة الدوري"
+            },
+            {
+              "label": "جود بيلينجهام",
+              "value": "سجل 8 أهداف هذا الموسم"
+            }
+          ],
+          "tags": [
+            "أرسنال",
+            "ريال مدريد",
+            "دوري أبطال أوروبا",
+            "ديكلان رايس",
+            "جود بيلينجهام"
+          ],
+          "_v": 4,
+          "_by": "gemini",
+          "written_at": "2026-12-09T16:02:51.841795+00:00",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/%C2%AE_S.D._MADRID_E.S.B._FACHADA_PRINCIPAL_-_panoramio.jpg/1280px-%C2%AE_S.D._MADRID_E.S.B._FACHADA_PRINCIPAL_-_panoramio.jpg",
+            "width": 1280,
+            "height": 852,
+            "artist": "Concepcion AMAT ORTA…",
+            "license": "CC BY 3.0",
+            "license_url": "https://creativecommons.org/licenses/by/3.0",
+            "file_page": "https://commons.wikimedia.org/wiki/File:%C2%AE_S.D._MADRID_E.S.B._FACHADA_PRINCIPAL_-_panoramio.jpg",
+            "wiki_title": "ريال مدريد",
+            "wiki_lang": "ar"
+          },
+          "photo_v": 8,
+          "_had_data": false,
+          "_localized": false
+        },
+        "card": "cards/sa-2026-12-09-real-madrid-vs-arsenal.png"
       },
       {
         "title": "الاتحاد السعودي لكرة القدم",
@@ -1239,6 +1407,16 @@
             "ok": true
           },
           {
+            "title": "الرزيزاء: الاتحاد السعودي يستهدف 520 ألف لاعب ممارس",
+            "url": "https://sabq.org/article/xa1opdp",
+            "source": "صحيفة سبق الإلكترونية",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZ_pNFLYJMtPcysBjgtjA2j0Op6LffAXsyvHjfUitW713iMx70mTHsSZOnkKw",
+            "og_title": "الرزيزاء: الاتحاد السعودي يستهدف 520 ألف لاعب ممارس | سبق",
+            "og_desc": "كشف بدر الرزيزاء عن استهداف الاتحاد السعودي لكرة القدم الوصول إلى 520 ألف لاعب ممارس، والعمل على بناء مسار للاعب السعودي يبدأ بالمشاركة المجتمعية وينتهي بالاحتر",
+            "og_image": "https://media.sabq.org/news/2026/12/fbff0214-6402-41f0-96ed-8527a2e1d9e4/w1600.webp",
+            "ok": true
+          },
+          {
             "title": "الاتحاد السعودي يرفع عدد الأجانب إلى 16 ويقر ضوابط لمشاركة المحليين",
             "url": "https://www.alarabiya.net/sport/2026/12/09/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D9%8A%D8%B1%D9%81%D8%B9-%D8%B9%D8%AF%D8%AF-%D8%A7%D9%84%D8%A7%D8%AC%D8%A7%D9%86%D8%A8-%D8%A7%D9%84%D9%89-16-%D9%88%D9%8A%D9%82%D8%B1-%D8%B6%D9%88%D8%A7%D8%A8%D8%B7-%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D9%8A%D9%8A%D9%86",
             "source": "العربية",
@@ -1248,16 +1426,6 @@
             "og_image": "",
             "ok": false,
             "error": "HTTPError"
-          },
-          {
-            "title": "من اليوم إلى 2042.. مستقبل جديد لكرة القدم السعودية",
-            "url": "https://www.okaz.com.sa/sport/saudi/2279782",
-            "source": "عكاظ",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNcN3F-nLVipTQTXRB_Ic32qpP8e6AAbZ9JP_6Oji2YfeW1DfuVg2LneLz7I0",
-            "og_title": "من اليوم إلى 2042.. مستقبل جديد لكرة القدم السعودية",
-            "og_desc": "من اليوم إلى 2042.. مستقبل جديد لكرة القدم السعودية",
-            "og_image": "https://www.okaz.com.sa/okaz/uploads/images/2026/12/09/2806806.webp",
-            "ok": true
           }
         ],
         "category": "رياضة",
@@ -1266,6 +1434,52 @@
         "reason": "حجم بحث أقل من 2000",
         "publishable": false,
         "card": "cards/sa-2026-12-09-الاتحاد-السعودي-لكرة-القدم.png"
+      },
+      {
+        "title": "al rayyan vs al-taawoun",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "published": "Wed, 9 Dec 2026 07:40:00 -0800",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDwRG5V3VvMvX6tm6q2s4XDU1b4WumbIxc5Dih-kxuYIK2UHy7v0VuiES-IG4",
+        "image_source": "Fana News -",
+        "news": [
+          {
+            "title": "Al Rayyan Target Win Over Al Taawoun to Secure Group Lead",
+            "url": "https://www.fananews.com/language/en/al-rayyan-target-win-over-al-taawoun-to-secure-group-lead/",
+            "source": "Fana News -",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDwRG5V3VvMvX6tm6q2s4XDU1b4WumbIxc5Dih-kxuYIK2UHy7v0VuiES-IG4",
+            "og_title": "Al Rayyan Target Win Over Al Taawoun to Secure Group Lead - Fana News",
+            "og_desc": "Doha, December 08 (QNA) – Al Rayyan coach Vicente Moreno said his team aims to beat Saudi Arabia’s...",
+            "og_image": "https://www.fananews.com/wp-content/uploads/2026/12/qna_llll_10022025-1.jpg",
+            "ok": true
+          },
+          {
+            "title": "Al-Rayyan vs Al-Taawoun: Where to Watch, Live Stream, TV Channel and Kick-off Time",
+            "url": "https://www.goal.com/en/news/live-stream-online-tv-where-to-watch-al-rayyan-v-al-taawoun/bltc4745b4a47646d5e",
+            "source": "Goal.com",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlBvl5e5jbXW7TSJbPePzZyr4EnAPctF8gce-vTVx0sSediv-jFdlO7cpX_Bo",
+            "og_title": "Al-Rayyan vs Al-Taawoun: Where to Watch, Live Stream, TV Channel and Kick-off Time | Goal.com",
+            "og_desc": "Find out where to watch Al-Rayyan vs Al-Taawoun in the AFC Champions League Two, plus kick-off time information, team news, form guide, head-to-head record and Group C standings.",
+            "og_image": "https://assets.goal.com/images/v3/CoAJXCU9mLkl1_p8cHXPD_DESKTOP/image.jpg",
+            "ok": true
+          },
+          {
+            "title": "Al Rayyan take on Al Taawoun while aiming to top group",
+            "url": "https://www.qatar-tribune.com/article/268726/sports/al-rayyan-take-on-al-taawoun-while-aiming-to-top-group",
+            "source": "Qatar Tribune",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdSDBDfZdZ9gTBOIg9IrUcXu1cWk3ruMhQZwLGRYkaFDcC9ttDr88OMN16wtw",
+            "og_title": "Al Rayyan take on Al Taawoun while aiming to top group",
+            "og_desc": "Tribune News NetworkDohaAl Rayyan SC will take on Al Taawoun FC in the AFC Champions League Two at the Ahmad Bin Ali Stadium on Wednesday at 7pm while aiming to top Group C, having...",
+            "og_image": "https://www.qatar-tribune.com/watanqatartribune/uploads/images/2026/12/09/410222.jpeg",
+            "ok": true
+          }
+        ],
+        "category": "رياضة",
+        "icon": "⚽",
+        "color": "#3ddc97",
+        "reason": "حجم بحث أقل من 2000",
+        "publishable": false,
+        "card": "cards/sa-2026-12-09-al-rayyan-vs-al-taawoun.png"
       },
       {
         "title": "ملعب أرامكو",
@@ -1319,9 +1533,19 @@
         "traffic": "200+",
         "traffic_num": 200,
         "published": "Wed, 9 Dec 2026 07:00:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRmF6KagCP9T08eC3hkDnxZWZpqVycYoyai-D8fyHCozAHqiJulqEwVTwWBKk",
-        "image_source": "CNN Arabic",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2at9H_m2rWYpQUN_mBzk28aEsKKu1d9iFEzbT_e25tRRU6YNH1h9VDYIVlew",
+        "image_source": "جريدة البورصة",
         "news": [
+          {
+            "title": "آبل تطعن في غرامة أوروبية بقيمة 1.84 مليار يورو وتصفها بـ\"غير المسبوقة\"",
+            "url": "https://alborsaanews.com/2026/12/09/2012490",
+            "source": "جريدة البورصة",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2at9H_m2rWYpQUN_mBzk28aEsKKu1d9iFEzbT_e25tRRU6YNH1h9VDYIVlew",
+            "og_title": "آبل تطعن في غرامة أوروبية بقيمة 1.84 مليار يورو وتصفها بـ\"غير المسبوقة\" - جريدة البورصة",
+            "og_desc": "آبل تطعن في غرامة أوروبية بقيمة 1.84 مليار يورو وتصفها بـ\"غير المسبوقة\" - جريدة البورصة",
+            "og_image": "https://images.alborsaanews.com/2025/04/678664.jpeg.webp",
+            "ok": true
+          },
           {
             "title": "العراق.. حظر لعبة \"GTA 6\" وسط تحذير رسمي من تداولها",
             "url": "https://arabic.cnn.com/miscellaneous/article/2026/12/09/iraq-decision-to-ban-the-game-gta-6",
@@ -1341,17 +1565,6 @@
             "og_desc": "يريد المراهق أن يجرّب “جي تي إيه 6” مثل أصدقائه، ويقلق والداه من العنف في اللعبة. فكيف يشرحان له سبب الرفض من دون أن ينتهي الحوار عند كلمة “ممنوع”؟",
             "og_image": "https://www.aljazeera.net/wp-content/uploads/2026/12/GettyImages-2307077098-1796755951.jpg?resize=1920%2C1440",
             "ok": true
-          },
-          {
-            "title": "العراق يحظر \"GTA 6\" ويحذر من غرامة بـ30 مليون دينار",
-            "url": "https://www.alarabiya.net/arab-and-world/iraq/2026/12/09/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%AD%D8%B8%D8%B1-gta-6-%D9%88%D9%8A%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%BA%D8%B1%D8%A7%D9%85%D8%A9-%D8%A830-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%8A%D9%86%D8%A7%D8%B1",
-            "source": "العربية",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWvC9hagc-VRWDpWNUjlczh8eosqRhvjzkyUpYUlkmwxZfdqLVlCqweAexnew",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
           }
         ],
         "category": "شخصية",
@@ -1362,18 +1575,18 @@
         "card": "cards/sa-2026-12-09-غرامة.png"
       },
       {
-        "title": "مورغان روجرز",
-        "traffic": "200+",
-        "traffic_num": 200,
-        "published": "Wed, 9 Dec 2026 06:10:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3bymPLV3Mzgs-QHDm41mbJKyu1eGfrxXPjfwRfZPPNh4v9-82GVTvrKB-3gc",
+        "title": "ناقلة",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "published": "Wed, 9 Dec 2026 07:40:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2-crpZXdzPIeQKXyQNzk5rS6TuvcYTrvaO0qXe5KHSnb2zHQ4SIeXie9x-V4",
         "image_source": "العربية",
         "news": [
           {
-            "title": "برفقة 12 امرأة في الخامسة فجراً.. الشرطة تطرد نجمي تشيلسي من فندق فاخر",
-            "url": "https://www.alarabiya.net/sport/2026/12/09/%D8%A8%D8%B1%D9%81%D9%82%D8%A9-12-%D8%A7%D9%85%D8%B1%D8%A7%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3%D8%A9-%D9%81%D8%AC%D8%B1%D8%A7-%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D8%AA%D8%B7%D8%B1%D8%AF-%D8%A8%D8%A7%D9%84%D9%85%D8%B1-%D9%88%D8%B1%D9%88%D8%AC%D8%B1%D8%B2-%D9%85%D9%86-%D9%81%D9%86%D8%AF%D9%82-%D9%81%D8%A7%D8%AE%D8%B1",
+            "title": "الحرس الثوري: انفجار ناقلة نفط إثر اصطدامها بلغم في هرمز",
+            "url": "https://www.alarabiya.net/iran/2026/12/09/%D8%A7%D9%84%D8%AD%D8%B1%D8%B3-%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D9%8A-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%86%D9%81%D8%B7-%D8%A7%D8%AB%D8%B1-%D8%A7%D8%B5%D8%B7%D8%AF%D8%A7%D9%85%D9%87%D8%A7-%D8%A8%D9%84%D8%BA%D9%85-%D9%81%D9%8A-%D9%87%D8%B1%D9%85%D8%B2",
             "source": "العربية",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3bymPLV3Mzgs-QHDm41mbJKyu1eGfrxXPjfwRfZPPNh4v9-82GVTvrKB-3gc",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2-crpZXdzPIeQKXyQNzk5rS6TuvcYTrvaO0qXe5KHSnb2zHQ4SIeXie9x-V4",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
@@ -1381,79 +1594,32 @@
             "error": "HTTPError"
           },
           {
-            "title": "فضيحة في تشيلسي.. الشرطة تطرد بالمر وروجرز و12 امرأة من فندق فجرًا",
-            "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D8%B6%D9%8A%D8%AD%D8%A9-%D9%81%D9%8A-%D8%AA%D8%B4%D9%8A%D9%84%D8%B3%D9%8A--%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D8%AA%D8%B7%D8%B1%D8%AF-%D8%A8%D8%A7%D9%84%D9%85%D8%B1-%D9%88%D8%B1%D9%88%D8%AC%D8%B1%D8%B2-%D9%8812-%D8%A7%D9%85%D8%B1%D8%A7%D9%94%D8%A9-%D9%85%D9%86-%D9%81%D9%86%D8%AF%D9%82-%D9%81%D8%AC%D8%B1%D9%8B%D8%A7/blt0b189bc8dff5a39e",
-            "source": "Kooora",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTLcFcQIGaoLM-oRAkfKyNHjgAHUhOdD75atCZ6kE_2WMV41TEf3snPrG_v7Q",
-            "og_title": "فضيحة في تشيلسي.. الشرطة تطرد بالمر وروجرز و12 امرأة من فندق فجرًا | كووورة",
-            "og_desc": "وجد كول بالمر ومورجان روجرز، ثنائي تشيلسي، نفسيهما في موقف محرج خلال الساعات الأولى من صباح الإثنين الماضي، بعدما تدخلت الشرطة في أحد الفنادق الفاخرة بالعاصمة البريطانية لندن، إثر خلاف نشب بين المجموعة المرافقة لهما وموظفي الفندق.",
-            "og_image": "https://assets.kooora.com/images/v3/getty-2299537749/crop/MM5DKMBXGM5DEOBVGQ5G433XMU5DAORRGQ2A====/GettyImages-2299537749.jpg",
+            "title": "الحرس الثوري: انفجار في ناقلة نفط بعد اصطدامها بلغم شرقي مضيق هرمز",
+            "url": "https://ajel.sa/international/96nrmy0zj",
+            "source": "صحيفة عاجل",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRq1GDpwQSTOYz5PWmBWv65EBDN6Io1q7_eMJDma785s3WWy17RiFrVI54gzRU",
+            "og_title": "الحرس الثوري: انفجار في ناقلة نفط بعد اصطدامها بلغم شرقي مضيق هرمز",
+            "og_desc": "أكد الحرس الثوري الإيراني، انفجار في ناقلة نفط بعد اصطدامها بلغم شرقي مضيق هرمز. وذكرت وكالة فارس الإيرانية، أن ما لا يقل عن 5 ناقلات نفط تعرّضت للاستهداف، منذ الساعات الأخيرة من يوم الجمعة وحتى…",
+            "og_image": "https://ajel.sa/cdn-cgi/image/width=1200,height=675,fit=cover,gravity=auto,format=jpeg/https://cdn.ajel.sa/articles/2026-12/template-person-1-1796824415696-LQALzgam.jpg",
             "ok": true
           },
           {
-            "title": "ليلة مثيرة للجدل.. طرد ثنائى تشيلسى من فندق فاخر بلندن مع 12 فتاة",
-            "url": "https://www.youm7.com/story/2026/12/9/%D9%84%D9%8A%D9%84%D8%A9-%D9%85%D8%AB%D9%8A%D8%B1%D8%A9-%D9%84%D9%84%D8%AC%D8%AF%D9%84-%D8%B7%D8%B1%D8%AF-%D8%AB%D9%86%D8%A7%D8%A6%D9%89-%D8%AA%D8%B4%D9%8A%D9%84%D8%B3%D9%89-%D9%85%D9%86-%D9%81%D9%86%D8%AF%D9%82-%D9%81%D8%A7%D8%AE%D8%B1-%D8%A8%D9%84%D9%86%D8%AF%D9%86/7648552",
-            "source": "اليوم السابع",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjbsnbcNLtH-InBcmvqLKG7PQmMZqIG2WcwiEND-GdCK7UyDNOJdyaUhdhd-8",
-            "og_title": "ليلة مثيرة للجدل.. طرد ثنائى تشيلسى من فندق فاخر بلندن مع 12 فتاة - اليوم السابع",
-            "og_desc": "تصدر كول بالمر ومورجان روجرز ثنائي تشيلسي، عناوين الصحف البريطانية صباح اليوم الأربعاء، بعدما تورطا في واقعة مثيرة للجدل.",
-            "og_image": "https://img.youm7.com/xlarge/202612091044434443_379.jpg",
-            "ok": true
-          }
-        ],
-        "category": "حوادث وقضايا",
-        "icon": "⛔",
-        "color": "#ff6b6b",
-        "reason": "ورد لفظ حسّاس: فضيحة",
-        "publishable": false,
-        "card": "cards/sa-2026-12-09-مورغان-روجرز.png"
-      },
-      {
-        "title": "two strangers",
-        "traffic": "200+",
-        "traffic_num": 200,
-        "published": "Wed, 9 Dec 2026 05:20:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPZl-MPYLSfqiGGCM2UZiFLIO6jRsizMzas_1mptr9mp_oZcGMx7cA6AyzPpA",
-        "image_source": "Playbill",
-        "news": [
-          {
-            "title": "Da'Vine Joy Randolph Will Make Broadway Return in Oh, Mary!",
-            "url": "https://playbill.com/article/davine-joy-randolph-will-make-broadway-return-in-oh-mary",
-            "source": "Playbill",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPZl-MPYLSfqiGGCM2UZiFLIO6jRsizMzas_1mptr9mp_oZcGMx7cA6AyzPpA",
-            "og_title": "Da'Vine Joy Randolph Will Make Broadway Return in Oh, Mary!",
-            "og_desc": "The Academy Award winner will join the Cole Escola comedy next year.",
-            "og_image": "https://assets.playbill.com/editorial/_facebookOpenGraph/2025-03-17-Playbill_Purpose-Opening-Night_Arrivals-69.jpg",
-            "ok": true
-          },
-          {
-            "title": "Oscar Winner Da’Vine Joy Randolph Set to Star in Broadway’s Oh, Mary!",
-            "url": "https://boston.broadway.com/buzz/oscar-winner-davine-joy-randolph-set-to-star-in-broadways-oh-mary/",
-            "source": "Broadway In Boston",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQasq_rxy3CAgMnXtH2RWCSOa0gIw1lL-7Ot3YJgbNUsgdmw7FruMXBspiQ_3Q",
+            "title": "إيران: اصطدام ناقلتي نفط بلغمين أثناء محاولتهما عبور مضيق هرمز",
+            "url": "https://aa.com.tr/ar/%D8%AF%D9%88%D9%84%D9%8A/%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D8%B5%D8%B7%D8%AF%D8%A7%D9%85-%D9%86%D8%A7%D9%82%D9%84%D8%AA%D9%8A-%D9%86%D9%81%D8%B7-%D8%A8%D9%84%D8%BA%D9%85%D9%8A%D9%86-%D8%A3%D8%AB%D9%86%D8%A7%D8%A1-%D9%85%D8%AD%D8%A7%D9%88%D9%84%D8%AA%D9%87%D9%85%D8%A7-%D8%B9%D8%A8%D9%88%D8%B1-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2-/4152408",
+            "source": "Anadolu Ajansı",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzYVKVQBDjGSd_2gvDPoHZeAEY1ovXC5l7dNivHW6LiKHWK9yQUGnLPLXNZ80",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "amBroadway | ‘Two Strangers’ heads Off-Broadway, Da’Vine Joy Randolph to join ‘Oh, Mary!’ and more",
-            "url": "https://www.amny.com/entertainment/broadway/two-strangers-heads-off-broadway/",
-            "source": "amNewYork",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkyf4-C1d4aNO4BCJxOEhoFZdcPCVbyx0fWWGAsyH2cy-v16_JXtt3iBTxXy8",
-            "og_title": "amBroadway | ‘Two Strangers’ heads Off-Broadway, Da’Vine Joy Randolph to join ‘Oh, Mary!’ and more",
-            "og_desc": "Following its final Broadway performance at the Longacre Theatre on Nov. 29, “Two Strangers (Carry a Cake Across New York)” will continue its New York run at",
-            "og_image": "https://www.amny.com/wp-content/uploads/2026/12/4-1152_Sam-Tutty-and-Christiani-Pitts-in-TWO-STRANGERS-c-Matthew-Murphy.jpg?quality=51&w=1200&p=q",
-            "ok": true
+            "ok": false
           }
         ],
-        "category": "فن ومشاهير",
-        "icon": "🎬",
-        "color": "#c77dff",
-        "reason": "حجم بحث أقل من 2000",
+        "category": "شخصية",
+        "icon": "👤",
+        "color": "#ffd166",
+        "reason": "شخصية بأقل من مصدرين",
         "publishable": false,
-        "card": "cards/sa-2026-12-09-two-strangers.png"
+        "card": "cards/sa-2026-12-09-ناقلة.png"
       },
       {
         "title": "مشروع قانون",
@@ -1504,105 +1670,42 @@
         "card": "cards/sa-2026-12-09-مشروع-قانون.png"
       },
       {
-        "title": "marizanne kapp",
+        "title": "مروحية",
         "traffic": "100+",
         "traffic_num": 100,
-        "published": "Wed, 9 Dec 2026 06:10:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFLAIh0YT3hv8C2yhcxRmtWSKDxrNrm10FCVjb9ZZ1BIfEHls8tyLkXgBrAtA",
-        "image_source": "The Indian Express",
+        "published": "Wed, 9 Dec 2026 06:30:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvsV5jVM6Hrntx1LySb3cW7v0Pzi18yaD-4cHiApBIjI6V_90dIp3U66HiKyQ",
+        "image_source": "صحيفة عاجل",
         "news": [
           {
-            "title": "What connects Virat Kohli’s first Test as captain to Smriti Mandhana’s?",
-            "url": "https://indianexpress.com/article/sports/cricket/virat-kohli-first-test-captain-connection-smriti-mandhana-10998423/",
-            "source": "The Indian Express",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFLAIh0YT3hv8C2yhcxRmtWSKDxrNrm10FCVjb9ZZ1BIfEHls8tyLkXgBrAtA",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "Exclusive | Marizanne Kapp backs Smriti Mandhana, predicts a bright future for India captain",
-            "url": "https://www.moneycontrol.com/sports/cricket/exclusive-marizanne-kapp-backs-smriti-mandhana-predicts-a-bright-future-for-india-captain-article-14099123.html",
-            "source": "Moneycontrol.com",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuckXkqMkbZeBpLTWQHCltwLs0RHsNeDmOk55GgYUQ-0Aaj4BM5lwwrTJf6DE",
-            "og_title": "Exclusive | Marizanne Kapp backs Smriti Mandhana, predicts a bright future for India captain- Moneycontrol.com",
-            "og_desc": "The South Africa tour will mark Mandhana's first overseas assignment as India's newly appointed all-format captain.",
-            "og_image": "https://images.moneycontrol.com/static-mcnews/2021/10/Smriti-Mandhana.png",
+            "title": "مقابل 500 ألف دولار.. إحباط مخطط أوكراني لاختطاف مروحية روسية",
+            "url": "https://ajel.sa/international/cmn23wo0l",
+            "source": "صحيفة عاجل",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvsV5jVM6Hrntx1LySb3cW7v0Pzi18yaD-4cHiApBIjI6V_90dIp3U66HiKyQ",
+            "og_title": "مقابل 500 ألف دولار.. إحباط مخطط أوكراني لاختطاف مروحية روسية",
+            "og_desc": "أعلن الأمن الفيدرالي الروسي إحباط مخطط أوكراني لتجنيد طيار روسي واختطاف مروحيته \"مي-8\" لأغراض دعائية، والاستفادة من معدات المروحية وكشف أجهزتها المتطورة.",
+            "og_image": "https://ajel.sa/cdn-cgi/image/width=1200,height=675,fit=cover,gravity=auto,format=jpeg/https://cdn.ajel.sa/articles/2026-12/template-person-1-1796794300255-Ep2J5xCW.jpg",
             "ok": true
           },
           {
-            "title": "Smriti Mandhana begins Test captaincy era on the same date Virat Kohli did, twelve years on",
-            "url": "https://www.crictracker.com/cricket-news/smriti-mandhana-begins-test-captaincy-era-on-the-same-date-virat-kohli-did-twelve-years-on-8734/",
-            "source": "CricTracker",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnd_JpfGJQaILLsc3RIW7VMD5dillJsLwggDCYTJa7MLTnEcueeppSRn5CB-8",
-            "og_title": "Mandhana's Test captaincy debut lands on same date as Kohli's in 2014",
-            "og_desc": "Smriti Mandhana captained India Women on December 9, 2026, exactly twelve years after Kohli's Test captaincy debut. Read more on CricTracker.",
-            "og_image": "https://media.crictracker.com/media/attachments/1796802725489_FotoJet-(5)-(1).jpeg",
-            "ok": true
-          }
-        ],
-        "category": "عام",
-        "icon": "🌐",
-        "color": "#9aa4b2",
-        "reason": "حجم بحث أقل من 2000",
-        "publishable": false,
-        "card": "cards/sa-2026-12-09-marizanne-kapp.png"
-      },
-      {
-        "title": "হযরত শাহ্জালাল আন্তর্জাতিক বিমানবন্দর, ঢাকা",
-        "traffic": "100+",
-        "traffic_num": 100,
-        "published": "Wed, 9 Dec 2026 06:00:00 -0800",
-        "image": "",
-        "image_source": "",
-        "news": [],
-        "category": "عام",
-        "icon": "🌐",
-        "color": "#9aa4b2",
-        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
-        "publishable": false,
-        "card": "cards/sa-2026-12-09-হযরত-শহজলল-আনতরজতক-বমনবনদর-ঢক.png"
-      },
-      {
-        "title": "ساديو ماني",
-        "traffic": "100+",
-        "traffic_num": 100,
-        "published": "Wed, 9 Dec 2026 05:40:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYfNaAlfxDtBPjJY_dAuaZ7XqunUX6ySBnS5SqjRl1sAXFjrQ3wkAgOMRlpXQ",
-        "image_source": "الجزيرة نت",
-        "news": [
-          {
-            "title": "\"الجزائر تصيبني بالصدمة\".. ساديو ماني يستحضر كوابيسه أمام محاربي الصحراء",
-            "url": "https://www.aljazeera.net/sport/2026/12/9/%D8%B3%D8%A7%D8%AF%D9%8A%D9%88-%D9%85%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D8%A7%D9%84%D8%B3%D9%86%D8%BA%D8%A7%D9%84-%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7",
-            "source": "الجزيرة نت",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYfNaAlfxDtBPjJY_dAuaZ7XqunUX6ySBnS5SqjRl1sAXFjrQ3wkAgOMRlpXQ",
-            "og_title": "\"الجزائر تصيبني بالصدمة\".. ساديو ماني يستحضر كوابيسه أمام محاربي الصحراء",
-            "og_desc": "تصريح عفوي من نجم السنغال ساديو ماني عقب مواجهة النصر والغرافة بدوري أبطال آسيا للنخبة يثير الانتباه، ويعيد إلى الواجهة ذكريات مواجهات كروية لا ينساها في مشواره الكروي.",
-            "og_image": "https://www.aljazeera.net/wp-content/uploads/2026/12/reuters_6b18f6ea-1796798186.jpg?resize=1920%2C1361",
+            "title": "روسيا تكشف مخططا أوكرانيا لاختطاف مروحية عسكرية مقابل نصف مليون دولار",
+            "url": "https://www.okaz.com.sa/politics/na/2279758",
+            "source": "عكاظ",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRt0MdYf87YAcIw537H8Uv88_1lJm6FnRiSZuVTUAFoVlYk59nnmKEzz35KBkM",
+            "og_title": "روسيا تكشف مخططا أوكرانيا لاختطاف مروحية عسكرية مقابل نصف مليون دولار",
+            "og_desc": "أعلنت روسيا إحباط مخطط قالت إن الاستخبارات العسكرية الأوكرانية دبرته لاختطاف مروحية عسكرية من طراز «مي-8» في مقاطعة فورونيج، مقابل 500 ألف دولار وجنسية إحدى الدول الأوروبية لطيار روسي.",
+            "og_image": "https://www.okaz.com.sa/okaz/uploads/images/2026/12/09/2806711.webp",
             "ok": true
           },
           {
-            "title": "هذا ما قاله السنغالي ساديو ماني عن المنتخب الجزائري",
-            "url": "https://www.echoroukonline.com/%D9%87%D8%B0%D8%A7-%D9%85%D8%A7-%D9%82%D8%A7%D9%84%D9%87-%D8%A7%D9%84%D8%B3%D9%86%D8%BA%D8%A7%D9%84%D9%8A-%D8%B3%D8%A7%D8%AF%D9%8A%D9%88-%D9%85%D8%A7%D9%86%D9%8A-%D8%B9%D9%86-%D8%A7%D9%84%D9%85%D9%86",
-            "source": "الشروق أونلاين",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQj11nkdKp0EJ3SrXI_UH7CJF2eSHGklMV-0SXfm0Fp0dDhjrd-d1L-4PJn8UE",
-            "og_title": "هذا ما قاله السنغالي ساديو ماني عن المنتخب الجزائري – الشروق أونلاين",
-            "og_desc": "تحدث النجم السنغالي ساديو ماني عن قرار \"التاس\" بخصوص نهائي كأس إفريقيا 2025، كما لم يفوت الفرصة للحديث عن المنتخب الجزائري.",
-            "og_image": "https://www.echoroukonline.com/wp-content/uploads/2026/12/mani.png",
+            "title": "500 ألف دولار وجنسية أوروبية... تفاصيل مخطط أوكراني لاختطاف مروحية روسية",
+            "url": "https://www.annahar.com/international/europe/373707/500-%D8%A3%D9%84%D9%81-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%88%D8%AC%D9%86%D8%B3%D9%8A%D8%A9-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A%D8%A9-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D9%85%D8%AE%D8%B7%D8%B7-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A-%D9%84%D8%A7%D8%AE%D8%AA%D8%B7%D8%A7%D9%81-%D9%85%D8%B1%D9%88%D8%AD%D9%8A%D8%A9-%D8%B1%D9%88%D8%B3%D9%8A%D8%A9",
+            "source": "annahar.com",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcnkFlbLGA5CuKEVEfqrTy_KGr1zFcx0nTzWY2qO3ELTsJp3K4DpORO3S9PZs",
+            "og_title": "500 ألف دولار وجنسية أوروبية... تفاصيل مخطط أوكراني لاختطاف مروحية روسية",
+            "og_desc": "جهاز الأمن الروسي يعلن إحباط مخطط لاختطاف مروحية مي-8 وتجنيب طيار روسي من تجنيد الاستخبارات الأوكرانية مقابل 500 ألف دولار.",
+            "og_image": "https://www.annahar.com/Assets/ContentPhotos/Photos/RSDJYLJDYDMNTRTLHLYKWBTRMi8FYRWSY1_074659.webp?width=1416&height=805&mode=crop&scale=both",
             "ok": true
-          },
-          {
-            "title": "ماني يشيد بحكم \"كاس\" لصالح السنغال.. ويعلق على \"عقدة الجزائر\" التاريخية",
-            "url": "https://twaslnews1.twaslnews.com/9151163/",
-            "source": "شبكة تواصل الإخبارية",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKHAUGemuGGaI8mt3_hgnQgubXtBnq27u46ivA7ahc8Q7ziavI1xoxunWiHeE",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
           }
         ],
         "category": "شخصية",
@@ -1611,7 +1714,53 @@
         "reason": "حجم بحث أقل من 2000",
         "publishable": false,
         "person": true,
-        "card": "cards/sa-2026-12-09-ساديو-ماني.png"
+        "card": "cards/sa-2026-12-09-مروحية.png"
+      },
+      {
+        "title": "النجم الساحلي ضد الإفريقي",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "published": "Wed, 9 Dec 2026 06:30:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpV2OcKtk5aPrqghwfb74gv2jMhWe8G8jZSi9ZwG-0w5U_dF1O_OwHrCApKXU",
+        "image_source": "annahar.com",
+        "news": [
+          {
+            "title": "ملخص مباراة النجم الساحلي ضد النادي الأفريقي في الدوري التونسي",
+            "url": "https://www.annahar.com/sports/373847/%D8%A8%D8%AB-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%86%D8%AC%D9%85-%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84%D9%8A-%D8%B6%D8%AF-%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%AA%D9%88%D9%86%D8%B3%D9%8A",
+            "source": "annahar.com",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpV2OcKtk5aPrqghwfb74gv2jMhWe8G8jZSi9ZwG-0w5U_dF1O_OwHrCApKXU",
+            "og_title": "ملخص مباراة النجم الساحلي ضد النادي الأفريقي في الدوري التونسي",
+            "og_desc": "انتهت القمة بين النجم الساحلي والنادي الأفريقي بالتعادل 1-1، في المباراة التي جرت على الملعب الأولمبي في سوسة، في إطار منافسات المرحلة التاسعة المؤجلة.",
+            "og_image": "https://www.annahar.com/Assets/ContentPhotos/Photos/934328656_1210112798248134_35158369435496804_n_170709.webp?width=1416&height=805&mode=crop&scale=both",
+            "ok": true
+          },
+          {
+            "title": "الإفريقى التونسى منافس الزمالك يتعادل إيجابيا مع النجم الساحلى فى كلاسيكو مثير",
+            "url": "https://www.maspero.eg/sport/2026/12/09/1012763/%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%89-%D8%A7%D9%84%D8%AA%D9%88%D9%86%D8%B3%D9%89-%D9%85%D9%86%D8%A7%D9%81%D8%B3-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%8A%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D8%A5%D9%8A%D8%AC%D8%A7%D8%A8%D9%8A%D8%A7-%D9%85%D8%B9-%D8%A7%D9%84%D9%86%D8%AC%D9%85-%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84%D9%89-%D9%81%D9%89-%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%D9%88-%D9%85%D8%AB%D9%8A%D8%B1",
+            "source": "الهيئة الوطنية للإعلام",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjn1HTuFUtovpcoMoYbgIzwrJQkEV5qnzMv7nRYLMLf89UdHh7tIFIFq74APo",
+            "og_title": "الإفريقى التونسى منافس الزمالك يتعادل إيجابيا مع النجم الساحلى فى كلاسيكو مثير",
+            "og_desc": "ماسبيرو - حسم التعادل الإيجابى بهدف لكل فريق مواجهة الكلاسيكو التونسى التى جمعت النجم الساحلى بضيفه الإفريقى منافس الزمالك فى دور المجموعات لدورى أبطال إفريقيا، وذلك فى اللقاء المؤجل من الجولة التاسعة بمسابقة الدورى التونسى والذى أقيم اليوم الأربعاء على الملعب الأولمبى بسوسة.",
+            "og_image": "https://www.maspero.eg/image/750/450/2026/12/17968307560.jfif",
+            "ok": true
+          },
+          {
+            "title": "تحب تتفرّج في الكلاسيكو ''en ligne'' ؟ هاذم الروابط والمنصات",
+            "url": "https://www.tuniscope.com/ar/article/446445/arabe/sport-arabe/%D8%AA%D8%AD%D8%A8-%D8%AA%D8%AA%D9%81%D8%B1%D8%AC-%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%D9%88-en-ligne-%D9%87%D8%A7%D8%B0%D9%85-%D8%A7%D9%84%D8%B1%D9%88%D8%A7%D8%A8%D8%B7-%D9%88%D8%A7%D9%84%D9%85%D9%86%D8%B5%D8%A7%D8%AA-260211",
+            "source": "Tuniscope",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_jFJNUEADIIY3nLdsMnLDgMdWAxKTXoyv2qD659UBOaN7358alYSYF0BiOnk",
+            "og_title": "تحب تتفرّج في الكلاسيكو ''en ligne'' ؟ هاذم الروابط والمنصات",
+            "og_desc": "تُبثّ مباراة الكلاسيكو بين النجم الرياضي الساحلي والنادي الإفريقي اليوم الأربعاء 9 ديسمبر 2026 بداية من الساعة 14:00 بتوقيت تونس عبر عدد من المنصات الرقمية الر…",
+            "og_image": "https://www.tuniscope.com/uploads/images/content/internet030126.jpg",
+            "ok": true
+          }
+        ],
+        "category": "رياضة",
+        "icon": "⚽",
+        "color": "#3ddc97",
+        "reason": "حجم بحث أقل من 2000",
+        "publishable": false,
+        "card": "cards/sa-2026-12-09-النجم-الساحلي-ضد-الإفريقي.png"
       }
     ]
   }

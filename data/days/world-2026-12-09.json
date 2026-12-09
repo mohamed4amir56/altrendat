@@ -4,7 +4,7 @@
   "name_en": "Worldwide",
   "lang": "en",
   "flag": "🌐",
-  "generated_at": "2026-12-09T15:31:29.389707+00:00",
+  "generated_at": "2026-12-09T16:02:02.645365+00:00",
   "day": "2026-12-09",
   "trends": [
     {
@@ -212,8 +212,8 @@
     },
     {
       "title": "weather tomorrow",
-      "traffic": "+20500",
-      "traffic_num": 20500,
+      "traffic": "20000+",
+      "traffic_num": 20000,
       "published": "Tue, 8 Dec 2026 23:40:00 -0800",
       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSjOdhN65uyTmj1f5ME9xzEV4PjrxkzLxFazFZ5vvS8f7sK2OSy8-7p5UHcd4",
       "image_source": "Big Island Now",
@@ -233,20 +233,22 @@
           "url": "https://bigislandnow.com/2026/12/07/hawaii-county-weather-forecast-for-december-08-2026/",
           "source": "Big Island Now",
           "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIjb0Tvits0K7nVFR13f6lTIVOAJaOUYur-O8ZgrJcCNKoCQqP8KqUcIVLUCM",
-          "og_title": "Hawaii County Weather Forecast for December 08, 2026 | Big Island Now",
+          "og_title": "",
           "og_desc": "",
-          "og_image": "https://cdn.bigislandnow.com/file/bigislandnow/2021/03/binWeather5.jpg",
-          "ok": true
+          "og_image": "",
+          "ok": false,
+          "error": "TimeoutError"
         },
         {
           "title": "Hawaii County Weather Forecast for December 01, 2026",
           "url": "https://bigislandnow.com/2026/11/30/hawaii-county-weather-forecast-for-december-01-2026/",
           "source": "Big Island Now",
           "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThPDzeH9pSqt_VfbYlx4asDVwKp1Ex4IZjq8JVblbrhTVd-OGni2WQaKTshWk",
-          "og_title": "Hawaii County Weather Forecast for December 01, 2026 | Big Island Now",
+          "og_title": "",
           "og_desc": "",
-          "og_image": "https://cdn.bigislandnow.com/file/bigislandnow/2021/02/w16.jpg",
-          "ok": true
+          "og_image": "",
+          "ok": false,
+          "error": "TimeoutError"
         },
         {
           "title": "Passing rain and snow showers possible across Nebraska on Wednesday",
@@ -417,8 +419,8 @@
       "category": "طقس",
       "icon": "🌤️",
       "color": "#7fd8ff",
-      "reason": "العنوان يطابق: weather",
-      "publishable": true,
+      "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+      "publishable": false,
       "article": {
         "headline": "Windy Kauai Forecast Brings Gusts Up To 60 MPH Across The Island",
         "summary": "Kauai expects windy conditions with scattered showers and highs reaching 90 degrees this Wednesday, December 9, 2026.",
@@ -774,6 +776,69 @@
       "publishable": false,
       "card": "cards/world-2026-12-09-enzo-fernández.png",
       "published_at": "2026-12-09T07:01:25.740051+00:00"
+    },
+    {
+      "title": "andrew tate",
+      "traffic": "11,000+",
+      "traffic_num": 11000,
+      "published": "Wed, 9 Dec 2026 07:30:00 -0800",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJejJfaC2z3MZjiMfJwVAF7_2rjoCQMsWku6Ba8J4AdMMzmI19tn8QrOjYsGQ",
+      "image_source": "Sky News",
+      "news": [
+        {
+          "title": "Andrew Tate charged with four counts of sexual activity with a child",
+          "url": "https://news.sky.com/story/andrew-tate-charged-with-four-counts-of-sexual-activity-with-a-child-13621943",
+          "source": "Sky News",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJejJfaC2z3MZjiMfJwVAF7_2rjoCQMsWku6Ba8J4AdMMzmI19tn8QrOjYsGQ",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        },
+        {
+          "title": "Andrew Tate charged with sexual offences against girl of 15",
+          "url": "https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo",
+          "source": "BBC",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEZa_H-OIO8G-OpLuZRLA3jSdwEhjF5yyYK4_XQDEFE77FR56CmxlNC8ZEVSY",
+          "og_title": "Andrew Tate charged in UK with sexual offences against a child",
+          "og_desc": "Prosecutors say there was sufficient evidence to bring charges against the former kickboxer who is in custody in the US.",
+          "og_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5254/live/49092600-f3e6-11f1-bdba-ebb1423ae681.jpg",
+          "ok": true
+        },
+        {
+          "title": "Andrew Tate Faces Further Sex Offence Charges in UK, Prosecutors Say",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-09/andrew-tate-faces-further-sex-offence-charges-in-uk-prosecutors-say",
+          "source": "U.S. News & World Report",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_H-BpG1mj_RSTlEPgHapHykDLX5o39X8OKko9d27HaW_DDPjLOCkD4Y3dtrA",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "TimeoutError"
+        },
+        {
+          "title": "Andrew Tate charged with sexually abusing 15-year-old girl",
+          "url": "https://www.telegraph.co.uk/news/2026/12/09/andrew-tate-charged-cps-abuse-girl/",
+          "source": "The Telegraph",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxMaT3GlciJf1GibhzR8qKeAVoZlsML2OUaxt3KUT9slR-heEqXK2zwFdwUyw",
+          "og_title": "Andrew Tate charged with sexually abusing 15-year-old girl",
+          "og_desc": "Influencer, currently awaiting extradition to UK, faces four counts of sexual activity with child",
+          "og_image": "https://www.telegraph.co.uk/content/dam/news/2026/12/09/TELEMMGLPICT000370312262_17968294407620_trans_NvBQzQNjv4BqRkoob2OfD27kEWQQcHX40v4Xpit_DMGvdp2n7FDd82k.jpeg?impolicy=OG-Standard",
+          "ok": true
+        }
+      ],
+      "geos": [
+        "US",
+        "GB"
+      ],
+      "category": "حوادث وقضايا",
+      "icon": "⛔",
+      "color": "#ff6b6b",
+      "reason": "ورد لفظ حسّاس: sexual",
+      "publishable": false,
+      "card": "cards/world-2026-12-09-andrew-tate.png",
+      "published_at": "2026-12-09T16:02:02.645365+00:00"
     },
     {
       "title": "aston villa vs psg standings",
@@ -2445,6 +2510,208 @@
       "published_at": "2026-12-09T15:31:29.389707+00:00"
     },
     {
+      "title": "ua875",
+      "traffic": "1000+",
+      "traffic_num": 1000,
+      "published": "Wed, 9 Dec 2026 06:40:00 -0800",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPboGBlGIiW2S7p6O4IosWO2ZDHDNvyctjE-G6sC9yFvc72cMMGQJgeP4Ii_I",
+      "image_source": "Simple Flying",
+      "news": [
+        {
+          "title": "Tokyo-Bound United Boeing 777 Diverts 3 Times Before Emergency Landing In Alaska",
+          "url": "https://simpleflying.com/united-airlines-boeing-777-tokyo-diverts-emergency-landing-alaska/",
+          "source": "Simple Flying",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPboGBlGIiW2S7p6O4IosWO2ZDHDNvyctjE-G6sC9yFvc72cMMGQJgeP4Ii_I",
+          "og_title": "Tokyo-Bound United Boeing 777 Diverts 3 Times Before Emergency Landing In Alaska",
+          "og_desc": "The jet faced three diversions during an engine emergency, followed by a long journey back to San Francisco.",
+          "og_image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/united-airlines-boeing-777-200er-close-up-on-the-runway.jpg?w=1600&h=900&fit=crop",
+          "ok": true
+        },
+        {
+          "title": "After considering King Salmon then Anchorage, United UA875 to Tokyo diverted to Fairbanks",
+          "url": "https://airlive.net/tracking/2026/12/09/after-considering-anchorage-united-ua875-to-tokyo-haneda-diverted-to-fairbanks/",
+          "source": "airlive",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZ4_Z0q9yOObkc43bBk94RKzL1Lb1jk4MvwS3g6JFIg2wTe8pMq1rYKIXDmjg",
+          "og_title": "After considering King Salmon then Anchorage, United UA875 to Tokyo diverted to Fairbanks",
+          "og_desc": "FAIRBANKS, Alaska — A United Airlines flight bound for Tokyo made an unscheduled diversion to Fairbanks International Airport on Tuesday afternoon after experiencing a maintenance issue over the Gulf of Alaska, ultimately selecting the interior Alaskan hub over closer coastal airports due to runway length requirements. United Airlines Flight 875, operated by a Boeing 777-200ER […]",
+          "og_image": "https://airlive.net/wp-content/uploads/2026/12/UA875.jpg",
+          "ok": true
+        },
+        {
+          "title": "Boeing 777 Makes Emergency Landing as Airlines Expand Fleets",
+          "url": "https://www.limapagi.id/en/boeing-777-aviation-developments",
+          "source": "Limapagi",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgiRY8373UMLABTSKXXZnP7_cLhZPHVzn1r2_lvexkyh2fH7cc9P0En1j3l7Q",
+          "og_title": "Boeing 777 Makes Emergency Landing as Airlines Expand Fleets",
+          "og_desc": "A United Boeing 777 diverts to Alaska, Korean Air leases two converted freighters, and Malaysia prepares to resume the MH370 search.",
+          "og_image": "https://cdn.limapagi.id/media/images/2026/12/ewGAMY33Ih.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+          "ok": true
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "شخصية",
+      "icon": "👤",
+      "color": "#ffd166",
+      "reason": "شخصية لا يرد اسمها في مصدرين",
+      "publishable": false,
+      "card": "cards/world-2026-12-09-ua875.png",
+      "published_at": "2026-12-09T15:31:29.389707+00:00"
+    },
+    {
+      "title": "matt brock",
+      "traffic": "1000+",
+      "traffic_num": 1000,
+      "published": "Wed, 9 Dec 2026 06:50:00 -0800",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZQ2e7ne17lLWM-K89S0DYHTzWjXcdu4Jxg3TfRIr2mbxfwmfMW-UyaS52YN4",
+      "image_source": "247Sports",
+      "news": [
+        {
+          "title": "BREAKING: WVU has their new defensive coordinator",
+          "url": "https://247sports.com/college/west-virginia/article/breaking-wvu-has-their-new-defensive-coordinator-294151595/",
+          "source": "247Sports",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZQ2e7ne17lLWM-K89S0DYHTzWjXcdu4Jxg3TfRIr2mbxfwmfMW-UyaS52YN4",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        },
+        {
+          "title": "West Virginia is Targeting Mississippi State's Matt Brock as Next Defensive Coordinator",
+          "url": "https://www.si.com/college/westvirginia/football/west-virginia-is-targeting-mississippi-state-s-matt-brock-as-next-defensive-coordinator",
+          "source": "Sports Illustrated",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZPeBiIv0h4UjMCSm8csDDWjwUBSCGL2EVGRUgbvc-mictgiZLPtg_hbGH7c8",
+          "og_title": "West Virginia is Targeting Mississippi State's Matt Brock as Next Defensive Coordinator",
+          "og_desc": "Rich Rodriguez's search for a new defensive coordinator appears to be coming to a close as the Mountaineers are targeting Mississippi State's Matt Brock to repl",
+          "og_image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_23,w_1084,h_609/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/mountaineers_now/01m9dmtpjrna8xjd0kbj.png",
+          "ok": true
+        },
+        {
+          "title": "West Virginia's DC search becomes clearer with latest coaching carousel updates",
+          "url": "https://hailwv.com/west-virginia-s-dc-search-becomes-clearer-with-latest-coaching-carousel-updates",
+          "source": "Hail WV",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsQsZYd5PBBLC3A7IYMPjRczIa44lH5QsxioGsB46WSqNKoNqeGLJ-snmmZwI",
+          "og_title": "West Virginia's DC search becomes clearer with latest coaching carousel updates",
+          "og_desc": "The West Virginia Mountaineers are currently searching for a new defensive coordinator, and several names have been discussed for the position – including TCU d",
+          "og_image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_211,y_190,w_1958,h_1101/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/138/01m99c02g1skjxpqwg6a.jpg",
+          "ok": true
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "عام",
+      "icon": "🌐",
+      "color": "#9aa4b2",
+      "reason": "حجم بحث أقل من 10000",
+      "publishable": false,
+      "card": "cards/world-2026-12-09-matt-brock.png",
+      "published_at": "2026-12-09T15:31:29.389707+00:00"
+    },
+    {
+      "title": "musk confirms gates shorting tesla",
+      "traffic": "1000+",
+      "traffic_num": 1000,
+      "published": "Wed, 9 Dec 2026 06:50:00 -0800",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQi3d5iE1s4KQsrdWlhBPviHi0gUw7UGO0xBCYmcBVHKBJEOCpUgcfUw_XZfms",
+      "image_source": "Yahoo Finance",
+      "news": [
+        {
+          "title": "Leaked texts between Bill Gates and Elon Musk show Gates holds a $500M short position against Tesla — Musk confirms it",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/leaked-texts-between-bill-gates-133000433.html",
+          "source": "Yahoo Finance",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQi3d5iE1s4KQsrdWlhBPviHi0gUw7UGO0xBCYmcBVHKBJEOCpUgcfUw_XZfms",
+          "og_title": "Leaked texts between Bill Gates and Elon Musk show Gates holds a $500M short position against Tesla — Musk confirms it",
+          "og_desc": "It’s unclear whether the Microsoft cofounder is still betting against the company.",
+          "og_image": "https://s.yimg.com/lo/mysterio/api/f59353c1ae3e8aa9f814f885ea6038f06da6c66fa17489f411492d67abab1d90/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmoneywise_327%2F6ec3f9c7fdad7e3e8487d6ce61705b54.jpg",
+          "ok": true
+        },
+        {
+          "title": "Elon Musk’s Feud With Bill Gates Heats Up Again Over Disputes About USAID",
+          "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/06/elon-musks-feud-with-bill-gates-heats-up-again-over-disputes-over-usaid/",
+          "source": "Forbes",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFQRbiY4yldYGPioZ6FBoXu6OyW7gfDHblWEPdhU0D-5_I3c7euITSxLjVmM0",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        },
+        {
+          "title": "'Yeah, that's real': Elon Musk revives Bill Gates's $500 million Tesla short, days after Gates called his USAID claim 'a horrendous lie'",
+          "url": "https://fortune.com/2026/12/08/musk-bill-gates-tesla-short-texts-usaid-feud/",
+          "source": "Fortune",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7hnBNiDLZpM3LxTlLbIqMjqCki1S2duB3MARsaSzrmVqyN2Zbr5QL_JiNsgg",
+          "og_title": "'Yeah, that's real': Elon Musk revives Bill Gates's $500 million Tesla short, days after Gates called his USAID claim 'a horrendous lie' | Fortune",
+          "og_desc": "Gates called Musk's zero-deaths USAID claim \"a horrendous lie.\" Musk answered by resurfacing 2022 texts about a Tesla short no SEC filing would ever reveal.",
+          "og_image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2297775036-1.jpg?resize=1200,600",
+          "ok": true
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "عام",
+      "icon": "🌐",
+      "color": "#9aa4b2",
+      "reason": "حجم بحث أقل من 10000",
+      "publishable": false,
+      "card": "cards/world-2026-12-09-musk-confirms-gates-shorting-tesla.png",
+      "published_at": "2026-12-09T15:31:29.389707+00:00"
+    },
+    {
+      "title": "spaceballs 2 official trailer",
+      "traffic": "1000+",
+      "traffic_num": 1000,
+      "published": "Wed, 9 Dec 2026 07:20:00 -0800",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_KY3nUHVpwjbjuyvroeC97UAbT_6GZ8J9tDJkJRKORX7Qvj-B2ZDzS2kREMA",
+      "image_source": "FirstShowing.net",
+      "news": [
+        {
+          "title": "Hilarious First Trailer for 'Spaceballs 2: The New One' Legacy Sequel",
+          "url": "https://www.firstshowing.net/2026/hilarious-first-trailer-for-spaceballs-2-the-new-one-legacy-sequel/",
+          "source": "FirstShowing.net",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_KY3nUHVpwjbjuyvroeC97UAbT_6GZ8J9tDJkJRKORX7Qvj-B2ZDzS2kREMA",
+          "og_title": "Hilarious First Trailer for 'Spaceballs 2: The New One' Legacy Sequel | FirstShowing.net",
+          "og_desc": "\"Look at us, sir. Back is the cosmic saddle after all these years! Nothing can stop us now.\" Amazon MGM Studios revealed their first official trailer for the wacky spoof comedy sequel Spaceballs: The New One, the highly anticipated legacy sequel making fun of Star Wars and every other serious sci-fi movie out there. Somehow,",
+          "og_image": "https://media2.firstshowing.net/firstshowing/img18/spaceballs2newonetrailer1bigtw1.jpg",
+          "ok": true
+        },
+        {
+          "title": "Spaceballs: The New One Trailer: The Long-Awaited Mel Brooks Sequel Awakens",
+          "url": "https://www.slashfilm.com/2340606/spaceballs-the-new-one-trailer/",
+          "source": "SlashFilm",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7966ExjzEjecyMsr-EmLq7l8i5PZuOMUgQxogeDoX1o3-XIMpyb8yUhbb_GU",
+          "og_title": "Spaceballs: The New One Trailer: The Long-Awaited Mel Brooks Sequel Awakens - SlashFilm",
+          "og_desc": "After 40 years, Spaceballs: The New One is finally letting us feel the Schwartz again, and the first trailer has been revealed. Watch it here!",
+          "og_image": "https://www.slashfilm.com/img/gallery/spaceballs-the-new-one-trailer-dark-helmet-and-rick-moranis-finally-returns/l-intro-1796826026.jpg",
+          "ok": true
+        },
+        {
+          "title": "Spaceballs: The New One Trailer Brings Back Dark Helmet!",
+          "url": "https://www.vitalthrills.com/spaceballs-the-new-one-trailer-brings-back-dark-helmet/",
+          "source": "Vital Thrills",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLiggN2lnMp2X6niFrD0_KPVuRDiRDMmD-B710DG_X8bo4xBP9iQ7yS5nhKfw",
+          "og_title": "Spaceballs: The New One Trailer Brings Back Dark Helmet!",
+          "og_desc": "Amazon MGM Studios has revealed the official trailer for Spaceballs: The New One, which will open in theaters on April 23, 2027.",
+          "og_image": "https://www.vitalthrills.com/wp-content/uploads/2026/12/spaceballstrailer1.jpg",
+          "ok": true
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "فن ومشاهير",
+      "icon": "🎬",
+      "color": "#c77dff",
+      "reason": "حجم بحث أقل من 10000",
+      "publishable": false,
+      "card": "cards/world-2026-12-09-spaceballs-2-official-trailer.png",
+      "published_at": "2026-12-09T16:02:02.645365+00:00"
+    },
+    {
       "title": "nfr round 6 results",
       "traffic": "+700",
       "traffic_num": 700,
@@ -2523,66 +2790,6 @@
       "publishable": false,
       "card": "cards/world-2026-12-09-nfr-round-6-results.png",
       "published_at": "2026-12-09T05:01:22.115674+00:00"
-    },
-    {
-      "title": "ua875",
-      "traffic": "+700",
-      "traffic_num": 700,
-      "published": "Wed, 9 Dec 2026 06:40:00 -0800",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPboGBlGIiW2S7p6O4IosWO2ZDHDNvyctjE-G6sC9yFvc72cMMGQJgeP4Ii_I",
-      "image_source": "Simple Flying",
-      "news": [
-        {
-          "title": "Tokyo-Bound United Boeing 777 Diverts 3 Times Before Emergency Landing In Alaska",
-          "url": "https://simpleflying.com/united-airlines-boeing-777-tokyo-diverts-emergency-landing-alaska/",
-          "source": "Simple Flying",
-          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPboGBlGIiW2S7p6O4IosWO2ZDHDNvyctjE-G6sC9yFvc72cMMGQJgeP4Ii_I",
-          "og_title": "Tokyo-Bound United Boeing 777 Diverts 3 Times Before Emergency Landing In Alaska",
-          "og_desc": "The jet faced three diversions during an engine emergency, followed by a long journey back to San Francisco.",
-          "og_image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/united-airlines-boeing-777-200er-close-up-on-the-runway.jpg?w=1600&h=900&fit=crop",
-          "ok": true
-        },
-        {
-          "title": "After considering King Salmon then Anchorage, United UA875 to Tokyo diverted to Fairbanks",
-          "url": "https://airlive.net/tracking/2026/12/09/after-considering-anchorage-united-ua875-to-tokyo-haneda-diverted-to-fairbanks/",
-          "source": "airlive",
-          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZ4_Z0q9yOObkc43bBk94RKzL1Lb1jk4MvwS3g6JFIg2wTe8pMq1rYKIXDmjg",
-          "og_title": "After considering King Salmon then Anchorage, United UA875 to Tokyo diverted to Fairbanks",
-          "og_desc": "FAIRBANKS, Alaska — A United Airlines flight bound for Tokyo made an unscheduled diversion to Fairbanks International Airport on Tuesday afternoon after experiencing a maintenance issue over the Gulf of Alaska, ultimately selecting the interior Alaskan hub over closer coastal airports due to runway length requirements. United Airlines Flight 875, operated by a Boeing 777-200ER […]",
-          "og_image": "https://airlive.net/wp-content/uploads/2026/12/UA875.jpg",
-          "ok": true
-        },
-        {
-          "title": "United Boeing 777 Bound for Tokyo Diverts to Fairbanks After Engine-Related Mechanical Issue",
-          "url": "https://avi-go.com/news/articles/45897dc75abd2ab4506372db4ae5fbc7",
-          "source": "Avi-Go",
-          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7GIez3HGAqaN2HOQQGITEY01Pf9iQtNy-cg4rW_z8fjj_uHuuBy1HJAjv3zg",
-          "og_title": "United Boeing 777 Bound for Tokyo Diverts to Fairbanks After Engine-Related Mechanical Issue | AviNews",
-          "og_desc": "Diversions after in-flight engine problems on remote Pacific routes expose how limited suitable alternates become, and how crew duty limits then drive recovery aircraft, long delays and total passenger travel time.",
-          "og_image": "https://avi-go.com/images/logo/share_icon.png",
-          "ok": true
-        },
-        {
-          "title": "Boeing 777 Faces Diversions and Expands Global Cargo Operations",
-          "url": "https://cwibc.co.id/en/boeing-777-global-aviation-developments",
-          "source": "cwibc.co.id",
-          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgiRY8373UMLABTSKXXZnP7_cLhZPHVzn1r2_lvexkyh2fH7cc9P0En1j3l7Q",
-          "og_title": "Boeing 777 Faces Diversions and Expands Global Cargo Operations",
-          "og_desc": "A United Boeing 777 makes an emergency landing in Alaska as Korean Air and China Southern prepare converted freighters and Malaysia resumes the MH370 search.",
-          "og_image": "https://cdn.cwibc.co.id/media/images/2026/12/5orFHIPc1R.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
-          "ok": true
-        }
-      ],
-      "geos": [
-        "US"
-      ],
-      "category": "شخصية",
-      "icon": "👤",
-      "color": "#ffd166",
-      "reason": "شخصية لا يرد اسمها في مصدرين",
-      "publishable": false,
-      "card": "cards/world-2026-12-09-ua875.png",
-      "published_at": "2026-12-09T15:31:29.389707+00:00"
     },
     {
       "title": "stephen root",
@@ -3070,79 +3277,68 @@
       "published_at": "2026-12-09T15:02:02.205262+00:00"
     },
     {
-      "title": "matt brock",
+      "title": "chris weinke",
       "traffic": "500+",
       "traffic_num": 500,
-      "published": "Wed, 9 Dec 2026 06:50:00 -0800",
-      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZPeBiIv0h4UjMCSm8csDDWjwUBSCGL2EVGRUgbvc-mictgiZLPtg_hbGH7c8",
-      "image_source": "Sports Illustrated",
+      "published": "Wed, 9 Dec 2026 07:30:00 -0800",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTD_GETsJQOGUGOzAuaDXNzYjGDq0BbOzf6r97q0K0ETrfRZP-bxAszD3HzNfs",
+      "image_source": "247Sports",
       "news": [
         {
-          "title": "West Virginia is Targeting Mississippi State's Matt Brock as Next Defensive Coordinator",
-          "url": "https://www.si.com/college/westvirginia/football/west-virginia-is-targeting-mississippi-state-s-matt-brock-as-next-defensive-coordinator",
-          "source": "Sports Illustrated",
-          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZPeBiIv0h4UjMCSm8csDDWjwUBSCGL2EVGRUgbvc-mictgiZLPtg_hbGH7c8",
-          "og_title": "West Virginia is Targeting Mississippi State's Matt Brock as Next Defensive Coordinator",
-          "og_desc": "Rich Rodriguez's search for a new defensive coordinator appears to be coming to a close as the Mountaineers are targeting Mississippi State's Matt Brock to repl",
-          "og_image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_23,w_1084,h_609/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/mountaineers_now/01m9dmtpjrna8xjd0kbj.png",
-          "ok": true
-        },
-        {
-          "title": "West Virginia's DC search becomes clearer with latest coaching carousel updates",
-          "url": "https://hailwv.com/west-virginia-s-dc-search-becomes-clearer-with-latest-coaching-carousel-updates",
-          "source": "Hail WV",
-          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsQsZYd5PBBLC3A7IYMPjRczIa44lH5QsxioGsB46WSqNKoNqeGLJ-snmmZwI",
-          "og_title": "West Virginia's DC search becomes clearer with latest coaching carousel updates",
-          "og_desc": "The West Virginia Mountaineers are currently searching for a new defensive coordinator, and several names have been discussed for the position – including TCU d",
-          "og_image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_211,y_190,w_1958,h_1101/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/138/01m99c02g1skjxpqwg6a.jpg",
-          "ok": true
-        },
-        {
-          "title": "Rodriguez will evaluate portal process: 'Let's try to be more accurate'",
-          "url": "https://247sports.com/college/west-virginia/article/rodriguez-will-evaluate-portal-process-lets-try-to-be-more-accurate-293878328/",
+          "title": "Florida State expected to hire Heisman winner Chris Weinke as quarterbacks coach",
+          "url": "https://247sports.com/college/florida-state/article/florida-state-hire-chris-weinke-quarterbacks-coach-294151134/",
           "source": "247Sports",
-          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSK0esDsf_J2il1tASRItkOzRz4QktMRy5Knv5xR0YQJsz9yX1RFzvONjfqOI",
-          "og_title": "",
-          "og_desc": "",
-          "og_image": "",
-          "ok": false,
-          "error": "HTTPError"
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTD_GETsJQOGUGOzAuaDXNzYjGDq0BbOzf6r97q0K0ETrfRZP-bxAszD3HzNfs",
+          "og_title": "Florida State expected to hire Heisman winner Chris Weinke as quarterbacks coach",
+          "og_desc": "The former Seminoles star returns to Tallahassee after five seasons on Georgia Tech's staff",
+          "og_image": "https://s3media.247sports.com/Uploads/Assets/347/864/14864347.jpg?width=1200&height=628&crop=1.91:1&fit=cover",
+          "ok": true
+        },
+        {
+          "title": "Florida State set to hire Heisman Trophy winner Chris Weinke as QBs coach",
+          "url": "https://www.on3.com/news/florida-state-set-to-hire-heisman-trophy-winner-chris-weinke-as-qbs-coach/",
+          "source": "On3",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTCee9QffWNvvD2OzhFe2evTlm68utQSRrAeWtPi9D2VMsRup2OOLROH-zFMag",
+          "og_title": "Florida State set to hire Heisman Trophy winner Chris Weinke as QBs coach",
+          "og_desc": ".",
+          "og_image": "https://on3static.com/cdn-cgi/image/height=675,width=1200,quality=90,fit=cover,gravity=0.5x0.5,format=auto,metadata=none/uploads/dev/assets/cms/2026/12/09091240/On3-Chris-Weinke-hookly.png",
+          "ok": true
+        },
+        {
+          "title": "Florida State hiring former Heisman Trophy winner to coaching staff",
+          "url": "https://larrybrownsports.com/college-football/florida-state-hiring-former-heisman-trophy-winner-chris-weinke/781663",
+          "source": "Larry Brown Sports",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhE06YJHNWPpEuFjJEi2f4s3m4hZktXLkL4gqN_v9-Z2Qdfphvf3-PhJshOZg",
+          "og_title": "Florida State hiring former Heisman Trophy winner to coaching staff",
+          "og_desc": "The Florida State Seminoles football program is bringing in some new faces going into the 2027 season. Florida State hired Glenn Schumann as the new head",
+          "og_image": "https://larrybrownsports.com/wp-content/uploads/2023/12/florida-state-logo.jpg",
+          "ok": true
         }
       ],
       "geos": [
         "US"
       ],
-      "category": "عام",
-      "icon": "🌐",
-      "color": "#9aa4b2",
+      "category": "رياضة",
+      "icon": "⚽",
+      "color": "#3ddc97",
       "reason": "حجم بحث أقل من 10000",
       "publishable": false,
-      "card": "cards/world-2026-12-09-matt-brock.png",
-      "published_at": "2026-12-09T15:31:29.389707+00:00"
+      "card": "cards/world-2026-12-09-chris-weinke.png",
+      "published_at": "2026-12-09T16:02:02.645365+00:00"
     },
     {
-      "title": "musk confirms gates shorting tesla",
+      "title": "epstein files",
       "traffic": "500+",
       "traffic_num": 500,
-      "published": "Wed, 9 Dec 2026 06:50:00 -0800",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQi3d5iE1s4KQsrdWlhBPviHi0gUw7UGO0xBCYmcBVHKBJEOCpUgcfUw_XZfms",
-      "image_source": "Yahoo Finance",
+      "published": "Wed, 9 Dec 2026 07:20:00 -0800",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwnE0XPsXMIbE-0TkzgXXZRoi1GQrG2ECDN3P_J2v-EOwTs5QwHYd8pJc0J0U",
+      "image_source": "The New York Times",
       "news": [
         {
-          "title": "Leaked texts between Bill Gates and Elon Musk show Gates holds a $500M short position against Tesla — Musk confirms it",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/leaked-texts-between-bill-gates-133000433.html",
-          "source": "Yahoo Finance",
-          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQi3d5iE1s4KQsrdWlhBPviHi0gUw7UGO0xBCYmcBVHKBJEOCpUgcfUw_XZfms",
-          "og_title": "Leaked texts between Bill Gates and Elon Musk show Gates holds a $500M short position against Tesla — Musk confirms it",
-          "og_desc": "It’s unclear whether the Microsoft cofounder is still betting against the company.",
-          "og_image": "https://s.yimg.com/lo/mysterio/api/f59353c1ae3e8aa9f814f885ea6038f06da6c66fa17489f411492d67abab1d90/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmoneywise_327%2F6ec3f9c7fdad7e3e8487d6ce61705b54.jpg",
-          "ok": true
-        },
-        {
-          "title": "Elon Musk’s Feud With Bill Gates Heats Up Again Over Disputes About USAID",
-          "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/06/elon-musks-feud-with-bill-gates-heats-up-again-over-disputes-over-usaid/",
-          "source": "Forbes",
-          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFQRbiY4yldYGPioZ6FBoXu6OyW7gfDHblWEPdhU0D-5_I3c7euITSxLjVmM0",
+          "title": "These Documents Are Missing From the Epstein Files",
+          "url": "https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html",
+          "source": "The New York Times",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwnE0XPsXMIbE-0TkzgXXZRoi1GQrG2ECDN3P_J2v-EOwTs5QwHYd8pJc0J0U",
           "og_title": "",
           "og_desc": "",
           "og_image": "",
@@ -3150,26 +3346,36 @@
           "error": "HTTPError"
         },
         {
-          "title": "'Yeah, that's real': Elon Musk revives Bill Gates's $500 million Tesla short, days after Gates called his USAID claim 'a horrendous lie'",
-          "url": "https://fortune.com/2026/12/08/musk-bill-gates-tesla-short-texts-usaid-feud/",
-          "source": "Fortune",
-          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7hnBNiDLZpM3LxTlLbIqMjqCki1S2duB3MARsaSzrmVqyN2Zbr5QL_JiNsgg",
-          "og_title": "'Yeah, that's real': Elon Musk revives Bill Gates's $500 million Tesla short, days after Gates called his USAID claim 'a horrendous lie' | Fortune",
-          "og_desc": "Gates called Musk's zero-deaths USAID claim \"a horrendous lie.\" Musk answered by resurfacing 2022 texts about a Tesla short no SEC filing would ever reveal.",
-          "og_image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2297775036-1.jpg?resize=1200,600",
+          "title": "Report: Missing Epstein Files Mention Trump, William Barr",
+          "url": "https://www.newser.com/story/401348/nyt-heres-whats-missing-from-epstein-files-release.html",
+          "source": "Newser",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyR3JhePeh59XyM1DYDZOp8L3ylOKnAXCyjp5A0L1PcyHxqvKWgvkejOijE5U",
+          "og_title": "Report: Missing Epstein Files Mention Trump, William Barr",
+          "og_desc": "NYT investigation suggests administration hasn't fully complied with law",
+          "og_image": "https://cdn.newser.com/image/1729334-12-20261209072118.jpeg",
+          "ok": true
+        },
+        {
+          "title": "WATCH: US AG Blanche admits hiding Epstein files of murder, torture",
+          "url": "https://skwawkbox.org/2026/12/08/watch-us-ag-blanche-admits-hiding-epstein-files-of-murder-torture/",
+          "source": "skwawkbox",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqVTJWeOGXaKv6CITYlCYIkv6Uny1Hj6xi4hiTOZ07EcGR6y_ZkCBHAMnu-5A",
+          "og_title": "WATCH: US AG Blanche admits hiding Epstein files of murder, torture",
+          "og_desc": "WATCH: US AG Todd Blanche admits he is withholding Epstein files showing murder, torture",
+          "og_image": "https://i0.wp.com/skwawkbox.org/wp-content/uploads/2026/12/image-29.png?fit=1200%2C675&ssl=1",
           "ok": true
         }
       ],
       "geos": [
         "US"
       ],
-      "category": "عام",
-      "icon": "🌐",
-      "color": "#9aa4b2",
-      "reason": "حجم بحث أقل من 10000",
+      "category": "حوادث وقضايا",
+      "icon": "⛔",
+      "color": "#ff6b6b",
+      "reason": "ورد لفظ حسّاس: murder",
       "publishable": false,
-      "card": "cards/world-2026-12-09-musk-confirms-gates-shorting-tesla.png",
-      "published_at": "2026-12-09T15:31:29.389707+00:00"
+      "card": "cards/world-2026-12-09-epstein-files.png",
+      "published_at": "2026-12-09T16:02:02.645365+00:00"
     },
     {
       "title": "texas lottery",
@@ -5664,6 +5870,108 @@
       "publishable": false,
       "card": "cards/world-2026-12-09-bitcoins-near-me.png",
       "published_at": "2026-12-09T15:31:29.389707+00:00"
+    },
+    {
+      "title": "france",
+      "traffic": "200+",
+      "traffic_num": 200,
+      "published": "Wed, 9 Dec 2026 07:20:00 -0800",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZjy0ksCDkkKHZoXN92vZ1omSdpxphb3rAfr63g-FyXpd2TFlOREfeySfBYb4",
+      "image_source": "Le Monde.fr",
+      "news": [
+        {
+          "title": "Quand l’ambassadeur d’Ukraine en France tente de convaincre Marine Le Pen de revoir sa position sur l’aide à son pays",
+          "url": "https://www.lemonde.fr/international/article/2026/12/08/quand-l-ambassadeur-d-ukraine-en-france-tente-de-convaincre-marine-le-pen-de-revoir-sa-position-sur-l-aide-a-son-pays_6819538_3210.html",
+          "source": "Le Monde.fr",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZjy0ksCDkkKHZoXN92vZ1omSdpxphb3rAfr63g-FyXpd2TFlOREfeySfBYb4",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false
+        },
+        {
+          "title": "Le RN \"a toujours condamné la violation de la souveraineté territoriale de l'Ukraine par la Russie\", répond Jordan Bardella à Volodymyr Zelensky",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html",
+          "source": "franceinfo",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQN6nhOS_TK-py2b-EpZQV5kE5bf-3ji4dRpt2GcFj6nsCMCVvKKAkquSgqj_Q",
+          "og_title": "Le RN \"a toujours condamné la violation de la souveraineté territoriale de l'Ukraine par la Russie\", répond Jordan Bardella à Volodymyr Zelensky",
+          "og_desc": "\"L'urgence n'est pas de financer la guerre, mais de mettre en place les conditions de la paix\", a encore considéré le président du parti d'extrême droite.",
+          "og_image": "https://www.franceinfo.fr/pictures/wL0uJcWRf2oRse5QfSjGS9dV4F8/0x261:5000x3073/1500x843/2026/12/07/6b16fecf1339f790638054.jpg",
+          "ok": true
+        },
+        {
+          "title": "Le Pen, Mélenchon, Lisnard… Quelle est la position des candidats sur l'Ukraine ?",
+          "url": "https://www.sudradio.fr/politique/le-pen-melenchon-lisnard-quelle-est-la-position-des-candidats-sur-lukraine",
+          "source": "Sud Radio",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXY-E5ZD_1oWlfRqeh1AJYEr2tScdxEtTCRUg-srB-pfZoVYcd8Irb6wntbN4",
+          "og_title": "Le Pen, Mélenchon, Lisnard: Quelle est leur position sur ...",
+          "og_desc": "Zelensky craint de voir arriver à l'Élysée une dirigeante qui veut « construire quelque chose avec la Russie », à savoir Marine Le Pen.",
+          "og_image": "https://www.sudradio.fr/wp-content/uploads/2026/12/08ce23389bdf9a75880cc007189f0d520461d55e.jpg",
+          "ok": true
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "دول وأماكن",
+      "icon": "🗺️",
+      "color": "#79c0ff",
+      "reason": "حجم بحث أقل من 10000",
+      "publishable": false,
+      "card": "cards/world-2026-12-09-france.png",
+      "published_at": "2026-12-09T16:02:02.645365+00:00"
+    },
+    {
+      "title": "van rootselaar",
+      "traffic": "200+",
+      "traffic_num": 200,
+      "published": "Wed, 9 Dec 2026 07:00:00 -0800",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6vjSvCwsHzIoSWaQNOO9Q6RvJlZuTIEy1pThB90CfmBgthSJaFylmD81Rurk",
+      "image_source": "NPR",
+      "news": [
+        {
+          "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
+          "source": "NPR",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6vjSvCwsHzIoSWaQNOO9Q6RvJlZuTIEy1pThB90CfmBgthSJaFylmD81Rurk",
+          "og_title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
+          "og_desc": "Despite internal warnings, the company failed to alert the authorities to the shooter's plans, according to new court filings that quote chats between the chatbot and the alleged shooter.",
+          "og_image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6613x3720+0+345/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbb%2Faa%2Fda2b41c54ca38f1c8beea05b8264%2Fgettyimages-2261008686.jpg",
+          "ok": true
+        },
+        {
+          "title": "Canadian school shooter explored violent fantasies with ChatGPT and got little pushback",
+          "url": "https://apnews.com/article/jesse-van-rootselaar-chatgpt-school-shooting-canada-b53134f0fbe813d54530cbadb1141495",
+          "source": "AP News",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSh88-rVI38nVw8lE-baKEAvm2rw9KJ4xGUMv776u71xFuP6gJFBFehG3-Z4K0",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        },
+        {
+          "title": "ChatGPT Told Alleged BC Mass Shooter She’d Be ‘Worshipped’",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/chatgpt-told-alleged-canada-mass-shooter-she-d-be-worshipped",
+          "source": "Bloomberg.com",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_oRw2mP8JJBybu-uW7g7m0CMeyPUd9sxYGhn3_xJKHqmQkpsghTne_Y5ahbE",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "تقنية",
+      "icon": "💻",
+      "color": "#5aa9ff",
+      "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+      "publishable": false,
+      "card": "cards/world-2026-12-09-van-rootselaar.png",
+      "published_at": "2026-12-09T16:02:02.645365+00:00"
     },
     {
       "title": "sergei pavlovich",

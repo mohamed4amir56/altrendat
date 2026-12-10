@@ -156202,5 +156202,47 @@
     "photo_v": 8,
     "_had_data": false,
     "_localized": true
+  },
+  "world|2026-12-10|theft": {
+    "headline": "Hackers steal passport data of 1.7 million passengers at Changi Airport",
+    "summary": "Changi Airport Group confirmed that hackers accessed personal data linked to flight bookings on December 6, prompting security alerts for travelers.",
+    "body": "Unauthorized access to a cloud-based computing environment exposed the sensitive passport details of approximately 1.7 million passengers who traveled through Changi Airport. The breach, which was officially detected on December 6, targeted internal support systems rather than critical operational infrastructure. While no credit card or financial information was compromised, officials have warned those affected to remain hyper-vigilant against potential identity theft and phishing scams.\n\nThis incident marks a significant security challenge for the major travel hub, which typically processes six million passengers monthly. For the millions of travelers passing through the airport, the primary risk lies in unsolicited contact from parties claiming to represent airlines, airport authorities, or government agencies. By securing flight booking records, attackers may have enough personal information to craft highly convincing fraudulent communications, making heightened awareness essential for recent visitors.\n\nAccording to Changi Airport Group, the breach did not disrupt flight safety or normal airport operations. The group immediately moved to isolate the affected systems and has engaged external cybersecurity specialists to assist their internal teams with the ongoing investigation. The airport issued a public apology for the security lapse while coordinating with the Cyber Security Agency of Singapore and the Personal Data Protection Commission.\n\nInvestigations remain active as the airport works to clarify the full scope of the exposure. Authorities have not yet determined the specific timeframe in which the affected passengers passed through the facility. Travelers are advised to monitor their accounts and exercise extreme caution when responding to any unexpected emails or phone calls.",
+    "facts": [
+      {
+        "label": "Passengers affected",
+        "value": "1.7 million"
+      },
+      {
+        "label": "Incident detection date",
+        "value": "December 6"
+      },
+      {
+        "label": "Data compromised",
+        "value": "Passport information and flight booking details"
+      }
+    ],
+    "tags": [
+      "cybersecurity",
+      "Changi Airport",
+      "data breach",
+      "Singapore"
+    ],
+    "_v": 4,
+    "_by": "gemini",
+    "written_at": "2026-12-10T19:02:04.065133+00:00",
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Airliner_wing_and_clouds_over_South_Pacific.jpg/1280px-Airliner_wing_and_clouds_over_South_Pacific.jpg",
+      "width": 1280,
+      "height": 985,
+      "artist": "Daniel Case",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Airliner_wing_and_clouds_over_South_Pacific.jpg",
+      "stock": true,
+      "topic": "aviation"
+    },
+    "photo_v": 8,
+    "_had_data": false,
+    "_localized": false
   }
 }

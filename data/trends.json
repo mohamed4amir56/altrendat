@@ -5,7 +5,7 @@
     "name_en": "Worldwide",
     "lang": "en",
     "flag": "🌐",
-    "generated_at": "2026-12-10T09:38:34.897940+00:00",
+    "generated_at": "2026-12-10T10:01:49.818638+00:00",
     "day": "2026-12-10",
     "trends": [
       {
@@ -109,6 +109,57 @@
         "card": "cards/world-2026-12-10-liverpool-fc-vs-fc-porto-standings.png"
       },
       {
+        "title": "tornado warning",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "published": "Thu, 10 Dec 2026 01:30:00 -0800",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbmN2zLCofJFLhdNz28-1JdkAT_zhf4q8kGf0yHDTdQs8N9MvmY8_-LkgM45E",
+        "image_source": "CBS News",
+        "news": [
+          {
+            "title": "Dingell demands answers from NOAA over lack of tornado warning for Canton",
+            "url": "https://www.cbsnews.com/detroit/news/dingell-demanding-answers-lack-of-tornado-warning-canton/",
+            "source": "CBS News",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbmN2zLCofJFLhdNz28-1JdkAT_zhf4q8kGf0yHDTdQs8N9MvmY8_-LkgM45E",
+            "og_title": "Dingell demands answers from NOAA over lack of tornado warning for Canton",
+            "og_desc": "U.S. Rep. Debbie Dingell is seeking answers to why a tornado warning was not issued in response to what the National Weather Service later said was a tornado in Southeast Michigan.",
+            "og_image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/07/66e2e200-c2cb-4bd0-b3a0-61e79b00ef73/thumbnail/1200x630/703a8bc28b72bdeb3c17c84264696203/canton-township-tree-damage.jpg",
+            "ok": true
+          },
+          {
+            "title": "Rare December tornado touches down in Michigan",
+            "url": "https://www.woodtv.com/news/michigan/rare-december-tornado-touches-down-in-michigan/",
+            "source": "WOODTV.com",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBbKp6wK0h-NJ74FYFlrhFoc9JrSrhHztIeOd6_k5BDm2a2RHQ-48W69_N2Hk",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "A tornado? In December? One touched down in Canton on Sunday",
+            "url": "https://www.freep.com/story/weather/2026/12/07/tornado-in-canton-sunday-confirmed/93135268007/",
+            "source": "Detroit Free Press",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0ikYsqn7uyZOwa6sBHO2d_CkYpfC_P6k1kfuU4DX4YUb-YIuLUZTLp930H-0",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "طقس",
+        "icon": "🌤️",
+        "color": "#7fd8ff",
+        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+        "publishable": false,
+        "card": "cards/world-2026-12-10-tornado-warning.png"
+      },
+      {
         "title": "stock market today",
         "traffic": "2000+",
         "traffic_num": 2000,
@@ -164,9 +215,20 @@
         "traffic": "2000+",
         "traffic_num": 2000,
         "published": "Thu, 10 Dec 2026 01:10:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQX0ojXTsqaPICYxpmurPQFnqtgBuD4ndCAQoG_LxUDofVwyNyMswGEY2YK3AQ",
-        "image_source": "CNBC",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMoBSxFOFIFOj0_T-i8gullcBSa5Jo037WdbaqgXbiSle50IGrRgtNrUboftw",
+        "image_source": "WSJ",
         "news": [
+          {
+            "title": "Gold Prices Fall Amid Inflation Concerns",
+            "url": "https://www.wsj.com/finance/commodities-futures/gold-prices-fall-amid-inflation-concerns-4a6ffd3f",
+            "source": "WSJ",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMoBSxFOFIFOj0_T-i8gullcBSa5Jo037WdbaqgXbiSle50IGrRgtNrUboftw",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
           {
             "title": "Gold hits three-week high as Fed Chairman Warsh's remarks weigh on yields",
             "url": "https://www.cnbc.com/2026/12/09/gold-federal-reserve-metals-silver.html",
@@ -176,17 +238,6 @@
             "og_desc": "Gold rose over 2% to a three-week high on Wednesday ‌as Treasury yields fell after Federal Reserve Chairman Kevin Warsh struck a more dovish tone than expected.",
             "og_image": "https://image.cnbcfm.com/api/v1/image/108073548-1733798249994-2017-07-23T095442Z_1410554419_RC1C5443BA00_RTRMADP_3_SINGAPORE-GOLD.JPG?v=1796796255&w=1920&h=1080",
             "ok": true
-          },
-          {
-            "title": "Gold Prices Fall Amid Inflation Concerns",
-            "url": "https://www.wsj.com/finance/commodities-futures/gold-prices-fall-amid-inflation-concerns-4a6ffd3f",
-            "source": "WSJ",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROO6_T8rwGzc9DTfFDay9JJB0jruD1u_lO5lEZpf2Ul1_9oSnfaIx4F2mexrk",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
           },
           {
             "title": "Golds Holds Gain as Traders Assess Fed Signals on Rate Hikes",
@@ -211,53 +262,53 @@
         "card": "cards/world-2026-12-10-price-of-gold-today.png"
       },
       {
-        "title": "weather today",
-        "traffic": "1000+",
-        "traffic_num": 1000,
-        "published": "Thu, 10 Dec 2026 00:50:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb2u4CbkXDvHdLgXOzBX2F89uj5FwGwukXK0dAcz5cWiTOhq9aFHHfAbxXUps",
-        "image_source": "www.dukagjini.com",
+        "title": "principal financial outage",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "published": "Thu, 10 Dec 2026 01:10:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQK36ULBwt3teGq9EiEtDTvOYotTUyZwS55hk0ixsNMp3wnfPt9CtR72bNUP-o",
+        "image_source": "CNBC",
         "news": [
           {
-            "title": "Cloudy weather today with a chance of rain",
-            "url": "https://www.dukagjini.com/en/2026/12/cloudy-weather-chance-rain/",
-            "source": "www.dukagjini.com",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb2u4CbkXDvHdLgXOzBX2F89uj5FwGwukXK0dAcz5cWiTOhq9aFHHfAbxXUps",
-            "og_title": "Cloudy weather today with a chance of rain | Dukagjini",
-            "og_desc": "The Kosovo Hydrometeorological Institute (IHMK) has forecast that Thursday will be cloudy, while some areas may experience light rain.",
-            "og_image": "https://www.dukagjini.com/cnt/01a0c07e-524e-7620-a77a-c206f2d0a90b__l.webp",
+            "title": "Principal outage: What to know as some customers can't access funds",
+            "url": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
+            "source": "CNBC",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQK36ULBwt3teGq9EiEtDTvOYotTUyZwS55hk0ixsNMp3wnfPt9CtR72bNUP-o",
+            "og_title": "Principal outage: What to know as some customers can't access funds",
+            "og_desc": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know.",
+            "og_image": "https://image.cnbcfm.com/api/v1/image/108567572-1796844333921-gettyimages-2211868757-TFSPI_28042025-6882.jpeg?v=1796844561&w=1920&h=1080",
             "ok": true
           },
           {
-            "title": "Birmingham weather forecast: Light showers and cool temperatures expected today, December 10, 2026",
-            "url": "https://timesofindia.indiatimes.com/weather/uk/birmingham-weather-forecast-light-showers-and-cool-temperatures-expected-today-december-10-2026/articleshow/136611417.cms",
-            "source": "The Times of India",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9fIt1X8Ra_Hsvh4ybZhyaJq1T2JjvKd_eOeeeS8hkBgLWgPuxOP-xv8Afk4Y",
-            "og_title": "Birmingham weather forecast: Light showers and cool temperatures expected today, December 10, 2026",
-            "og_desc": "Birmingham, December 10, 2026. Today, residents can expect a day marked by light showers, with a chance of rain reaching 50%.",
-            "og_image": "https://static.toiimg.com/thumb/msid-136611416,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+            "title": "401(k) provider outage leaves retirement savers locked out of accounts. What to know.",
+            "url": "https://finance.yahoo.com/personal-finance/investing/article/401k-provider-outage-leaves-retirement-savers-locked-out-of-accounts-what-to-know-195942245.html",
+            "source": "Yahoo Finance",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRto1hrjkl9TI71zFhnkT4AqG71J2D9R4gUGNQ_WR2Xndsm-pr2AREtQKd6sSM",
+            "og_title": "401(k) provider outage leaves retirement savers locked out of accounts. What to know.",
+            "og_desc": "Principal Financial Group, a top retirement account provider, has been offline for several days. Here’s what customers should know.",
+            "og_image": "https://s.yimg.com/lo/mysterio/api/6ef12b64c0cdc7eb80b2c58cbc925b939ff92786d3d74763caed1c9804339028/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fos%2Fcreatr-uploaded-images%2F2024-10%2Feddb58f0-85a8-11ef-bf97-fc39de70a8dc",
             "ok": true
           },
           {
-            "title": "Birmingham weather forecast: Overcast, chilly temperatures of 10°C expected throughout the week",
-            "url": "https://timesofindia.indiatimes.com/weather/uk/birmingham-weather-forecast-overcast-chilly-temperatures-of-10c-expected-throughout-the-week/articleshow/136471866.cms",
-            "source": "The Times of India",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9fIt1X8Ra_Hsvh4ybZhyaJq1T2JjvKd_eOeeeS8hkBgLWgPuxOP-xv8Afk4Y",
-            "og_title": "Birmingham weather forecast: Overcast, chilly temperatures of 10°C expected throughout the week",
-            "og_desc": "04 and set by 15:50.",
-            "og_image": "https://static.toiimg.com/thumb/msid-136471864,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+            "title": "Des Moines-based Principal still does not know when systems will be back online",
+            "url": "https://www.kcci.com/article/principal-financial-reports-technology-disruption-in-des-moines/74624871",
+            "source": "KCCI",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqcUI2dVJl6HUykiUoD0tZEMka7mrTAyk1n6gTXlehoVbDIxt5feqENAkXThA",
+            "og_title": "Des Moines-based Principal still does not know when systems will be back online",
+            "og_desc": "Principal Financial Group said in a message posted on its website that it expects progress this week and that its investigation has found no impact to customer data or accounts.",
+            "og_image": "https://kubrick.htvapps.com/vidthumb/e059ac00-4a95-4cac-92c1-feda1e38cdb2/2d33cd90-83c6-4219-af71-986f6bff128f.jpg?crop=1.00xw%3A1.00xh%3B0%2C0&resize=1200%3A*",
             "ok": true
           }
         ],
         "geos": [
           "US"
         ],
-        "category": "طقس",
-        "icon": "🌤️",
-        "color": "#7fd8ff",
+        "category": "عام",
+        "icon": "🌐",
+        "color": "#9aa4b2",
         "reason": "حجم بحث أقل من 10000",
         "publishable": false,
-        "card": "cards/world-2026-12-10-weather-today.png"
+        "card": "cards/world-2026-12-10-principal-financial-outage.png"
       },
       {
         "title": "taxes",
@@ -278,16 +329,6 @@
             "ok": true
           },
           {
-            "title": "From major US cities to Congress, socialism is on the rise",
-            "url": "https://thenationaldesk.com/news/americas-news-now/from-major-us-cities-to-congress-socialism-is-on-the-rise-zohran-mamdani",
-            "source": "The National News Desk",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7Jwikue0ayXwpwBXbpagyVDdHYJAjIiryRmA8kmCM7sJcbhq_FJfNTrPFTps",
-            "og_title": "From major US cities to Congress, socialism is on the rise",
-            "og_desc": "NYC Mayor Zohran Mamdani unveils an $8B 'tax the rich' plan at a Brooklyn rally, targeting top earners and businesses to fund free childcare. It needs Albany approval as socialist politics gain steam.",
-            "og_image": "https://thenationaldesk.com/resources/media2/16x9/5998/986/0x1/90/f1936d6e-ba3e-4b0a-85e6-423e2485ee45-GettyImages23089195071.jpg",
-            "ok": true
-          },
-          {
             "title": "Opinion | Hochul’s tax plan is bad. Mamdani’s is worse.",
             "url": "https://www.washingtonpost.com/opinions/2026/12/09/hochuls-post-election-tax-reversal-doesnt-go-far-enough-mamdani/",
             "source": "The Washington Post",
@@ -297,6 +338,16 @@
             "og_image": "",
             "ok": false,
             "error": "TimeoutError"
+          },
+          {
+            "title": "From major US cities to Congress, socialism is on the rise",
+            "url": "https://thenationaldesk.com/news/americas-news-now/from-major-us-cities-to-congress-socialism-is-on-the-rise-zohran-mamdani",
+            "source": "The National News Desk",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7Jwikue0ayXwpwBXbpagyVDdHYJAjIiryRmA8kmCM7sJcbhq_FJfNTrPFTps",
+            "og_title": "From major US cities to Congress, socialism is on the rise",
+            "og_desc": "NYC Mayor Zohran Mamdani unveils an $8B 'tax the rich' plan at a Brooklyn rally, targeting top earners and businesses to fund free childcare. It needs Albany approval as socialist politics gain steam.",
+            "og_image": "https://thenationaldesk.com/resources/media2/16x9/5998/986/0x1/90/f1936d6e-ba3e-4b0a-85e6-423e2485ee45-GettyImages23089195071.jpg",
+            "ok": true
           }
         ],
         "geos": [
@@ -308,55 +359,6 @@
         "reason": "حجم بحث أقل من 10000",
         "publishable": false,
         "card": "cards/world-2026-12-10-taxes.png"
-      },
-      {
-        "title": "jonbenet ramsey",
-        "traffic": "200+",
-        "traffic_num": 200,
-        "published": "Thu, 10 Dec 2026 00:40:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhg2Qxh_ooIcdelpAjeH6K5nwgkKEvThx51lDE1Rq5POZO-J-a-QXxf289lcA",
-        "image_source": "Biography: Historical and Celebrity Profiles",
-        "news": [
-          {
-            "title": "Where Is Burke Ramsey Now? JonBenét Ramsey’s Brother Speaks Out Ahead of a New Netflix Series",
-            "url": "https://www.biography.com/crime/a74651322/burke-ramsey-jonbenet-brother",
-            "source": "Biography: Historical and Celebrity Profiles",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhg2Qxh_ooIcdelpAjeH6K5nwgkKEvThx51lDE1Rq5POZO-J-a-QXxf289lcA",
-            "og_title": "Where Is Burke Ramsey Now? JonBenét Ramsey’s Brother Speaks Out Ahead of a New Netflix Series",
-            "og_desc": "Burke publicly discussed his younger sister’s murder for the first time in 10 years.",
-            "og_image": "https://hips.hearstapps.com/hmg-prod/images/john-ramsey-hugs-his-son-burke-at-the-grave-of-jonbenet-news-photo-1733342196.jpg?crop=0.644xw:0.463xh;0.029xw,0.013xh&resize=1200:*",
-            "ok": true
-          },
-          {
-            "title": "30 years later, JonBenét Ramsey's murder remains a mystery. Netflix's series can't solve it",
-            "url": "https://www.yahoo.com/entertainment/tv/reviews/articles/30-years-later-jonben-t-090100554.html",
-            "source": "Yahoo",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKZlXNbLo-UHQzoU5xFAwgv-7WowOS4TYPHVlI9Oxrei-46mrr7vngj6i27lg",
-            "og_title": "30 years later, JonBenét Ramsey's murder remains a mystery. Netflix's series can't solve it",
-            "og_desc": "\"The Murder of JonBenét Ramsey\" struggles to take the tabloid-ready mystery seriously, despite Melissa McCarthy and Clive Owen's efforts as her parents in the Netflix series.",
-            "og_image": "https://s.yimg.com/lo/mysterio/api/3bfccc3621923f9e909af18ce543609930ac918d30edd783a3d1ac1cd6294eb9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsan_francisco_chronicle_hearst_178%2F64b12c7ebf6e96b50ce62218ad6599db.jpg",
-            "ok": true
-          },
-          {
-            "title": "Netflix Documentary on JonBenét Ramsey Case Draws Family’s Ire",
-            "url": "https://www.today.com/video/netflix-documentary-on-jonbenet-ramsey-case-stirs-controversy-274934341891",
-            "source": "TODAY.com",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkY_xayGRnuPJApcgHX2CMlSBITb1FihxCTI55hTY9yAy1uXGURjbCa1LioXE",
-            "og_title": "Netflix Documentary on JonBenét Ramsey Case Draws Family’s Ire",
-            "og_desc": "For decades, the murder of JonBenét Ramsey has been the focus of countless documentaries, podcasts and social media sleuths. Now, a new Netflix drama, starring Hollywood heavyweights Clive Owen and Melissa McCarthy, is thrusting the mystery back into the spotlight, but is also stirring controversy with the victim’s real-life family speaking out. NBC’s Emilie Ikeda reports for TODAY.",
-            "og_image": "https://media-cldnry.s-nbcnews.com/image/upload/t_social_share_1200x630_center,f_auto,q_auto:best/mpx/2704722219/2026_12/1796820244548_tdy_news_7a_ikeda_jonbenet_netflix_doc_261209_S3_1920x1080-4cxxw6.jpg",
-            "ok": true
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "حوادث وقضايا",
-        "icon": "⛔",
-        "color": "#ff6b6b",
-        "reason": "ورد لفظ حسّاس: murder",
-        "publishable": false,
-        "card": "cards/world-2026-12-10-jonbenet-ramsey.png"
       },
       {
         "title": "tim sweeney",
@@ -458,23 +460,63 @@
         "card": "cards/world-2026-12-10-zach-lavine.png"
       },
       {
+        "title": "barack obama",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "published": "Thu, 10 Dec 2026 01:20:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdsDsn8KCLop4W5JeAa3dBMfHZI8Ee5DqBxGkrxjLksgnFjrv4VH77kaWEBOo",
+        "image_source": "The Washington Post",
+        "news": [
+          {
+            "title": "All the books, movies and songs Barack Obama loved this year",
+            "url": "https://www.washingtonpost.com/books/2026/12/09/all-books-movies-songs-barack-obama-loved-this-year/",
+            "source": "The Washington Post",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdsDsn8KCLop4W5JeAa3dBMfHZI8Ee5DqBxGkrxjLksgnFjrv4VH77kaWEBOo",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "TimeoutError"
+          },
+          {
+            "title": "Barack Obama reveals his favorite books, movies, and music of 2026 lists",
+            "url": "https://www.bostonglobe.com/2026/12/09/arts/barack-obama-favorite-books-movies-music-2026/",
+            "source": "The Boston Globe",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdjdPEBb8Scrn7iY-boqtRcSNh2m_XM40ovcHYYAvBf-cHn7YwWiu4rzzSf-o",
+            "og_title": "Barack Obama reveals his favorite books, movies, and music of 2026 lists - The Boston Globe",
+            "og_desc": "The former president revealed his favorite books, movies, and music of the year lists on Tuesday, and several notable names with local ties made the cut.",
+            "og_image": "https://bostonglobe-prod.cdn.arcpublishing.com/resizer/v2/CROHZZ4SEGQWZUEZCWSZ3IKZZM.jpg?auth=f2b20f88a746aa4fe2184518b194bb7f889f5f4988d521726e0e229b4dd62781&width=1440",
+            "ok": true
+          },
+          {
+            "title": "Barack Obama’s Songs of 2026: Tinashe, Ratboys, Kelela",
+            "url": "https://pitchfork.com/story/barack-obamas-songs-of-2026-tinashe-ratboys-kelela/",
+            "source": "Pitchfork",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSt1fzRRO54jH2DbKHUHJ1nndqyN92qUhSdTZdsXEOJbZIWTRryiJeswIsfFuU",
+            "og_title": "Barack Obama’s Songs of 2026: Tinashe, Ratboys, Kelela",
+            "og_desc": "D’Angelo, Rostam, and the Strokes also get the seal of approval",
+            "og_image": "https://media.pitchfork.com/photos/6b193e895a20114930159b02/16:9/w_1280,c_limit/obama-2026-playlist.jpg",
+            "ok": true
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "عام",
+        "icon": "🌐",
+        "color": "#9aa4b2",
+        "reason": "حجم بحث أقل من 10000",
+        "publishable": false,
+        "card": "cards/world-2026-12-10-barack-obama.png"
+      },
+      {
         "title": "loans",
         "traffic": "100+",
         "traffic_num": 100,
         "published": "Thu, 10 Dec 2026 01:00:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTyqFgLnyFpoAfzxHI4xsZwpeYmRTJ0S-ggWjpgk-AtvM9OA-oaQsnjxg-TlI",
-        "image_source": "Hawaii News Now",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuOBOfmMqRYtwX2x8VuGrlNUFR0vOIbQmVHeARg7mLqLCXNkRJDPn72O54ySc",
+        "image_source": "Yahoo Finance",
         "news": [
-          {
-            "title": "HECO set to receive $3B federal loan to upgrade state’s energy grid",
-            "url": "https://www.hawaiinewsnow.com/2026/12/10/heco-set-receive-3b-federal-loan-upgrade-states-energy-grid/",
-            "source": "Hawaii News Now",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTyqFgLnyFpoAfzxHI4xsZwpeYmRTJ0S-ggWjpgk-AtvM9OA-oaQsnjxg-TlI",
-            "og_title": "HECO set to receive $3B federal loan to upgrade state’s energy grid",
-            "og_desc": "On Wednesday, the U.S. Department of Energy announced it is lending HECO up to $3 billion to modernize energy infrastructure across the islands, including Waiau’s power plant.",
-            "og_image": "https://gray-khnl-prod.gtv-cdn.com/resizer/v2/GCYBUUYDNBEKDHPZFEBHZE7D34.PNG?auth=e7cbb979ee3176a1f72274c9c52e3fb23a4a4362eddea942b038b8daf9bbb8b5&width=1200&height=600&smart=true",
-            "ok": true
-          },
           {
             "title": "Hawaiian Electric Lands $3 Billion U.S. Energy Financing Commitment",
             "url": "https://finance.yahoo.com/energy/articles/hawaiian-electric-lands-3-billion-022500609.html",
@@ -483,6 +525,16 @@
             "og_title": "Hawaiian Electric Lands $3 Billion U.S. Energy Financing Commitment",
             "og_desc": "Hawaiian Electric has secured conditional federal financing to modernize its power generation fleet, expand battery storage, and lower electricity costs.",
             "og_image": "https://s.yimg.com/lo/mysterio/api/1b7c23bcbc5d8d8d92c11c7a8336c30305c75445028da6644c8dd566d75971c2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Foilprice.com%2Fcbddba207a9f1f494740e87b7a3f0abc.jpg_up.jpg",
+            "ok": true
+          },
+          {
+            "title": "HECO set to receive $3B federal loan to upgrade state’s energy grid",
+            "url": "https://www.hawaiinewsnow.com/2026/12/10/heco-set-receive-3b-federal-loan-upgrade-states-energy-grid/",
+            "source": "Hawaii News Now",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTyqFgLnyFpoAfzxHI4xsZwpeYmRTJ0S-ggWjpgk-AtvM9OA-oaQsnjxg-TlI",
+            "og_title": "HECO set to receive $3B federal loan to upgrade state’s energy grid",
+            "og_desc": "On Wednesday, the U.S. Department of Energy announced it is lending HECO up to $3 billion to modernize energy infrastructure across the islands, including Waiau’s power plant.",
+            "og_image": "https://gray-khnl-prod.gtv-cdn.com/resizer/v2/GCYBUUYDNBEKDHPZFEBHZE7D34.PNG?auth=e7cbb979ee3176a1f72274c9c52e3fb23a4a4362eddea942b038b8daf9bbb8b5&width=1200&height=600&smart=true",
             "ok": true
           },
           {
@@ -512,77 +564,41 @@
         "traffic": "100+",
         "traffic_num": 100,
         "published": "Thu, 10 Dec 2026 01:00:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRE4z70_H3FZwtyuA8qAfBqFNiUFynnj550zRH80kJoa2_0_RzlN9UEhx_9VJ8",
-        "image_source": "WIRED",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSNTusSS3V6G7nuEEizuFXYGt8b3108Y_WUZZyqAk9jQ9-FHDLrBw1HnKr-qY",
+        "image_source": "OregonLive.com",
         "news": [
           {
-            "title": "Polymarket Claims Free Speech Protections in ‘Hail Mary’ Effort to Avoid Ban",
-            "url": "https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/",
-            "source": "WIRED",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRE4z70_H3FZwtyuA8qAfBqFNiUFynnj550zRH80kJoa2_0_RzlN9UEhx_9VJ8",
-            "og_title": "Polymarket Claims Free Speech Protections in ‘Hail Mary’ Effort to Avoid Ban",
-            "og_desc": "The prediction market has launched a First Amendment legal challenge to Utah’s attempted ban, claiming that it’s a free speech issue for traders.",
-            "og_image": "https://media.wired.com/photos/6b197c8b6ccd2e689075d489/191:100/w_1280,c_limit/Business_Polymarket%20Says%20It's%20Actually%20a%20Media%20Company%20So%20It%20Can't%20Be%20Banned_v1.jpg",
-            "ok": true
+            "title": "Polymarket launches new $25 referral code “OREGON” for Thursday Night Football",
+            "url": "https://www.oregonlive.com/betting/2026/12/polymarket-launches-new-25-referral-code-oregon-for-thursday-night-football.html",
+            "source": "OregonLive.com",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSNTusSS3V6G7nuEEizuFXYGt8b3108Y_WUZZyqAk9jQ9-FHDLrBw1HnKr-qY",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
           },
           {
-            "title": "Utah voters split on legalizing online sports betting",
-            "url": "https://www.deseret.com/utah/2026/12/09/utah-legalized-sport-betting-gambling-ban-prediction-market-deseret-news-poll/",
-            "source": "Deseret News",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBUik1PTZJutpLB9euPo9YoAr-ucatC7G_5WiwebJKLwWK3zn85XQZ5WkTYxM",
-            "og_title": "Utah voters split on legalizing online sports betting",
-            "og_desc": "New Deseret News/Hinckley Institute of Politics poll shows a vote on legalization could be a close one",
-            "og_image": "https://www.deseret.com/resizer/v2/MGXZXDAMHJG2JAQ2NQRJTRJPLI.jpg?focal=0%2C0&auth=40db8cbf1dfad7bb5fbe0660daea7777d21dae0ce14154558453f4b2ac2b74e3&width=630&height=331",
-            "ok": true
+            "title": "Polymarket extends $25 promo code “CUSE” for NBA Cup Final and college basketball",
+            "url": "https://www.syracuse.com/betting/2026/12/polymarket-extends-25-promo-code-cuse-for-nba-cup-final-and-college-basketball.html",
+            "source": "Syracuse.com",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvGCppHP9VzryGmENvaw3TQtcbMDsdfJkwY2w3jeah4IPFXpSE32Rh5Cs7Sks",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
           },
           {
-            "title": "Trump admin can’t block Utah gambling laws, US judge rules in Kalshi case",
-            "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
-            "source": "Ars Technica",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRtFnrRTLhl5W_hs56Zc-MZTdD_oPtoarF1HzLF4v_xRNJZglWraRDijJIRD3g",
-            "og_title": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
-            "og_desc": "Utah gambling ban survives despite lawsuits filed by Kalshi and US government.",
-            "og_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/kalshi-baseball-1152x648-1794257974.jpg",
-            "ok": true
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "عام",
-        "icon": "🌐",
-        "color": "#9aa4b2",
-        "reason": "حجم بحث أقل من 10000",
-        "publishable": false,
-        "card": "cards/world-2026-12-10-polymarket.png"
-      },
-      {
-        "title": "cricbuzz",
-        "traffic": "100+",
-        "traffic_num": 100,
-        "published": "Thu, 10 Dec 2026 00:50:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQu1uJGRvvv9mzesVLOUhMPxU5hoiDbsLSZMwsJxvSNrhW8XxxUpg2C6H7kxgc",
-        "image_source": "Cricbuzz",
-        "news": [
-          {
-            "title": "KUW vs NAM, 12th Match, ICC Cricket World Cup Qualifier Play-off 2026 - Commentary",
-            "url": "https://www.cricbuzz.com/live-cricket-scores/178291/kuw-vs-nam-12th-match-icc-cricket-world-cup-qualifier-play-off-2026",
-            "source": "Cricbuzz",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQu1uJGRvvv9mzesVLOUhMPxU5hoiDbsLSZMwsJxvSNrhW8XxxUpg2C6H7kxgc",
-            "og_title": "KUW 151 vs NAM\n                391/5 (Muhammad Aqif Farooq 0(2) ) | Kuwait vs Namibia, 12th Match, ICC Cricket World Cup Qualifier Play-off 2026 Live Cricket Stream, live scores, ball-by-ball commentary, highlights, videos, news, and more in USA & Canada | Cricbuzz",
-            "og_desc": "Follow KUW 151 vs NAM\n                391/5 (Muhammad Aqif Farooq 0(2) ) | Kuwait vs Namibia, 12th Match, ICC Cricket World Cup Qualifier Play-off 2026 live with live scores, ball-by-ball commentary, highlights, videos, news, and more on Cricbuzz in USA & Canada.",
-            "og_image": "https://static.cricbuzz.com/a/img/v1/i1/c860589/willow.jpg?d=high&p=det",
-            "ok": true
-          },
-          {
-            "title": "Latest News, Breaking News Today - Entertainment, Cricket, Business, Politics",
-            "url": "https://www.indiatoday.in/live-score/cricket/kuwait-namibia-live-cricket-scorecard-276098",
-            "source": "India Today",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZ2TVozts-0Ge02psZu9KvOdbuRDoT_S71yLsaCwVyMgieFDWc0C1mYOAcuw4",
-            "og_title": "Kuwait vs Namibia Live Scorecard: Live Cricket Score KUW vs NAM, Match 12, ICC Cricket World Cup Qualifiers Playoff, 2026 - India Today",
-            "og_desc": "Kuwait vs Namibia live cricket scorecard (KUW vs NAM): Get Kuwait vs Namibia live score with ball-by-ball updates full scorecard, key stats and match highlights from Match 12 of the ICC CWC Qualifiers Playoff 2026 at Mulpani Cricket Ground, Kathmandu on IndiaToday.in.",
-            "og_image": "https://akm-img-a-in.tosshub.com/sites/live-score/resources-live/images/cricket-default3.png",
-            "ok": true
+            "title": "Polymarket Promo Code MILE: Get $25 Bonus For NFL Week 14 Trades",
+            "url": "https://milehighsports.com/polymarket-promo-code-mile-get-25-bonus-for-nfl-week-14-trades/",
+            "source": "Mile High Sports",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoCsuSY8fo5F7wsFYd44BdmSYGEQtUq_Wzfuu6jPHVW8IjbixS74MmKUzMtNU",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
           }
         ],
         "geos": [
@@ -591,9 +607,9 @@
         "category": "رياضة",
         "icon": "⚽",
         "color": "#3ddc97",
-        "reason": "حجم بحث أقل من 10000",
+        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
         "publishable": false,
-        "card": "cards/world-2026-12-10-cricbuzz.png"
+        "card": "cards/world-2026-12-10-polymarket.png"
       }
     ]
   },
@@ -603,158 +619,27 @@
     "name_en": "Egypt",
     "lang": "ar",
     "flag": "🇪🇬",
-    "generated_at": "2026-12-10T09:38:36.933052+00:00",
+    "generated_at": "2026-12-10T10:01:52.162567+00:00",
     "day": "2026-12-10",
     "trends": [
-      {
-        "title": "كريستيان إريكسن",
-        "traffic": "2000+",
-        "traffic_num": 2000,
-        "published": "Wed, 9 Dec 2026 23:20:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2WzIhi_pwgbQS8eN1oSTRjYV79e9AWJ1GlGp9OMCRyKqO7q5R2FsYgZPd8wg",
-        "image_source": "يلاكورة",
-        "news": [
-          {
-            "title": "صباحك أوروبي.. صدمة ليفربول.. مستقبل مورينيو.. وغضب كومباني",
-            "url": "https://www.yallakora.com/uefa/3049/news/577250/%D8%B5%D8%A8%D8%A7%D8%AD%D9%83-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A-%D8%B5%D8%AF%D9%85%D8%A9-%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D9%85%D9%88%D8%B1%D9%8A%D9%86%D9%8A%D9%88-%D9%88%D8%BA%D8%B6%D8%A8-%D9%83%D9%88%D9%85%D8%A8%D8%A7%D9%86%D9%8A",
-            "source": "يلاكورة",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2WzIhi_pwgbQS8eN1oSTRjYV79e9AWJ1GlGp9OMCRyKqO7q5R2FsYgZPd8wg",
-            "og_title": "صباحك أوروبي.. صدمة ليفربول.. وغضب كومباني",
-            "og_desc": "صباحك أوروبي هو تقرير صباحي يومي يرصد لزوار يلا كورة الكرام أبرز العناوين التي جاءت في صدر كبرى الصحف الأوروبية سواء الألمانية أو الإنجليزية أو الإيطالية أو الأسبانية أو الفرنسية.",
-            "og_image": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/4/6/gettyimages-2269555501-612x612-easy-resize-com2026_4_6_20_27.webp",
-            "ok": true
-          },
-          {
-            "title": "الدنماركي إريكسن ضحية سكتة قلبية عام 2021 يسدل الستار على مسيرته عن 34 عاما",
-            "url": "https://www.mc-doualiya.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9/20261209-%D8%A7%D9%84%D8%AF%D9%86%D9%85%D8%A7%D8%B1%D9%83%D9%8A-%D8%A5%D8%B1%D9%8A%D9%83%D8%B3%D9%86-%D8%B6%D8%AD%D9%8A%D8%A9-%D8%B3%D9%83%D8%AA%D8%A9-%D9%82%D9%84%D8%A8%D9%8A%D8%A9-%D8%B9%D8%A7%D9%85-2021-%D9%8A%D8%B3%D8%AF%D9%84-%D8%A7%D9%84%D8%B3%D8%AA%D8%A7%D8%B1-%D8%B9%D9%84%D9%89-%D9%85%D8%B3%D9%8A%D8%B1%D8%AA%D9%87-%D8%B9%D9%86-34-%D8%B9%D8%A7%D9%85%D8%A7",
-            "source": "مونت كارلو الدولية",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpKTjeFEfGl0R_FszPbg2-hmy7BEjqf1gx5k-BohRAiCACbBix-IugjB9HHCE",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "\"حان الوقت لأقول كفى\".. كريستيان إريكسن يعلن اعتزال كرة القدم",
-            "url": "https://arabic.cnn.com/sport/article/2026/12/09/christian-eriksen-retires-from-football",
-            "source": "CNN Arabic",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaNQpvXQqJ2i1rd1dtl3rZiV22pYB5FH1sXy3-sO5VYoO5MYAiHFlAzoM9sHo",
-            "og_title": "\"حان الوقت لأقول كفى\".. كريستيان إريكسن يعلن اعتزال كرة القدم | CNN Arabic | CNN",
-            "og_desc": "",
-            "og_image": "https://media.cnn.com/api/v1/images/stellar/prod/352309.jpg?c=16x9&q=w_800,c_fill",
-            "ok": true
-          }
-        ],
-        "category": "شخصية",
-        "icon": "👤",
-        "color": "#ffd166",
-        "reason": "شخصية لا يرد اسمها في مصدرين",
-        "publishable": false,
-        "card": "cards/eg-2026-12-10-كريستيان-إريكسن.png"
-      },
-      {
-        "title": "محمد شحاتة",
-        "traffic": "2000+",
-        "traffic_num": 2000,
-        "published": "Wed, 9 Dec 2026 22:50:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFTiV8A_WLxl9_hi7a7V9HigsnCoxZKRgOKHaM3WebM_UV56AGIp6iBR-fVqE",
-        "image_source": "يلاكورة",
-        "news": [
-          {
-            "title": "الزمالك: لجنة الحكام أخطأت.. وأمين عمر تاريخه معروف معنا",
-            "url": "https://www.yallakora.com/egyptian-league/3031/news/577254/%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D8%AD%D9%83%D8%A7%D9%85-%D8%A3%D8%AE%D8%B7%D8%A3%D8%AA-%D9%88%D8%A3%D9%85%D9%8A%D9%86-%D8%B9%D9%85%D8%B1-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%87-%D9%85%D8%B9%D8%B1%D9%88%D9%81-%D9%85%D8%B9%D9%86%D8%A7",
-            "source": "يلاكورة",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFTiV8A_WLxl9_hi7a7V9HigsnCoxZKRgOKHaM3WebM_UV56AGIp6iBR-fVqE",
-            "og_title": "الزمالك ينتقد لجنة الحكام بسبب أمين عمر",
-            "og_desc": "أكد ماهر غريب مدير إدارة الإعلام في نادي الزمالك، أن لجنة الحكام أخطأت في إسناد مباراة الفريق الأبيض أمام المصري البورسعيدي للحكم أمين عمر، بسبب تاريخه السابق في مباريات الزمالك.",
-            "og_image": "https://mediayk.gemini.media/img/yallakora/xlarge/2025/12/30/gettyimages-2251411300-612x6122025_12_30_12_31.webp",
-            "ok": true
-          },
-          {
-            "title": "الزمالك يشكو أمين عمر وأحمد الغندور لاتحاد الكرة بسبب أخطاء مباراة المصرى",
-            "url": "https://www.youm7.com/story/2026/12/9/%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%8A%D8%B4%D9%83%D9%88-%D8%A3%D9%85%D9%8A%D9%86-%D8%B9%D9%85%D8%B1-%D9%88%D8%A3%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%BA%D9%86%D8%AF%D9%88%D8%B1-%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%A3%D8%AE%D8%B7%D8%A7%D8%A1/7649781",
-            "source": "اليوم السابع",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjoJLHvKmCJfusqQRyItAT_AUlE8g3hX5jtbYgeRLx0reMehu2XTPfrkm4E5k",
-            "og_title": "الزمالك يشكو أمين عمر وأحمد الغندور لاتحاد الكرة بسبب أخطاء مباراة المصرى - اليوم السابع",
-            "og_desc": "قرر مجلس إدارة نادي الزمالك برئاسة حسين لبيب، التقدم بشكوى إلى الاتحاد المصري لكرة القدم، ضد كل من الحكم الدولي أمين عمر، والحكم أحمد الغندور..",
-            "og_image": "https://img.youm7.com/xlarge/20240207090424424.jpg",
-            "ok": true
-          },
-          {
-            "title": "مباراة فريقي الإسماعيلي و كهرباء الإسماعيلية في بطولة دوري المحترفين المصري - الأسبوع 16",
-            "url": "https://www.filgoal.com/matches/380203",
-            "source": "FilGoal",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQg4tHlAaOHS9c2gulPtPt7obN4-we-8oqLYRySTqOOzmEhtQa9UIpTMUgSmnE",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false
-          }
-        ],
-        "category": "شخصية",
-        "icon": "👤",
-        "color": "#ffd166",
-        "reason": "شخصية لا يرد اسمها في مصدرين",
-        "publishable": false,
-        "card": "cards/eg-2026-12-10-محمد-شحاتة.png"
-      },
-      {
-        "title": "تعطيل الدراسة غدا",
-        "traffic": "2000+",
-        "traffic_num": 2000,
-        "published": "Wed, 9 Dec 2026 22:00:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7B-4B-MreowbwFrLVI2l8Zim7vHwJ3NVpDFT7bMs0gU8yef5gyvmAb7Fo2-U",
-        "image_source": "اليوم السابع",
-        "news": [
-          {
-            "title": "الأزهر يقرر تعطيل الدراسة غدا الخميس في 4 محافظات لسوء الأحوال الجوية",
-            "url": "https://www.youm7.com/story/2026/12/9/%D8%A7%D9%84%D8%A3%D8%B2%D9%87%D8%B1-%D9%8A%D9%82%D8%B1%D8%B1-%D8%AA%D8%B9%D8%B7%D9%8A%D9%84-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%BA%D8%AF%D8%A7-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-%D9%81%D9%8A-4-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA-%D9%84%D8%B3%D9%88%D8%A1/7649658",
-            "source": "اليوم السابع",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7B-4B-MreowbwFrLVI2l8Zim7vHwJ3NVpDFT7bMs0gU8yef5gyvmAb7Fo2-U",
-            "og_title": "الأزهر يقرر تعطيل الدراسة غدا الخميس في 4 محافظات لسوء الأحوال الجوية - اليوم السابع",
-            "og_desc": "قرر قطاع المعاهد الأزهرية، برئاسة الدكتور أحمد الشرقاوي، تعطيل الدراسة غدًا الخميس بجميع المعاهد الأزهرية في محافظات الإسكندرية ودمياط والبحيرة وشمال سيناء.",
-            "og_image": "https://img.youm7.com/xlarge/202603250339353935_23655.jpg",
-            "ok": true
-          },
-          {
-            "title": "بسبب التقلبات الجوية.. تعطيل الدراسة غدًا الخميس في عدد من محافظات مصر (تغطية خاصة)",
-            "url": "https://www.masrawy.com/news/news_regions/details/2026/12/9/3091681/%D8%A8%D8%B3%D8%A8%D8%A8-%D8%A7%D9%84%D8%AA%D9%82%D9%84%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9-%D8%AA%D8%B9%D8%B7%D9%8A%D9%84-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%BA%D8%AF-%D8%A7-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-%D9%81%D9%8A-%D8%B9%D8%AF%D8%AF-%D9%85%D9%86-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA-%D9%85%D8%B5%D8%B1",
-            "source": "Masrawy",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCjcwfBaK_klOsbBgnEIrI1kqawXYd3pPvVk3gLIT9c5p5YF3cW4j6MsA7wfs",
-            "og_title": "تعطيل الدراسة اليوم الخميس في عدد من محافظات مصر (تغطية خاصة) | مصراوي",
-            "og_desc": "قررت محافظات البحيرة ودمياط والإسكندرية وشمال سيناء تعطيل الدراسة الخميس بسبب سوء الأحوال الجوية وحرص ا على سلامة الطلاب والمعلمين | مصراوي",
-            "og_image": "https://media.gemini.media/img/large/2026/12/2/2026_12_2_21_29_36_397.webp",
-            "ok": true
-          },
-          {
-            "title": "بسبب موجة الطقس. تعطيل الدراسة غدًا بالمدارس والمعاهد الأزهرية في 3 محافظات",
-            "url": "https://gate.ahram.org.eg/News/6030302.aspx",
-            "source": "بوابة الأهرام",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNNF3JKd9BlwvP0Q-JvaC4DxJGDpLjZA-EBvFXVgJw_G5HV15Ts33uGkc9VjQ",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          }
-        ],
-        "category": "شخصية",
-        "icon": "👤",
-        "color": "#ffd166",
-        "reason": "شخصية: 2 مصادر تذكر الاسم بلا ألفاظ حسّاسة",
-        "publishable": true,
-        "person": true,
-        "card": "cards/eg-2026-12-10-تعطيل-الدراسة-غدا.png"
-      },
       {
         "title": "الدوري المصري الممتاز",
         "traffic": "1000+",
         "traffic_num": 1000,
         "published": "Thu, 10 Dec 2026 00:00:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLo0bmSC_HwReSB1eqIqaMNNYOy5HqkilUA5ZO2A0rU9qhx-AM9saC_0g5bBw",
-        "image_source": "اليوم السابع",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXJlWEpMqx7Hp8A9PRP9iEKw2VWyYe-qTqoHWDyue0hI7mo5SaEj3aYbJeL2M",
+        "image_source": "يلاكورة",
         "news": [
+          {
+            "title": "عودة إمام عاشور.. تشكيل الأهلي المتوقع أمام غزل المحلة",
+            "url": "https://www.yallakora.com/egyptian-league/3031/news/577260/%D8%B9%D9%88%D8%AF%D8%A9-%D8%A5%D9%85%D8%A7%D9%85-%D8%B9%D8%A7%D8%B4%D9%88%D8%B1-%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%A7%D9%84%D9%85%D8%AA%D9%88%D9%82%D8%B9-%D8%A3%D9%85%D8%A7%D9%85-%D8%BA%D8%B2%D9%84-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D8%A9",
+            "source": "يلاكورة",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXJlWEpMqx7Hp8A9PRP9iEKw2VWyYe-qTqoHWDyue0hI7mo5SaEj3aYbJeL2M",
+            "og_title": "عودة إمام عاشور.. تشكيل الأهلي المتوقع أمام غزل المحلة",
+            "og_desc": "استقر سامي قمصان المدير الفني للنادي الأهلي، على التشكيل الذي سيخوض به مواجهة غزل المحلة، المقرر إقامتها مساء اليوم، ضمن منافسات الجولة العاشرة من الدوري المصري الممتاز.",
+            "og_image": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/12/6/الأهلي2026_12_6_21_8.webp",
+            "ok": true
+          },
           {
             "title": "الأهلي يبحث عن تصحيح المسار أمام غزل المحلة الليلة بالدوري",
             "url": "https://www.youm7.com/story/2026/12/10/%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%8A%D8%A8%D8%AD%D8%AB-%D8%B9%D9%86-%D8%AA%D8%B5%D8%AD%D9%8A%D8%AD-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B1-%D8%A3%D9%85%D8%A7%D9%85-%D8%BA%D8%B2%D9%84-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D8%A9-%D8%A7%D9%84%D9%84%D9%8A%D9%84%D8%A9-%D8%A8%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A/7648211",
@@ -774,16 +659,6 @@
             "og_desc": "الفريق الأول لكرة القدم بالنادي الأهلي يلتقي اليوم مع فريق غزل المحلة في إطار مباريات الأسبوع العاشر لبطولة الدوري الممتاز، تبدأ المباراة تمام الثامنة مساء باستاد غزل المحلة",
             "og_image": "https://alahly-images.s3.us-east-2.amazonaws.com/Article/original/1000505909-6b15a715eecfa.jpg",
             "ok": true
-          },
-          {
-            "title": "قائمة المحلة - يحيى زكريا وعبده يحيى على رأس الاختيارات لمواجهة الأهلي",
-            "url": "https://www.filgoal.com/articles/543756/%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D8%A9-%D9%8A%D8%AD%D9%8A%D9%89-%D8%B2%D9%83%D8%B1%D9%8A%D8%A7-%D9%88%D8%B9%D8%A8%D8%AF%D9%87-%D9%8A%D8%AD%D9%8A%D9%89-%D8%B9%D9%84%D9%89-%D8%B1%D8%A3%D8%B3-%D8%A7%D9%84%D8%A7%D8%AE%D8%AA%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A",
-            "source": "FilGoal",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgtlkNVkM9DogO2Glk5hQfTioA3JNU6BsAQ-qJnA7J34NMlNePQ2OTFuPKgCI",
-            "og_title": "قائمة المحلة - يحيى زكريا وعبده يحيى على رأس الاختيارات لمواجهة الأهلي",
-            "og_desc": "أعلن غزل المحلة قائمة الفريق لمواجهة الأهلي في الدوري.",
-            "og_image": "https://media.filgoal.com/news/verylarge/354710_0.jpg",
-            "ok": true
           }
         ],
         "category": "رياضة",
@@ -798,17 +673,17 @@
         "traffic": "500+",
         "traffic_num": 500,
         "published": "Wed, 9 Dec 2026 23:30:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTiEX1rgeIP69Al0pOubklCBLwQpZL01V_yliUCDAwti94zmi5lBx76sADtiLc",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGrPrw_sEVkLaU0XP-M0sjyMxM6bLQN60NZK4OKQt2VeqlqCBw5Wi5YrzuDwI",
         "image_source": "CNN Arabic",
         "news": [
           {
-            "title": "\"تعرّضنا للخيانة\".. قائد عسكري أمريكي يكشف كواليس جديدة للقبض على مادورو",
-            "url": "https://arabic.cnn.com/world/article/2026/12/10/wearing-a-disguise-special-forces-commander-reveals-details-of-maduro-mission",
+            "title": "أول قضية من نوعها.. هل ما كسبه جندي أمريكي من رهانه على اعتقال مادورو جريمة؟",
+            "url": "https://arabic.cnn.com/world/video/2026/12/05/v206546-gannon-van-dyke-trial-walkup-video",
             "source": "CNN Arabic",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTiEX1rgeIP69Al0pOubklCBLwQpZL01V_yliUCDAwti94zmi5lBx76sADtiLc",
-            "og_title": "\"تعرّضنا للخيانة\".. قائد أمريكي يكشف كواليس القبض على مادورو",
-            "og_desc": "أدلى رقيب أول في القوات الخاصة الأمريكية وهو متنكر، بشهادته، الأربعاء،كاشفاً عن تفاصيل عملية القبض على الرئيس الفنزويلي السابق نيكولاس مادورو، وذلك خلال محاكمة أحد زملائه الذي اتهمه بـ&quot;خيانته وخيانة بقية أفراد المهمة&quot;.",
-            "og_image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_0,w_5013,h_2820,c_crop/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/10/images/352339.jpg",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGrPrw_sEVkLaU0XP-M0sjyMxM6bLQN60NZK4OKQt2VeqlqCBw5Wi5YrzuDwI",
+            "og_title": "أول قضية من نوعها.. هل ما كسبه جندي من رهانه على اعتقال مادورو جريمة؟",
+            "og_desc": "في قضية هي الأولى من نوعها، سيختبر المدعون الفيدراليون ما إذا كان الرقيب أول غانون كين فان دايك، وهو جندي في القوات الخاصة الأمريكية قد ارتكب جريمة “التداول بناءً على معلومات داخلية” (Insider Trading)؛ وذلك بعد أن راهن -وفقاً للاتهامات- على القبض على الرئيس الفنزويلي نيكولاس مادورو، مما مكنه من تحقيق أرباح بلغت 400 ألف دولار من خلال المراهنة عبر منصة Polymarket على أن مادورو سيُزاح عن السلطة وأن القوات الأمريكية ستدخل فنزويلا بحلول 31 يناير/كانون الثاني.",
+            "og_image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/05/images/351913.jpg",
             "ok": true
           },
           {
@@ -835,14 +710,60 @@
         "category": "حوادث وقضايا",
         "icon": "⛔",
         "color": "#ff6b6b",
-        "reason": "ورد لفظ حسّاس: خيانة",
+        "reason": "ورد لفظ حسّاس: جريمة",
         "publishable": false,
         "card": "cards/eg-2026-12-10-نيكولاس-مادورو.png"
       },
       {
+        "title": "محمد شحاتة",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "published": "Wed, 9 Dec 2026 22:50:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjoJLHvKmCJfusqQRyItAT_AUlE8g3hX5jtbYgeRLx0reMehu2XTPfrkm4E5k",
+        "image_source": "اليوم السابع",
+        "news": [
+          {
+            "title": "الزمالك يشكو أمين عمر وأحمد الغندور لاتحاد الكرة بسبب أخطاء مباراة المصرى",
+            "url": "https://www.youm7.com/story/2026/12/9/%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%8A%D8%B4%D9%83%D9%88-%D8%A3%D9%85%D9%8A%D9%86-%D8%B9%D9%85%D8%B1-%D9%88%D8%A3%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%BA%D9%86%D8%AF%D9%88%D8%B1-%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%A3%D8%AE%D8%B7%D8%A7%D8%A1/7649781",
+            "source": "اليوم السابع",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjoJLHvKmCJfusqQRyItAT_AUlE8g3hX5jtbYgeRLx0reMehu2XTPfrkm4E5k",
+            "og_title": "الزمالك يشكو أمين عمر وأحمد الغندور لاتحاد الكرة بسبب أخطاء مباراة المصرى - اليوم السابع",
+            "og_desc": "قرر مجلس إدارة نادي الزمالك برئاسة حسين لبيب، التقدم بشكوى إلى الاتحاد المصري لكرة القدم، ضد كل من الحكم الدولي أمين عمر، والحكم أحمد الغندور..",
+            "og_image": "https://img.youm7.com/xlarge/20240207090424424.jpg",
+            "ok": true
+          },
+          {
+            "title": "مباراة فريقي السكة الحديد و الداخلية في بطولة دوري المحترفين المصري - الأسبوع 16",
+            "url": "https://www.filgoal.com/matches/380205",
+            "source": "FilGoal",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQB-FXhotBufLy53_bGBp0nyzdAV4oTCbqmGzigflDl4j4OU2kGxaG3ndF_yhg",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false
+          },
+          {
+            "title": "تعليق مثير من ممدوح عباس على التحكيم في مباراة الزمالك والمصري",
+            "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=10122026&id=df518801-f047-4f0e-b68f-9b54565aaf80",
+            "source": "بوابة الشروق",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9TrshfcJsiDoJqPyShSoOSp_8qOXRxEGnvfTDLYxsvHte_UVidf-WbeTtaG8",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "https://www.shorouknews.com/uploadedimages/Sections/Sports/original/mamdouh-abbas.jpg",
+            "ok": false
+          }
+        ],
+        "category": "شخصية",
+        "icon": "👤",
+        "color": "#ffd166",
+        "reason": "شخصية بأقل من مصدرين",
+        "publishable": false,
+        "card": "cards/eg-2026-12-10-محمد-شحاتة.png"
+      },
+      {
         "title": "خصم",
-        "traffic": "200+",
-        "traffic_num": 200,
+        "traffic": "500+",
+        "traffic_num": 500,
         "published": "Wed, 9 Dec 2026 22:50:00 -0800",
         "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSx678FHX94SxzmS7R05yx-bm7_GbUpZBP5yNNAXqzhJUTF_9Kv0dUymFqzOt0",
         "image_source": "اليوم السابع",
@@ -891,37 +812,37 @@
         "traffic": "200+",
         "traffic_num": 200,
         "published": "Wed, 9 Dec 2026 22:10:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtKpO4lXF1AHgyiLP8zfdcvKS4MIeVLzkL9Tnan46Rbz07n2TocirvYnV9hhk",
-        "image_source": "t-online – Frankfurt",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIl4T_LcZnRBfwPumN2txNACMgEJ7BC5wj0-t6BJBPpxIrE8OEr3rQ8c8IN6c",
+        "image_source": "wetter.com",
         "news": [
           {
-            "title": "Frost und Schnee kommen nach Hessen: DWD warnt auch vor Sturmböen",
-            "url": "https://frankfurt.t-online.de/region/frankfurt-am-main/id_101570504/wetter-frankfurt-und-hessen-frost-schnee-und-sturm-im-bergland.html",
-            "source": "t-online – Frankfurt",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtKpO4lXF1AHgyiLP8zfdcvKS4MIeVLzkL9Tnan46Rbz07n2TocirvYnV9hhk",
-            "og_title": "Frost und Schnee kommen nach Hessen: DWD warnt auch vor Sturmböen",
-            "og_desc": "Regen, Böen und sinkende Temperaturen bestimmen das Wetter in Hessen. Im Bergland drohen Glätte und Schnee – und das bleibt vorerst so.",
-            "og_image": "https://images.t-online.de/2026/12/EdzpIEavgSeK/0x192:2048x1152/fit-in/1200x0/nebel-zieht-ueber-die-mit-frost-bedeckten-wipfel-der-baeume-auf-dem-feldberg-in-hessen-hinweg-luftaufnahme-mit-einer-drohne.jpg",
+            "title": "Wetter morgen am Freitag: Sonne im Norden, wechselhaft im Süden – Deutschland erlebt Wetter-Zickzack",
+            "url": "https://www.wetter.com/news/wetterbericht-fuer-morgen-freitag-11-dezember-2026-sonne-im-norden-wechselhaft-im-sueden-deutschland-erlebt-wetter-zickzack_aid_6b1a555b41cdaf944a0b2ddf.html",
+            "source": "wetter.com",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIl4T_LcZnRBfwPumN2txNACMgEJ7BC5wj0-t6BJBPpxIrE8OEr3rQ8c8IN6c",
+            "og_title": "Wetter morgen am Freitag: Sonne im Norden, wechselhaft im Süden – Deutschland erlebt Wetter-Zickzack | wetter.com",
+            "og_desc": "Nach vielen trüben Tagen zeigt sich am Freitag regional wieder die Sonne. Gleichzeitig ziehen kräftige Regen- und Graupelschauer übers Land. Im Nordosten wird es bereits deutlich kälter.",
+            "og_image": "https://cs3.wettercomassets.com/thumbnails/variants/6b1a555b41cdaf944a0b2ddf/1200_675.jpg",
             "ok": true
           },
           {
-            "title": "hessenschauwetter im TV Programm: 10.12. - 19:58 - HR",
-            "url": "https://www.hoerzu.de/tv-programm/hessenschauwetter/bid_205534531/",
-            "source": "HÖRZU",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTymLiiKagxBq-s5Vxc1K5qASP3QWpQdhRGNvybJfhtb6aaArnZSSqf4k06mRc",
-            "og_title": "",
-            "og_desc": "hessenschauwetter Wetterbericht D/2026 am 10.12.26 um 19:58 Uhr im TV-PROGRAMM: alle Infos, alle Sendetermine",
-            "og_image": "",
+            "title": "Wetter in Niedersachsen: Wetterwarnung im Harz - Mittwoch bis zu 10 Grad",
+            "url": "https://www.ndr.de/nachrichten/niedersachsen/wetter-in-niedersachsen-warnung-vor-dauerregen-im-harz,wetter-7424.html",
+            "source": "NDR.de",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkcgXGo98XJ3LKg1NcEPx9u7oznVMHFeWP2WMsLMMpjv0UxJM-tB3e_O-WCeI",
+            "og_title": "Wetter in Niedersachsen: Wetterwarnung im Harz - Mittwoch bis zu 10 Grad",
+            "og_desc": "Nass und ungemütlich zeigt sich das Wetter in Niedersachsen. Für den Harz hat der Deutsche Wetterdienst (DWD) eine Wetterwarnung herausgegeben. In Teilen des Landes ist in den kommenden Tagen Schneefall möglich.",
+            "og_image": "https://images.ndr.de/image/a52d7cf1-935b-4fa0-8cf2-8eda6a5fe0e4/AAABoluPFBc/AAABnSSvrFg/16x9-big/harzvorland-100.webp?width=1920",
             "ok": true
           },
           {
-            "title": "Hessen, News, Regional: Wetterbericht für Hessen (10.12.2026)",
-            "url": "https://www.tixio.de/1388004-wetterbericht-fuer-hessen-10-12-2026.html",
-            "source": "tixio - Nachrichten",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQtHuwnfKjwK-58PI2OWcpBhR6VpBRFSJ7KGMvu7P2pfHOOeUftSYecBtj2M8",
-            "og_title": "Hessen, News, Regional: Wetterbericht für Hessen (10.12.2026) - tixio",
-            "og_desc": "Wetter in Hessen Wiesbaden () - Heute ist es in Hessen überwiegend bedeckt und regnerisch, im Odenwald kann der Regen auch kräftig ausfallen. Sonnige Abschnitte sind kaum zu erwarten. Die … | Mehr unter: https://www.tixio.de/?p=1388004",
-            "og_image": "https://www.tixio.de/wp-content/uploads/2026/02/Wetterbericht-fuer-Thueringen-17022026.jpg",
+            "title": "Schneeschauer und Graupelgewitter - der Winter klopft an",
+            "url": "https://www.sat1regional.de/artikel/schneeschauer-und-graupelgewitter-der-winter-klopft-an",
+            "source": "SAT.1 Regional",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYVQg13Hw_unczgcnpUjdoMt1wUn97L9ybycEd1mD-8RMDJfoVw8N2YC9-dxE",
+            "og_title": "Schneeschauer und Graupelgewitter - der Winter klopft an",
+            "og_desc": "Erst Regen, dann Schnee: In Niedersachsen und Bremen wird es zum Ende der Woche deutlich ungemütlicher. Wo Glätte droht und welche Wetterlage auf die Region ...",
+            "og_image": "https://cms.sat1regional.de/api/media/file/wireq-261210-930-125206-dpa-1200x630.webp?v=1796884321406",
             "ok": true
           }
         ],
@@ -1010,23 +931,70 @@
             "error": "HTTPError"
           },
           {
-            "title": "حقيقة عودة وسام أبو علي إلى الأهلي.. مصادر تكشف موقف النادي من الصفقة",
-            "url": "https://daralmaref.com/News/2617818.aspx",
-            "source": "دار المعارف",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQeHg8PJh4bip7Z9dqbJaufh_cVPJ4nU5-ahKRhsboOt_elz3P6mP0EGVO_XN4",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
+            "title": "هل يتحرك الأهلي لاستعادة وسام أبو علي؟.. مصدر يكشف الحقيقة",
+            "url": "https://www.youlyou.com/114174",
+            "source": "https://www.youlyou.com/",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeJo2hkaWaX8rsgKKGWBVvPYKkLSOXNLD0EclTt8uO66LE8MpqQMFMkM2ZDUk",
+            "og_title": "هل يتحرك الأهلي لاستعادة وسام أبو علي؟.. مصدر يكشف الحقيقة - يوليو",
+            "og_desc": "كشف مصدر مطلع داخل النادي الأهلي حقيقة الأنباء المتداولة بشأن إمكانية عودة المهاجم الفلسطيني وسام أبو علي إلى صفوف الفريق خلال فترة",
+            "og_image": "https://media.youlyou.com/2026/6/Landscape/2956352966225202606071133363336.jpg",
+            "ok": true
           }
         ],
         "category": "شخصية",
         "icon": "👤",
         "color": "#ffd166",
-        "reason": "شخصية بأقل من مصدرين",
+        "reason": "حجم بحث أقل من 2000",
         "publishable": false,
+        "person": true,
         "card": "cards/eg-2026-12-10-وسام-أبو-علي.png"
+      },
+      {
+        "title": "كريستيان إريكسن",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "published": "Wed, 9 Dec 2026 23:20:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2WzIhi_pwgbQS8eN1oSTRjYV79e9AWJ1GlGp9OMCRyKqO7q5R2FsYgZPd8wg",
+        "image_source": "يلاكورة",
+        "news": [
+          {
+            "title": "صباحك أوروبي.. صدمة ليفربول.. مستقبل مورينيو.. وغضب كومباني",
+            "url": "https://www.yallakora.com/uefa/3049/news/577250/%D8%B5%D8%A8%D8%A7%D8%AD%D9%83-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A-%D8%B5%D8%AF%D9%85%D8%A9-%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D9%85%D9%88%D8%B1%D9%8A%D9%86%D9%8A%D9%88-%D9%88%D8%BA%D8%B6%D8%A8-%D9%83%D9%88%D9%85%D8%A8%D8%A7%D9%86%D9%8A",
+            "source": "يلاكورة",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2WzIhi_pwgbQS8eN1oSTRjYV79e9AWJ1GlGp9OMCRyKqO7q5R2FsYgZPd8wg",
+            "og_title": "صباحك أوروبي.. صدمة ليفربول.. وغضب كومباني",
+            "og_desc": "صباحك أوروبي هو تقرير صباحي يومي يرصد لزوار يلا كورة الكرام أبرز العناوين التي جاءت في صدر كبرى الصحف الأوروبية سواء الألمانية أو الإنجليزية أو الإيطالية أو الأسبانية أو الفرنسية.",
+            "og_image": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/4/6/gettyimages-2269555501-612x612-easy-resize-com2026_4_6_20_27.webp",
+            "ok": true
+          },
+          {
+            "title": "الدنماركي إريكسن ضحية سكتة قلبية عام 2021 يسدل الستار على مسيرته عن 34 عاما",
+            "url": "https://www.mc-doualiya.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9/20261209-%D8%A7%D9%84%D8%AF%D9%86%D9%85%D8%A7%D8%B1%D9%83%D9%8A-%D8%A5%D8%B1%D9%8A%D9%83%D8%B3%D9%86-%D8%B6%D8%AD%D9%8A%D8%A9-%D8%B3%D9%83%D8%AA%D8%A9-%D9%82%D9%84%D8%A8%D9%8A%D8%A9-%D8%B9%D8%A7%D9%85-2021-%D9%8A%D8%B3%D8%AF%D9%84-%D8%A7%D9%84%D8%B3%D8%AA%D8%A7%D8%B1-%D8%B9%D9%84%D9%89-%D9%85%D8%B3%D9%8A%D8%B1%D8%AA%D9%87-%D8%B9%D9%86-34-%D8%B9%D8%A7%D9%85%D8%A7",
+            "source": "مونت كارلو الدولية",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpKTjeFEfGl0R_FszPbg2-hmy7BEjqf1gx5k-BohRAiCACbBix-IugjB9HHCE",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "كريستيان إريكسن يعلن رسميًا اعتزال كرة القدم",
+            "url": "https://www.youm7.com/story/2026/12/9/%D9%83%D8%B1%D9%8A%D8%B3%D8%AA%D9%8A%D8%A7%D9%86-%D8%A5%D8%B1%D9%8A%D9%83%D8%B3%D9%86-%D9%8A%D8%B9%D9%84%D9%86-%D8%B1%D8%B3%D9%85%D9%8A%D9%8B%D8%A7-%D8%A7%D8%B9%D8%AA%D8%B2%D8%A7%D9%84-%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85/7649155",
+            "source": "اليوم السابع",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTw3P1dFh7i1HTJk-GuxxRbc4Ll8zRa7-45QFzYUaL5sttzv_8JpBS0TYvVV3Q",
+            "og_title": "كريستيان إريكسن يعلن رسميًا اعتزال كرة القدم  - اليوم السابع",
+            "og_desc": "أعلن الدنماركي كريستيان إريكسن، نجم توتنهام ومانشستر يونايتد السابق، اعتزاله كرة القدم الاحترافية",
+            "og_image": "https://img.youm7.com/xlarge/202406160742554255.jpg",
+            "ok": true
+          }
+        ],
+        "category": "شخصية",
+        "icon": "👤",
+        "color": "#ffd166",
+        "reason": "شخصية لا يرد اسمها في مصدرين",
+        "publishable": false,
+        "card": "cards/eg-2026-12-10-كريستيان-إريكسن.png"
       },
       {
         "title": "sonic the hedgehog 4",
@@ -1074,6 +1042,53 @@
         "reason": "حجم بحث أقل من 2000",
         "publishable": false,
         "card": "cards/eg-2026-12-10-sonic-the-hedgehog-4.png"
+      },
+      {
+        "title": "سعر برميل النفط اليوم",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "published": "Wed, 9 Dec 2026 22:40:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRDAJlpi2ZDlwTPv56korCfTtsNsaRKGsI6VNkyhNwOof5C3V6cF_cjD57lqIQ",
+        "image_source": "العربية",
+        "news": [
+          {
+            "title": "النفط يتراجع بسبب توقعات المعروض وارتفاع الدولار",
+            "url": "https://www.alarabiya.net/aswaq/oil-and-gas/2026/12/10/%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D9%88%D8%B6-%D9%88%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1",
+            "source": "العربية",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRDAJlpi2ZDlwTPv56korCfTtsNsaRKGsI6VNkyhNwOof5C3V6cF_cjD57lqIQ",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "النفط يحافظ على مكاسبه وسط ضغوط زيادة المعروض وقوة الدولار والتوترات فى الشرق الأوسط",
+            "url": "https://www.youm7.com/story/2026/12/10/%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%8A%D8%AD%D8%A7%D9%81%D8%B8-%D8%B9%D9%84%D9%89-%D9%85%D9%83%D8%A7%D8%B3%D8%A8%D9%87-%D9%88%D8%B3%D8%B7-%D8%B6%D8%BA%D9%88%D8%B7-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D9%88%D8%B6-%D9%88%D9%82%D9%88%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1/7649928",
+            "source": "اليوم السابع",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi5ag04TiKD26Yya-eh_EIc_1BrNic3ScTMXKQ7vWkTAcVEjzX2l6VsGW01jQ",
+            "og_title": "النفط يحافظ على مكاسبه وسط ضغوط زيادة المعروض وقوة الدولار والتوترات فى الشرق الأوسط - اليوم السابع",
+            "og_desc": "استقرت أسعار النفط إلى حد كبير خلال تعاملات الخميس، فى ظل استمرار الضغوط الناجمة عن توقعات نمو المعروض وقوة الدولار الأمريكى، رغم أن التوترات فى الشرق الأوسط.",
+            "og_image": "https://img.youm7.com/xlarge/20260829070733733_37.jpg",
+            "ok": true
+          },
+          {
+            "title": "أسعار النفط تتراجع مع قفزة مخزونات الخام والوقود الأمريكية",
+            "url": "https://www.mubasher.info/news/4714413/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%AA%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%85%D8%B9-%D9%82%D9%81%D8%B2%D8%A9-%D9%85%D8%AE%D8%B2%D9%88%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AE%D8%A7%D9%85-%D9%88%D8%A7%D9%84%D9%88%D9%82%D9%88%D8%AF-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9",
+            "source": "مباشر",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYBzXSBt5l9uE-bmAMVJ_xNNkz0_dpp432NUsz7f7xvG4WGFZ5X7tcKnfER3c",
+            "og_title": "أسعار النفط تتراجع مع قفزة مخزونات الخام والوقود الأمريكية | مباشر",
+            "og_desc": "تراجعت أسعار النفط اليوم الأربعاء بعد بيانات أظهرت زيادة أكبر من المتوقع في مخزونات الخام والوقود في الولايات المتحدة، لكن مخاطر حركة الشحن عبر مضيق هرمز حدّت…",
+            "og_image": "https://static.mubasher.info/File.Story_Image/a021bda688167a645760819a23ed7a59/640.jpg",
+            "ok": true
+          }
+        ],
+        "category": "اقتصاد",
+        "icon": "💰",
+        "color": "#f5c542",
+        "reason": "حجم بحث أقل من 2000",
+        "publishable": false,
+        "card": "cards/eg-2026-12-10-سعر-برميل-النفط-اليوم.png"
       }
     ]
   },
@@ -1083,22 +1098,22 @@
     "name_en": "Saudi Arabia",
     "lang": "ar",
     "flag": "🇸🇦",
-    "generated_at": "2026-12-10T09:38:39.547424+00:00",
+    "generated_at": "2026-12-10T10:01:57.159500+00:00",
     "day": "2026-12-10",
     "trends": [
       {
-        "title": "yastika bhatia",
-        "traffic": "1000+",
-        "traffic_num": 1000,
-        "published": "Thu, 10 Dec 2026 00:30:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcGlGkYBQE2M85o989RDsc5cwYgVJYPJOxRqRMdV1BCy24b2XZph52ua6Jy4M",
+        "title": "australia national cricket team vs new zealand national cricket team",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "published": "Thu, 10 Dec 2026 01:30:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmC-bY5fI41w_LWRL6KPb-YVD2C0dsoXm78VmcYiIbhloiRkZfoZvwFTB98fk",
         "image_source": "Cricinfo",
         "news": [
           {
-            "title": "Ball by Ball Commentary & Live Score - SA-W vs IND-W, Only Test",
-            "url": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-only-test-1543896/ball-by-ball-commentary",
+            "title": "Ball by Ball Commentary & Live Score - AUS vs NZ, 1st Test",
+            "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-1st-test-1528711/ball-by-ball-commentary",
             "source": "Cricinfo",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcGlGkYBQE2M85o989RDsc5cwYgVJYPJOxRqRMdV1BCy24b2XZph52ua6Jy4M",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmC-bY5fI41w_LWRL6KPb-YVD2C0dsoXm78VmcYiIbhloiRkZfoZvwFTB98fk",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
@@ -1106,84 +1121,38 @@
             "error": "HTTPError"
           },
           {
-            "title": "Smriti Mandhana hails 'special' Gqeberha Women's Test ahead of South Africa clash",
-            "url": "https://thenational.co.za/sport/2026-12-09-smriti-mandhana-hails-special-gqeberha-women-s-test-ahead-of-south-africa-clash/",
-            "source": "thenational.co.za",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDWMSdC7pT6yLJ4derKnQAL0B3yviYw4_MHNt7usXECW_0gmhgzn05oiuJiiQ",
-            "og_title": "Smriti Mandhana hails 'special' Gqeberha Women's Test ahead of South Africa clash",
-            "og_desc": "Smriti Mandhana prepares to make her red-ball captaincy debut.",
-            "og_image": "https://images.newsteam.io/image/400/GbSdY1y2zdR6UAApetE8x4cWc7McDmeR78hjLc4tQvFsxotUxwEeU7nsLZhyVPyWmmvqGxpboEJtzvKj5CYceQTA1pZSdFnhGHc5h5KUnzFiWFhMbnw4kqsKnfGZ4WXMZXu5pc4e1uaPzmrbEar4e",
+            "title": "'That was OUT': Even Aussie rivals thought Rocc was robbed... until Smith said this",
+            "url": "https://www.foxsports.com.au/en-AU/news/cricket/steve-smith-unsure-if-clean-catch-corey-rocchiccioli-first-test-wicket-conway/a1anntjyx5r512m46kxib04d3",
+            "source": "Fox Sports",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQADEJrNl4FGukhSkEr7dNBJ36fcpzc3Vx3EvLogKuyBpQB8qHKjvM7XsUvPtc",
+            "og_title": "'That was OUT': Even Aussie rivals thought Rocc was robbed... until Smith said this",
+            "og_desc": "Steve Smith concedes his catch \"looked a bit iffy\" before Corey Rocchiccioli was denied his maiden Test scalp. Read more at foxsports.com.au",
+            "og_image": "https://images.daznservices.com/di/library/foxtel_news/c2/25/steve-smith-was-denied-this-catch-to-dismiss-devon-conway_1w15potr7plrq1doxobs7v5r5t.jpg?t=1615168178",
             "ok": true
           },
           {
-            "title": "Hitting the right lengths on this wicket was important: Sayali Satghare",
-            "url": "https://www.bcci.tv/videos/s-hitting-the-right-lengths-on-this-wicket-was-important-sayali-satghare-rbhjx9",
-            "source": "BCCI",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWke84dWtPqf4XQCbnwn1Ak0lYd8H2TXzDoNmr0bm6MDWG_42Ar-cbmEik-Mg",
-            "og_title": "Hitting the right lengths on this wicket was important: Sayali Satghare",
-            "og_desc": "Official website of the Board of Control for Cricket in India - Governing body for Indian cricket",
-            "og_image": "https://video-images-cdn.staylive.tv/398ra30ab3/thumbnail.jpg",
-            "ok": true
-          }
-        ],
-        "category": "رياضة",
-        "icon": "⚽",
-        "color": "#3ddc97",
-        "reason": "حجم بحث أقل من 2000",
-        "publishable": false,
-        "card": "cards/sa-2026-12-10-yastika-bhatia.png"
-      },
-      {
-        "title": "australia national cricket team vs new zealand national cricket team",
-        "traffic": "500+",
-        "traffic_num": 500,
-        "published": "Thu, 10 Dec 2026 01:30:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsgky_mz1VJ6jiv_UuwZtAxdZsD_qfBxMeTu--zjCy2bKAoOwgu4bSiaOOF2c",
-        "image_source": "BBC",
-        "news": [
-          {
-            "title": "Australia vs New Zealand LIVE: First Test, day two, Perth - cricket score & radio commentary",
-            "url": "https://www.bbc.com/sport/cricket/live/cklye2nyxnl7t",
-            "source": "BBC",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsgky_mz1VJ6jiv_UuwZtAxdZsD_qfBxMeTu--zjCy2bKAoOwgu4bSiaOOF2c",
-            "og_title": "Australia vs New Zealand LIVE: First Test, day two, Perth - cricket score & radio commentary",
-            "og_desc": "Australia face New Zealand in the first Test at Optus Stadium, Perth - follow live scores and radio commentary.",
-            "og_image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d5b2/live/b66d8d10-f406-11f1-a443-271e54337b63.jpg",
-            "ok": true
-          },
-          {
-            "title": "Clayton's century on debut from the Hussey playbook",
-            "url": "https://www.cricinfo.com/story/jack-clayton-tons-up-on-test-debut-the-michael-hussey-way-1566250",
-            "source": "Cricinfo",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE5lNFvoGaF-kCRvk0KXv7ydAYQoQn0rvxapDDdqGjs_QlGPOC2-rzsh1PaEY",
+            "title": "Rocchiccioli denied debut wicket after lengthy review",
+            "url": "https://www.thechronicle.com.au/sport/rocchiccioli-denied-debut-wicket-after-lengthy-review/video/faffc4bf165fe164eca9c1217741f944",
+            "source": "Toowoomba Chronicle",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5yRDLUSuXS6LlXha7_UfGSd_chOCHMNxCu2emj9fJGqQrmdaH-nkR2YJm7vA",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
             "ok": false,
             "error": "HTTPError"
-          },
-          {
-            "title": "Danger signs for New Zealand as paceman Henry left sore",
-            "url": "https://www.abc.net.au/news/2026-12-10/danger-signs-for-new-zealand-as-paceman-henry-left-sore/107482448",
-            "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRF2r1iZKS0-fMBOBZUyyD0cJUMFtBz71kmFmTodpwrM6bKS2qZ95v7Hycwm0c",
-            "og_title": "Danger signs for New Zealand as paceman Henry left sore",
-            "og_desc": "New Zealand attack leader Matt Henry faces a crucial fitness test after failing to return from a back issue on day one of the trans-Tasman Test in Perth.",
-            "og_image": "https://live-production.wcms.abc-cdn.net.au/5c2ec975481f8414e2c6a876a5296e39?impolicy=wcms_watermark_news&cropH=2391&cropW=4250&xPos=0&yPos=122&width=862&height=485&imformat=generic",
-            "ok": true
           }
         ],
         "category": "رياضة",
         "icon": "⚽",
         "color": "#3ddc97",
-        "reason": "حجم بحث أقل من 2000",
+        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
         "publishable": false,
         "card": "cards/sa-2026-12-10-australia-national-cricket-team-vs-new-zealand-national-cricket-team.png"
       },
       {
         "title": "الوليد بن طلال بن عبد العزيز آل سعود",
-        "traffic": "500+",
-        "traffic_num": 500,
+        "traffic": "1000+",
+        "traffic_num": 1000,
         "published": "Thu, 10 Dec 2026 00:00:00 -0800",
         "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSugdq5XEiMPg3nN9ICGdjHCsTLYKiwDA_xFBE0IcHsrthlQGr-oBYd2owIc3I",
         "image_source": "Goal.com",
@@ -1214,60 +1183,72 @@
             "url": "https://onefootball.com/es/noticias/3-43904074",
             "source": "OneFootball",
             "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_3dTYwF5UDm5bcPYk9QJXGVKoUTHsO_7y0fa0AJnmjs0fpGYS-jqkyLZ1ENA",
-            "og_title": "أخبار الهلال اليوم| رسالة حماسية من الوليد بن طلال و3 حلول لحسم مصير البرازيلي",
-            "og_desc": "أشعل الأمير الوليد بن طلال، مالك نادي الهلال، حماس الجماهير الهلالية برسالة مباشرة وحاسمة حول تحركات النادي �...",
-            "og_image": "https://photobooth-api.onefootball.com/api/screenshot/%2Fv2%2Fphotobooth%2Fcms%2Fes%2F43904074%3Fdate=2026-12-10",
-            "ok": true
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
           }
         ],
         "category": "رياضة",
         "icon": "⚽",
         "color": "#3ddc97",
-        "reason": "حجم بحث أقل من 2000",
+        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
         "publishable": false,
         "card": "cards/sa-2026-12-10-الوليد-بن-طلال-بن-عبد-العزيز-آل-سعود.png"
       },
       {
-        "title": "صدام حسين",
-        "traffic": "500+",
-        "traffic_num": 500,
-        "published": "Wed, 9 Dec 2026 23:00:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiL_9rT7mpaxRLGrFPEMC77pG_8o-u-wa39lrhtR-i10sXwJi38_A-mU3lLDg",
-        "image_source": "CNN Arabic",
+        "title": "طقس",
+        "traffic": "+600",
+        "traffic_num": 600,
+        "published": "Thu, 10 Dec 2026 01:50:00 -0800",
+        "image": "https://alsaudialyaum.com/images/2024/12/1734696070-2.jpg",
+        "image_source": "alsaudialyaum.com",
         "news": [
           {
-            "title": "عاجل. - ستة أشهر من استجواب صدام حسين.. ماذا كشف محقق أمريكي عن خبايا شخصيته؟",
-            "url": "https://arabic.euronews.com/2026/12/10/six-months-interrogating-saddam-hussein-fbi-agent-revelations",
-            "source": "Euronews.com",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTuUBrxjPBR-EHUl3UC7Ek3NedDaZSsTsHT_3SCDxALHwUMoyuz8gF6J5nSDjw",
-            "og_title": "عاجل. - ستة أشهر من استجواب صدام حسين.. ماذا كشف محقق أمريكي عن خبايا شخصيته؟",
-            "og_desc": "بحسب رواية بيرو، كان صدام حسين يتدخل باستمرار في ترتيب الأثاث داخل غرفة التحقيق، ويغيّر أماكن الكراسي التي يضعها المحقق أمامه، في محاولة لفرض اختياراته.",
-            "og_image": "https://images.euronews.com/articles/stories/10/02/82/65/1200x675_cmsv2_b777a24b-0a99-5655-868a-753fc93eb9c5-10028265.jpg",
+            "title": "حالة الطقس اليوم في السعودية.. طقس بارد إلى شديد البرودة على هذه المناطق",
+            "url": "https://alsaudialyaum.com/news/107015",
+            "source": "alsaudialyaum.com",
+            "thumb": "http://www.bing.com/th?id=ONUT.6lKrxUCBb8l8wc7otFytyQ&pid=News",
+            "og_title": "حالة الطقس اليوم في السعودية.. طقس بارد إلى شديد البرودة على هذه المناطق",
+            "og_desc": "توقع المركز الوطني للأرصاد بمشيئة الله تعالى طقس بارد إلى شديد البرودة على مناطق تبوك، الجوف",
+            "og_image": "https://alsaudialyaum.com/images/2024/12/1734696070-2.jpg",
             "ok": true
           },
           {
-            "title": "العشاء عند نوري",
-            "url": "https://aawsat.com/%D8%A7%D9%84%D8%B1%D8%A3%D9%8A/5349541-%D8%A7%D9%84%D8%B9%D8%B4%D8%A7%D8%A1-%D8%B9%D9%86%D8%AF-%D9%86%D9%88%D8%B1%D9%8A",
-            "source": "الشرق الأوسط",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTohKcCPnP9VN1ABOFJy5PkRBL3-TtICcKKdwbsWqG9nyZV5QgCUBXmxqUzUh0",
-            "og_title": "العشاء عند نوري",
-            "og_desc": "أصعب وصف للسقوط، أنَّه لا يوصف. سواء كان المنتهي يوليوس قيصر وروما، أشهر إمبراطوريات الأرض، أو صدام حسين والحلم بشيء من روما عربية لم يقدر لها في الرِّثاء ذلك",
-            "og_image": "",
+            "title": "«الأرصاد» تنبّه من رياح نشطة على 6 محافظات ومراكز بمنطقة تبوك حتى التاسعة مساءً",
+            "url": "https://ahwal.sa/archives/291662",
+            "source": "ahwal",
+            "thumb": "http://www.bing.com/th?id=ONUT.b6W1_apF5MUOXY6MCp28Fw&pid=News",
+            "og_title": "«الأرصاد» تنبّه من رياح نشطة على 6 محافظات ومراكز بمنطقة تبوك حتى التاسعة مساءً",
+            "og_desc": "تنبيه من الأرصاد برياح نشطة على أملج والوجه والبدع وحقل وضباء ونيوم شرما بسرعة 40-49 كم/ساعة مع تدنٍ في الرؤية وارتفاع الأمواج حتى 9 مساءً.",
+            "og_image": "https://media.ahwal.sa/wp-content/uploads/2026/11/شعار-المركز-الوطني-للأرصاد.png",
+            "ok": true
+          },
+          {
+            "title": "طقس اليوم: برودة شديدة وفرص للضباب والصقيع شمال المملكة.. واستمرار انخفاض الحرارة مع رياح مثيرة ...",
+            "url": "https://ahwal.sa/archives/291642",
+            "source": "ahwal",
+            "thumb": "http://www.bing.com/th?id=ONUT._HHKo7GKF6pHq1QbCd9Vag&pid=News",
+            "og_title": "طقس اليوم: برودة شديدة وفرص للضباب والصقيع شمال المملكة.. واستمرار انخفاض الحرارة مع رياح مثيرة للأتربة",
+            "og_desc": "الأرصاد: طقس بارد إلى شديد البرودة شمال المملكة مع ضباب وصقيع، واستمرار انخفاض الحرارة على الرياض والقصيم والشرقية ونجران مع رياح مثيرة للأتربة.",
+            "og_image": "https://media.ahwal.sa/wp-content/uploads/2026/12/upload-F11428031.jpg",
             "ok": true
           }
         ],
-        "category": "شخصية",
-        "icon": "👤",
-        "color": "#ffd166",
+        "category": "طقس",
+        "icon": "🌤️",
+        "color": "#7fd8ff",
         "reason": "حجم بحث أقل من 2000",
         "publishable": false,
-        "person": true,
-        "card": "cards/sa-2026-12-10-صدام-حسين.png"
+        "local_only": true,
+        "localized": true,
+        "card": "cards/sa-2026-12-10-طقس.png"
       },
       {
         "title": "هجوم",
-        "traffic": "200+",
-        "traffic_num": 200,
+        "traffic": "500+",
+        "traffic_num": 500,
         "published": "Thu, 10 Dec 2026 01:30:00 -0800",
         "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5rR8GmPGhTiCDqq2FCGVRb29A2v-b9jd17BL0d7bzKjDvcgEeWI0fDNNJTR4",
         "image_source": "الجزيرة نت",
@@ -1310,6 +1291,53 @@
         "reason": "شخصية لا يرد اسمها في مصدرين",
         "publishable": false,
         "card": "cards/sa-2026-12-10-هجوم.png"
+      },
+      {
+        "title": "yastika bhatia",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "published": "Thu, 10 Dec 2026 00:30:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJM-Ag7_yW76ZcYuP8yUgeXxKP5afwRZzkise2m7dCi3PnPViCCB0vUCkiTBc",
+        "image_source": "Cricinfo",
+        "news": [
+          {
+            "title": "Satghare, Rana skittle South Africa for 276",
+            "url": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-only-test-1543896/match-report",
+            "source": "Cricinfo",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJM-Ag7_yW76ZcYuP8yUgeXxKP5afwRZzkise2m7dCi3PnPViCCB0vUCkiTBc",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "Mlaba embraces the patience and discipline of Test cricket",
+            "url": "https://theherald.co.za/sport/cricket/2026-12-09-mlaba-embraces-patience-of-test-cricket/",
+            "source": "HeraldLIVE",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3qGDLjk4E_Jh_LCiWUH6E4s6l98ysl2u2SpqDKxl3u38o2RmgC53X0-o1FEg",
+            "og_title": "Mlaba embraces the patience and discipline of Test cricket | The Herald",
+            "og_desc": "Proteas spinner Nonkululeko Mlaba reflects on how mastering the basics and embracing the patience required for Test cricket transformed her bowling across all formats.",
+            "og_image": "https://images.newsteam.io/image/400/GbSdY1y2zdQLRBYWJinrzUcyrhi3trNRpDQNUBqTYMkwZLcqehNDm6FzZMEpJCSknNp3ddt78E31pvofwsQEEzcNvnJXG62b5g2wfM3pCzddBSa1qzze9a1WdyKEDtGHwWHBJrRur7Yutsg8DU8Dg",
+            "ok": true
+          },
+          {
+            "title": "Hitting the right lengths on this wicket was important: Sayali Satghare",
+            "url": "https://www.bcci.tv/videos/s-hitting-the-right-lengths-on-this-wicket-was-important-sayali-satghare-rbhjx9",
+            "source": "BCCI",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWke84dWtPqf4XQCbnwn1Ak0lYd8H2TXzDoNmr0bm6MDWG_42Ar-cbmEik-Mg",
+            "og_title": "Hitting the right lengths on this wicket was important: Sayali Satghare",
+            "og_desc": "Official website of the Board of Control for Cricket in India - Governing body for Indian cricket",
+            "og_image": "https://video-images-cdn.staylive.tv/398ra30ab3/thumbnail.jpg",
+            "ok": true
+          }
+        ],
+        "category": "عام",
+        "icon": "🌐",
+        "color": "#9aa4b2",
+        "reason": "حجم بحث أقل من 2000",
+        "publishable": false,
+        "card": "cards/sa-2026-12-10-yastika-bhatia.png"
       },
       {
         "title": "تأشيرة",
@@ -1363,14 +1391,24 @@
         "traffic": "200+",
         "traffic_num": 200,
         "published": "Thu, 10 Dec 2026 00:00:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGUVLKTED_MtoUVA6Ktf2LiHLavoxgMFpnOYSlPnPAGYmAE8b1Py_d-nkmbY0",
-        "image_source": "العربية",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKAw7bwVmqtQCJpoRXQo233OVpgeFJdXE8i6tfDbmewyF9r_GZF8q8XxdtmGw",
+        "image_source": "Argaam",
         "news": [
           {
-            "title": "الأسهم اليابانية تغلق على مكاسب مع تجاوز المستثمرين لرفع الفائدة الأميركية",
-            "url": "https://www.alarabiya.net/aswaq/financial-markets/2026/12/10/%D8%A7%D9%84%D8%A7%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D8%BA%D9%84%D9%82-%D8%B9%D9%84%D9%89-%D9%85%D9%83%D8%A7%D8%B3%D8%A8-%D9%85%D8%B9-%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AB%D9%85%D8%B1%D9%8A%D9%86-%D9%84%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D8%A7%D9%84%D8%A7%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9",
-            "source": "العربية",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGUVLKTED_MtoUVA6Ktf2LiHLavoxgMFpnOYSlPnPAGYmAE8b1Py_d-nkmbY0",
+            "title": "البنوك الخليجية تحقق أرباحاً 51.7 مليار دولار (+ 6 %) خلال 9 أشهر 2026.. وبنوك أبو ظبي تتصدر النمو",
+            "url": "https://www.argaam.com/ar/article/articledetail/id/1960098",
+            "source": "Argaam",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKAw7bwVmqtQCJpoRXQo233OVpgeFJdXE8i6tfDbmewyF9r_GZF8q8XxdtmGw",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false
+          },
+          {
+            "title": "5.86 تريليون درهم أصول البنوك في أكتوبر بنمو 0.8%",
+            "url": "https://www.alkhaleej.ae/2026-12-10/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/586-%D8%AA%D8%B1%D9%8A%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D8%B1%D9%87%D9%85-%D8%A3%D8%B5%D9%88%D9%84-%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83-%D9%81%D9%8A-%D8%A3%D9%83%D8%AA%D9%88%D8%A8%D8%B1-%D8%A8%D9%86%D9%85%D9%88-08",
+            "source": "صحيفة الخليج",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrULdvzrJnb5-aXJnp9WkhgLO9lla5ZypaKvt-vceVE-6sIpDJ87k8FeNN9uk",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
@@ -1378,25 +1416,14 @@
             "error": "HTTPError"
           },
           {
-            "title": "أسهم الرقائق تقود تراجعات البورصة اليابانية",
-            "url": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5350768-%D8%A3%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D8%AA%D9%82%D9%88%D8%AF-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86%D9%8A%D8%A9",
-            "source": "الشرق الأوسط",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRiV4gQjujQg0EpYtZQ-AEntSYINryUNoxehxtL2-LzPWxbsIPv7x4jQ_6r4sg",
-            "og_title": "أسهم الرقائق تقود تراجعات البورصة اليابانية",
-            "og_desc": "تراجعت الأسهم اليابانية، الأربعاء، متأثرة بخسائر شركات أشباه الموصلات، التي اقتفت أثر انخفاض مؤشر رئيسي للقطاع في الولايات المتحدة.",
-            "og_image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1906767.jpeg.webp?VersionId=_0y0Lgc0XyMYng0uAkqrfpH92RH5BHu1",
+            "title": "ألفاريز آند مارسال: إقراض أكبر 10 بنوك إماراتية يتسارع رغم تداعيات حرب إيران",
+            "url": "https://asharqbusiness.com/banks/159507/%D8%A5%D9%82%D8%B1%D8%A7%D8%B6-%D8%A3%D9%83%D8%A8%D8%B1-10-%D8%A8%D9%86%D9%88%D9%83-%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A%D8%A9-%D9%8A%D8%AA%D8%B3%D8%A7%D8%B1%D8%B9-%D8%B1%D8%BA%D9%85-%D8%AA%D8%AF%D8%A7%D8%B9%D9%8A%D8%A7%D8%AA-%D8%AD%D8%B1%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86/",
+            "source": "الشرق بلومبرغ",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_7zEum35YGp_DmK-LMQWUtnGS8lnEu8hSytgOgMPqyil5Dvq2RPIsPz_bG18",
+            "og_title": "إقراض أكبر 10 بنوك إماراتية يتسارع رغم تداعيات حرب إيران",
+            "og_desc": "رغم حرب إيران.. إقراض أكبر 10 بنوك إماراتية ينمو 5.7% في الربع الثالث وسط ضغوط على الأرباح",
+            "og_image": "https://assets.asharqbusiness.com/images/articles/1200x630/social-image/5al6IbJh6Z_1796718709.jpg",
             "ok": true
-          },
-          {
-            "title": "مؤشرات الأسهم في اليابان ارتفعت عند نهاية جلسة اليوم؛ نيكاي 225 صعد نحو 0.81%",
-            "url": "https://sa.investing.com/news/stock-market-news/article-3466607",
-            "source": "Investing.com",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgv11rVvZyrZVd4rHl092LkUHf_FEFcpNgx7nQFqanSOvG23RGhlVSj6Dhg7I",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
           }
         ],
         "category": "شخصية",
@@ -1498,52 +1525,6 @@
         "publishable": false,
         "person": true,
         "card": "cards/sa-2026-12-10-പരവസ.png"
-      },
-      {
-        "title": "برج المملكة بالرياض",
-        "traffic": "100+",
-        "traffic_num": 100,
-        "published": "Wed, 9 Dec 2026 23:20:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTviWm3ixgvbXwJvLY7Q9xkGc6RJA1dv-L6g668XbzN_tWud6ufFifu_9ZLIbQ",
-        "image_source": "BBC",
-        "news": [
-          {
-            "title": "أنباء عن شن السعودية ضربات على اليمن عقب الهجوم على \"برج المملكة\" في الرياض",
-            "url": "https://www.bbc.com/arabic/articles/cm9q827yq25go",
-            "source": "BBC",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTviWm3ixgvbXwJvLY7Q9xkGc6RJA1dv-L6g668XbzN_tWud6ufFifu_9ZLIbQ",
-            "og_title": "أنباء عن شن السعودية ضربات على اليمن عقب الهجوم على \"برج المملكة\" في الرياض - BBC News عربي",
-            "og_desc": "أفادت وكالة الأنباء \"سبأ\" التابعة للحوثيين بشنّ السعودية غارات على العاصمة اليمنية صنعاء التي يسيطر عليها الحوثيون ومدينة الحديدة الساحلية، بالإضافة إلى محافظتَي تعز وذمار",
-            "og_image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/729b/live/a66b53a0-f462-11f1-bb58-1d779548f79d.jpg",
-            "ok": true
-          },
-          {
-            "title": "مع استمرار هجمات الحوثيين.. خريطة للمواقع التي استهدفوها في السعودية | CNN Arabic | CNN",
-            "url": "https://arabic.cnn.com/middle-east/article/2026/12/10/riyadh-skyscrapers-attacks-houthi-infographic",
-            "source": "CNN Arabic",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPfCNx4ahczyv790eACesmkwTyLbc5U0lhDCruzDAVv_RarvLEquitapLam3Y",
-            "og_title": "مع استمرار هجمات الحوثيين.. خريطة للمواقع التي استهدفوها في السعودية",
-            "og_desc": "صرح مسؤولون بأن برج المملكة الشهير في المملكة العربية السعودية قد تعرض لأضرار جراء هجوم شنه الحوثيون في وقت مبكر من الأربعاء، مما أسفر عن إصابة 13 شخصاً، وذلك بعد أيام فقط من تعرض معلم بارز آخر في المملكة الخليجية لهجوم مماثل.",
-            "og_image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_38,y_56,w_2534,h_1425,c_crop/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/10/images/352377.jpg",
-            "ok": true
-          },
-          {
-            "title": "13 إصابة في اعتداء حوثي على «برج المملكة»",
-            "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/5351085-13-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D9%81%D9%8A-%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1-%D8%AD%D9%88%D8%AB%D9%8A-%D8%B9%D9%84%D9%89-%D8%A8%D8%B1%D8%AC-%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9",
-            "source": "الشرق الأوسط",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRls_8-DAeMOYaAEbrj6Hp-YNko_hLZEXcVfkTas_mtuCTcO9XLW-eLrG7adWo",
-            "og_title": "13 إصابة في اعتداء حوثي على «برج المملكة»",
-            "og_desc": "استهدف اعتداء شنته الميليشيات الحوثية، فجر أمس (الأربعاء)، «برج المملكة» في الرياض، ما أسفر عن إصابة 7 سعوديين و6 مقيمين من جنسيات سورية ومصرية وهندية ويمنية",
-            "og_image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1907873.jpeg.webp?VersionId=6dbmr.kx4u_P4oSxALl2Zz4r.8qQc1EI",
-            "ok": true
-          }
-        ],
-        "category": "أبراج وفلك",
-        "icon": "🔮",
-        "color": "#b39ddb",
-        "reason": "حجم بحث أقل من 2000",
-        "publishable": false,
-        "card": "cards/sa-2026-12-10-برج-المملكة-بالرياض.png"
       }
     ]
   }

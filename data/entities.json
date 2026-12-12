@@ -1818,8 +1818,8 @@
         "date": "2026-12-12",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "200+",
-        "traffic_num": 200,
+        "traffic": "500+",
+        "traffic_num": 500,
         "category": "اقتصاد",
         "publishable": false,
         "headlines": [
@@ -2223,14 +2223,14 @@
         "date": "2026-12-12",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "2000+",
-        "traffic_num": 2000,
+        "traffic": "5000+",
+        "traffic_num": 5000,
         "category": "اقتصاد",
         "publishable": true,
         "headlines": [
           "سعر الذهب اليوم السبت في مصر.. استقرار عيار 21 وسط ترقب قرارات الفيدرالي",
           "سعر الذهب اليوم السبت 12-12-2026 في مصر صباحًا",
-          "سعر الذهب اليوم في مصر يواصل الانخفاض مع بداية تعاملات السبت"
+          "ارتفاع عيار 24.. كم تسجل أسعار سبائك الذهب اليوم؟"
         ]
       }
     ],
@@ -2240,7 +2240,7 @@
       "eg",
       "sa"
     ],
-    "peak_traffic": 2000,
+    "peak_traffic": 5000,
     "category": "اقتصاد"
   },
   "برج-فلكي": {
@@ -14902,9 +14902,9 @@
         "category": "رياضة",
         "publishable": false,
         "headlines": [
-          "مواعيد مباريات الجمعة 11 ديسمبر – دربي الإسماعيلية وجدة والدوري المصري سيدات",
-          "مواعيد مباريات اليوم .. الاتحاد يواجه اهلي جدة في قمة الدوري السعودي",
-          "مباريات اليوم.. ظهور محتمل لعمر فايد.. وديربي الدوري السعودي"
+          "بطولة إنكلترا: ماريسكا لا يستطيع الحديث عن رحيله عن تشلسي",
+          "جدول مباريات اليوم السبت 12 ديسمبر 2026 .. القنوات الناقلة والمعلقين",
+          "صدام ناري بين مانشستر سيتي وتشيلسي فى الدوري الإنجليزي الليلة"
         ]
       }
     ],
@@ -24458,7 +24458,7 @@
         "headlines": [
           "شبكة بريطانية: أزمة هيثم حسن فى سيلتيك تتصاعد.. والرحيل الحل الأقرب",
           "سلتيك يخطف فوزا قاتلا من أمونيا بالدوري الأوروبي",
-          "الدوري الأوروبي - بدون هيثم حسن.. سيلتك يفوز على أومونيا نيقوسيا بثلاثية"
+          "هيثم حسن يعود من بعيد.. هل تكون رحلة قبرص بداية جديدة مع سلتيك؟"
         ]
       }
     ],
@@ -59375,7 +59375,9 @@
         "category": "طقس",
         "publishable": false,
         "headlines": [
-          "Good morning, Flamborough! Here's today's weather!"
+          "Good morning, Orillia! Here's today's weather!",
+          "Good morning, Midland! Here's today's weather!",
+          "Good morning, Innisfil! Here's today's weather!"
         ]
       }
     ],
@@ -81927,8 +81929,8 @@
         "date": "2026-12-12",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "1000+",
-        "traffic_num": 1000,
+        "traffic": "2000+",
+        "traffic_num": 2000,
         "category": "شخصية",
         "publishable": false,
         "headlines": [
@@ -194600,10 +194602,25 @@
           "هل توجد زيادة جديدة في معاش تكافل وكرامة؟.. رابط الاستعلام",
           "قبل وقف معاشك، خطوات تحديث بيانات تكافل وكرامة والاستعلام عن حالة البطاقة"
         ]
+      },
+      {
+        "key": "2026-12-12|eg",
+        "date": "2026-12-12",
+        "country": "eg",
+        "country_name": "مصر",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "شخصية",
+        "publishable": false,
+        "headlines": [
+          "وزيرة التضامن تشهد توقيع منح جديدة لأسر تكافل وكرامة.. توعية وشمول مالي وحرف تراثية",
+          "التضامن توقع عقود منح مع 9 جمعيات لتعزيز الحقوق الاقتصادية للأسر الأولى بالرعاية",
+          "الحكومة: إعادة تفعيل 4634 بطاقة «تكافل وكرامة» للأسر المستحقة"
+        ]
       }
     ],
-    "last_seen": "2026-11-25",
-    "total": 4,
+    "last_seen": "2026-12-12",
+    "total": 5,
     "countries": [
       "eg"
     ],
@@ -278066,9 +278083,9 @@
         "category": "عام",
         "publishable": false,
         "headlines": [
-          "O'Rourke gives New Zealand chance of victory after Blundell ton",
-          "Australia v New Zealand: Pat Cummins takes superb catch but tourists lead",
-          "Selection intrigue as key spinner awaits scan results"
+          "Australia’s catching woes continue",
+          "A gripping problem: Australia's catching compounds bowling woes",
+          "Australia's Bowling Attack Struggles on Day Three of Perth Test Against New Zealand"
         ]
       }
     ],
@@ -365618,15 +365635,30 @@
           "OpenAI establishes first China subsidiary in Shanghai for supply chain and hardware business",
           "OpenAI Sets Up First China Entity in Shanghai Free Trade Zone to Focus on Supply Chain"
         ]
+      },
+      {
+        "key": "2026-12-12|world",
+        "date": "2026-12-12",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Where Raiders RB Ashton Jeanty has excelled -- and struggled -- in 2026",
+          "The good and bad of Ashton Jeanty",
+          "Raiders on Pace to Match a Rushing Low the NFL Hasn’t Seen Since 1941"
+        ]
       }
     ],
-    "last_seen": "2026-12-11",
-    "total": 6,
+    "last_seen": "2026-12-12",
+    "total": 7,
     "countries": [
       "world"
     ],
     "peak_traffic": 1000,
-    "category": "تقنية"
+    "category": "رياضة"
   },
   "தணடன": {
     "slug": "தணடன",
@@ -404086,9 +404118,9 @@
         "category": "شخصية",
         "publishable": false,
         "headlines": [
-          "مصدر في الأهلي يكشف عن حقيقة عودة وسام أبو علي من جديد .. تفاصيل",
-          "ملايين مرعبة في الهواء.. كم أنفق الأهلي المصري لتعويض \"السفاح الأخير\"؟",
-          "عبر «إنستغرام».. وسام أبوعلي يغازل جمهور الأهلي المصري"
+          "الأهلي يحدد شروطه للموافقة على عودة وسام أبو علي",
+          "الأهلي يحسم موقفه من عودة وسام أبو علي في يناير المقبل.. شوبير يكشف التفاصيل",
+          "ملايين مرعبة في الهواء.. كم أنفق الأهلي المصري لتعويض \"السفاح الأخير\"؟"
         ]
       }
     ],
@@ -470816,14 +470848,14 @@
         "date": "2026-12-12",
         "country": "world",
         "country_name": "عالمي (Worldwide)",
-        "traffic": "200+",
-        "traffic_num": 200,
+        "traffic": "100+",
+        "traffic_num": 100,
         "category": "رياضة",
         "publishable": false,
         "headlines": [
-          "Kylian Mbappé, Real Madrid on another level Arsenal's winless run continues",
-          "How Real Madrid exploited a Premier League obsession to humiliate Arsenal - The Athletic",
-          "Kylian Mbappé Breaks Lionel Messi Champions League Scoring Record"
+          "Premier League news: standards are ‘monster we created’, says Arteta; display at Chelsea was ‘red flag’, says Iraola",
+          "Every word of Mikel’s pre-Bournemouth press conference",
+          "Arteta talks winless run, defensive standards, Konsa sub"
         ]
       }
     ],
@@ -860531,7 +860563,7 @@
         "publishable": false,
         "headlines": [
           "State Agency Awards Contract to Vendor Linked to 2023 Lottery Jackpot Rigging",
-          "Brightstar Lottery Lands Texas Lottery Contract Through 2038 | BRSL SEC Filing - Form 6-K",
+          "Brightstar Lottery PLC (BRSL) Signs Texas Lottery Contract Through 2038",
           "Brightstar Global Solutions Corporation Signs Contract for Texas Lottery Operational Services"
         ]
       }
@@ -1046213,7 +1046245,7 @@
         "publishable": false,
         "headlines": [
           "بعد انقطاع دام عشر سنوات.. يهود سوريا يحيون عيد \"حانوكا\" في كنيس الإفرنج بدمشق القديمة",
-          "مقاطع متداولة ترصد مشاركة إماراتيين في عيد يهودي (شاهد) | مصراوي"
+          "في أول احتفال منذ عقد.. يهود سوريا يضيئون شموع \"حانوكا\" في دمشق القديمة (شاهد)"
         ]
       }
     ],
@@ -1046293,8 +1046325,8 @@
         "date": "2026-12-12",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "100+",
-        "traffic_num": 100,
+        "traffic": "200+",
+        "traffic_num": 200,
         "category": "شخصية",
         "publishable": false,
         "headlines": [
@@ -1046309,7 +1046341,7 @@
     "countries": [
       "eg"
     ],
-    "peak_traffic": 100,
+    "peak_traffic": 200,
     "category": "شخصية"
   },
   "mike-survivor-51": {
@@ -1046380,14 +1046412,14 @@
         "date": "2026-12-12",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "100+",
-        "traffic_num": 100,
+        "traffic": "200+",
+        "traffic_num": 200,
         "category": "عام",
         "publishable": false,
         "headlines": [
-          "Australia v New Zealand: first men’s cricket Test, day four – live",
-          "Clayton continues fine form with 50",
-          "Jack flash! Dazzling debutant breaks Aussie Test record"
+          "O'Rourke gives New Zealand chance of victory after Blundell ton",
+          "Nicholls leaves Australia drained with Perth century",
+          "Australia v New Zealand: Pat Cummins takes superb catch but tourists lead"
         ]
       }
     ],
@@ -1046396,7 +1046428,7 @@
     "countries": [
       "sa"
     ],
-    "peak_traffic": 100,
+    "peak_traffic": 200,
     "category": "عام"
   },
   "gpt-63-astra": {
@@ -1046443,8 +1046475,8 @@
         "category": "حوادث وقضايا",
         "publishable": false,
         "headlines": [
-          "Eamonn Holmes: Tributes continue to pour in for 'national treasure'",
-          "TV presenter Eamonn Holmes dies aged 67",
+          "Eamonn Holmes: Former This Morning and GMTV presenter dies aged 67",
+          "Eamonn Holmes - latest: 'Much-loved' broadcaster has died aged 67",
           "Who is Katie Alexander? Eamonn Holmes’ girlfriend shares tribute to late presenter"
         ]
       }
@@ -1046467,8 +1046499,8 @@
         "date": "2026-12-12",
         "country": "world",
         "country_name": "عالمي (Worldwide)",
-        "traffic": "10000+",
-        "traffic_num": 10000,
+        "traffic": "20000+",
+        "traffic_num": 20000,
         "category": "ديني",
         "publishable": true,
         "headlines": [
@@ -1046483,7 +1046515,7 @@
     "countries": [
       "world"
     ],
-    "peak_traffic": 10000,
+    "peak_traffic": 20000,
     "category": "ديني"
   },
   "alan-jones": {
@@ -1046527,11 +1046559,12 @@
         "country_name": "السعودية",
         "traffic": "200+",
         "traffic_num": 200,
-        "category": "عام",
+        "category": "رياضة",
         "publishable": false,
         "headlines": [
           "Big Bash meets big business in the land of Whistle Podu",
-          "The BBL comes to Chennai, where Australian cricket has found itself before"
+          "The BBL comes to Chennai, where Australian cricket has found itself before",
+          "Licensable picture: Big Bash League (BBL) 2026â€“27, Australiaâ€™S Premier T20 Cricket Tournament"
         ]
       }
     ],
@@ -1046541,7 +1046574,7 @@
       "sa"
     ],
     "peak_traffic": 200,
-    "category": "عام"
+    "category": "رياضة"
   },
   "برق": {
     "slug": "برق",
@@ -1046628,6 +1046661,92 @@
       "world"
     ],
     "peak_traffic": 2000,
+    "category": "رياضة"
+  },
+  "martinstown-stud": {
+    "slug": "martinstown-stud",
+    "name": "martinstown stud",
+    "first_seen": "2026-12-12",
+    "appearances": [
+      {
+        "key": "2026-12-12|world",
+        "date": "2026-12-12",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "10000+",
+        "traffic_num": 10000,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "JP McManus retains right to live in house on Martinstown Stud estate for life after wife transfers ownership to son",
+          "JP McManus retains right to live in house on Martinstown Stud estate for life after wife transfers ownership to son"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-12",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 10000,
+    "category": "عام"
+  },
+  "usher-on-me": {
+    "slug": "usher-on-me",
+    "name": "usher on me",
+    "first_seen": "2026-12-12",
+    "appearances": [
+      {
+        "key": "2026-12-12|world",
+        "date": "2026-12-12",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "فن ومشاهير",
+        "publishable": false,
+        "headlines": [
+          "Usher Debuts New Single 'On Me' Before Closing Out 'R&B Tour'",
+          "#TSRTunez — #TSRExclusive: It’s USHERRR baby 🔥! The music icon has new music on the way and TSR has an exclusive first look at the music video for his song “On Me.” #Roomies, y’all here for it? ✍🏾: #TSRStaffST",
+          "Usher Returns With Seductive New Song ‘On Me’"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-12",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 100,
+    "category": "فن ومشاهير"
+  },
+  "nepal-a-vs-bhutan": {
+    "slug": "nepal-a-vs-bhutan",
+    "name": "nepal a vs bhutan",
+    "first_seen": "2026-12-12",
+    "appearances": [
+      {
+        "key": "2026-12-12|sa",
+        "date": "2026-12-12",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "NEP-A vs BHU, 12 Dec 2026 Fantasy AI Predictions",
+          "Latest News, Breaking News Today - Entertainment, Cricket, Business, Politics",
+          "NEP-A vs BHU Overs | Nepal A vs Bhutan Full over & Ball by Ball updates"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-12",
+    "total": 1,
+    "countries": [
+      "sa"
+    ],
+    "peak_traffic": 200,
     "category": "رياضة"
   }
 }

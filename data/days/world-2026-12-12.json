@@ -4,13 +4,13 @@
   "name_en": "Worldwide",
   "lang": "en",
   "flag": "🌐",
-  "generated_at": "2026-12-12T08:31:26.548460+00:00",
+  "generated_at": "2026-12-12T09:01:54.551107+00:00",
   "day": "2026-12-12",
   "trends": [
     {
       "title": "temperature",
-      "traffic": "+100100",
-      "traffic_num": 100100,
+      "traffic": "+100200",
+      "traffic_num": 100200,
       "published": "Fri, 11 Dec 2026 18:40:00 -0800",
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDSRSdr9CaiHkSwnM39a6WeF2WgcKbWTHZFuNsjeZJ1_UgUsJ4cspa4u_2rZY",
       "image_source": "BBC",
@@ -76,6 +76,38 @@
           "og_image": "",
           "ok": false,
           "error": "HTTPError"
+        },
+        {
+          "title": "It could drop below freezing in parts of SLO County tonight. See weather warning",
+          "url": "https://www.sanluisobispo.com/news/weather-news/article318442783.html",
+          "source": "San Luis Obispo Tribune",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxuwXg4ZhiqBTE2yfjlph3NJF0w1DjNJu5OjtlKDIxWo1--KiTP2X_HSMdSqw",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "TimeoutError"
+        },
+        {
+          "title": "As Humboldt County braces for more freezing temperatures, overnight weather shelters open",
+          "url": "https://www.times-standard.com/2026/12/07/as-humboldt-county-braces-for-more-freezing-temperatures-overnight-weather-shelters-open/",
+          "source": "Times-Standard",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSScL8ewzIuqvh7BIu1mUXa2dwjVURwvTTOmV-avwYwJG8tYPQcQHGxDx0Q7gg",
+          "og_title": "As Humboldt County braces for more freezing temperatures, overnight weather shelters open",
+          "og_desc": "Overnight temperatures near the freezing mark drew attention Monday to Humboldt County’s network of warming centers and emergency shelter programs serving people during cold-weather conditions.",
+          "og_image": "https://www.times-standard.com/wp-content/uploads/2025/01/WEATHER-01_7431e5.jpg?w=720&h=540",
+          "ok": true
+        },
+        {
+          "title": "Freeze warning in place for Cuyama Valley until Saturday morning, says the NWS",
+          "url": "https://www.sacbee.com/news/weather-news/article318520158.html",
+          "source": "Sacramento Bee",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5XuzraQ2kGBl11ennKXX-hD8BKZJA2bqQaJrkkzI8pKmd7nzEHCiLIBni39s",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "TimeoutError"
         }
       ],
       "geos": [
@@ -967,6 +999,157 @@
       "publishable": false,
       "card": "cards/world-2026-12-12-jack-black.png",
       "published_at": "2026-12-12T05:01:31.699597+00:00"
+    },
+    {
+      "title": "technology news",
+      "traffic": "500+",
+      "traffic_num": 500,
+      "published": "Sat, 12 Dec 2026 00:40:00 -0800",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmvgm82hoxcZxbaxNfYFq7LMJ26zAyFc7RsQJI_2wp98B9ernBSt0q-TBKX78",
+      "image_source": "CNBC",
+      "news": [
+        {
+          "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+          "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+          "source": "CNBC",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmvgm82hoxcZxbaxNfYFq7LMJ26zAyFc7RsQJI_2wp98B9ernBSt0q-TBKX78",
+          "og_title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+          "og_desc": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
+          "og_image": "https://image.cnbcfm.com/api/v1/image/108569050-1796994168023-frame.jpg?v=1796994194&w=1920&h=1080",
+          "ok": true
+        },
+        {
+          "title": "Bill Gates says his nightmare AI scenario is one that's already happening — and he expects it to get worse in 2027",
+          "url": "https://www.businessinsider.com/bill-gates-warns-ai-nightmare-scenario-rising-cyberattacks-2026-12",
+          "source": "Business Insider",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNLJNHuR_YQPGEh72Wvyw_J8QfJvh5EX9_yI5DHlIRSibVge84Vfz_QwdjTKw",
+          "og_title": "Bill Gates says his nightmare AI scenario is one that's already happening — and he expects it to get worse in 2027",
+          "og_desc": "\"There'll be something happening every week,\" Bill Gates said in an interview after being asked about his \"nightmare\" scenario for AI.",
+          "og_image": "https://i.insider.com/6b1bfa3cefeedefff8b7ba25?width=1200&format=jpeg",
+          "ok": true
+        },
+        {
+          "title": "My open letter to Congress about AI | Bill Gates",
+          "url": "https://www.gatesnotes.com/home/home-page-topic/reader/an-open-letter-to-congress",
+          "source": "Gates Notes",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKIpXbbzkwbbccwddw4k7MxL1__XIT_pqyjyKAuZ2aOcbGai4eENufJLh9_04",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "سياسة",
+      "icon": "🏛️",
+      "color": "#ff5c7c",
+      "reason": "حجم بحث أقل من 10000",
+      "publishable": false,
+      "card": "cards/world-2026-12-12-technology-news.png",
+      "published_at": "2026-12-12T09:01:54.551107+00:00"
+    },
+    {
+      "title": "sports scores today",
+      "traffic": "500+",
+      "traffic_num": 500,
+      "published": "Sat, 12 Dec 2026 00:40:00 -0800",
+      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiwzSLmHBYU71nEeR8gZnelMMFp7OrHAfLVXpZE5ukUfuXd2VlyKhtD18aLpE",
+      "image_source": "CBS Sports",
+      "news": [
+        {
+          "title": "College Football Playoff Anxiety Rankings: Why each team has reason to be anxious as postseason run begins",
+          "url": "https://www.cbssports.com/college-football/news/college-football-playoff-2026-anxiety-rankings/",
+          "source": "CBS Sports",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiwzSLmHBYU71nEeR8gZnelMMFp7OrHAfLVXpZE5ukUfuXd2VlyKhtD18aLpE",
+          "og_title": "College Football Playoff Anxiety Rankings: Why each team has reason to be anxious as postseason run begins",
+          "og_desc": "Will Georgia avoid going one-and-done? Was Notre Dame just the beneficiary of a soft schedule? How will Wake Forest navigate the Jake Dickert saga?",
+          "og_image": "https://sportshub.cbsistatic.com/i/r/2026/12/10/7cc147f6-0812-42be-8bef-81953b25fa34/thumbnail/1200x675/641591767354033890c22ec683609843/sark-arch-getty.png",
+          "ok": true
+        },
+        {
+          "title": "Ranking the 12-team College Football Playoff field using ESPN SP+ ratings",
+          "url": "https://www.on3.com/news/ranking-the-12-team-college-football-playoff-field-using-espn-sp-ratings/",
+          "source": "On3",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsh9PtUyB1zItzI7WWrDnxI7bv04eRQ2Pb45D4Pea_TuFFT_M1kp_guwy3Bho",
+          "og_title": "Ranking the 12-team College Football Playoff field using ESPN SP+ ratings",
+          "og_desc": "ESPN shook up its SP+ power rankings following the conference championship games and the College Football Playoff field being set. But, we’ll do a new",
+          "og_image": "https://on3static.com/cdn-cgi/image/height=675,width=1200,quality=90,fit=cover,gravity=0.5x0.5,format=auto,metadata=none/uploads/dev/assets/cms/2026/12/06102208/College-Football-Playoff-afi.png",
+          "ok": true
+        },
+        {
+          "title": "Notre Dame Is Going ALL THE WAY In The CFP...",
+          "url": "https://sports.yahoo.com/general/videos/notre-dame-going-way-cfp-172037940.html",
+          "source": "Yahoo Sports",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSeoOLtWkOivvyqL-tva2onZco-d2n00-mObxO1l4YQYVszPvjo7s-VZPu62v4",
+          "og_title": "Notre Dame Is Going ALL THE WAY In The CFP...",
+          "og_desc": "Notre Dame is a few weeks away from beginning its College Football Playoff run, and Ryan Roberts has made his full CFP bracket prediction - including a Notre Dame National Championship.",
+          "og_image": "https://s.yimg.com/lo/mysterio/api/c24ebb2f95cc1df349769f6ccc8e7f38b46151a9f40c3dd4f384e4115f7ebbe9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fatoz_sports_videos_578%2F66f03fb21ddd6c22e3dbf3d0ec5dd954.jpg",
+          "ok": true
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "رياضة",
+      "icon": "⚽",
+      "color": "#3ddc97",
+      "reason": "حجم بحث أقل من 10000",
+      "publishable": false,
+      "card": "cards/world-2026-12-12-sports-scores-today.png",
+      "published_at": "2026-12-12T09:01:54.551107+00:00"
+    },
+    {
+      "title": "76ers vs pistons",
+      "traffic": "500+",
+      "traffic_num": 500,
+      "published": "Sat, 12 Dec 2026 00:30:00 -0800",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnU-cDcY2uCOK2DnPmw_Ls88o3xiUco236FbHbm-1MJFQH1GaM8bCYHDUwf8I",
+      "image_source": "NBA.com",
+      "news": [
+        {
+          "title": "San Antonio Spurs vs Boston Celtics Dec 11, 2026 Play-by-Play",
+          "url": "https://www.nba.com/game/sas-vs-bos-0062600001/play-by-play",
+          "source": "NBA.com",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnU-cDcY2uCOK2DnPmw_Ls88o3xiUco236FbHbm-1MJFQH1GaM8bCYHDUwf8I",
+          "og_title": "San Antonio Spurs vs Boston Celtics Dec 11, 2026 Play-by-Play",
+          "og_desc": "San Antonio Spurs vs Boston Celtics Dec 11, 2026 game play-by-play",
+          "og_image": "https://cdn.nba.com/logos/nba/fallback/NBA.Com-National-Basketball-Association.png",
+          "ok": true
+        },
+        {
+          "title": "Denver Nuggets vs Golden State Warriors Dec 10, 2026 Box Scores",
+          "url": "https://www.nba.com/game/den-vs-gsw-0022601223/box-score",
+          "source": "NBA.com",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3MOXRnTerCKR9c75OvTEvnhxXTjfnSUQRO9fKKoKdV34udVILeiKffHSovjU",
+          "og_title": "Denver Nuggets vs Golden State Warriors Dec 10, 2026 Box Scores",
+          "og_desc": "Denver Nuggets vs Golden State Warriors Dec 10, 2026 player box scores including video and shot charts",
+          "og_image": "https://cdn.nba.com/logos/nba/fallback/NBA.Com-National-Basketball-Association.png",
+          "ok": true
+        },
+        {
+          "title": "Utah Jazz vs Los Angeles Lakers Dec 10, 2026 Box Scores",
+          "url": "https://www.nba.com/game/uta-vs-lal-0022601224/box-score",
+          "source": "NBA.com",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTx1F0dnCxM5XX1bwXeAItuwraTPxk9oFnDDo7aVlM7YRDikP97zKcZqslCPY",
+          "og_title": "Utah Jazz vs Los Angeles Lakers Dec 10, 2026 Box Scores",
+          "og_desc": "Utah Jazz vs Los Angeles Lakers Dec 10, 2026 player box scores including video and shot charts",
+          "og_image": "https://cdn.nba.com/logos/nba/fallback/NBA.Com-National-Basketball-Association.png",
+          "ok": true
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "رياضة",
+      "icon": "⚽",
+      "color": "#3ddc97",
+      "reason": "حجم بحث أقل من 10000",
+      "publishable": false,
+      "card": "cards/world-2026-12-12-76ers-vs-pistons.png",
+      "published_at": "2026-12-12T09:01:54.551107+00:00"
     },
     {
       "title": "housing market",
@@ -2287,6 +2470,56 @@
       "publishable": false,
       "card": "cards/world-2026-12-12-edp445.png",
       "published_at": "2026-12-12T07:31:14.682636+00:00"
+    },
+    {
+      "title": "pelle larsson",
+      "traffic": "200+",
+      "traffic_num": 200,
+      "published": "Sat, 12 Dec 2026 00:30:00 -0800",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-yKpuYPJId5hJ64-v14crZ2vxKlTPY1HrWKC0DuamzoOgrGmohVGCLk0FzVQ",
+      "image_source": "Yahoo Sports",
+      "news": [
+        {
+          "title": "Heat Make Pelle Larsson Announcement Before Knicks Game",
+          "url": "https://sports.yahoo.com/nba/articles/heat-pelle-larsson-announcement-knicks-215520237.html",
+          "source": "Yahoo Sports",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-yKpuYPJId5hJ64-v14crZ2vxKlTPY1HrWKC0DuamzoOgrGmohVGCLk0FzVQ",
+          "og_title": "Heat Make Pelle Larsson Announcement Before Knicks Game",
+          "og_desc": "The Miami Heat have updated their injury report for Saturday's NBA game against the New York Knicks.",
+          "og_image": "https://s.yimg.com/lo/mysterio/api/cbfe5d973b1a0658bd0510ef47b21a5fc0df92d345b1da1e7e5d64aa27100e15/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fathlon_sports_articles_610%2F72c63d36350d8e50251e6b4524b37f5e.jpg",
+          "ok": true
+        },
+        {
+          "title": "Miami Heat Announce Injury Report vs. New York Knicks (Dec. 12)",
+          "url": "https://heavy.com/sports/nba/miami-heat/injury-report-vs-knicks-december-12/",
+          "source": "Heavy.com",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkiVFJAJI88Vn4MlUsnDATds7zvryfQIKMyd5InQP-phap3LLeA-001_-iI0E",
+          "og_title": "Miami Heat Announce Injury Report vs. New York Knicks (Dec. 12)",
+          "og_desc": "The Miami Heat have released their injury report for Saturday's matchup against the New York Knicks at the Kaseya Center.",
+          "og_image": "https://heavy.com/wp-content/uploads/2026/12/washington-wizards-v-miami-heat-miami-florida-december-03-giannis-antetokounmpo-2.jpg?quality=65&strip=all",
+          "ok": true
+        },
+        {
+          "title": "Pelle Larsson gets the hoop and the harm",
+          "url": "https://www.espn.com/video/clip/_/id/50747094/pelle-larsson-gets-hoop-harm",
+          "source": "ESPN",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNuctr_PUOPF2ESwnUuL0LjyisgBzmYMr56Bx1rwIu6b4zM8QUQ2t9fSJLmIA",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "رياضة",
+      "icon": "⚽",
+      "color": "#3ddc97",
+      "reason": "حجم بحث أقل من 10000",
+      "publishable": false,
+      "card": "cards/world-2026-12-12-pelle-larsson.png",
+      "published_at": "2026-12-12T09:01:54.551107+00:00"
     },
     {
       "title": "sara ali khan",
@@ -3638,6 +3871,261 @@
       "publishable": false,
       "card": "cards/world-2026-12-12-porto.png",
       "published_at": "2026-12-12T08:31:26.548460+00:00"
+    },
+    {
+      "title": "ronaldo",
+      "traffic": "100+",
+      "traffic_num": 100,
+      "published": "Sat, 12 Dec 2026 00:40:00 -0800",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1wnp5mme5n9tbuDRS10DIJDylLRyhH1XLbcmU5BvE1d0dojGXtd4YzOHVA4o",
+      "image_source": "ESPN",
+      "news": [
+        {
+          "title": "Kylian Mbappé, Real Madrid on another level Arsenal's winless run continues",
+          "url": "https://www.espn.com/soccer/story/_/id/50734994/champions-league-madrid-kylian-mbappe-rips-arsenal-apart",
+          "source": "ESPN",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1wnp5mme5n9tbuDRS10DIJDylLRyhH1XLbcmU5BvE1d0dojGXtd4YzOHVA4o",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false
+        },
+        {
+          "title": "How Real Madrid exploited a Premier League obsession to humiliate Arsenal - The Athletic",
+          "url": "https://www.nytimes.com/athletic/7851733/2026/12/10/real-madrid-arsenal-marking-mbappe-konsa/",
+          "source": "The New York Times",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFn4X1rro0E5DcnNIVt8h6u9LPwMpU6jOsznjDbCKiLWxtrl_nC7loaxLQONs",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        },
+        {
+          "title": "Kylian Mbappé Breaks Lionel Messi Champions League Scoring Record",
+          "url": "https://www.foxsports.com/stories/soccer/kylian-mbappe-breaks-lionel-messi-champions-league-scoring-record",
+          "source": "FOX Sports",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqmcLSJvWmK69nN3UNboxrOqcBcNJwFJ4u2pT7HXzBOurrK7ZGHVy5qfNK-eg",
+          "og_title": "Kylian Mbappé Breaks Lionel Messi Champions League Scoring Record",
+          "og_desc": "Kylian Mbappé has extended his Champions League scoring streak to eight straight games with two early goals for Real Madrid against Arsenal",
+          "og_image": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/mbappe1.jpg?ve=1&tl=1",
+          "ok": true
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "رياضة",
+      "icon": "⚽",
+      "color": "#3ddc97",
+      "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+      "publishable": false,
+      "card": "cards/world-2026-12-12-ronaldo.png",
+      "published_at": "2026-12-12T09:01:54.551107+00:00"
+    },
+    {
+      "title": "jaylen clark",
+      "traffic": "100+",
+      "traffic_num": 100,
+      "published": "Sat, 12 Dec 2026 00:40:00 -0800",
+      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfrGxsIn82HTFzfs9CRM7CP8JXahuajkG6aVvQ5IjXB_Ort1zFcp9Lz-yUbGU",
+      "image_source": "NBA.com",
+      "news": [
+        {
+          "title": "Minnesota Timberwolves Injury Updates",
+          "url": "https://timberwolves.com/news/minnesota-timberwolves-injury-updates-2",
+          "source": "NBA.com",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfrGxsIn82HTFzfs9CRM7CP8JXahuajkG6aVvQ5IjXB_Ort1zFcp9Lz-yUbGU",
+          "og_title": "Minnesota Timberwolves Injury Updates | Minnesota Timberwolves",
+          "og_desc": "",
+          "og_image": "https://cdn.nba.com/teams/uploads/sites/1610612750/2026/08/web_5.jpg",
+          "ok": true
+        },
+        {
+          "title": "Wolves Announce Injury Updates On LaMelo Ball, Jaylen Clark",
+          "url": "https://www.hoopsrumors.com/2026/12/wolves-announce-injury-updates-on-lamelo-ball-jaylen-clark.html",
+          "source": "Hoops Rumors",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-XRxCjEDPakhtKWAXWhFF4N6lFLuzXOLtQ0cqhh6dIkhxIkbyK60S1bNiS94",
+          "og_title": "Wolves Announce Injury Updates On LaMelo Ball, Jaylen Clark",
+          "og_desc": "Both players have been cleared for 5-on-5 work with full contact. More at Hoops Rumors.",
+          "og_image": "https://cdn.hoopsrumors.com/files/2026/12/LaMelo-Ball-900x600.jpg",
+          "ok": true
+        },
+        {
+          "title": "LaMelo Ball going through a post shootaround workout …",
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/10/lamelo-ball-going-through-a-post-shootaround-workout/93179358007/",
+          "source": "HoopsHype",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJeZQ85iA7qG7yw-Xp8nJPc5mmrB_jhaqftmC1l49s1-7eZgRZXOvoyDePnTw",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "عام",
+      "icon": "🌐",
+      "color": "#9aa4b2",
+      "reason": "حجم بحث أقل من 10000",
+      "publishable": false,
+      "card": "cards/world-2026-12-12-jaylen-clark.png",
+      "published_at": "2026-12-12T09:01:54.551107+00:00"
+    },
+    {
+      "title": "lauren sánchez bezos",
+      "traffic": "100+",
+      "traffic_num": 100,
+      "published": "Sat, 12 Dec 2026 00:40:00 -0800",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLKf2KUKwCwsc9ldFYimIUAqF6lwXQ0rX8gGP5cJsd_xhnwDPwZVyT0nPueNA",
+      "image_source": "InStyle",
+      "news": [
+        {
+          "title": "Lauren Sánchez Bezos Poses in an Edgy Bodycon LBD Laced Up With Divisive Y2K Detail",
+          "url": "https://www.instyle.com/lauren-sanchez-bezos-black-bodycon-dress-grommets-bezos-earth-fund-12361490",
+          "source": "InStyle",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLKf2KUKwCwsc9ldFYimIUAqF6lwXQ0rX8gGP5cJsd_xhnwDPwZVyT0nPueNA",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        },
+        {
+          "title": "Jeff Bezos and Lauren Sánchez Bezos donate more than $100 million to fight family homelessness",
+          "url": "https://fortune.com/2026/12/08/jeff-bezos-and-lauren-sanchez-bezos-are-giving-about-100-million-to-fight-family-homelessness/",
+          "source": "Fortune",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwrr0OvTxaxE6-HqLGkqQPQpe_KOc-luOtGCw2Y3lmylPvIY4bCfME8sOGXEI",
+          "og_title": "For the ninth straight year, Jeff Bezos and Lauren Sánchez Bezos are giving about $100 million to fight family homelessness | Fortune",
+          "og_desc": "The ninth annual round of the Bezos Day 1 Families Fund sends grants of up to $5 million to 36 nonprofits in 23 states.",
+          "og_image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2266760464-e1796779517137.jpg?resize=1200,600",
+          "ok": true
+        },
+        {
+          "title": "Portland nonprofit Path Home receives $2.5 million grant to help homeless families",
+          "url": "https://www.kgw.com/article/news/local/homeless/portland-nonprofit-path-home-receives-25-million-grant-help-homeless-families/283-ad345c55-25bc-4cdd-9277-97e70205a6f5",
+          "source": "KGW",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRiaAKdM43q6CDIjIUap5JbB4aOV3ICIrKtDXsiMMzhHhxTXaB-DUdafdIyTtE",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "عام",
+      "icon": "🌐",
+      "color": "#9aa4b2",
+      "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+      "publishable": false,
+      "card": "cards/world-2026-12-12-lauren-sánchez-bezos.png",
+      "published_at": "2026-12-12T09:01:54.551107+00:00"
+    },
+    {
+      "title": "dalton schultz",
+      "traffic": "100+",
+      "traffic_num": 100,
+      "published": "Sat, 12 Dec 2026 00:30:00 -0800",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2uBg1Oc40AXlObGzZ_9tFAmU3GCCysfKi_YnyaN0PmSGPwcKYH-DeTbGLBdI",
+      "image_source": "ESPN",
+      "news": [
+        {
+          "title": "Fantasy football rankings for Week 14: Tight end",
+          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50711961/nfl-fantasy-football-rankings-2026-te-tight-end",
+          "source": "ESPN",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2uBg1Oc40AXlObGzZ_9tFAmU3GCCysfKi_YnyaN0PmSGPwcKYH-DeTbGLBdI",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false
+        },
+        {
+          "title": "NFL Fantasy 2026 Start 'Em, Sit 'Em: Tight ends for Week 14",
+          "url": "https://www.nfl.com/news/nfl-fantasy-2026-start-em-sit-em-tight-ends-for-week-14",
+          "source": "NFL.com",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJoVTg61j1OX-lLLoNr4TtsgZEgnrJTNt1docmGu6WkV3y3LdELPI9MJmEN3w",
+          "og_title": "NFL Fantasy 2026 Start 'Em, Sit 'Em: Tight ends for Week 14",
+          "og_desc": "How is Tyler Warren's chemistry with Anthony Richardson in Indianapolis? Check out all of Matt Okada's fantasy TE starts and sits for Week 14 of the 2026 NFL season.",
+          "og_image": "https://static.www.nfl.com/image/upload/t_editorial_landscape_12_desktop/league/hrf8flokkyjq9sbsauoz",
+          "ok": true
+        },
+        {
+          "title": "Week 14 Start ’Em, Sit ’Em Tight Ends",
+          "url": "https://www.si.com/fantasy/week-14-start-em-sit-em-tight-ends",
+          "source": "Sports Illustrated",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9izw5mI8UodfhIhziHIxrOoznFVEpqmTg42mUbziIq_iL8FgMFvBunFhwxJA",
+          "og_title": "Week 14 Start ’Em, Sit ’Em Tight Ends",
+          "og_desc": "Tight ends we think will perform better or worse than their expected statistical range due to favorable or unfavorable matchups.",
+          "og_image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_2559,h_1439/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/si/01m9bnr0hq0devkz6tc9.jpg",
+          "ok": true
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "رياضة",
+      "icon": "⚽",
+      "color": "#3ddc97",
+      "reason": "حجم بحث أقل من 10000",
+      "publishable": false,
+      "card": "cards/world-2026-12-12-dalton-schultz.png",
+      "published_at": "2026-12-12T09:01:54.551107+00:00"
+    },
+    {
+      "title": "naomi watts",
+      "traffic": "100+",
+      "traffic_num": 100,
+      "published": "Sat, 12 Dec 2026 00:30:00 -0800",
+      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXasNhBKgGm3ub1RHoXsxdjgEPSO-sVfx7AiVume5Mu9TKN1Dvd9V7qLoGMnE",
+      "image_source": "People.com",
+      "news": [
+        {
+          "title": "Naomi Watts Felt Like She Was ‘Running Out of Time’ at 30, Then Married Billy Crudup at Age 54: ‘Never Too Late’",
+          "url": "https://people.com/naomi-watts-felt-like-she-was-running-out-of-time-at-30-then-married-billy-crudup-at-age-54-never-too-late-12337168",
+          "source": "People.com",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXasNhBKgGm3ub1RHoXsxdjgEPSO-sVfx7AiVume5Mu9TKN1Dvd9V7qLoGMnE",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        },
+        {
+          "title": "Naomi Watts was warned career would be over at 40",
+          "url": "https://uk.news.yahoo.com/naomi-watts-warned-career-over-140000378.html",
+          "source": "Yahoo News UK",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1u3u7_HvZkGQYE6e4WjSD7csQbhq7Kyj6SXY7ag3gLKIJD1ywcZnOvAlM8WM",
+          "og_title": "Naomi Watts was warned career would be over at 40",
+          "og_desc": "Naomi Watts was bluntly told her career would be \"over\" when she turned 40 because she'd be deemed \"unf*******\".",
+          "og_image": "https://s.yimg.com/lo/mysterio/api/561e5aafc39137979d2b2ce3e86f9a43ca69e004846a4e05068c73b60dfa1d76/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbang_showbiz_628%2F042b880aba7a2d2e30cd345919d74ac3.jpg",
+          "ok": true
+        },
+        {
+          "title": "Naomi Watts, 58, Says Intimacy Gets Better With Age After Experiencing Early Menopause in Her 30s",
+          "url": "https://www.aol.com/articles/naomi-watts-58-says-intimacy-165530000.html",
+          "source": "AOL.com",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTF1akk97bQETpNiAXNbEBuTlXXh3baBT_CysAc-3mxbAB4MwODIMOAD4XC9gQ",
+          "og_title": "Naomi Watts, 58, Says Intimacy Gets Better With Age After Experiencing Early Menopause in Her 30s - AOL",
+          "og_desc": "Naomi Watts shared her honest take on being intimate as an older woman after going through early menopause in her 30s. The actress opened up about her new outlook on aging after being told it \"would be all over at 40.",
+          "og_image": "https://hermes.media.transform.aol.com/6189e1823d4164909a0e2bd17f0d46b254a6db9a/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/12/09/76f1059f-03c1-36f4-9021-bab749e78fab/3e5f553f-c0b7-4e00-8e88-0a050150b85a.jpg",
+          "ok": true
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "عام",
+      "icon": "🌐",
+      "color": "#9aa4b2",
+      "reason": "حجم بحث أقل من 10000",
+      "publishable": false,
+      "card": "cards/world-2026-12-12-naomi-watts.png",
+      "published_at": "2026-12-12T09:01:54.551107+00:00"
     }
   ]
 }

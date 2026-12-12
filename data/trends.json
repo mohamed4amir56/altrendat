@@ -5,7 +5,7 @@
     "name_en": "Worldwide",
     "lang": "en",
     "flag": "🌐",
-    "generated_at": "2026-12-12T08:02:23.034453+00:00",
+    "generated_at": "2026-12-12T08:31:26.548460+00:00",
     "day": "2026-12-12",
     "trends": [
       {
@@ -13,34 +13,33 @@
         "traffic": "20000+",
         "traffic_num": 20000,
         "published": "Fri, 11 Dec 2026 22:30:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPXd3cVM-uLVlbV_KG58PxU2ujWwk6uhPLRGpH-qD8N2OJ7gNcXoD0l3dWYlw",
-        "image_source": "The Courier Mail",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLlZgYmUaU6gplKSvmmx9Fo0YDurbj0gVh2CvfVhSIRRATUFxeuulWnpydUhM",
+        "image_source": "ABC News & Headlines – Australian Broadcasting Corporation",
         "news": [
+          {
+            "title": "Breaking: Commonwealth Bank customers experience issues with app",
+            "url": "https://www.abc.net.au/news/2026-12-12/commonwealth-bank-online-banking-issues/107493094",
+            "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLlZgYmUaU6gplKSvmmx9Fo0YDurbj0gVh2CvfVhSIRRATUFxeuulWnpydUhM",
+            "og_title": "Breaking: Commonwealth Bank customers experience issues with internet banking",
+            "og_desc": "A CBA spokesperson said there was no indication at this stage that the NetBank or app issues were related to a cyber incident.",
+            "og_image": "https://live-production.wcms.abc-cdn.net.au/e0093a4ff5cbb59cfd1c815954eb52e6?impolicy=wcms_watermark_news&cropH=678&cropW=1206&xPos=0&yPos=427&width=862&height=485&imformat=generic",
+            "ok": true
+          },
+          {
+            "title": "CommBank customers hit by app outage as bank rules out cyberattack",
+            "url": "https://7news.com.au/news/cyber-attack/cyberattack-crisis-live-consulting-giant-deloitte-confirmed-as-latest-major-multinational-to-be-hit-during-cyberattack-wave-c-23289267",
+            "source": "7NEWS",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9Il9a3FwLX6yR9O1elF8O_7myzxBwDXC3Z3XSuZUAHpXLR11d59nT0H01o2Y",
+            "og_title": "Expert sounds alarm over cyberattacks that could cripple Aussie businesses",
+            "og_desc": "Follow along as we bring you updates on the ongoing cyber security crisis impacting Australian companies.",
+            "og_image": "https://images.7news.com.au/publication/C-23289267/52830ffbf4adb6ff3c4a0a0a05e9bdbccc8e3caf-16x9-x0y0w1280h720.png?imwidth=1200",
+            "ok": true
+          },
           {
             "title": "Major Aus bank hit with outage",
             "url": "https://www.couriermail.com.au/technology/online/commonwealth-banks-app-hit-with-outage/news-story/47df6d7eb3a52c9d30213d178966445b",
             "source": "The Courier Mail",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPXd3cVM-uLVlbV_KG58PxU2ujWwk6uhPLRGpH-qD8N2OJ7gNcXoD0l3dWYlw",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "Cyberattack crisis live: CommBank customers locked out of banking app as mystery issues emerge",
-            "url": "https://7news.com.au/news/cyber-attack/cyberattack-crisis-live-consulting-giant-deloitte-confirmed-as-latest-major-multinational-to-be-hit-during-cyberattack-wave-c-23289267",
-            "source": "7NEWS",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9Il9a3FwLX6yR9O1elF8O_7myzxBwDXC3Z3XSuZUAHpXLR11d59nT0H01o2Y",
-            "og_title": "CommBank customers locked out of banking app as mystery issues emerge",
-            "og_desc": "Follow along as we bring you updates on the ongoing cyber security crisis impacting Australian companies.",
-            "og_image": "https://images.7news.com.au/publication/C-23289267/1dad9be124cdad184d1077e83c04443579a089a1-16x9-x0y0w1280h720.png?imwidth=1200",
-            "ok": true
-          },
-          {
-            "title": "‘Error’: Major Aus bank hit with outage",
-            "url": "https://www.theaustralian.com.au/news/latest-news/commonwealth-banks-app-hit-with-outage/news-story/47df6d7eb3a52c9d30213d178966445b",
-            "source": "The Australian",
             "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPXd3cVM-uLVlbV_KG58PxU2ujWwk6uhPLRGpH-qD8N2OJ7gNcXoD0l3dWYlw",
             "og_title": "",
             "og_desc": "",
@@ -55,47 +54,245 @@
         "category": "اقتصاد",
         "icon": "💰",
         "color": "#f5c542",
-        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
-        "publishable": false,
+        "reason": "الأخبار تطابق: bank",
+        "publishable": true,
+        "article": {
+          "headline": "Commonwealth Bank app services recover after intermittent outages block customer access today",
+          "summary": "Commonwealth Bank reported that its mobile app and NetBank services are recovering following widespread intermittent access issues for customers.",
+          "body": "While some Commonwealth Bank users faced frustration today as they were locked out of their digital banking portals, the institution confirmed that card payments, online payments, and ATM services remained fully operational throughout the disruption. The bank issued a formal service update at 6:30pm AEDT identifying the problem, followed by a status report at 7:00pm AEDT stating that the situation was in the process of recovering. A spokesperson explicitly ruled out a cyber incident as the cause of the current application and web portal failure.\n\nThe reliability of digital infrastructure has become a critical concern for Australians this week as a wave of cyberattacks hit multiple major organizations. While the Commonwealth Bank issue is isolated from these broader security threats, the event highlights the fragility of the systems millions rely on daily. Experts note that many large institutions struggle to integrate legacy platforms with modern interfaces, creating technical vulnerabilities that can result in unexpected downtime even in the absence of a malicious hack.\n\nCyber security experts, including tech analyst Val Quinn, suggest that the current landscape is increasingly challenging for major Australian companies. With cyberattacks occurring as frequently as every six minutes nationwide, analysts urge consumers to implement two-factor authentication on all sensitive accounts. Digital safety consultant Yasmin London warns that citizens should act under the assumption that some personal data, such as phone numbers or loyalty account details, may have already been exposed due to the recent surge in sophisticated, AI-driven cyber threats impacting various retailers and government agencies.\n\nThe bank continues to manage the recovery process and is directing customers to its official service updates page for the latest information on full restoration of app functionality.",
+          "facts": [
+            {
+              "label": "Initial update time",
+              "value": "6:30pm AEDT"
+            },
+            {
+              "label": "Recovery status update",
+              "value": "7:00pm AEDT"
+            },
+            {
+              "label": "Operational services",
+              "value": "Card payments, online payments, ATMs"
+            },
+            {
+              "label": "Stated cause",
+              "value": "Not a cyber incident"
+            }
+          ],
+          "tags": [
+            "Commonwealth Bank",
+            "Banking",
+            "App Outage",
+            "Cyber Security",
+            "Australia"
+          ],
+          "_v": 4,
+          "_by": "gemini",
+          "written_at": "2026-12-12T08:31:37.399551+00:00",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/1_United_States_dollar_banknotes_%28348734%29.jpg/1280px-1_United_States_dollar_banknotes_%28348734%29.jpg",
+            "width": 1280,
+            "height": 1114,
+            "artist": "Hamster28",
+            "license": "Public domain",
+            "license_url": "",
+            "file_page": "https://commons.wikimedia.org/wiki/File:1_United_States_dollar_banknotes_(348734).jpg",
+            "stock": true,
+            "topic": "money"
+          },
+          "photo_v": 8,
+          "_had_data": false,
+          "_localized": false
+        },
         "card": "cards/world-2026-12-12-commbank.png"
       },
       {
-        "title": "miles teller",
-        "traffic": "2000+",
-        "traffic_num": 2000,
-        "published": "Fri, 11 Dec 2026 23:40:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKxUWcXdesZ7fwURs7kdUbRScbmtkyIKbpKAISMi_cXyZjbhmkIEuiPKemKAo",
-        "image_source": "The Guardian",
+        "title": "garda síochána",
+        "traffic": "20000+",
+        "traffic_num": 20000,
+        "published": "Fri, 11 Dec 2026 22:00:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUe_pt5JAaBmoTM8lNeXulvHR_Mfngo_hptN01OJQtf9Y949qIkOnZM68QYUw",
+        "image_source": "RTE.ie",
         "news": [
           {
-            "title": "‘James Caan was truly frightening. Tommy Lee Jones sends me 18lb of pecans at Christmas’: James Gray and Adam Driver compare notes on brothers, Buñuel and combustible stars",
-            "url": "https://www.theguardian.com/film/2026/dec/11/james-caan-was-truly-frightening-tommy-lee-jones-sends-me-18lb-of-pecans-at-christmas-james-gray-and-adam-driver-compare-notes-on-brothers-bunuel-and-combustible-stars",
-            "source": "The Guardian",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKxUWcXdesZ7fwURs7kdUbRScbmtkyIKbpKAISMi_cXyZjbhmkIEuiPKemKAo",
-            "og_title": "‘James Caan was truly frightening. Tommy Lee Jones sends me 18lb of pecans at Christmas’: James Gray and Adam Driver compare notes on brothers, Buñuel and combustible stars",
-            "og_desc": "The pair’s new film Paper Tiger, set in 1980s-New York, tells the tale of two brothers who fall foul of Russian gangsters. But it also offers a timely reflection on today’s political climate",
-            "og_image": "https://i.guim.co.uk/img/media/800004aa8a4cd03a0f097e3cda94df6615b94d63/346_0_6519_5214/master/6519.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=968fb7026deb697adb1e9f4e418cef55",
+            "title": "Post-mortems to take place on bodies of father and son found dead in Sligo",
+            "url": "https://www.rte.ie/news/ireland/2026/1212/1602669-sligo-father-son/",
+            "source": "RTE.ie",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUe_pt5JAaBmoTM8lNeXulvHR_Mfngo_hptN01OJQtf9Y949qIkOnZM68QYUw",
+            "og_title": "Post-mortems to take place on bodies of father and son",
+            "og_desc": "Post-mortem examinations are expected to be conducted on the bodies of a father and son who were found dead in Co Sligo yesterday.",
+            "og_image": "https://www.rte.ie/images/00257fc0-1600.jpg",
             "ok": true
           },
           {
-            "title": "‘Paper Tiger’: Read The Screenplay By James Gray That Unravels The American Dream",
-            "url": "https://deadline.com/2026/12/paper-tiger-script-james-gray-read-the-screenplay-1237247406/",
-            "source": "Deadline",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTE4ph7fePKsPFXcAtXE6Z522HukiVljHcvxVCP9uGlvjrm-OCzFxdKidRM0PU",
+            "title": "One of two men found dead in barricaded Sligo home had been shot with crossbow",
+            "url": "https://www.irishtimes.com/crime-law/2026/12/11/crossbow-raised-fears-of-booby-traps-where-bodies-of-father-and-son-discovered-in-co-sligo/",
+            "source": "The Irish Times",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzrvKzGxt0wFVc6ujeGTM3zdhZy5kgU2sEC98jeR6QIQT8bJR8ss_bbf8TkU8",
+            "og_title": "One of two men found dead in barricaded Sligo home had been shot with crossbow",
+            "og_desc": "Father and son Paul Dower snr (70s) and Paul Dower jnr (40s) described as ‘people who kept to themselves’ in rural community",
+            "og_image": "https://www.irishtimes.com/resizer/v2/ES3ZRUX6OBCM7JQPWBG2QS5EQM.jpg?smart=true&auth=367b781fae5e6b61e9c3e13657b4292a4929d2f87a158d0069d4c70e24167d01&width=1200&height=630",
+            "ok": true
+          },
+          {
+            "title": "Booby trap fears hamper probe into deaths of two men in Sligo house, as rigged crossbow found at scene",
+            "url": "https://www.independent.ie/irish-news/booby-trap-fears-hamper-probe-into-deaths-of-two-men-in-sligo-house-as-rigged-crossbow-found-at-scene/a/166039004.html",
+            "source": "Irish Independent",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2ePIWwbIt5q1tUjfZQgwpDoO3gS9lxI3Nt6_hI9dBK5681gZ7CtR1Kx3Wodg",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
-            "ok": false
+            "ok": false,
+            "error": "HTTPError"
+          }
+        ],
+        "geos": [
+          "IE"
+        ],
+        "category": "حوادث وقضايا",
+        "icon": "⛔",
+        "color": "#ff6b6b",
+        "reason": "ورد لفظ حسّاس: dead",
+        "publishable": false,
+        "card": "cards/world-2026-12-12-garda-síochána.png"
+      },
+      {
+        "title": "arm stock",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "published": "Sat, 12 Dec 2026 00:10:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6FMyPh8LKfI0XC6PB4GfRAKyB7XZBRVhSX6pofl3gfLPP4nnTccQcWR4fQLM",
+        "image_source": "Yahoo Finance",
+        "news": [
+          {
+            "title": "How to Play the Selloff in Arm Stock as OpenAI Sends Tech Names Into a Spiral",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/play-selloff-arm-stock-openai-190620979.html",
+            "source": "Yahoo Finance",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6FMyPh8LKfI0XC6PB4GfRAKyB7XZBRVhSX6pofl3gfLPP4nnTccQcWR4fQLM",
+            "og_title": "How to Play the Selloff in Arm Stock as OpenAI Sends Tech Names Into a Spiral",
+            "og_desc": "OpenAI’s revenue numbers have sent tech stocks, including Arm Holdings, down.",
+            "og_image": "https://s.yimg.com/lo/mysterio/api/3583d7cf1624efd7bccdaf43f6c9d6f574c671a68155931c99813c0d1b1ed12f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbarchart_com_477%2Fd7c37538c237cf1a8afcef7cfde2991e.jpg",
+            "ok": true
           },
           {
-            "title": "James Gray Made a Classical Film in ‘Paper Tiger.’ In 2026, That Feels Radical",
-            "url": "https://www.hollywoodreporter.com/movies/movie-features/james-gray-paper-tiger-awards-feature-1236773831/",
-            "source": "The Hollywood Reporter",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEYO4RVZtpF-r7SeI4jI_K8eHJmXVTK-N4JXcYcnRzrm_TFaM7G6qehHVBvLI",
-            "og_title": "James Gray Made a Classical Film in ‘Paper Tiger.’ In 2026, That Feels Radical",
-            "og_desc": "The unfiltered filmmaker goes deep on his Oscar underdog, \"frustrating\" conversations around box office and AI, and running his first full-fledged campaign.",
-            "og_image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-2302142814-e1796915955343.jpg?w=1440&h=810&crop=1",
+            "title": "Why Arm Holdings (NASDAQ:ARM) Tumbled on the Nasdaq-100: The Chip Designer Was Caught in the AI-Financing Scare",
+            "url": "https://kalkine.com/news/artificial-intelligence/why-arm-holdings-nasdaqarm-tumbled-on-the-nasdaq-100-the-chip-designer-was-caught-in-the-ai-financing-scare",
+            "source": "kalkine.com",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSIRdg-txmc6_Jze_LzAuXNjjCqOgLWEWw_kvXB9my649B44USA5j34zM1LLA",
+            "og_title": "Why Arm Holdings (NASDAQ:ARM) Tumbled on the Nasdaq-100: The Chip Designer Was Caught in the AI-Financing Scare",
+            "og_desc": "Why Arm Holdings (NASDAQ:ARM) Tumbled on the Nasdaq-100: The Chip Designer Was Caught in the AI-Financing Scare",
+            "og_image": "https://kalkine.com/featured_image/gallery/xlarge/shutterstock_2454095297_12_11_2026_12_13_52_624975.jpg",
             "ok": true
+          },
+          {
+            "title": "What's Going On With Arm Stock Thursday?",
+            "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64045957/whats-going-on-with-arm-stock-thursday",
+            "source": "Benzinga",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRxcmZAfN6pO5DPn3mGElLrrRB1Mk7TIYVzydw9BDgJdUKI3kJNo2wo0idEcY",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "اقتصاد",
+        "icon": "💰",
+        "color": "#f5c542",
+        "reason": "حجم بحث أقل من 10000",
+        "publishable": false,
+        "card": "cards/world-2026-12-12-arm-stock.png"
+      },
+      {
+        "title": "jaguars vs ravens",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "published": "Sat, 12 Dec 2026 00:10:00 -0800",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzFohrT9gu0bBhvScNI8CBp8YNMBG7rWsp9gBQYTNwnCkzdfXr-jeEMDUx0WA",
+        "image_source": "A to Z Sports",
+        "news": [
+          {
+            "title": "Jacksonville Jaguars vs. Baltimore Ravens Box Score, Week 9 2026: 33-10",
+            "url": "https://atozsports.com/nfl-stats/games/2026-wk9-jaguars-at-ravens/",
+            "source": "A to Z Sports",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzFohrT9gu0bBhvScNI8CBp8YNMBG7rWsp9gBQYTNwnCkzdfXr-jeEMDUx0WA",
+            "og_title": "Jacksonville Jaguars vs. Baltimore Ravens Box Score, Week 9 2026: 33-10",
+            "og_desc": "Jacksonville Jaguars 33, Baltimore Ravens 10 (2026 Week 9): box score, win probability chart, drives, fourth downs and every play with EPA.",
+            "og_image": "https://atozsports.com/wp-content/plugins/atoz-nfl-stats/app/og/nfl.png",
+            "ok": true
+          },
+          {
+            "title": "Mini bye ahead of a major Monday night",
+            "url": "https://www.steelers.com/news/mini-bye-ahead-of-a-major-monday-night",
+            "source": "Steelers.com",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmxUs4fNXsCWZhe9bTcuIsp6ey8kBj2S18kCpwVBR5SaLvYvX4oxB5Khe5aEM",
+            "og_title": "Mini bye ahead of a major Monday night",
+            "og_desc": "Steelers get back to practice Thursday after head coach Mike McCarthy gives them a couple days to 'catch their breath'",
+            "og_image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/steelers/rqdech9hs29kas1uffgy",
+            "ok": true
+          },
+          {
+            "title": "\"You Earn These Opportunities…\": Liam Coen Previews Week 14 Monday Night Football Matchup Against Steelers",
+            "url": "https://www.jaguars.com/news/you-earn-these-opportunities-liam-coen-previews-week-14-monday-night-football-matchup-against-steelers",
+            "source": "Jacksonville Jaguars",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0b4oFh5nJn0-Vv8_jhRMO42VglcHIYl0RtuvKLMMN2l_iyqhVusMXcWTSoqY",
+            "og_title": "“You Earn These Opportunities…”: Liam Coen Previews Week 14 Monday Night Football Matchup Against Steelers",
+            "og_desc": "Head Coach Liam Coen as the AFC South-leading Jaguars (8-4) prepare to play the AFC North-leading Pittsburgh Steelers (8-4) at EverBank Stadium Monday: “Each week you write your own narrative and give it a new opportunity; our players appreciate that abou",
+            "og_image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/jaguars/u4mwopvjbbt1poidzwpn",
+            "ok": true
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "رياضة",
+        "icon": "⚽",
+        "color": "#3ddc97",
+        "reason": "حجم بحث أقل من 10000",
+        "publishable": false,
+        "card": "cards/world-2026-12-12-jaguars-vs-ravens.png"
+      },
+      {
+        "title": "jeff bezos",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "published": "Sat, 12 Dec 2026 00:10:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSXmj8K2w9F6_bjnObPm54UE6lOA0qomqSeB6XKI3X4Fb0i7H-mFkOo4URI4k",
+        "image_source": "Blue Origin",
+        "news": [
+          {
+            "title": "Blue Origin Raises More Than $10 Billion in Oversubscribed Series A",
+            "url": "https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a",
+            "source": "Blue Origin",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSXmj8K2w9F6_bjnObPm54UE6lOA0qomqSeB6XKI3X4Fb0i7H-mFkOo4URI4k",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+            "url": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
+            "source": "CNBC",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBGLMoHQCfKtg_zUKGqowrLlPjZuJEdeBmf7wh_dWkpqn2zbGax9IEwrQZk9w",
+            "og_title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+            "og_desc": "Jeff Bezos, who founded Blue Origin in 2000, has historically funded the company via sales of his Amazon stock.",
+            "og_image": "https://image.cnbcfm.com/api/v1/image/108320216-1781185086510-gettyimages-2259073045-AFP_94VL2P9.jpeg?v=1796648051&w=1920&h=1080",
+            "ok": true
+          },
+          {
+            "title": "Blue Origin's $10B push could fuel a rocket engine boom in Huntsville",
+            "url": "https://www.axios.com/local/huntsville/2026/12/08/blue-origin-huntsville-rocket-engines-amazon-leo-new-glenn",
+            "source": "Axios",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYS4a8KjY0gzYCbYNV1sjgDNaqkaAWuBJZ4H2u70Q2tzHELDFolWaL6_5TABk",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
           }
         ],
         "geos": [
@@ -104,172 +301,23 @@
         "category": "فن ومشاهير",
         "icon": "🎬",
         "color": "#c77dff",
-        "reason": "حجم بحث أقل من 10000",
-        "publishable": false,
-        "card": "cards/world-2026-12-12-miles-teller.png"
-      },
-      {
-        "title": "new zealand",
-        "traffic": "100+",
-        "traffic_num": 100,
-        "published": "Fri, 11 Dec 2026 23:40:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtUkWlMrpyltbxod8v7xOBxZN8E0ULUXS2mkIjjlkxtdaJAh_ZTG-23oswyzI",
-        "image_source": "Cricinfo",
-        "news": [
-          {
-            "title": "Ball by Ball Commentary & Live Score - AUS vs NZ, 1st Test",
-            "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-1st-test-1528711/ball-by-ball-commentary",
-            "source": "Cricinfo",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtUkWlMrpyltbxod8v7xOBxZN8E0ULUXS2mkIjjlkxtdaJAh_ZTG-23oswyzI",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "Australia v New Zealand: first men’s cricket Test, day four – live",
-            "url": "https://www.theguardian.com/sport/live/2026/dec/12/australia-v-new-zealand-first-test-day-four-cricket-optus-stadium-perth-live-updates",
-            "source": "The Guardian",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvD77UoGRglvmbAJKuY0gsOY__Ew8S9nGk-oe8-vwYzLrPaH4JFxnIoVjcM0o",
-            "og_title": "Australia v New Zealand: first men’s cricket Test, day four – live",
-            "og_desc": "Over-by-over report: Australia are on the ropes after the Black Caps build an ominous first-innings lead in Perth. Join our writers for updates",
-            "og_image": "https://i.guim.co.uk/img/media/2f528f7be9f6d5acbaa961d038b4951742a0a5d1/191_0_4308_3446/master/4308.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=1be46fd9f85f0511dde6cdb07d1c6882",
-            "ok": true
-          },
-          {
-            "title": "Australia v New Zealand: Pat Cummins takes superb catch but tourists lead",
-            "url": "https://www.bbc.com/sport/cricket/articles/c8wy50zxv9veo",
-            "source": "BBC",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZZy0RVAQDYw3zvnDPA2vd2C1QpZ9y4eUHMszBv4XxJ7dvaKjO16e74VLYo0k",
-            "og_title": "Australia v New Zealand: Pat Cummins takes superb catch but tourists lead",
-            "og_desc": "Captain Pat Cummins' spectacular catch removes centurion Henry Nicholls but Australia cannot deny New Zealand a first-innings lead in Perth.",
-            "og_image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/c38d/live/810f3460-f542-11f1-9603-853cf5de6bc0.jpg",
-            "ok": true
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "رياضة",
-        "icon": "⚽",
-        "color": "#3ddc97",
-        "reason": "حجم بحث أقل من 10000",
-        "publishable": false,
-        "card": "cards/world-2026-12-12-new-zealand.png"
-      },
-      {
-        "title": "ajax",
-        "traffic": "100+",
-        "traffic_num": 100,
-        "published": "Fri, 11 Dec 2026 23:40:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWxEDKwrJVs872VSb-1fLDaiHkBeARpFm3jPbkdNlrfEgkwqWDgA-y-5Mbj30",
-        "image_source": "NOS",
-        "news": [
-          {
-            "title": "Ajax op grotere achterstand tegen STVV • Twente op achterstand in Denemarken",
-            "url": "https://nos.nl/liveblog/2643195-ajax-op-grotere-achterstand-tegen-stvv-twente-op-achterstand-in-denemarken",
-            "source": "NOS",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWxEDKwrJVs872VSb-1fLDaiHkBeARpFm3jPbkdNlrfEgkwqWDgA-y-5Mbj30",
-            "og_title": "Ajax en Twente onderuit in Conference League • Overwinningen voor AZ en NEC",
-            "og_desc": "In dit liveblog volgen we het voetbal in de Europa League en Conference League, met uiteraard extra belangstelling voor AZ, NEC, Ajax en FC Twente.",
-            "og_image": "https://images.cdn.nos.nl/6/8/s/k/u/K/xmvEsLpE2X9FAnvmatpKc9Y7Z3pq7dC3yNBorVv/0x250x4000x2250-1024x576.webp",
-            "ok": true
-          },
-          {
-            "title": "\"Echt? Daar neem ik een screenshot van\": STVV bouwt stevig feestje na stunt tegen Ajax en onverhoopte leidersplek",
-            "url": "https://sporza.be/nl/2026/12/10/-echt-daar-neem-ik-een-screenshot-van-stvv-bouwt-stevig-feestje-na-stunt-tegen-ajax-en-onverhoopte-leidersplek~1796940694203/",
-            "source": "Sporza",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREcusaZJO51Sbi_mM_JRoYXc5mQEThWikM0WLAVhbznhVG1k5X8a-vNqH8tgk",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "https://images.sporza.be/width1280/2026/12/11/47ffb7c8-8806-434c-893a-7e54f69a48be.jpg",
-            "ok": false
-          },
-          {
-            "title": "Hoe beleefden de Kanaries the day after? “In België kennen ze ons beter dan in Europa”",
-            "url": "https://www.nieuwsblad.be/sport/sportregio/hoe-beleefden-de-kanaries-the-day-after-in-belgie-kennen-ze-ons-beter-dan-in-europa/166032875.html",
-            "source": "Nieuwsblad",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLmY3etbCy64rWeHma-4ONcFaRWasMyUrEIekofWlPGKFjwbWQUI_Bpxje3aY",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "عام",
-        "icon": "🌐",
-        "color": "#9aa4b2",
         "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
         "publishable": false,
-        "card": "cards/world-2026-12-12-ajax.png"
+        "card": "cards/world-2026-12-12-jeff-bezos.png"
       },
       {
-        "title": "lakers vs kings",
+        "title": "louisiana lottery",
         "traffic": "100+",
         "traffic_num": 100,
-        "published": "Fri, 11 Dec 2026 23:40:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkwD_WhQwx2kQKCklTysvjGoUMKBD3dmDm7pv_aeYOeNQ4TibhJhxqOPDrwOQ",
-        "image_source": "ESPN",
+        "published": "Sat, 12 Dec 2026 00:10:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSz0EgTLGKjE4iDPVoygcPoc9CJ4C00IqK-o_LrI3KUr4h1whHFhXdxH4YnY1E",
+        "image_source": "Shreveport Times",
         "news": [
           {
-            "title": "NBA admits costly missed call by referee late in Lakers' loss to Jazz",
-            "url": "https://www.espn.com/nba/story/_/id/50755458/nba-admits-costly-referee-mistake-late-lakers-loss-jazz",
-            "source": "ESPN",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkwD_WhQwx2kQKCklTysvjGoUMKBD3dmDm7pv_aeYOeNQ4TibhJhxqOPDrwOQ",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false
-          },
-          {
-            "title": "NBA admits refs missed pivotal call during Lakers' collapse vs. Jazz",
-            "url": "https://sports.yahoo.com/nba/breaking-news/article/nba-admits-refs-missed-pivotal-call-during-lakers-collapse-vs-jazz-225240238.html",
-            "source": "Yahoo Sports",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1xkVAl9UrKXkT7E_lAoFUWuZSs31sDnHmqNLmSYTILTJTBro7tCTAOPlgAA8",
-            "og_title": "NBA admits refs missed pivotal call during Lakers' collapse vs. Jazz",
-            "og_desc": "The Lakers blew a six-point lead in the final 30 seconds against the Jazz.",
-            "og_image": "https://s.yimg.com/lo/mysterio/api/c6b49bfc49377e6d7fa2edafb603986f499ba3fdaef77d2da237f31daac04fac/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F236c89ea-d948-4093-b1e5-34b4ee1a89a1",
-            "ok": true
-          },
-          {
-            "title": "‘It’s devastating’: Matisse Thybulle’s second straight late inbounds turnover costs Lakers",
-            "url": "https://www.latimes.com/sports/lakers/story/2026-12-11/lakers-matisse-thybulle-utah-jazz-inbounds-pass",
-            "source": "Los Angeles Times",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSL_odJXP6cKPXZL7A6GInBgyDpcy1TWLIG59wo1LIdE61WM_yIGMhQzrDPOZM",
-            "og_title": "'It's devastating': Matisse Thybulle's second straight late inbounds turnover costs Lakers",
-            "og_desc": "For the second consecutive game Thursday, Matisse Thybulle had a late inbounds pass stolen, and the turnover caught up to the Lakers this time.",
-            "og_image": "https://ca-times.brightspotcdn.com/dims4/default/1d762ed/2147483647/strip/true/crop/3000x1575+0+213/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Fa7%2Fc9%2F8f9ad9c042c89f936418148bd62f%2Fjazz-lakers-basketball-5-2-1.jpg",
-            "ok": true
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "رياضة",
-        "icon": "⚽",
-        "color": "#3ddc97",
-        "reason": "حجم بحث أقل من 10000",
-        "publishable": false,
-        "card": "cards/world-2026-12-12-lakers-vs-kings.png"
-      },
-      {
-        "title": "drones",
-        "traffic": "100+",
-        "traffic_num": 100,
-        "published": "Fri, 11 Dec 2026 23:40:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRz-llB7WXas2tOAzkBv2Nso6B6aQK9pEaoBvx4cILR5pshvSKb9r_JBtK4PN0",
-        "image_source": "The Atlantic",
-        "news": [
-          {
-            "title": "The Unlikely Answer to Russia’s Jet-Powered Drones",
-            "url": "https://www.theatlantic.com/international/2026/12/russia-ukraine-nato-jet-powered-drones/689682/",
-            "source": "The Atlantic",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRz-llB7WXas2tOAzkBv2Nso6B6aQK9pEaoBvx4cILR5pshvSKb9r_JBtK4PN0",
+            "title": "Louisiana Lottery Mega Millions results for Dec. 11, 2026",
+            "url": "https://www.shreveporttimes.com/story/news/local/2026/12/11/louisiana-lottery-results-friday-december-11-2026/93203909007/",
+            "source": "Shreveport Times",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSz0EgTLGKjE4iDPVoygcPoc9CJ4C00IqK-o_LrI3KUr4h1whHFhXdxH4YnY1E",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
@@ -277,23 +325,23 @@
             "error": "HTTPError"
           },
           {
-            "title": "Ukrainian air defences down 81 out of 105 Russian drones, hits recorded at 14 locations",
-            "url": "https://www.pravda.com.ua/eng/news/2026/12/10/8067028/",
-            "source": "Українська правда",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThLU4zKGnS7v-hBo8yRn7o1BGgOm4i-B05jGkmgWab9cT5kbLbnYPF6lIK9N0",
-            "og_title": "Ukrainian air defences down 81 out of 105 Russian drones, hits recorded at 14 locations",
-            "og_desc": "Ukrainian air defences have destroyed 81 Russian drones, including 65 jet-powered Shaheds, in an overnight attack. Around five attack drones remained airborne as of 08:00.",
-            "og_image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/e/9/974778/e9cdd4d9a681dccbea566d5f8b46d715.jpeg?w=1200&q=85&stamp=1796883311",
+            "title": "Oklahoma and Louisiana Release December Drawing Results",
+            "url": "https://beritajejaring.co.id/en/oklahoma-louisiana-december-drawing-results",
+            "source": "BeritaJejaring.co.id",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRnWmOYmR5iLnmjyx0PJJDynL8tf1oFm1xA2Ry97pJuxHkT3glMYVxiiiYLG58",
+            "og_title": "Oklahoma and Louisiana Release December Drawing Results",
+            "og_desc": "Oklahoma published December 8 winning numbers, while Louisiana released December 7 results and outlined prize redemption requirements.",
+            "og_image": "https://cdn.beritajejaring.co.id/media/images/2026/12/kVe5OQaojn.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
             "ok": true
           },
           {
-            "title": "Air defenses down 34 missiles, 130 drones in Russian overnight attack on Ukraine",
-            "url": "https://www.ukrinform.net/rubric-ato/4194191-air-defenses-down-34-missiles-130-drones-in-russian-overnight-attack-on-ukraine.html",
-            "source": "Ukrinform",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRw4tUgRv4mjWX4KJQ4mmha160t0kfVf2Pu-n3BhmPhAMZJxzejrv8ODkyKNCU",
-            "og_title": "Air defenses down 34 missiles, 130 drones in Russian overnight attack on Ukraine",
-            "og_desc": "Ukraine's air defense forces neutralized three ballistic missiles, 31 cruise missiles and 130 drones launched by Russian forces against Ukraine since the evening of December 10. — Ukrinform.",
-            "og_image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1796986010-878.jpg",
+            "title": "Powerball Posts Dec 7 2026 Results in Louisiana",
+            "url": "https://suaragarut.id/en/dec-7-2026-powerball-results-louisiana",
+            "source": "SuaraGarut.ID",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6H150XGZvgLgZhzqSBOqcNtvhadpWIpbHryJZpEDTbaxJLHY01-RsHALlKng",
+            "og_title": "Powerball Posts Dec 7 2026 Results in Louisiana",
+            "og_desc": "The Dec. 7, 2026, Powerball drawing produced numbers 03-06-19-60-69, with Powerball 19 and Power Play 3. Prize claims follow state procedures.",
+            "og_image": "https://cdn.suaragarut.id/media/images/2026/12/GsIsBKPywW.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
             "ok": true
           }
         ],
@@ -305,144 +353,294 @@
         "color": "#9aa4b2",
         "reason": "حجم بحث أقل من 10000",
         "publishable": false,
-        "card": "cards/world-2026-12-12-drones.png"
+        "card": "cards/world-2026-12-12-louisiana-lottery.png"
       },
       {
-        "title": "mackenzie scott",
+        "title": "bloomberg",
         "traffic": "100+",
         "traffic_num": 100,
-        "published": "Fri, 11 Dec 2026 23:40:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsxC0xAh_JQR-w-LW-3p7jyoAywGEqxWrzLOBc1m4VV_aqH9WImc6TB0AhDHc",
+        "published": "Sat, 12 Dec 2026 00:10:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQX5gxfVnzPWharZg93jVbs1i6NtTEXXLGYhD6DR1o5fOoIG6rdss13pSPS3CA",
+        "image_source": "Bloomberg",
+        "news": [
+          {
+            "title": "OpenAI Misses Product Revenue Goal by 42%, Report Says",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+            "source": "Bloomberg",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQX5gxfVnzPWharZg93jVbs1i6NtTEXXLGYhD6DR1o5fOoIG6rdss13pSPS3CA",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "Exclusive | OpenAI Financials Show Just How Much It Has Riding on New Model Launches",
+            "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+            "source": "WSJ",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgmegLSykZSZfztfPqYUBdlIxiyK3nB4Hr0bKvkWx6ZLAB2dvokxhtBvggzSk",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "MSFT Stock Has the Most at Stake as OpenAI’s Sales Stall. Sam Altman Warned ‘Someone Is Going to Lose a Phenomenal Amount of Money’ on AI.",
+            "url": "https://finance.yahoo.com/technology/ai/articles/msft-stock-most-stake-openai-213655804.html",
+            "source": "Yahoo Finance",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5SPnsuKav12S5ZxAtd2ZzhJAqb0psyRk_9c0535wYIrBvreDKG8kkU8QvspA",
+            "og_title": "MSFT Stock Has the Most at Stake as OpenAI’s Sales Stall. Sam Altman Warned ‘Someone Is Going to Lose a Phenomenal Amount of Money’ on AI.",
+            "og_desc": "Altman warned that investors were overexcited about AI, and OpenAI's stalled revenue now puts Microsoft stock at risk, though Anthropic gives it a backup.",
+            "og_image": "https://s.yimg.com/lo/mysterio/api/7f28e36d26d8f2f67aead6895973c0105c80cd5e739a721f8bc967cdf36cbd44/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbarchart_com_477%2Fb631a54593e7893faf796763c784e6be.jpg",
+            "ok": true
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "اقتصاد",
+        "icon": "💰",
+        "color": "#f5c542",
+        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+        "publishable": false,
+        "card": "cards/world-2026-12-12-bloomberg.png"
+      },
+      {
+        "title": "brisbane bullets",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "published": "Sat, 12 Dec 2026 00:10:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTAQMRWxRrZh7JamHVHjSeEKKFfG-h_9ulrBdlzG13uoiq00tC_DOgfgK8Zlzo",
+        "image_source": "Brisbane Bullets",
+        "news": [
+          {
+            "title": "Bullets Making Their Mark in NBL27",
+            "url": "https://www.brisbanebullets.com.au/news/bullets-making-their-mark-in-nbl27",
+            "source": "Brisbane Bullets",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTAQMRWxRrZh7JamHVHjSeEKKFfG-h_9ulrBdlzG13uoiq00tC_DOgfgK8Zlzo",
+            "og_title": "Bullets Making Their Mark in NBL27  | Brisbane Bullets",
+            "og_desc": "",
+            "og_image": "https://cdn.prod.website-files.com/689d9f0eb872f6d310a11d8f/6b1b6b1012d6d4018cf31c94_Nate.png",
+            "ok": true
+          },
+          {
+            "title": "Preview | R12 Away v Cairns",
+            "url": "https://www.brisbanebullets.com.au/news/preview-r12-away-v-cairns",
+            "source": "Brisbane Bullets",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBscNTDL_YfWrJ2ZPKZ3LXUYT3EnMWlaG8rf6I4KUKijeuybj1vtJELYKDBNs",
+            "og_title": "Preview | R12 Away v Cairns | Brisbane Bullets",
+            "og_desc": "The Brisbane Bullets remain away from home this Saturday for a lone game of Round 12 against the Cairns Taipans.",
+            "og_image": "https://cdn.prod.website-files.com/689d9f0eb872f6d310a11d8f/6b1b925456130b78577fd80c_Max%20Mackinnon%203.jpg",
+            "ok": true
+          },
+          {
+            "title": "Taipans vs Bullets Prediction & Tips: NBL27 Round 12",
+            "url": "https://www.beforeyoubet.com.au/taipans-vs-bullets-prediction-tips-nbl27-round-12",
+            "source": "Before You Bet",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaGb6Tg1ppJqEEaYBEf_KAzK-e8RKuzSDtWPikmhKesaLwNkDyOTRMTUnKiNo",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "رياضة",
+        "icon": "⚽",
+        "color": "#3ddc97",
+        "reason": "حجم بحث أقل من 10000",
+        "publishable": false,
+        "card": "cards/world-2026-12-12-brisbane-bullets.png"
+      },
+      {
+        "title": "reed sheppard",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "published": "Sat, 12 Dec 2026 00:10:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbjzGR1uWwzwTDov0sciD9GnhivYY3eDiM_l2FLN66il0ep5hOOOMGghlvBjQ",
+        "image_source": "The New York Times",
+        "news": [
+          {
+            "title": "Rockets should avoid repeating history and prioritize their young core at trade deadline",
+            "url": "https://www.nytimes.com/athletic/7850962/2026/12/11/houston-rockets-nba-trade-durant-sengun-thompson/",
+            "source": "The New York Times",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbjzGR1uWwzwTDov0sciD9GnhivYY3eDiM_l2FLN66il0ep5hOOOMGghlvBjQ",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "Why Tyler Herro Could Be A Rockets Trade Target",
+            "url": "https://sports.yahoo.com/nba/articles/why-tyler-herro-could-rockets-221431340.html",
+            "source": "Yahoo Sports",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAMdh6yeT2yghSs6P0VIE5X5McdDLWU614AsA_Nr6mXmWVwk49TzBtO5V93tY",
+            "og_title": "Why Tyler Herro Could Be A Rockets Trade Target",
+            "og_desc": "The Houston Rockets could make improvements without changing the core, and the Milwaukee Bucks guard might make sense off the bench",
+            "og_image": "https://s.yimg.com/lo/mysterio/api/6978036a25b0d88912436f2b92fb3b8c0bd6ebc75a2c331b8274d504e850c610/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhouston_rockets_on_si_articles_204%2F79feb7022ae85a27cec76ec73b6d143e.jpg_up.jpg",
+            "ok": true
+          },
+          {
+            "title": "Should the Rockets Trade Their 2027 Lottery Picks?",
+            "url": "https://www.si.com/nba/rockets/onsi/should-the-rockets-trade-their-2027-lottery-picks-01m965f20qjf",
+            "source": "Sports Illustrated",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5LtWLy53mpbhHqLUlEkfaiwOqwzTJxpSnsPJJWpGbsjlWZ5Klvfgt36xEKIk",
+            "og_title": "Should the Rockets Trade Their 2027 Lottery Picks?",
+            "og_desc": "With a starting lineup featuring Kevin Durant, Alperen Sengun, Amen Thompson, Jabari Smith Jr., and Fred VanVleet, the Houston Rockets, now at 17-5, have establ",
+            "og_image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_101,w_3146,h_1769/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/inside_the_rockets/01m965gzp0n2rea732n2.jpg",
+            "ok": true
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "عام",
+        "icon": "🌐",
+        "color": "#9aa4b2",
+        "reason": "حجم بحث أقل من 10000",
+        "publishable": false,
+        "card": "cards/world-2026-12-12-reed-sheppard.png"
+      },
+      {
+        "title": "rklb stock",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "published": "Sat, 12 Dec 2026 00:10:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTEGMjO9fiiI8ARa8FMA6xgqBYl96lq2DX9BFc90dzEKAZBMZXN2M3LYQxjBcs",
         "image_source": "Yahoo Finance",
         "news": [
           {
-            "title": "MacKenzie Scott Vowed to Give ‘Until the Safe Is Empty’ as She Divorced Jeff Bezos. $26 Billion Later She Still Has $27 Billion. Here’s What Her Pace Would Have Done to a 67-Year-Old’s $1 Million",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/mackenzie-scott-vowed-until-safe-024700497.html",
+            "title": "Rocket Lab Is Down 51% in Six Months Even as It Lands a New Missile Defense Mission. What Will It Take to Get RKLB Stock Back to $100?",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-down-51-six-141954434.html",
             "source": "Yahoo Finance",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsxC0xAh_JQR-w-LW-3p7jyoAywGEqxWrzLOBc1m4VV_aqH9WImc6TB0AhDHc",
-            "og_title": "MacKenzie Scott Vowed to Give ‘Until the Safe Is Empty’ as She Divorced Jeff Bezos. $26 Billion Later She Still Has $27 Billion. Here’s What Her Pace Would Have Done to a 67-Year-Old’s $1 Million",
-            "og_desc": "MacKenzie Scott has given $26 billion since her 2019 divorce and Forbes still puts her fortune near $27 billion. Her pace, tried on a retiree’s $1 million from 2019 and from 2000.",
-            "og_image": "https://s.yimg.com/lo/mysterio/api/f75aca8901d3a5c3d38c4614b4c68ab5f4137f4a31f635e6a1751137f6682493/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F1a76cbf52e6e690b7a6cb5ed0c862721.jpg",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTEGMjO9fiiI8ARa8FMA6xgqBYl96lq2DX9BFc90dzEKAZBMZXN2M3LYQxjBcs",
+            "og_title": "Rocket Lab Is Down 51% in Six Months Even as It Lands a New Missile Defense Mission. What Will It Take to Get RKLB Stock Back to $100?",
+            "og_desc": "Rocket Lab keeps winning missile defense and satellite contracts, yet its shares keep sliding. Between an $8 billion Iridium bet and a Neutron rocket still waiting to fly, one gatekeeper may decide whether the rebound ever arrives.",
+            "og_image": "https://s.yimg.com/lo/mysterio/api/95a06dc7a97c58378076f042784ff6125247f65e6fa13bbe88a8e99201b1d2d2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2F1254275252e4e4cfeef7832991102f51.jpg",
             "ok": true
           },
           {
-            "title": "In 2019, MacKenzie Scott Pledged to Give Away Most of Her Fortune. 7 Years Later, She Has Donated More Than $26 Billion and Is Still Worth More Than $27 Billion",
-            "url": "https://graziamagazine.com/us/articles/in-2019-mackenzie-scott-pledged-to-give-away-most-of-her-fortune-25497-c1/",
-            "source": "Grazia",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTm_YlWCDV1yuBAkBc28bRXdA9c5OERR6As3TteE3Tg43HWfwVtGGd4nVQzTBw",
-            "og_title": "In 2019, MacKenzie Scott Pledged to Give Away Most of Her Fortune. 7 Years Later, She Has Donated More Than $26 Billion and Is Still Worth More Than $27 Billion",
-            "og_desc": "MacKenzie Scott pledged in 2019 to give away most of her wealth. She has now donated more than $26 billion, yet Forbes still puts her fortune above $27 billion.",
-            "og_image": "https://graziamagazine.com/us/wp-content/uploads/sites/15/2026/12/shutterstock_editorial_9449038br-scaled-e1796983995651.jpg",
-            "ok": true
+            "title": "Rocket Lab vs. CoreWeave: One Growth Stock Is Worth the Premium, the Other Can Wait, Says Investor",
+            "url": "https://www.tipranks.com/news/article/rocket-lab-vs-coreweave-one-growth-stock-is-worth-the-premium-the-other-can-wait-says-investor",
+            "source": "TipRanks",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQO7z-dN2CleBazI4vCtCU8vjAmti2niaFI43goIaF7B7wUVsZKJJkvGqXaG3o",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
           },
           {
-            "title": "The Amazon fortune funding what Trump defunded",
-            "url": "https://www.bostonglobe.com/2026/12/07/opinion/amazon-bezos-scott-donation-nonprofits/",
-            "source": "The Boston Globe",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6MKezCF9tZx0cphymL7NfoWyy22qlHvv0hOHCu3JsEVU8RW0AfRCpE-u0w2g",
-            "og_title": "The Amazon fortune funding what Trump defunded - The Boston Globe",
-            "og_desc": "MacKenzie Scott’s giving kept groups serving people of color afloat this year. That's a lot of power for one billionaire to hold.",
-            "og_image": "https://bostonglobe-prod.cdn.arcpublishing.com/resizer/v2/EMEZZUQY5GROUMO3NT3334PBDU.jpg?auth=d252264c04660cf7e74d226f42297a243736c46f3c05b5caf1f63b73f4b12cfe&width=1440",
+            "title": "New Rocket Lab Price Target as Bullish Reversal Pattern Develops",
+            "url": "https://pro.thestreet.com/trade-ideas/new-rocket-lab-price-target-as-bullish-reversal-pattern-develops",
+            "source": "RealMoney Pro",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPGpRBvVZ3x3xNZ54k8OQY34lJOcukRjQ7v8eEyz_Efkw7T-O07G9TFQr_hl4",
+            "og_title": "New Rocket Lab Price Target as Bullish Reversal Pattern Develops",
+            "og_desc": "As we initiate a new RKLB target, here’s our portfolio trading plan for Friday.",
+            "og_image": "https://wp.thestreetpro.com/wp-content/uploads/2026/10/10-22-26-RKLB-shutterstock_2668120795.jpg",
             "ok": true
           }
         ],
         "geos": [
           "US"
         ],
-        "category": "عام",
-        "icon": "🌐",
-        "color": "#9aa4b2",
+        "category": "اقتصاد",
+        "icon": "💰",
+        "color": "#f5c542",
         "reason": "حجم بحث أقل من 10000",
         "publishable": false,
-        "card": "cards/world-2026-12-12-mackenzie-scott.png"
+        "card": "cards/world-2026-12-12-rklb-stock.png"
       },
       {
-        "title": "psv",
+        "title": "cohr stock",
         "traffic": "100+",
         "traffic_num": 100,
-        "published": "Fri, 11 Dec 2026 23:40:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBVb-SJLn_rWWt1yt-EuJq-Ab2SlT3zPrqNL50ydCp5G22pyrGeM1tUFEU6bU",
-        "image_source": "NU",
+        "published": "Sat, 12 Dec 2026 00:10:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQuRbtkJa7lM_ukE-bALZyGuEkl-1Zle28Gz5qN75fdojxuY8LhVOzp3aWDUBk",
+        "image_source": "Yahoo Finance",
         "news": [
           {
-            "title": "Transferupdates | PSV en De Bruyne hebben nog geen mondeling akkoord",
-            "url": "https://www.nu.nl/voetbal/6416303/transferupdates-psv-en-de-bruyne-hebben-nog-geen-mondeling-akkoord.html",
-            "source": "NU",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBVb-SJLn_rWWt1yt-EuJq-Ab2SlT3zPrqNL50ydCp5G22pyrGeM1tUFEU6bU",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "PSV hoopt op mooi kerstcadeau en wil komst Kevin De Bruyne (35) voor de feestdagen afronden",
-            "url": "https://www.telegraaf.nl/sport/voetbal/psv-hoopt-op-mooi-kerstcadeau-en-wil-komst-kevin-de-bruyne-35-voor-de-feestdagen-afronden/166025239.html",
-            "source": "De Telegraaf",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCk5II4imXLiR2-QgLusiIEQBS5u0DJC4ePLPoKxWg3ptjAWwYdhUrJRMNY7g",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "Alleen de clubs nog: 'Kevin De Bruyne geeft zijn jawoord aan PSV'",
-            "url": "https://www.voetbalzone.nl/nieuws/alleen-de-clubs-nog-kevin-de-bruyne-geeft-zijn-jawoord-aan-psv/blt9280fb158f2cb7d8",
-            "source": "Voetbalzone",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQaZsp2j_moRIOxawJRm8dHJucHf3bIGSqlLtjcZ3sgXVGrvvFrRAaojjkH2aQ",
-            "og_title": "Alleen de clubs nog: 'Kevin De Bruyne geeft zijn jawoord aan PSV' | Voetbalzone",
-            "og_desc": "Kevin De Bruyne is op weg naar PSV, zo meldt de doorgaans betrouwbare transferjournalist Matteo Moretto vrijdagmiddag.",
-            "og_image": "https://assets.voetbalzone.nl/images/v3/imago-sport-1086942087/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DIMZVHIYA====/imago-image.jpeg",
+            "title": "Coherent (COHR) After Record Datacenter Revenue And Margin Goals Still Looks Undervalued",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/coherent-cohr-record-datacenter-revenue-151135105.html",
+            "source": "Yahoo Finance",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQuRbtkJa7lM_ukE-bALZyGuEkl-1Zle28Gz5qN75fdojxuY8LhVOzp3aWDUBk",
+            "og_title": "Coherent (COHR) After Record Datacenter Revenue And Margin Goals Still Looks Undervalued",
+            "og_desc": "Coherent (COHR) is back in focus after a cluster of AI driven wins, including record Datacenter & Communications revenue, higher margin targets supported by doubled indium phosphide output, and a tidy reshuffle in its finance leadership. Recent moves in Coherent’s share price reflect that push and pull. The stock has a 1-day share price return of 4.45% even though the 7-day share price return declined 7.63%. At the same time, the year-to-date share price return of 23.89% and a very large...",
+            "og_image": "https://s.yimg.com/lo/mysterio/api/8628503fdc08ecf2c2e513a21d7e8e1df2ca41618d1df5bc32cfba59c318c34d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F32728696aafab22711ec519c68248313.jpg",
             "ok": true
+          },
+          {
+            "title": "This AI Infrastructure Bottleneck Will Get Bigger in 2027. 1 Stock to Buy Hand Over Fist Before It Skyrockets (Hint: It’s Not Micron or Sandisk)",
+            "url": "https://www.fool.com/investing/2026/12/11/this-ai-infrastructure-bottleneck-will-get-bigger-in-2027-1-stock-to-buy-hand-over-fist-before-it-skyrockets-hint-it-s-not-micron-or-sandisk/",
+            "source": "The Motley Fool",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6zbQImLPx10PIbqFS5ikFYpktDdRxH9P_YaeTGrK3rM_uWlzSRK6N2lDUgWo",
+            "og_title": "This AI Infrastructure Bottleneck Will Get Bigger in 2027. 1 Stock to Buy Hand Over Fist Before It Skyrockets (Hint: It’s Not Micron or Sandisk) | The Motley Fool",
+            "og_desc": "Coherent is benefiting from a lucrative AI opportunity, which will send its shares soaring over the next year and a half.",
+            "og_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fa24780014af854721fe1e3060ca3c33ee5dceb09-2168x1382.jpg&w=1200&op=resize",
+            "ok": true
+          },
+          {
+            "title": "Coherent: Why I'm More Bullish Than Ever Entering 2027 (NYSE:COHR)",
+            "url": "https://seekingalpha.com/article/4977217-coherent-why-im-more-bullish-than-ever-entering-2027",
+            "source": "Seeking Alpha",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRrpjwyTLnwTOYkHFLxFv1Yzzd7sVIMYhao85KQ7Od2aet1AGwRbxvPyd9l97I",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
           }
         ],
         "geos": [
           "US"
         ],
-        "category": "عام",
-        "icon": "🌐",
-        "color": "#9aa4b2",
-        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+        "category": "اقتصاد",
+        "icon": "💰",
+        "color": "#f5c542",
+        "reason": "حجم بحث أقل من 10000",
         "publishable": false,
-        "card": "cards/world-2026-12-12-psv.png"
+        "card": "cards/world-2026-12-12-cohr-stock.png"
       },
       {
-        "title": "james wiseman",
+        "title": "porto",
         "traffic": "100+",
         "traffic_num": 100,
-        "published": "Fri, 11 Dec 2026 23:40:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYx5w5uNlPlze2uxJw_he8gniNDRzLOvqKKfL1WKFyCpF6UyCapnmU4UgEoe8",
-        "image_source": "5x5 | Royce Webb",
+        "published": "Sat, 12 Dec 2026 00:10:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2bKKmP7gngDK0ystfqxtIbL6Rh3nN2h6FX58ZY1cus5SwJGQIxGvJlTPO_pk",
+        "image_source": "A Bola",
         "news": [
           {
-            "title": "The Knicks Are Giving Minutes to the Worst Player Advanced Stats Have Ever Measured",
-            "url": "https://www.roycewebb.com/p/james-wiseman-is-the-worst-nba-player",
-            "source": "5x5 | Royce Webb",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYx5w5uNlPlze2uxJw_he8gniNDRzLOvqKKfL1WKFyCpF6UyCapnmU4UgEoe8",
-            "og_title": "The Knicks Are Giving Minutes to the Worst Player Advanced Stats Have Ever Measured",
-            "og_desc": "The numbers and film suggest James Wiseman might be the worst player of all time",
-            "og_image": "https://substackcdn.com/image/fetch/$s_!oTDt!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff2652a31-0890-4c5d-b187-837383162fa2_3718x2395.jpeg",
+            "title": "FC Porto e Benfica ultrapassam Sporting no 'ranking' da UEFA",
+            "url": "https://www.abola.pt/noticias/fc-porto-e-benfica-ultrapassam-sporting-no-ranking-da-uefa-2026121117552085068",
+            "source": "A Bola",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2bKKmP7gngDK0ystfqxtIbL6Rh3nN2h6FX58ZY1cus5SwJGQIxGvJlTPO_pk",
+            "og_title": "FC Porto e Benfica ultrapassam Sporting no 'ranking' da UEFA",
+            "og_desc": "Vitórias de dragões e águias, mais os pontos de bónus para o Benfica, alteram classificação",
+            "og_image": "https://sportal365images.com/process/smp-images-production/abola.pt/23112026/db3eda0d-3962-4a36-8b52-1abc8e2f9c37.jpg?operations=crop(0:72:4242:2458),autocrop(1200:630)",
             "ok": true
           },
           {
-            "title": "James Wiseman’s Knicks Future May Be Beyond Any Saving Now",
-            "url": "https://www.si.com/nba/knicks/onsi/james-wiseman-knicks-future-likely-beyond-any-saving-now-01m9fz511y5g",
-            "source": "Sports Illustrated",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvp6HsbyxZtU8jYYjzQTrWSbk4CvdWEYi96z-e9HyATC8KjcPOpK0zlKOa5qQ",
-            "og_title": "James Wiseman’s Knicks Future May Be Beyond Any Saving Now",
-            "og_desc": "During the preseason, it seemed inevitable James Wiseman would make the New York Knicks’ roster. New York was/is desperate for size, and Wiseman’s, coupled with",
-            "og_image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_212,w_3840,h_2160/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_knicks/01m9ggshzs5mmgm7qq6y.jpg",
+            "title": "Portugal ajuda a destronar Inglaterra e anima luta por vaga extra na Champions",
+            "url": "https://sapo.pt/artigo/portugal-ajuda-a-destronar-inglaterra-e-anima-luta-por-vaga-extra-na-champions-6b1a7ec5cbea75d6ed24757c",
+            "source": "SAPO",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCSrpaFWG14jtMKGyziQX7-AkoKHRCFIlXsHIgtgIUhN8wYphQwdbt9hPLt0I",
+            "og_title": "Portugal ajuda a destronar Inglaterra e anima luta por vaga extra na Champions",
+            "og_desc": "FC Porto ajudou as contas lusas no ranking",
+            "og_image": "https://sportal365images.com/process/smp-images-production/abola.pt/09122026/c5e7e6c4-f01f-47a1-a1f0-c647e9df8f79.jpg?operations=crop(0:364:3495:2330),fit(960:)",
             "ok": true
           },
           {
-            "title": "Warriors' James Wiseman disaster takes another hit with brutal all-time verdict",
-            "url": "https://bluemanhoop.com/warriors-james-wiseman-disaster-takes-another-hit-with-brutal-all-time-verdict",
-            "source": "Blue Man Hoop",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQafQaq84M5R6gyy369cQxQYAium1Ir43kZWMOGxoGG29BVzoNl8dii0bPRCiY",
-            "og_title": "Warriors' James Wiseman disaster takes another hit with brutal all-time verdict",
-            "og_desc": "Former Golden State Warriors center James Wiseman hasn't quite found his groove at the New York Knicks, and it's led to a brutal all-time assessment of the form",
-            "og_image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_521,y_67,w_2841,h_1598/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/41/01m9eq6wfhv9dwj9a0cd.jpg",
+            "title": "Ranking UEFA: Portugal cai para 4.º no ranking da época... à frente de Inglaterra",
+            "url": "https://www.record.pt/internacional/detalhe/ranking-uefa-portugal-cai-para-4-no-ranking-da-epoca-a-frente-de-inglaterra",
+            "source": "Record",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOWzydBRpCSFdJiNwFiT03_4pKFoUc9X8840s-M90qRFSLxduusJB01lfv-uk",
+            "og_title": "Ranking UEFA: Portugal cai para 4.º no ranking da época... à frente de Inglaterra",
+            "og_desc": "Duas derrotas e uma vitória para as equipas lusas nos jogos de hoje",
+            "og_image": "https://cdn.record.pt/images/2026-12/img_1200x721uu2026-12-10-20-50-19-2480768.jpg",
             "ok": true
           }
         ],
@@ -454,57 +652,7 @@
         "color": "#3ddc97",
         "reason": "حجم بحث أقل من 10000",
         "publishable": false,
-        "card": "cards/world-2026-12-12-james-wiseman.png"
-      },
-      {
-        "title": "zack snyder",
-        "traffic": "100+",
-        "traffic_num": 100,
-        "published": "Fri, 11 Dec 2026 23:40:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT77VweDVn59MfThlWh-Zj7wI-0ReZ5V-FxSgqLwErqTuyH1sb4KjH1h9Pokfk",
-        "image_source": "IMDb",
-        "news": [
-          {
-            "title": "Zack Snyder Made His Directorial Debut With A Horror Movie Written By James Gunn",
-            "url": "https://www.imdb.com/news/ni66146708/?ref_=nmnw_art_perm",
-            "source": "IMDb",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT77VweDVn59MfThlWh-Zj7wI-0ReZ5V-FxSgqLwErqTuyH1sb4KjH1h9Pokfk",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false
-          },
-          {
-            "title": "Zack Snyder Made His Directorial Debut With A Horror Movie Written By James Gunn",
-            "url": "https://www.slashfilm.com/2335945/zack-snyder-directorial-debut-horror-movie-james-gunn-dawn-of-the-dead/",
-            "source": "SlashFilm",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrHAuy-yc2BCmARLI-7m9uSzU7gDNWKFINqSezqKswhO_KxQL1BJPXwnZH-3k",
-            "og_title": "Zack Snyder Made His Directorial Debut With A Horror Movie Written By James Gunn - SlashFilm",
-            "og_desc": "Zack Snyder kicked off his filmmaking career by directing this James Gunn-written 2000s horror remake, which many folks still consider his best movie.",
-            "og_image": "https://www.slashfilm.com/img/gallery/zack-snyder-made-his-directorial-debut-with-a-horror-movie-written-by-james-gunn/l-intro-1796394890.jpg",
-            "ok": true
-          },
-          {
-            "title": "Man of Steel's Christina Wren Posts 'If You Know You Know' And Snyder Fans Flood The Comments",
-            "url": "https://cosmicbook.news/christina-wren-snyderverse",
-            "source": "Cosmic Book News",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLU5dY1QCYuvN0-xrJPtkNpDcPGWFTNXlL6Vvk6mayhjsbObXXI4oiA_m-Qpw",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "طقس",
-        "icon": "🌤️",
-        "color": "#7fd8ff",
-        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
-        "publishable": false,
-        "card": "cards/world-2026-12-12-zack-snyder.png"
+        "card": "cards/world-2026-12-12-porto.png"
       }
     ]
   },
@@ -514,185 +662,45 @@
     "name_en": "Egypt",
     "lang": "ar",
     "flag": "🇪🇬",
-    "generated_at": "2026-12-12T08:02:24.424857+00:00",
+    "generated_at": "2026-12-12T08:31:29.964558+00:00",
     "day": "2026-12-12",
     "trends": [
-      {
-        "title": "منخفض جوي",
-        "traffic": "5000+",
-        "traffic_num": 5000,
-        "published": "Fri, 11 Dec 2026 19:40:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPwq0-wKaANsHZOylBs5-1D0G4LOJJORGInLHaprReeBpEzJXU9ofwBI7Nxj4",
-        "image_source": "العربية",
-        "news": [
-          {
-            "title": "تحذير من الأرصاد بشأن طقس الأسبوع المقبل بمصر.. منخفض جوي يضرب البلاد",
-            "url": "https://www.alarabiya.net/arab-and-world/egypt/2026/12/11/%D8%A8%D8%B9%D8%AF-%D9%85%D9%88%D8%AC%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D9%82%D9%84%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9-%D9%85%D9%86%D8%AE%D9%81%D8%B6-%D8%AC%D9%88%D9%8A-%D9%8A%D8%B6%D8%B1%D8%A8-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%A7%D8%B3%D8%A8%D9%88%D8%B9-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84",
-            "source": "العربية",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPwq0-wKaANsHZOylBs5-1D0G4LOJJORGInLHaprReeBpEzJXU9ofwBI7Nxj4",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "«هدوء ما قبل العاصفة».. الأرصاد تكشف تفاصيل حالة الطقس وموعد المنخفض الجوى القادم",
-            "url": "https://www.almasryalyoum.com/news/details/4435350",
-            "source": "المصري اليوم",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSim4ysccqkxOTGW1bC-fxQO85Q7NB5sepPfCNf-5v2i5HfPHqeRErrMipdb6I",
-            "og_title": "«هدوء ما قبل العاصفة».. الأرصاد تكشف تفاصيل حالة الطقس وموعد المنخفض الجوى القادم | المصري اليوم",
-            "og_desc": "الطقس غدا السبت 12 ديسمبر 2026.. توقعت الهيئة العامة للأرصاد الجوية استمرار التحسن في حالة الطقس على جميع المحافظات، وارتفاع درجات الحرارة بقيم تصل إلى 4 درجات مقارنة بالأيام...",
-            "og_image": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/11/2163709.webp",
-            "ok": true
-          },
-          {
-            "title": "منخفض جوي قطبي جديد يضرب البلاد| الأرصاد تحذر من عودة الموجة الباردة الأسبوع المقبل",
-            "url": "https://gate.ahram.org.eg/News/6030929.aspx",
-            "source": "بوابة الأهرام",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsENmauTowi5RuzVyloe6mz3k9CCtm19B2DbvrvSBI5SUESvvmdlnouzOfugA",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          }
-        ],
-        "category": "شخصية",
-        "icon": "👤",
-        "color": "#ffd166",
-        "reason": "شخصية بأقل من مصدرين",
-        "publishable": false,
-        "card": "cards/eg-2026-12-12-منخفض-جوي.png"
-      },
-      {
-        "title": "إسرائيل",
-        "traffic": "2000+",
-        "traffic_num": 2000,
-        "published": "Fri, 11 Dec 2026 19:30:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT39ny1gVgMaPekF0QoEpaSp8EsfecZ5e67Fq2dK3V0FP3MYtmCTWo7yhIbFjs",
-        "image_source": "BBC",
-        "news": [
-          {
-            "title": "تحليل: بعد إزاحته عن السلطة وانتقاله إلى المعارضة، نتنياهو يخطط للعودة إلى الحكم",
-            "url": "https://www.bbc.com/arabic/articles/cvrlgwgeg21po",
-            "source": "BBC",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT39ny1gVgMaPekF0QoEpaSp8EsfecZ5e67Fq2dK3V0FP3MYtmCTWo7yhIbFjs",
-            "og_title": "تحليل: بعد إزاحته عن السلطة وانتقاله إلى المعارضة، نتنياهو يخطط للعودة إلى الحكم - BBC News عربي",
-            "og_desc": "بعد عقود في السياسة، لا يزال شعار \"لا نستقيل، بل نقاتل\" يجسّد عقلية نتنياهو السياسية، كما تكتب كبيرة المراسلين الدوليين في بي بي سي.",
-            "og_image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/193b/live/34c77f60-f559-11f1-a3b0-edb0cfb0b68a.jpg",
-            "ok": true
-          },
-          {
-            "title": "رحيل نتنياهو ووصول إيزنكوت.. ما الذي سيتغير في غزة؟",
-            "url": "https://arabic.cnn.com/middle-east/video/2026/12/12/v206950-what-israels-new-prime-minister-means-for-gaza-pkg",
-            "source": "CNN Arabic",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEaXaE1q09CH7ta2eSOuOA93Uz0Tn1G5_s-b6xx_-eYHf52qNOlbwFhWwWvLM",
-            "og_title": "رحيل نتنياهو ووصول إيزنكوت.. ما الذي سيتغير في غزة؟ | CNN Arabic | CNN",
-            "og_desc": "",
-            "og_image": "https://media.cnn.com/api/v1/images/stellar/prod/cnnarabic-2026-12-12-images-352534.jpg?c=16x9&q=w_800,c_fill",
-            "ok": true
-          },
-          {
-            "title": "الحكومة الإسرائيلية الـ38.. ماذا نعرف عن أبرز الوزراء ومواقفهم؟",
-            "url": "https://www.ajnet.me/news/2026/12/11/%D9%85%D9%86-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A5%D9%84%D9%89-%D8%BA%D9%88%D9%84%D8%A7%D9%86-%D9%85%D9%86-%D9%87%D9%85-%D8%A3%D8%A8%D8%B1%D8%B2-%D9%88%D8%AC%D9%88%D9%87",
-            "source": "الجزيرة نت",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS37SONOc181FVjdLE_Gw3TV5hkUqedPbvCxHETH68iS9BMjXlnvRupYKoGPsg",
-            "og_title": "الحكومة الإسرائيلية الـ38.. ماذا نعرف عن أبرز الوزراء ومواقفهم؟",
-            "og_desc": "أدى غادي آيزنكوت مساء الخميس 10 ديسمبر/كانون الأول الجاري اليمين الدستورية أمام الكنيست، ليصبح رئيس الوزراء الـ15 في إسرائيل خلفا لبنيامين نتنياهو.",
-            "og_image": "https://www.ajnet.me/wp-content/uploads/2026/12/PIc-9988750-1796941168.jpg?resize=1920%2C1440",
-            "ok": true
-          }
-        ],
-        "category": "شخصية",
-        "icon": "👤",
-        "color": "#ffd166",
-        "reason": "شخصية لا يرد اسمها في مصدرين",
-        "publishable": false,
-        "card": "cards/eg-2026-12-12-إسرائيل.png"
-      },
-      {
-        "title": "2",
-        "traffic": "1000+",
-        "traffic_num": 1000,
-        "published": "Fri, 11 Dec 2026 23:40:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCQVRXjpdFCiOdrPRuScWPeFtqDEed7FDLKJ6mEbZcfme4fqLflFbMXniTNLM",
-        "image_source": "BBC",
-        "news": [
-          {
-            "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-            "url": "https://www.bbc.com/news/articles/cq4gnd3v81dro",
-            "source": "BBC",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCQVRXjpdFCiOdrPRuScWPeFtqDEed7FDLKJ6mEbZcfme4fqLflFbMXniTNLM",
-            "og_title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-            "og_desc": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
-            "og_image": "https://ichef.bbci.co.uk/news/1024/branded_news/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg",
-            "ok": true
-          },
-          {
-            "title": "1 dead and another injured in ‘targeted attack’ on Milwaukee mosque. Here’s what we know",
-            "url": "https://www.cnn.com/2026/12/12/us/milwaukee-mosque-shooting-hnk",
-            "source": "CNN",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdM6WrSY64eI6bxs1EUiX7EdA5v3HNYHP_fyAZ6hqZYvtYGztLNkBLDLpKlZY",
-            "og_title": "1 dead and another injured in ‘targeted attack’ on Milwaukee mosque. Here’s what we know | CNN",
-            "og_desc": "",
-            "og_image": "https://media.cnn.com/api/v1/images/stellar/prod/c-ap26345802517789.jpg?c=16x9&q=w_800,c_fill",
-            "ok": true
-          },
-          {
-            "title": "Investigators probing white nationalist screed attributed to Milwaukee mosque shooter",
-            "url": "https://www.nbcnews.com/news/crime-courts/investigators-probing-white-nationalist-screed-attributed-milwaukee-mo-rcna614158",
-            "source": "NBC News",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQW8i-8ET2VEKxj3O00APTyqTJV79KJTzYNmie-hqhZkVehiafip7jtDDkOAps",
-            "og_title": "Investigators probing white nationalist screed attributed to Milwaukee mosque shooter",
-            "og_desc": "The police chief said a swastika emblem was recovered at the scene and called the incident “a targeted attack to the Muslim community.”",
-            "og_image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261211-milwaukee-islamic-shooting-ww-1500-fc514a.jpg",
-            "ok": true
-          }
-        ],
-        "category": "حوادث وقضايا",
-        "icon": "⛔",
-        "color": "#ff6b6b",
-        "reason": "ورد لفظ حسّاس: dead",
-        "publishable": false,
-        "card": "cards/eg-2026-12-12-2.png"
-      },
       {
         "title": "погода",
         "traffic": "1000+",
         "traffic_num": 1000,
         "published": "Fri, 11 Dec 2026 20:50:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVgF1SCoSPT8auvIunHphzwDTDYwSMCv9hlCA8rVhOl89i2Irc0axjDDCyd2w",
-        "image_source": "Vesty.co.il",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWqwoqoERv0uoSrIhoSqqMm-e_Di6Aev498KJlLmMu-lUsI1A962i5BzxhgJA",
+        "image_source": "ФОНТАНКА.ру",
         "news": [
           {
-            "title": "Прогноз погоды в Израиле на неделю: дожди и снег - с передышками",
-            "url": "https://www.vesty.co.il/main/article/skwomw9gmg",
-            "source": "Vesty.co.il",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVgF1SCoSPT8auvIunHphzwDTDYwSMCv9hlCA8rVhOl89i2Irc0axjDDCyd2w",
-            "og_title": "Прогноз погоды в Израиле на неделю: дожди и снег - с передышками",
-            "og_desc": "После идеальной для прогулок субботы в Израиль придет неделя с зимней - холодной и дождливой - погодой",
-            "og_image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/10/rJbwRAhDeXg/rJbwRAhDeXg_0_0_1280_720_0_large.jpg",
+            "title": "Снег, снег и снег. Что ждет петербуржцев в субботу",
+            "url": "https://www.fontanka.ru/2026/12/12/76828672/",
+            "source": "ФОНТАНКА.ру",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWqwoqoERv0uoSrIhoSqqMm-e_Di6Aev498KJlLmMu-lUsI1A962i5BzxhgJA",
+            "og_title": "Снег, снег и снег. Что ждет петербуржцев в субботу",
+            "og_desc": "Зима хозяйничает в Петербурге&nbsp;— город заметает снегом.",
+            "og_image": "https://www.fontanka.ru/html-to-img/og/0QyqmdC3ek8QBGpRvIE3TQ/article-id76828672-16x9.jpg?1797062083",
             "ok": true
           },
           {
-            "title": "Прогноз погоды в Израиле, 12.12.2026 Newsru.co.il",
-            "url": "https://www.newsru.co.il/israel/12dec2026/pogoda.html",
-            "source": "NEWSru.co.il",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1ThM9vtU43Pm2CqntaYIHSePllbW6j_arOTbwkdZ6wr0mE9ChKDXxh7go7DM",
-            "og_title": "Прогноз погоды в Израиле, 12.12.2026 Newsru.co.il",
-            "og_desc": "Согласно прогнозу метеослужбы Израиля, в субботу, 12 декабря, переменная облачность, температура немного повысится.",
-            "og_image": "https://images.newsru.co.il/l/239/67/2396788.jpg?cb=1797050040",
-            "ok": true
+            "title": "Снежные заносы и скользкие дороги: в Петербурге объявили штормовое предупреждение",
+            "url": "https://www.rosbalt.ru/news/2026-12-11/snezhnye-zanosy-i-skolzkie-dorogi-v-peterburge-ob-yavili-shtormovoe-preduprezhdenie-5756114",
+            "source": "rosbalt.ru",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTccu8kjhgDWOBubZBRyWMCsXMB0DAR4n1E46pg0Xw2iKzYvS_noumlOWZUESU",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false
           },
           {
-            "title": "Израиль ждет перемена погоды - где пройдут дожди 12 декабря",
-            "url": "https://cursorinfo.co.il/israel-news/izrail-zhdet-peremena-pogody-gde-projdut-dozhdi-12-dekabrya/",
-            "source": "Cursorinfo",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8IYGP6wAKFcsVZwlruHKSggfft8pdr0GU_5IerI786itIK4CII7QVV1qCNP0",
-            "og_title": "Израиль ждет перемена погоды - где пройдут дожди 12 декабря",
-            "og_desc": "В течение дня температура немного повысится, однако в отдельных районах страны сохраняется вероятность осадков.",
-            "og_image": "https://cursorinfo.co.il/wp-content/uploads/2024/12/IMG_9762.jpeg",
+            "title": "В Петербурге ждут снегопад и гололед",
+            "url": "https://pogoda.mail.ru/news/73438768/",
+            "source": "Погода Mail",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwQ9TqdYvpWg3221wZdIrV4IyIe4Hpbg3NsUUNd1AYPXdv_3hovZy_ZecabE0",
+            "og_title": "В Петербурге ждут снегопад и гололед",
+            "og_desc": "Об этом сообщили в пресс-службе МЧС.",
+            "og_image": "https://resizer.mail.ru/p/922cf773-8863-5fa7-a1a8-286bf94f081e/AQAGGrGewS1Bzau4MS_pL_MwgCwy-meo_UjrY3e5jcwcXexHnlStpbqNbCIgB9kFKTJdvbT6meRz0LYdtLfYaoRK0Wo.png",
             "ok": true
           }
         ],
@@ -704,43 +712,89 @@
         "card": "cards/eg-2026-12-12-погода.png"
       },
       {
+        "title": "سعر",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "published": "Sat, 12 Dec 2026 00:10:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7lECKmWZQUzkdyFJynAraIJIBo4BRjmR3vMPMJz6R9mxziFrcvZOReTpIV8g",
+        "image_source": "اليوم السابع",
+        "news": [
+          {
+            "title": "6 بنوك عند 54.19 جنيه للشراء.. تعرف على سعر الدولار قبل استئناف التعاملات",
+            "url": "https://www.youm7.com/story/2026/12/12/6-%D8%A8%D9%86%D9%88%D9%83-%D8%B9%D9%86%D8%AF-54-19-%D8%AC%D9%86%D9%8A%D9%87-%D9%84%D9%84%D8%B4%D8%B1%D8%A7%D8%A1-%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%B3%D8%B9%D8%B1/7651502",
+            "source": "اليوم السابع",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7lECKmWZQUzkdyFJynAraIJIBo4BRjmR3vMPMJz6R9mxziFrcvZOReTpIV8g",
+            "og_title": "6 بنوك عند 54.19 جنيه للشراء.. تعرف على سعر الدولار قبل استئناف التعاملات - اليوم السابع",
+            "og_desc": "استقر سعر الدولار أمام الجنيه المصري خلال تعاملات اليوم الجمعة 11 ديسمبر 2026، وسجل الدولار في البنك المركزي المصري 54.18 جنيه للشراء و54.32 جنيه للبيع..",
+            "og_image": "https://img.youm7.com/xlarge/202412220914451445.jpg",
+            "ok": true
+          },
+          {
+            "title": "تعرف على أسعار العملات اليوم الجمعة 11-12-2026 مقابل الجنيه",
+            "url": "https://almalnews.com/2153194/%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-11/",
+            "source": "جريدة المال",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4yNgA6Xtzp9y-tqR--8TEuNxhw9o0jwu2zc4V3E2aFd8s_CAXj-ditqsmswc",
+            "og_title": "تعرف على أسعار العملات اليوم الجمعة 11-12-2026 مقابل الجنيه - جريدة المال",
+            "og_desc": "أسعار العملات الأجنبية والعربية في البنك المركزي المصري اليوم الجمعة 11-12-2026، مع رصد أسعار الشراء والبيع لأبرز العملات.",
+            "og_image": "https://media.almalnews.com/2025/9/29234/large/العملات.jpg",
+            "ok": true
+          },
+          {
+            "title": "أعلي سعر دولار في البنوك الآن",
+            "url": "https://www.elbalad.news/7213847",
+            "source": "صدى البلد",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTy1njSYWZVHLyqi2So7_F0k1qfIscAQNquNWSgUnGzTulANu0Ujl4dDX0_GXk",
+            "og_title": "أعلي سعر دولار في البنوك الآن",
+            "og_desc": "أظهرت تعاملات أكبر دولار في البنوك المصرية؛ استقرارًا وذلك مع أول تعاملات اليوم السبت 12-12-2026؛ وذلك لليوم الثاني علي التوالي منذ آخر يوم عمل في البنوك.",
+            "og_image": "https://media.elbalad.news/2026/6/large/6402101893998202606190216361636.jpg",
+            "ok": true
+          }
+        ],
+        "category": "اقتصاد",
+        "icon": "💰",
+        "color": "#f5c542",
+        "reason": "حجم بحث أقل من 2000",
+        "publishable": false,
+        "card": "cards/eg-2026-12-12-سعر.png"
+      },
+      {
         "title": "wetter",
         "traffic": "500+",
         "traffic_num": 500,
         "published": "Fri, 11 Dec 2026 21:50:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj569PSnmsIAZgqhcFOndNyE75qf5-RRSBUaPZo1JtVWL6GK4rE5L2MTJ1Mw8",
-        "image_source": "Joyn",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRH3h2813JZIB6wHi7XKG4Y0pFjjqzXhmMn2uKo6z1eWMUq8MKA33So116kQI",
+        "image_source": "T-Online",
         "news": [
           {
-            "title": "Schnee, Regen, Glatteis und schwere Sturmböen: So ungemütlich wird das dritte Adventswochenende",
-            "url": "https://newstime.joyn.de/themen/wetter/schnee-regen-und-sturm-statt-weihnachtszauber-ungemuetlicher-advent-bayern-wetter-231199",
-            "source": "Joyn",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj569PSnmsIAZgqhcFOndNyE75qf5-RRSBUaPZo1JtVWL6GK4rE5L2MTJ1Mw8",
-            "og_title": "Schnee, Regen, Glatteis und schwere Sturmböen: So ungemütlich wird das dritte Adventswochenende",
-            "og_desc": "Statt besinnlicher Winterstimmung erwartet Bayern am dritten Adventswochenende ein Mix aus Regen, Schnee und kräftigen Windböen. Regional droht sogar Glatteis. Am Sonntag sind örtlich schwere Sturmböen möglich.",
-            "og_image": "https://img.joyn.de/lido/images/2026/12/12/6e1b8722-e4ec-4b11-b1bd-d0a9fef007fc.jpg/profile:original.webp/%7B%22width%22%3A1200%2C%22rect%22%3A%7B%22x%22%3A0%2C%22y%22%3A107%2C%22width%22%3A2048%2C%22height%22%3A1152%7D%2C%22height%22%3A630%7D",
+            "title": "Winter in Deutschland: Wetter-Experte kündigt \"großen Schnee-Hammer\" an",
+            "url": "https://www.t-online.de/nachrichten/panorama/wetter/id_101570720/schnee-in-deutschland-wetter-experte-kuendigt-grossen-schnee-hammer-an.html",
+            "source": "T-Online",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRH3h2813JZIB6wHi7XKG4Y0pFjjqzXhmMn2uKo6z1eWMUq8MKA33So116kQI",
+            "og_title": "Winter in Deutschland: Wetter-Experte kündigt \"großen Schnee-Hammer\" an",
+            "og_desc": "In den Bergen ist schon viel Schnee gefallen. Jetzt sagt ein Wetterexperte auch andernorts teils beachtliche Neuschneemengen voraus. Einen Dämpfer gibt es für die Weihnachtsprognose.",
+            "og_image": "https://images.t-online.de/2026/12/hd2wFxtdNzjL/0x78:4240x2385/fit-in/1200x0/schneefaelle-fuehren-zu-staus-auf-den-strassen-wie-hier-im-erzgebirge-fuer-die-kommenden-tage-sind-markante-neuschneemengen-angekuendigt.jpg",
             "ok": true
           },
           {
-            "title": "Regen am verkaufsoffenen Sonntag in Leipzig - Vorerst kein Winterwetter",
-            "url": "https://www.lvz.de/lokales/leipzig/regen-am-verkaufsoffenen-sonntag-in-leipzig-vorerst-kein-winterwetter-CKQZUGZ6JFA4FFGAQJDAJI72Y4.html",
-            "source": "LVZ - Leipziger Volkszeitung",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGo-NVqPwzWjicKKtl6Ehk8XlbbHJHdBNcf0nqyfrpO_MMopfzFS9twvnjiws",
+            "title": "Schneeschauer im Osten, Regen im Westen – nachts Glätte möglich",
+            "url": "https://www.wetter.net/wetter-news/schneeschauer-im-osten-regen-im-westen-nachts-glaette-moeglich",
+            "source": "wetter.net",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_xNd3XGPAEtVI8gbnYh6hl66_ambK0SolOEEk_TzwqYDWRLZr_5T8bpkUPdw",
+            "og_title": "Schneeschauer im Osten, Regen im Westen – nachts Glätte möglich",
+            "og_desc": "Heute zeigt sich der Himmel wechselnd bis stark bewölkt. An den Alpen lassen die Schneefälle allmählich nach, während es in vielen anderen Regionen ...",
+            "og_image": "https://files.red.nc.qmet.de/images/2026/11/8ae594bc/8ae594bc5d8852db-w1200.jpg",
+            "ok": true
+          },
+          {
+            "title": "DWD zum Winterwetter: Wo es jetzt kräftig schneit – und wo es nass wird",
+            "url": "https://www.faz.net/aktuell/gesellschaft/dwd-zum-winterwetter-wo-es-jetzt-kraeftig-schneit-und-wo-es-nass-wird-accg-201761983.html",
+            "source": "FAZ",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRENwwRtRbSDvfkxQ6vY1rgt9UzGI8Dl7hR1xk4wlX5Y_VLQ8YHgAQQ9XOlXu4",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
             "ok": false,
             "error": "HTTPError"
-          },
-          {
-            "title": "So winterlich könnte Nürnbergs dritter Advent werden",
-            "url": "https://nuernberg.t-online.de/region/nuernberg/id_101571120/wetter-in-nuernberg-dwd-warnt-vor-glaette-schnee-moeglich.html",
-            "source": "t-online – Nürnberg",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFP7OM22_Om89vGrft_O69S4hbsUqftAElN77liEomvpOY-Q3kXOYh3RC6_BM",
-            "og_title": "So winterlich könnte Nürnbergs dritter Advent werden",
-            "og_desc": "Das dritte Adventswochenende könnte in Nürnberg zumindest zeitweise winterlich werden. Schon am Freitagmorgen warnt der Deutsche Wetterdienst vor rutschigen Straßen.",
-            "og_image": "https://images.t-online.de/2026/12/RXj66j9JYpYl/0x285:5472x3078/fit-in/1200x0/nuernberger-christkindlesmarkt-stand-von-unicef-im-schnee-auf-dem-weltbruehmten-weihnachtsmarkt-in-nuernberg-hat-es-am-sonntag-den-16-122018-viele-menschen-hingezogen-obwohl-es-kalt-war-und-es-stark-geschneit-hat-nuernberg-bayern-deutschland-christkindlesmarkt-nuremberg-christkindlesmarkt-booth-of-unicef-in-the-snow-on-the-world-famous-christmas-market-in-nuremberg-it-attracted-many-people-on-sunday-16-12-2018-although-it-was-cold-and-it-snowed-heavily-nuremberg-bavaria-germany-christkindlesmarkt.jpg",
-            "ok": true
           }
         ],
         "category": "عام",
@@ -751,56 +805,9 @@
         "card": "cards/eg-2026-12-12-wetter.png"
       },
       {
-        "title": "نفط",
+        "title": "نادي بترول أسيوط",
         "traffic": "500+",
         "traffic_num": 500,
-        "published": "Fri, 11 Dec 2026 21:00:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX1ceY2pcMukh9tM9UFBIqNqvRgT2cjGUnhcGowiUZaH_2hWwrPlDcz6GdvKQ",
-        "image_source": "WSJ",
-        "news": [
-          {
-            "title": "U.S. Crude Oil Stockpiles Extend Build to Four Weeks",
-            "url": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-extend-build-to-four-weeks-ade512cb",
-            "source": "WSJ",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX1ceY2pcMukh9tM9UFBIqNqvRgT2cjGUnhcGowiUZaH_2hWwrPlDcz6GdvKQ",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "Grades mixed even as US data shows rise in domestic crude stocks",
-            "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47D1EC:0-grades-mixed-even-as-us-data-shows-rise-in-domestic-crude-stocks/",
-            "source": "TradingView",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY",
-            "og_title": "Grades mixed even as US data shows rise in domestic crude stocks",
-            "og_desc": "Grades were mixed on Wednesday, dealers said, as traders weighed an increase in US crude stocks against persisting global supply concerns.US crude stocks rose last week, and fuel inventories jumped on strong refining activity, the Energy Information Administration said on Wednesday.Crude inventorie…",
-            "og_image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-            "ok": true
-          },
-          {
-            "title": "EIA: US crude oil inventories up 3.3 million bbl",
-            "url": "https://www.ogj.com/general-interest/economics-markets/news/55422602/eia-us-crude-oil-inventories-up-33-million-bbl",
-            "source": "Oil & Gas Journal",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDftxOARJAaPtX6Myn35mAE-Eud7Mq4ch1m3dsm9ZgAAKPRy-bQtNzYE05-74",
-            "og_title": "EIA: US crude oil inventories up 3.3 million bbl",
-            "og_desc": "At 422.2 million bbl, US crude oil inventories are 2% below the 5-year average for this time of year, the EIA report indicated.",
-            "og_image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b106d04b847153e1514f603-ogjrecapnovember272026.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630",
-            "ok": true
-          }
-        ],
-        "category": "شخصية",
-        "icon": "👤",
-        "color": "#ffd166",
-        "reason": "شخصية لا يرد اسمها في مصدرين",
-        "publishable": false,
-        "card": "cards/eg-2026-12-12-نفط.png"
-      },
-      {
-        "title": "نادي بترول أسيوط",
-        "traffic": "200+",
-        "traffic_num": 200,
         "published": "Fri, 11 Dec 2026 21:40:00 -0800",
         "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLyV0n7vFSUK4mW9HlZ28Sr5OXPcnIsM0Ma_XnMk323-OFu1NCEzI8Zwt4Q2E",
         "image_source": "اليوم السابع",
@@ -820,11 +827,10 @@
             "url": "https://www.yallakora.com/egyptian-league/3031/news/577383/%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D9%81%D9%88%D8%B2-%D8%B9%D9%84%D9%89-%D8%BA%D8%B2%D9%84-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D8%A9-%D9%85%D9%88%D8%B9%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D9%85%D8%A9",
             "source": "يلاكورة",
             "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXJlWEpMqx7Hp8A9PRP9iEKw2VWyYe-qTqoHWDyue0hI7mo5SaEj3aYbJeL2M",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
+            "og_title": "بعد الفوز على غزل المحلة.. موعد مباراة الأهلي القادمة",
+            "og_desc": "نجح النادي الأهلي في تحقيق فوز ثمين على مضيفه غزل المحلة، في المباراة التي أقيمت على ملعب غزل المحلة، ضمن منافسات الجولة العاشرة من الدوري المصري الممتاز.",
+            "og_image": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/12/6/الأهلي2026_12_6_21_8.webp",
+            "ok": true
           },
           {
             "title": "الأهلى يطوى صفحة المحلة ويستعد لبترول أسيوط قمصان يصعد 3 ناشئين فى يناير.. واليوم افتتاح بطولة إفريقيا لسيدات السلة",
@@ -841,18 +847,75 @@
         "category": "رياضة",
         "icon": "⚽",
         "color": "#3ddc97",
-        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+        "reason": "حجم بحث أقل من 2000",
         "publishable": false,
         "card": "cards/eg-2026-12-12-نادي-بترول-أسيوط.png"
+      },
+      {
+        "title": "نفط",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "published": "Fri, 11 Dec 2026 21:00:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQxGhg9OuctB-lMX8HBNxm7igIcSvH9x3Ps6G3Ru_OYKskMJIaEoBbu0NWcc5s",
+        "image_source": "BBC",
+        "news": [
+          {
+            "title": "انخفاض أسعار النفط إلى أدنى مستوياتها منذ أغسطس، وسط آمال بانتهاء حرب إيران",
+            "url": "https://www.bbc.com/arabic/articles/c893r574vy9wo",
+            "source": "BBC",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQxGhg9OuctB-lMX8HBNxm7igIcSvH9x3Ps6G3Ru_OYKskMJIaEoBbu0NWcc5s",
+            "og_title": "انخفاض أسعار النفط إلى أدنى مستوياتها منذ أغسطس  - BBC News عربي",
+            "og_desc": "هبط سعر خام برنت بنسبة 6 في المئة عند نقطة ما خلال يوم الجمعة، لينزل عن مستوى 85 دولاراً للبرميل، وذلك عقب تصويت في الكونغرس الأمريكي يهدف إلى كبح جماح الصراع في الشرق الأوسط، وبالتزامن مع الإطاحة ببنيامين نتنياهو من منصبه كرئيس لوزراء إسرائيل",
+            "og_image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/789a/live/33bb89d0-f5aa-11f1-b1fa-855fe9a6a465.jpg",
+            "ok": true
+          },
+          {
+            "title": "النفط يهبط بشدة وسط عزوف المستثمرين عن المخاطرة",
+            "url": "https://asharqbusiness.com/financial-markets/160071/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%8A%D9%88%D9%85-11-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026/",
+            "source": "الشرق بلومبرغ",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKp5Zw15cf5Jang8qtxfrBAqMvsevQnVk3kTHUO0tK4iF3YwU8Ga4VjpfzbLs",
+            "og_title": "النفط يهبط بشدة وسط عزوف المستثمرين عن المخاطرة",
+            "og_desc": "النفط يهبط لأدنى مستوى منذ أغسطس وسط موجة عزوف عن المخاطرة.",
+            "og_image": "https://assets.asharqbusiness.com/images/articles/1200x630/social-image/PJWZQThEug_1796964271.jpg",
+            "ok": true
+          },
+          {
+            "title": "هل تتراجع أسعار النفط بعد زيادة المخزونات الأمريكية والعالمية؟",
+            "url": "https://www.masrawy.com/news/news_economy/details/2026/12/10/3092141/%D9%87%D9%84-%D8%AA%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A8%D8%B9%D8%AF-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%85%D8%AE%D8%B2%D9%88%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-",
+            "source": "Masrawy",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2ukRat-eTrIwUPbkxSxH9g-6G7R1iXF1k4-QEYjuWxjPN23yqytzieUlWMGA",
+            "og_title": "هل تتراجع أسعار النفط بعد زيادة المخزونات الأمريكية والعالمية؟ | مصراوي",
+            "og_desc": "تعرف على تأثير ارتفاع مخزونات النفط الأمريكية والعالمية على الأسعار خلال الفترة المقبلة وتوقعات الخبراء بشأن برنت والتضخم وأسعار الفائدة في ظل استمرار التوترات الجيوسياسية | مصراوي",
+            "og_image": "https://media.gemini.media/img/large/2026/4/15/2026_4_15_16_50_18_85.webp",
+            "ok": true
+          }
+        ],
+        "category": "شخصية",
+        "icon": "👤",
+        "color": "#ffd166",
+        "reason": "حجم بحث أقل من 2000",
+        "publishable": false,
+        "person": true,
+        "card": "cards/eg-2026-12-12-نفط.png"
       },
       {
         "title": "خضار",
         "traffic": "200+",
         "traffic_num": 200,
         "published": "Fri, 11 Dec 2026 19:50:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRnODJHwnZ2O3FRhjA9R6XtWbyVj1M0CQHRi2TqIbuAyWWvyspODqk4r-0ZZ_c",
-        "image_source": "بوابة الأهرام",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLwdfluFij512ikER1R-Wk5EgEcjHlJBMOyeDO4NrFEPWWm64zb37-qzKM6iY",
+        "image_source": "اليوم السابع",
         "news": [
+          {
+            "title": "أسعار الخضراوات والفاكهة اليوم السبت 12-12-2026 في المنوفية",
+            "url": "https://www.youm7.com/story/2026/12/12/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%AE%D8%B6%D8%B1%D8%A7%D9%88%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D9%81%D8%A7%D9%83%D9%87%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-12-12-2026-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%86%D9%88%D9%81%D9%8A%D8%A9/7652145",
+            "source": "اليوم السابع",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLwdfluFij512ikER1R-Wk5EgEcjHlJBMOyeDO4NrFEPWWm64zb37-qzKM6iY",
+            "og_title": "أسعار الخضراوات والفاكهة اليوم السبت 12-12-2026 في المنوفية - اليوم السابع",
+            "og_desc": "تعد الخضروات والفاكهة من السلع الأساسية التي تحرص الأسر المصرية على شرائها يوميًا، لذلك يبحث المواطنون باستمرار عن أحدث الأسعار لمتابعة تكلفة احتياجاتهم الغذائية..",
+            "og_image": "https://img.youm7.com/xlarge/202504160444294429.jpg",
+            "ok": true
+          },
           {
             "title": "تعرف على أسعار الخضروات والفاكهة في أسواق التجزئة اليوم السبت بالغربية",
             "url": "https://gate.ahram.org.eg/News/6031499.aspx",
@@ -873,16 +936,6 @@
             "og_desc": "شهدت أسواق الفاكهة في محافظة القليوبية اليوم الجمعة الموافق 11 ديسمبر 2026 حالة من الاستقرار النسبي وتنوعا كبيرا في المعروض من الفواكه الشتوية والموسمية وسط تفاوت ملحوظ في...",
             "og_image": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/11/2163354.webp",
             "ok": true
-          },
-          {
-            "title": "أسعار الخضراوات والفاكهة اليوم الجمعة 11-12-2026.. الطماطم تبدأ من 8 جنيهات والبطاطس تسجل 40 جنيهًا",
-            "url": "https://almalnews.com/2153169/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%AE%D8%B6%D8%B1%D8%A7%D9%88%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D9%81%D8%A7%D9%83%D9%87%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-11-12/",
-            "source": "جريدة المال",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSByM-Q-PqEPQw_pLMaHuWzSSXy4S9BQvWpEs9uzDAnw7DsdkzwVSmuH9ClSP8",
-            "og_title": "أسعار الخضراوات والفاكهة اليوم الجمعة 11-12-2026.. الطماطم تبدأ من 8 جنيهات والبطاطس تسجل 40 جنيهًا - جريدة المال",
-            "og_desc": "تفاوتت أسعار الخضراوات والفاكهة اليوم الجمعة وسجل سعر الكيلو من الطماطم 15 جنيهًا والبصل 25",
-            "og_image": "https://media.almalnews.com/2025/12/45828/large/الخضروات-والفاكهة.jpg",
-            "ok": true
           }
         ],
         "category": "شخصية",
@@ -891,6 +944,102 @@
         "reason": "شخصية لا يرد اسمها في مصدرين",
         "publishable": false,
         "card": "cards/eg-2026-12-12-خضار.png"
+      },
+      {
+        "title": "مورغان ستانلي",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "published": "Fri, 11 Dec 2026 23:30:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe912D2_yciimYPDqa6f_bVGqh6srmIcxHeZfHCDOVvGjZjlj_N0EsMiZgIMw",
+        "image_source": "Investing.com",
+        "news": [
+          {
+            "title": "مورغان ستانلي يخفض توقعات الذهب.. ويرى \"نقطة دخول جذابة\"",
+            "url": "https://sa.investing.com/news/commodities-news/article-3468795",
+            "source": "Investing.com",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe912D2_yciimYPDqa6f_bVGqh6srmIcxHeZfHCDOVvGjZjlj_N0EsMiZgIMw",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "خفض TD Cowen هدف سعر سهم RH إلى 100 دولار من 190 دولار بسبب ضغوط الاقتصاد الكلي",
+            "url": "https://sa.investing.com/news/analyst-ratings/article-93CH-3468578",
+            "source": "Investing.com",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxXyzv5ExhVz9iCWmlW3pzuXuj-Ik53TcXhn6v7XG6-7hgNyYBmuiqOBxLB90",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "أرباح Quanex، والإيرادات تتغلب على التوقعات في Q4",
+            "url": "https://sa.investing.com/news/earnings/article-3467769",
+            "source": "Investing.com",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrlO2Eii_bNDbTFOglT2dUH0Udd7vLQS6_GMdww4rL1On38LFhfNM43m2eivM",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          }
+        ],
+        "category": "شخصية",
+        "icon": "👤",
+        "color": "#ffd166",
+        "reason": "شخصية بأقل من مصدرين",
+        "publishable": false,
+        "card": "cards/eg-2026-12-12-مورغان-ستانلي.png"
+      },
+      {
+        "title": "يارا السكري",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "published": "Fri, 11 Dec 2026 23:00:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz7Y3ogPpSlEcikrPhV2S5g6P0tp3YsSaLyYxQBQEc0EqNSDnZb2NL5t8zn2c",
+        "image_source": "العربية",
+        "news": [
+          {
+            "title": "سجاله مع \"نمبر وان\" يعود من جديد.. العوضي: يتحدى بشخصيتين في رمضان",
+            "url": "https://www.alarabiya.net/culture-and-art/2026/12/10/%D8%B3%D8%AC%D8%A7%D9%84%D9%87-%D9%85%D8%B9-%D9%86%D9%85%D8%A8%D8%B1-%D9%88%D8%A7%D9%86-%D9%8A%D8%B9%D9%88%D8%AF-%D9%85%D9%86-%D8%AC%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%B9%D9%88%D8%B6%D9%8A-%D9%8A%D8%AA%D8%AD%D8%AF%D9%89-%D8%A8%D8%B4%D8%AE%D8%B5%D9%8A%D8%AA%D9%8A%D9%86-%D9%81%D9%8A-%D8%B1%D9%85%D8%B6%D8%A7%D9%86",
+            "source": "العربية",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz7Y3ogPpSlEcikrPhV2S5g6P0tp3YsSaLyYxQBQEc0EqNSDnZb2NL5t8zn2c",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "يارا السكري تحتفل بعيد ميلاد أحمد العوضي",
+            "url": "https://www.masrawy.com/arts/zoom/details/2026/12/11/3092588/%D9%8A%D8%A7%D8%B1%D8%A7-%D8%A7%D9%84%D8%B3%D9%83%D8%B1%D9%8A-%D8%AA%D8%AD%D8%AA%D9%81%D9%84-%D8%A8%D8%B9%D9%8A%D8%AF-%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D8%A3%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%B9%D9%88%D8%B6%D9%8A",
+            "source": "Masrawy",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyWaqsjegPczgKQ36yMKvuGLqSi4vkdj5rbXIr13ORRtoG6Bfh09PjmyoW9c8",
+            "og_title": "يارا السكري ونجوم سلطان الديب يحتفلون بعيد ميلاد العوضي | مصراوي",
+            "og_desc": "احتفلت الفنانة يارا السكري مع فريق عمل مسلسل سلطان الديب بعيد ميلاد النجم أحمد العوضي من قلب لوكيشن التصوير | مصراوي",
+            "og_image": "https://media.gemini.media/img/large/2026/3/19/2026_3_19_23_22_0_389.webp",
+            "ok": true
+          },
+          {
+            "title": "استعانة «سلطان الديب» باللواء وليد السيسي.. رهان الواقعية الأمنية في دراما رمضان 2027",
+            "url": "https://almalnews.com/2153252/%D8%A7%D8%B3%D8%AA%D8%B9%D8%A7%D9%86%D8%A9-%C2%AB%D8%B3%D9%84%D8%B7%D8%A7%D9%86-%D8%A7%D9%84%D8%AF%D9%8A%D8%A8%C2%BB-%D8%A8%D8%A7%D9%84%D9%84%D9%88%D8%A7%D8%A1-%D9%88%D9%84%D9%8A%D8%AF-%D8%A7%D9%84%D8%B3%D9%8A%D8%B3%D9%8A-%D8%B1%D9%87%D8%A7%D9%86/",
+            "source": "جريدة المال",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3wId1YuyJFToLqv56vWgrKM0mvkGy7Q8pWAjQsK4TUKsGs_aKyMc8Hong-nA",
+            "og_title": "استعانة «سلطان الديب» باللواء وليد السيسي.. رهان الواقعية الأمنية في دراما رمضان 2027 - جريدة المال",
+            "og_desc": "كشف أحمد العوضي اليوم عن مشاركة اللواء وليد السيسي له بمسلسل سلطان الديب في موسم رمضان",
+            "og_image": "https://media.almalnews.com/2026/12/large/2973188009030620261211110350350.jpg",
+            "ok": true
+          }
+        ],
+        "category": "شخصية",
+        "icon": "👤",
+        "color": "#ffd166",
+        "reason": "شخصية لا يرد اسمها في مصدرين",
+        "publishable": false,
+        "card": "cards/eg-2026-12-12-يارا-السكري.png"
       },
       {
         "title": "إثيل كاترهام",
@@ -948,25 +1097,25 @@
         "image_source": "WP Wiadomości",
         "news": [
           {
-            "title": "IMGW: W Tatrach zapowiadają się białe święta; w weekend intensywne opady śniegu",
-            "url": "https://misyjne.pl/imgw-w-tatrach-zapowiadaja-sie-biale-swieta-w-weekend-intensywne-opady-sniegu/",
-            "source": "Misyjne.pl",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzL5chfqft9B7ktfLNJeHpvnAOun1qgqZaaEGYLwkJ4nTGh5coylOSFr9P1Ww",
-            "og_title": "IMGW: W Tatrach zapowiadają się białe święta; w weekend intensywne opady śniegu",
-            "og_desc": "Polska, Polska i Świat, Wiadomości - Pokrywa śnieżna w Tatrach powinna utrzymać się do Bożego Narodzenia – powiedział PAP kierownik zakopiańskiej stacji IMGW Paweł Parzuchowski. W weekend w",
-            "og_image": "https://misyjne.pl/wp-content/uploads/2026/12/26c11347.jpg",
-            "ok": true
-          },
-          {
-            "title": "Zimowy poranek na Kaszubach, Trudne warunki na drogach",
-            "url": "https://expresskaszubski.pl/pl/11_wiadomosci/91208_zimowy-poranek-na-kaszubach-trudne-warunki-na-drogach.html",
-            "source": "expresskaszubski.pl",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNk_ELTMA40IBO4KJCKqW9HviT15CRwZ1HOeuPi2Efv3PeWJuUKGqM27MS9AE",
+            "title": "Radar i mapa opadów. Tak śnieg wędruje dziś przez Polskę",
+            "url": "https://tvn24.pl/tvnmeteo/prognoza/radar-i-mapa-opadow-tak-snieg-wedruje-dzis-przez-polske-st9384174",
+            "source": "TVN24",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHhFttYIzkbv0JPdvYp17CqAmcv8i3Pin2GJZtmbhgecqGbkPsl_aiFjB-dNs",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
             "ok": false,
             "error": "HTTPError"
+          },
+          {
+            "title": "Będzie biało w Boże Narodzenie w Tatrach? Meteorolog zabrał głos",
+            "url": "https://podroze.onet.pl/aktualnosci/snieg-w-tatrach-ma-utrzymac-sie-do-swiat-w-gorach-moze-spasc-do-40-cm/t8m097s",
+            "source": "Podróże Onet",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStOS_OBvqXD7nkkFJ8veVmbgsKQvcT0hTgEMCMJuk7-5JG1T-yOUrPZvCt2hY",
+            "og_title": "Będzie biało w Boże Narodzenie w Tatrach? Meteorolog zabrał głos",
+            "og_desc": "Pokrywa śnieżna w Tatrach powinna utrzymać się do Bożego Narodzenia — powiedział PAP kierownik zakopiańskiej stacji IMGW Paweł Parzuchowski. W weekend w górach może przybyć nawet 40 cm śniegu.",
+            "og_image": "https://cdn.podroze.onet.pl/1/mlsk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy80ZDNkN2QwNGFlNmIzZWI4ZDYxMDljY2JmMDgwYmI4MC5qcGeSlQMAzQIszRXAzQw8kwXNCWDNBOzeAAKhMAehMQQ",
+            "ok": true
           }
         ],
         "category": "عام",
@@ -984,7 +1133,7 @@
     "name_en": "Saudi Arabia",
     "lang": "ar",
     "flag": "🇸🇦",
-    "generated_at": "2026-12-12T08:02:27.297573+00:00",
+    "generated_at": "2026-12-12T08:31:31.860072+00:00",
     "day": "2026-12-12",
     "trends": [
       {
@@ -992,45 +1141,44 @@
         "traffic": "2000+",
         "traffic_num": 2000,
         "published": "Fri, 11 Dec 2026 23:00:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQT2IMxos2Wa_yZ6D8FMrKKpuUKgKcknf7A3Y0hiQ3T9HeMmwlO8I-NiXliA6g",
-        "image_source": "CNN Arabic",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROo7Rm9StpIzZLTrk1RrDOQS0anwtWCkv0VyZOhU-kmjSAcqu4kcBhB2c17EM",
+        "image_source": "الشرق الأوسط",
         "news": [
           {
-            "title": "المشتبه به بحادث المركز الإسلامي بث عملية إطلاق النار مباشرةً وفقا لفيديو متداول",
-            "url": "https://arabic.cnn.com/world/article/2026/12/12/islamic-center-shooter-suspect-livestreamed-the-shooting-social-media-video",
-            "source": "CNN Arabic",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQT2IMxos2Wa_yZ6D8FMrKKpuUKgKcknf7A3Y0hiQ3T9HeMmwlO8I-NiXliA6g",
-            "og_title": "المشتبه به بحادث المركز الإسلامي بث عملية إطلاق النار مباشرةً",
-            "og_desc": "يُظهر مقطع فيديو مقلق، مدته 39 ثانية ويتداول على وسائل التواصل الاجتماعي، مشتبهاً به وهو يبث مقطعاً مباشراً لنفسه أثناء إطلاقه النار على شخصين خارج &quot;مركز الدعوة الإسلامية&quot; في ميلووكي",
-            "og_image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_27,w_2996,h_1685,c_crop/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/12/images/352533.jpg",
-            "ok": true
-          },
-          {
-            "title": "أميركي في الـ19 ورموز نازية.. كشف هوية منفذ هجوم المركز الإسلامي بميلووكي",
-            "url": "https://www.alarabiya.net/arab-and-world/american-elections-2016/2026/12/12/%D8%A7%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D9%8019-%D9%88%D8%B1%D9%85%D9%88%D8%B2-%D9%86%D8%A7%D8%B2%D9%8A%D8%A9-%D9%83%D8%B4%D9%81-%D9%87%D9%88%D9%8A%D8%A9-%D9%85%D9%86%D9%81%D8%B0-%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A-%D8%A8%D9%85%D9%8A%D9%84%D9%88%D9%88%D9%83%D9%8A",
-            "source": "العربية",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4BPHMqkyoAHOv86_4VAzm1DV8XbL65QQMHBmWMsEXC0mwXhjthUQwX3HGmDc",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "مقتل شخصين بإطلاق نار بمركز إسلامي في ميلووكي",
-            "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9%E2%80%8B/5351736-%D9%85%D9%82%D8%AA%D9%84-%D8%B4%D8%AE%D8%B5%D9%8A%D9%86-%D8%A8%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%86%D8%A7%D8%B1-%D8%A8%D9%85%D8%B1%D9%83%D8%B2-%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A-%D9%81%D9%8A-%D9%85%D9%8A%D9%84%D9%88%D9%88%D9%83%D9%8A",
+            "title": "مطلق النار على مسجد ميلووكي يوثق إطلاقه النار في مقطع مباشر... ويقتل الحارس",
+            "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9%E2%80%8B/5351736-%D9%85%D8%B7%D9%84%D9%82-%D8%A7%D9%84%D9%86%D8%A7%D8%B1-%D8%B9%D9%84%D9%89-%D9%85%D8%B3%D8%AC%D8%AF-%D9%85%D9%8A%D9%84%D9%88%D9%88%D9%83%D9%8A-%D9%8A%D9%88%D8%AB%D9%82-%D8%A5%D8%B7%D9%84%D8%A7%D9%82%D9%87-%D8%A7%D9%84%D9%86%D8%A7%D8%B1-%D9%81%D9%8A-%D9%85%D9%82%D8%B7%D8%B9-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%88%D9%8A%D9%82%D8%AA%D9%84",
             "source": "الشرق الأوسط",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRh1oUTNIk4gz9TRlFu4KeShCFPZLV5rUe6OKlZPxegNky2bgLJUEBX4Q50fBw",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROo7Rm9StpIzZLTrk1RrDOQS0anwtWCkv0VyZOhU-kmjSAcqu4kcBhB2c17EM",
             "og_title": "مطلق النار على مسجد ميلووكي يوثق إطلاقه النار في مقطع مباشر... ويقتل الحارس",
             "og_desc": "قالت الشرطة الأميركية إن مسلحاً يرتدي درعاً واقية من الرصاص تحمل صليباً معقوفاً، فتح النار خارج مركز إسلامي في مدينة ميلووكي بولاية ويسكونسن الأميركية.",
             "og_image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1910180.jpeg.webp?VersionId=_5TDqZE.AHSWEVgr.wM.bX.jCHqDFKGS",
+            "ok": true
+          },
+          {
+            "title": "بث مباشر وصليب معقوف.. تفاصيل جديدة عن هجوم ميلووكي",
+            "url": "https://www.skynewsarabia.com/world/1910711-%D9%87%D8%AC%D9%88%D9%85-%D9%85%D8%B3%D8%AC%D8%AF-%D9%85%D9%8A%D9%84%D9%88%D9%88%D9%83%D9%8A-%D9%83%D8%A7%D9%85%D9%8A%D8%B1%D8%A7-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%AD-%D8%AA%D9%83%D8%B4%D9%81-%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%B9%D8%A8",
+            "source": "سكاي نيوز عربية",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdIPt8lcE_ktznP2qvq5KLZbJX2crIU7yja3JpXIT1tEKLyZepMW2vBJHMWmI",
+            "og_title": "بث مباشر وصليب معقوف.. تفاصيل جديدة عن هجوم ميلووكي",
+            "og_desc": "ظهر هجوم إطلاق النار قرب مركز الدعوة الإسلامية في مدينة ميلووكي الأميركية في بث مباشر على منصة \"كيك\".",
+            "og_image": "https://www.skynewsarabia.com/images/v1/2026/12/12/1910677/1200/630/1-1910677.JPG",
+            "ok": true
+          },
+          {
+            "title": "إطلاق نار داخل مركز إسلامي بأمريكا.. ضحايا واستنفار أمني في ميلووكي",
+            "url": "https://www.okaz.com.sa/politics/na/2280179",
+            "source": "عكاظ",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9Lbz2lcMhY1rDWzdQu5tmnxNPy_Vvc3INVKPKTrkUWSeIOtjmx6Ky2-FxlAQ",
+            "og_title": "إطلاق نار داخل مركز إسلامي بأمريكا.. ضحايا واستنفار أمني في ميلووكي",
+            "og_desc": "شهدت مدينة ميلووكي بولاية ويسكونسن الأمريكية حادث إطلاق نار داخل مركز إسلامي، أسفر عن...",
+            "og_image": "https://www.okaz.com.sa/okaz/uploads/images/2026/12/11/2807990.webp",
             "ok": true
           }
         ],
         "category": "حوادث وقضايا",
         "icon": "⛔",
         "color": "#ff6b6b",
-        "reason": "ورد لفظ حسّاس: مقتل",
+        "reason": "ورد لفظ حسّاس: قتل",
         "publishable": false,
         "card": "cards/sa-2026-12-12-ميلووكي.png"
       },
@@ -1039,19 +1187,9 @@
         "traffic": "2000+",
         "traffic_num": 2000,
         "published": "Fri, 11 Dec 2026 20:30:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxkr1IG-aTUayJsssF6te02kobZEURafK2yDYsMmxocqCO-PPueAiX9qJiDMY",
-        "image_source": "Al Jazeera",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGXYDl-uBFU7xEvC85KaICsYUxM2Lmums0hts6zRNNObXkiUAwXF0ynexw518",
+        "image_source": "وكالة الأنباء السعودية",
         "news": [
-          {
-            "title": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
-            "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates",
-            "source": "Al Jazeera",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxkr1IG-aTUayJsssF6te02kobZEURafK2yDYsMmxocqCO-PPueAiX9qJiDMY",
-            "og_title": "Houthi ballistic missiles downed near Riyadh as Yemen fighting intensifies",
-            "og_desc": "Houthi ballistic missiles are downed near Riyadh while fighting rises in Yemen and pressure tightens on besieged Taiz.",
-            "og_image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T091652Z_984486472_RC264PACWLOF_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN-1797026434.jpg?resize=1920%2C1440",
-            "ok": true
-          },
           {
             "title": "Coalition: Air Defense Intercepts, Destroys Two UAVs Launched by Terrorist Houthi Militia toward Riyadh Region, Western Saudi Arabia",
             "url": "https://www.spa.gov.sa/en/N2749439",
@@ -1072,6 +1210,16 @@
             "og_image": "",
             "ok": false,
             "error": "HTTPError"
+          },
+          {
+            "title": "Coalition intercepts three Houthi drones launched toward Saudi Arabia, destroys training camp",
+            "url": "https://saudigazette.com.sa/article/666904/saudi-arabia/coalition-intercepts-three-houthi-drones-launched-toward-saudi-arabia-destroys-training-camp",
+            "source": "Saudi Gazette",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3lTfKGnirHxKZ_PsJQIki0Q3CJe7sRSaDOmhka4ffvJJvFGXDVgafkd1tsno",
+            "og_title": "Coalition intercepts three Houthi drones launched toward Saudi Arabia, destroys training camp",
+            "og_desc": "The Coalition announced on Friday that air defenses had intercepted and destroyed three drones launched by the Houthi militia toward Saudi Arabia in two separate statements.",
+            "og_image": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/11/2807858.webp",
+            "ok": true
           }
         ],
         "category": "عام",
@@ -1082,51 +1230,97 @@
         "card": "cards/sa-2026-12-12-houthi-attack-saudi-arabia-riyadh.png"
       },
       {
-        "title": "jersey vs nepal",
-        "traffic": "2000+",
-        "traffic_num": 2000,
-        "published": "Fri, 11 Dec 2026 19:20:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ78JMn0fZGYX3OBARGkei2BNQ8yRJY4dAptkXrajsWm8vjVcBEhsrUqJaXkaI",
-        "image_source": "BBC",
+        "title": "رئيس وزراء إسرائيل",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "published": "Fri, 11 Dec 2026 20:30:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWp7ROrT1QpBCur6TbRnd1FccMfqnsGnUNMIya0a7K7PvLsPoPMUT13xETljg",
+        "image_source": "الشرق الأوسط",
         "news": [
           {
-            "title": "Jersey suffer 32-run Uganda loss in World Cup Qualifier Play-offs",
-            "url": "https://www.bbc.com/sport/cricket/articles/cw7725e5p1xno",
-            "source": "BBC",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ78JMn0fZGYX3OBARGkei2BNQ8yRJY4dAptkXrajsWm8vjVcBEhsrUqJaXkaI",
-            "og_title": "Jersey suffer 32-run Uganda loss in World Cup Qualifier Play-offs",
-            "og_desc": "Jersey are beaten by 32 runs by Uganda in their latest ICC Cricket World Cup Qualifier Play-off match.",
-            "og_image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3991/live/a6b56820-f3b6-11f1-a20d-45780e565f8f.jpg",
+            "title": "ترمب بعد رحيل نتنياهو: حان الوقت... فهل مهّد الطريق أمام آيزنكوت؟",
+            "url": "https://aawsat.com/%D8%B4%D8%A4%D9%88%D9%86-%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A%D8%A9/5351646-%D8%AA%D8%B1%D9%85%D8%A8-%D8%A8%D8%B9%D8%AF-%D8%B1%D8%AD%D9%8A%D9%84-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D8%AD%D8%A7%D9%86-%D8%A7%D9%84%D9%88%D9%82%D8%AA-%D9%81%D9%87%D9%84-%D9%85%D9%87%D9%91%D8%AF-%D8%A7%D9%84%D8%B7%D8%B1%D9%8A%D9%82-%D8%A3%D9%85%D8%A7%D9%85-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA%D8%9F",
+            "source": "الشرق الأوسط",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWp7ROrT1QpBCur6TbRnd1FccMfqnsGnUNMIya0a7K7PvLsPoPMUT13xETljg",
+            "og_title": "ترمب بعد رحيل نتنياهو: حان الوقت... فهل مهّد الطريق أمام آيزنكوت؟",
+            "og_desc": "تساؤلات عن الدور الذي لعبته واشنطن في إنهاء التجاذبات السياسية الإسرائيلية، ومدى استعداد ترمب للاستفادة من رحيل بنيامين نتنياهو لإعادة ترتيب أولوياته الإقليمية.",
+            "og_image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1909646.jpeg.webp?VersionId=r7cxeTE9QJUE4VdiCTomCPZuagUI5j83",
             "ok": true
           },
           {
-            "title": "ICC Cricket World Cup Qualifiers Playoff: UAE vs Italy",
-            "url": "https://decrypt.co/predict/icc-cricket-world-cup-qualifiers-playoff-uae-vs-italy--pwyjo",
-            "source": "Decrypt",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX7l-LvCSUYCyzStLe0lRGVufxEiXsHAmVJcD7PKzfC6lOk24RA1CyTFbKri0",
-            "og_title": "ICC Cricket World Cup Qualifiers Playoff: UAE vs Italy",
-            "og_desc": "ICC Cricket World Cup Qualifiers Playoff: UAE vs Italy. Compare market odds and see how they’ve moved.",
-            "og_image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/cricket-ball-a0b0bf2dc9.png",
-            "ok": true
-          },
-          {
-            "title": "Uganda's ODI breakthrough raises expectations",
-            "url": "https://www.monitor.co.ug/uganda/sports/cricket/uganda-s-odi-breakthrough-raises-expectations-11245910",
-            "source": "Daily Monitor",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDC9myLqbn0UL45qMXkus6uUmTg0bTePYQKWKM4d0jkwJXLwJSiqY4yGkebcc",
+            "title": "تحديات الصمود أمام حكومة آيزنكوت",
+            "url": "https://www.alarabiya.net/politics/2026/12/12/%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D9%85%D9%88%D8%AF-%D8%A7%D9%85%D8%A7%D9%85-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA",
+            "source": "العربية",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSfM8pNmz-ACFhfD3O9iJt8MLx-wh62IBBGQmsXWOagO3yEWayS6a0wKlCaMw",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
             "ok": false,
             "error": "HTTPError"
+          },
+          {
+            "title": "الحكومة الإسرائيلية الـ38.. ماذا نعرف عن أبرز الوزراء ومواقفهم؟",
+            "url": "https://www.aljazeera.net/news/2026/12/11/%D9%85%D9%86-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A5%D9%84%D9%89-%D8%BA%D9%88%D9%84%D8%A7%D9%86-%D9%85%D9%86-%D9%87%D9%85-%D8%A3%D8%A8%D8%B1%D8%B2-%D9%88%D8%AC%D9%88%D9%87",
+            "source": "الجزيرة نت",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS37SONOc181FVjdLE_Gw3TV5hkUqedPbvCxHETH68iS9BMjXlnvRupYKoGPsg",
+            "og_title": "الحكومة الإسرائيلية الـ38.. ماذا نعرف عن أبرز الوزراء ومواقفهم؟",
+            "og_desc": "أدى غادي آيزنكوت مساء الخميس 10 ديسمبر/كانون الأول الجاري اليمين الدستورية أمام الكنيست، ليصبح رئيس الوزراء الـ15 في إسرائيل خلفا لبنيامين نتنياهو.",
+            "og_image": "https://www.aljazeera.net/wp-content/uploads/2026/12/PIc-9988750-1796941168.jpg?resize=1920%2C1440",
+            "ok": true
+          }
+        ],
+        "category": "سياسة",
+        "icon": "🏛️",
+        "color": "#ff5c7c",
+        "reason": "حجم بحث أقل من 2000",
+        "publishable": false,
+        "card": "cards/sa-2026-12-12-رئيس-وزراء-إسرائيل.png"
+      },
+      {
+        "title": "jer vs nep",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "published": "Fri, 11 Dec 2026 20:00:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVdM00qilmgsNmUWTKnCZZaYKF1qgPvUAN9eooI0BiZQgPi-KD6sRncKmtvSs",
+        "image_source": "Cricbuzz",
+        "news": [
+          {
+            "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+            "url": "https://m.cricbuzz.com/player-match-performance/match/178301/player/15089/batting?inningsId=1",
+            "source": "Cricbuzz",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVdM00qilmgsNmUWTKnCZZaYKF1qgPvUAN9eooI0BiZQgPi-KD6sRncKmtvSs",
+            "og_title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+            "og_desc": "Get Live Cricket Score, Scorecard, Schedules of International and Domestic cricket matches along with Latest News, Videos and ICC Cricket Rankings of Players on Cricbuzz.",
+            "og_image": "https://static.cricbuzz.com/a/img/v1/i1/c582022/i.jpg?d=high&p=det",
+            "ok": true
+          },
+          {
+            "title": "NEP vs JER, 13th Match, ICC Cricket World Cup Qualifier Play-off 2026 - Commentary",
+            "url": "https://m.cricbuzz.com/live-cricket-scores/178301/jer-vs-nep-13th-match-icc-cricket-world-cup-qualifier-play-off-2026",
+            "source": "Cricbuzz",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgCyXwPeRQBwQ0jUSi6mgL51usIxaXs3ArMt7qYw-7YS59m4hplSsJZQ68jyU",
+            "og_title": "NEP 76/4 (19.5) vs JER\n                168/9 (Basir Ahamad 15(23) Rohit Paudel 25(46)) | Nepal vs Jersey, 13th Match, ICC Cricket World Cup Qualifier Play-off 2026 Live Cricket Stream, live scores, ball-by-ball commentary, highlights, videos, news, and more in USA & Canada | Cricbuzz",
+            "og_desc": "Follow NEP 76/4 (19.5) vs JER\n                168/9 (Basir Ahamad 15(23) Rohit Paudel 25(46)) | Nepal vs Jersey, 13th Match, ICC Cricket World Cup Qualifier Play-off 2026 live with live scores, ball-by-ball commentary, highlights, videos, news, and more on Cricbuzz in USA & Canada.",
+            "og_image": "https://static.cricbuzz.com/a/img/v1/i1/c860589/willow.jpg?d=high&p=det",
+            "ok": true
+          },
+          {
+            "title": "Sixteen years after Division 5, Nepal and Jersey face off in Kirtipur",
+            "url": "https://kathmandupost.com/sports/2026/12/11/sixteen-years-after-division-5-nepal-and-jersey-face-off-in-kirtipur",
+            "source": "The Kathmandu Post",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTclMOzABKXSNk2u-wmkKzdpR9c7Gu2vBpkUJUBilj0oAy1eMp8NtOccIorE08",
+            "og_title": "Sixteen years after Division 5, Nepal and Jersey face off in Kirtipur",
+            "og_desc": "With 2010 veterans now running cricket boards and coaching rivals, Nepal’s current squad faces a familiar foe on Saturday while searching for answers to a troubling batting slump at TU Ground.",
+            "og_image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/third-party/WhatsAppImage20261211at124449-1796974234.jpg",
+            "ok": true
           }
         ],
         "category": "رياضة",
         "icon": "⚽",
         "color": "#3ddc97",
-        "reason": "كريكيت — بحث الجالية بالإنجليزي، لا يُكتب بالعربي",
+        "reason": "حجم بحث أقل من 2000",
         "publishable": false,
-        "card": "cards/sa-2026-12-12-jersey-vs-nepal.png"
+        "card": "cards/sa-2026-12-12-jer-vs-nep.png"
       },
       {
         "title": "القوات المسلحة السودانية",
@@ -1157,13 +1351,13 @@
             "ok": false
           },
           {
-            "title": "تصعيد عسكري واسع في السودان وتفاقم الأزمة الإنسانية في عدة أقاليم",
-            "url": "https://alquds.com/ar/posts/284519-sudan-military-escalation-humanitarian-crisis-blue-nile",
-            "source": "جريدة القدس",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSTifusilL2rBp4yDciaaGnuUnkD3W9QaTFu79G401NcY6zughTBD1D_wNbEU",
-            "og_title": "تصعيد عسكري واسع في السودان وتفاقم الأزمة الإنسانية في عدة أقاليم",
-            "og_desc": "تصعيد عسكري واسع يشهده السودان في إقليم النيل الأزرق وتحركات نحو ولاية القضارف، تزامناً مع تدهور إنساني حاد ونزوح مئات الأسر في دارفور وكردفان.",
-            "og_image": "https://cdn.alquds.com/uploads/016c2f690e03a944ccbddc038ba54d8a.jpg",
+            "title": "الجيش السوداني يتقدم في كردفان ويدمر مركبات قتالية بدارفور والنيل الأزرق",
+            "url": "https://www.aljazeera.net/news/2026/12/11/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A-%D9%8A%D8%AA%D9%82%D8%AF%D9%85-%D9%81%D9%8A-%D9%83%D8%B1%D8%AF%D9%81%D8%A7%D9%86-%D9%88%D9%8A%D8%AF%D9%85%D8%B1",
+            "source": "الجزيرة نت",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQT2LrZJAzPfheArkEQXoTpruJDNFaL1Ij4CbIBvupFj8j5-6xgfPZ_0eywvl0",
+            "og_title": "الجيش السوداني يتقدم في كردفان ويدمر مركبات قتالية بدارفور والنيل الأزرق",
+            "og_desc": "حقق الجيش السوداني تقدما جديدا في ولاية غرب كردفان وأجرى خلال يومين تمشيطا لعدة مناطق حول النهود، ثاني أكبر مدن الولاية، واقترب من إكمال حصار المدينة، في حين قال البرهان إن “المعركة في خواتيمها”.",
+            "og_image": "https://www.aljazeera.net/wp-content/uploads/2026/12/89770-1796996857.jpg?resize=1920%2C1280&quality=80",
             "ok": true
           }
         ],
@@ -1175,145 +1369,51 @@
         "card": "cards/sa-2026-12-12-القوات-المسلحة-السودانية.png"
       },
       {
-        "title": "رئيس وزراء إسرائيل",
-        "traffic": "500+",
-        "traffic_num": 500,
-        "published": "Fri, 11 Dec 2026 20:30:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWp7ROrT1QpBCur6TbRnd1FccMfqnsGnUNMIya0a7K7PvLsPoPMUT13xETljg",
-        "image_source": "الشرق الأوسط",
-        "news": [
-          {
-            "title": "ترمب بعد رحيل نتنياهو: حان الوقت... فهل مهّد الطريق أمام آيزنكوت؟",
-            "url": "https://aawsat.com/%D8%B4%D8%A4%D9%88%D9%86-%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A%D8%A9/5351646-%D8%AA%D8%B1%D9%85%D8%A8-%D8%A8%D8%B9%D8%AF-%D8%B1%D8%AD%D9%8A%D9%84-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D8%AD%D8%A7%D9%86-%D8%A7%D9%84%D9%88%D9%82%D8%AA-%D9%81%D9%87%D9%84-%D9%85%D9%87%D9%91%D8%AF-%D8%A7%D9%84%D8%B7%D8%B1%D9%8A%D9%82-%D8%A3%D9%85%D8%A7%D9%85-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA%D8%9F",
-            "source": "الشرق الأوسط",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWp7ROrT1QpBCur6TbRnd1FccMfqnsGnUNMIya0a7K7PvLsPoPMUT13xETljg",
-            "og_title": "ترمب بعد رحيل نتنياهو: حان الوقت... فهل مهّد الطريق أمام آيزنكوت؟",
-            "og_desc": "تساؤلات عن الدور الذي لعبته واشنطن في إنهاء التجاذبات السياسية الإسرائيلية، ومدى استعداد ترمب للاستفادة من رحيل بنيامين نتنياهو لإعادة ترتيب أولوياته الإقليمية.",
-            "og_image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1909646.jpeg.webp?VersionId=r7cxeTE9QJUE4VdiCTomCPZuagUI5j83",
-            "ok": true
-          },
-          {
-            "title": "مختص: حكومة الإحتلال الجديدة ستصمد بسبب أغلبيتها الواضحة",
-            "url": "https://ajel.sa/international/b1mtxzwdk",
-            "source": "صحيفة عاجل",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmKJotKYbUiqAE1Ofl9iHAislDG2Qy5RoF-4HDGXDhqgXJXZcyvKXvJX2G5vE",
-            "og_title": "مختص: حكومة الإحتلال الجديدة ستصمد بسبب أغلبيتها الواضحة",
-            "og_desc": "قال المختص في الشأن الإسرائيلي عصمت منصور، إن حكومة الاحتلال الإسرائيلي الجديدة ستصمد بسبب أغلبيتها الواضحة ولأنها أتت كاستجابة ملحة.",
-            "og_image": "https://ajel.sa/cdn-cgi/image/width=1200,height=675,fit=cover,gravity=auto,format=jpeg/https://cdn.ajel.sa/articles/2026-12/template-person-1-1797053440150-siBPDSNr.jpg",
-            "ok": true
-          },
-          {
-            "title": "الحكومة الإسرائيلية الـ38.. ماذا نعرف عن أبرز الوزراء ومواقفهم؟",
-            "url": "https://www.aljazeera.net/news/2026/12/11/%D9%85%D9%86-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A5%D9%84%D9%89-%D8%BA%D9%88%D9%84%D8%A7%D9%86-%D9%85%D9%86-%D9%87%D9%85-%D8%A3%D8%A8%D8%B1%D8%B2-%D9%88%D8%AC%D9%88%D9%87",
-            "source": "الجزيرة نت",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS37SONOc181FVjdLE_Gw3TV5hkUqedPbvCxHETH68iS9BMjXlnvRupYKoGPsg",
-            "og_title": "الحكومة الإسرائيلية الـ38.. ماذا نعرف عن أبرز الوزراء ومواقفهم؟",
-            "og_desc": "أدى غادي آيزنكوت مساء الخميس 10 ديسمبر/كانون الأول الجاري اليمين الدستورية أمام الكنيست، ليصبح رئيس الوزراء الـ15 في إسرائيل خلفا لبنيامين نتنياهو.",
-            "og_image": "https://www.aljazeera.net/wp-content/uploads/2026/12/PIc-9988750-1796941168.jpg?resize=1920%2C1440",
-            "ok": true
-          }
-        ],
-        "category": "سياسة",
-        "icon": "🏛️",
-        "color": "#ff5c7c",
-        "reason": "حجم بحث أقل من 2000",
-        "publishable": false,
-        "card": "cards/sa-2026-12-12-رئيس-وزراء-إسرائيل.png"
-      },
-      {
-        "title": "jer vs nep",
-        "traffic": "500+",
-        "traffic_num": 500,
-        "published": "Fri, 11 Dec 2026 20:00:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTclMOzABKXSNk2u-wmkKzdpR9c7Gu2vBpkUJUBilj0oAy1eMp8NtOccIorE08",
-        "image_source": "The Kathmandu Post",
-        "news": [
-          {
-            "title": "Sixteen years after Division 5, Nepal and Jersey face off in Kirtipur",
-            "url": "https://kathmandupost.com/sports/2026/12/11/sixteen-years-after-division-5-nepal-and-jersey-face-off-in-kirtipur",
-            "source": "The Kathmandu Post",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTclMOzABKXSNk2u-wmkKzdpR9c7Gu2vBpkUJUBilj0oAy1eMp8NtOccIorE08",
-            "og_title": "Sixteen years after Division 5, Nepal and Jersey face off in Kirtipur",
-            "og_desc": "With 2010 veterans now running cricket boards and coaching rivals, Nepal’s current squad faces a familiar foe on Saturday while searching for answers to a troubling batting slump at TU Ground.",
-            "og_image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/third-party/WhatsAppImage20261211at124449-1796974234.jpg",
-            "ok": true
-          },
-          {
-            "title": "Nepal taking on Jersey today; Batting performance a key challenge",
-            "url": "https://radionepalonline.com/en/2026/12/12/439905.html",
-            "source": "radionepalonline.com",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMNTVhS58Vb7JG6J1Q06xIN2-7P0HIs-JqwsGTPBxIg1y8Iyq4czdrCgKvLJg",
-            "og_title": "Nepal taking on Jersey today; Batting performance a key challenge",
-            "og_desc": "Kathmandu, Dec 12: Nepal is taking on Jersey in its fourth match of the ICC Men's Cricket World Cup",
-            "og_image": "https://radionepalonline.com/en/wp-content/uploads/sites/2/2026/12/tu-international-cricket-ground-kirtipur-780x470.jpg",
-            "ok": true
-          },
-          {
-            "title": "Match Predictions: ICC Cricket World Cup Qualifier Playoff 2026 - 13th Match - Nepal vs Jersey and 14th Match - Namibia vs Canada - 12th December 2026",
-            "url": "https://www.cricketworld.com/match-predictions-icc-cricket-world-cup-qualifier-playoff-2026-13th-match-nepal-vs-jersey-and-14th-match-namibia-vs-canada-12th-december-2026/114744.htm",
-            "source": "Cricket World",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFyUAE7sor5WCqFINNVO8yKzxyFQeUEJGZfpTpCDHz2WaSnXjBLciMY0vxBPE",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          }
-        ],
-        "category": "رياضة",
-        "icon": "⚽",
-        "color": "#3ddc97",
-        "reason": "حجم بحث أقل من 2000",
-        "publishable": false,
-        "card": "cards/sa-2026-12-12-jer-vs-nep.png"
-      },
-      {
-        "title": "benjamin netanyahu",
+        "title": "عام دراسي",
         "traffic": "200+",
         "traffic_num": 200,
-        "published": "Fri, 11 Dec 2026 23:20:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEKveSGCDJcZd6uHY17b7GK47Cm4DAseKyzOM1V2FOrRNL3N05L1xBrMOEUC0",
-        "image_source": "Arab News",
+        "published": "Fri, 11 Dec 2026 22:10:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0aBnLkrb9uiCnDMtS3JUV7bjWtEhVqUJdTAFGAN7td04C_yEMmjcdkBgS99w",
+        "image_source": "عكاظ",
         "news": [
           {
-            "title": "New Israel PM Eisenkot warns divisions must not ‘descend into violence’",
-            "url": "https://www.arabnews.com/middle-east/new-israel-pm-eisenkot-warns-divisions-must-not-descend-into-violence-3016126",
-            "source": "Arab News",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEKveSGCDJcZd6uHY17b7GK47Cm4DAseKyzOM1V2FOrRNL3N05L1xBrMOEUC0",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "Trump embraces new Israeli leadership after growing tired of Netanyahu",
-            "url": "https://www.cnn.com/2026/12/11/politics/trump-israel-eisenkot-netanyahu",
-            "source": "CNN",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTFk5d8UXsecn7aBrkTE2oYKoZaTMHf63FO1FhTBLvmN2KZBFfR10q9lTf3SA",
-            "og_title": "Trump embraces new Israeli leadership after growing tired of Netanyahu | CNN Politics",
-            "og_desc": "",
-            "og_image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2308655035.jpg?c=16x9&q=w_800,c_fill",
+            "title": "«1 رجب».. يوم ميلاد موحد لشريحة واسعة من السعوديين.. ما القصة؟",
+            "url": "https://www.okaz.com.sa/local/saudi-arabia/2279877",
+            "source": "عكاظ",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0aBnLkrb9uiCnDMtS3JUV7bjWtEhVqUJdTAFGAN7td04C_yEMmjcdkBgS99w",
+            "og_title": "«1 رجب».. يوم ميلاد موحد لشريحة واسعة من السعوديين.. ما القصة؟",
+            "og_desc": "يحمل الأول من شهر رجب ذكرى ميلاد مشتركة لدى شريحة واسعة من السعوديين، خصوصاً ممن...",
+            "og_image": "https://www.okaz.com.sa/okaz/uploads/images/2026/12/10/2807053.webp",
             "ok": true
           },
           {
-            "title": "Israel's new leader offers Trump openings on Gaza and Iran diplomacy",
-            "url": "https://www.reuters.com/world/middle-east/israels-new-leader-offers-trump-openings-gaza-iran-diplomacy-2026-12-10/",
-            "source": "Reuters",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNp7lsJgVnww6WxN5vhTEkXrrZApQo7SJSyNlD8-BP5NW4ebO5NqAQ9Q-lFlY",
+            "title": "تقاعد المعلمين من مواليد 1 رجب: نهاية مسيرة حافلة بالعطاء",
+            "url": "https://twaslnews1.twaslnews.com/9190746/",
+            "source": "شبكة تواصل الإخبارية",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwtWWKigt8XdPDQ0yM6MEvh1EZobT3ObHyYZeuuFlSPQ9EY0GZw-L-h7iRpPE",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
             "ok": false,
             "error": "HTTPError"
+          },
+          {
+            "title": "الأول من رجب.. تاريخ ميلاد واحد يجمع أجيالًا من السعوديين",
+            "url": "https://ajel.sa/local/5nysfbw58",
+            "source": "صحيفة عاجل",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJSpTQSQp0NS9doZtPBGtO33c5ykTOtwxvnn9nw289ex73c6LQXfS3Sms0w3M",
+            "og_title": "الأول من رجب.. تاريخ ميلاد واحد يجمع أجيالًا من السعوديين",
+            "og_desc": "في ذاكرة السعوديين، لا يمثل الأول من شهر رجب مجرد بداية شهر هجري، بل يحمل خصوصية تاريخية واجتماعية، ارتبطت بهويات أجيال من المواطنين والمواطنات، الذين جمعتهم وثائقهم الرسمية في يوم ميلاد واحد، رغم اختلاف أعمارهم وتواريخ ولادتهم الفعلية.",
+            "og_image": "https://ajel.sa/cdn-cgi/image/width=1200,height=675,fit=cover,gravity=auto,format=jpeg/https://cdn.ajel.sa/articles/2026-12/template-person-1-1796837118223-XJ5NtErK.jpg",
+            "ok": true
           }
         ],
-        "category": "سياسة",
-        "icon": "🏛️",
-        "color": "#ff5c7c",
-        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+        "category": "شخصية",
+        "icon": "👤",
+        "color": "#ffd166",
+        "reason": "شخصية لا يرد اسمها في مصدرين",
         "publishable": false,
-        "card": "cards/sa-2026-12-12-benjamin-netanyahu.png"
+        "card": "cards/sa-2026-12-12-عام-دراسي.png"
       },
       {
         "title": "مدارس سدرة",
@@ -1363,38 +1463,39 @@
         "card": "cards/sa-2026-12-12-مدارس-سدرة.png"
       },
       {
-        "title": "عام دراسي",
+        "title": "سعر الدولار اليوم في مصر",
         "traffic": "100+",
         "traffic_num": 100,
-        "published": "Fri, 11 Dec 2026 22:10:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRtiSlVgn5LtNKq6NbLjJDQzn17RwBAF0xQGApkTx7aQYcnPqo8REXnDHNFuiM",
-        "image_source": "وكالة Mea News",
+        "published": "Sat, 12 Dec 2026 00:00:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmdJ-JuPXPcxTYFTISnk0y81PPYW8ip0DQ4TtG0zDYw8LhyCvASghs-rYoeSE",
+        "image_source": "العربية",
         "news": [
           {
-            "title": "إجازة منتصف العام الدراسي 1448 تبدأ الجمعة 8 يناير 2027.. و9 أيام إجازة للطلاب",
-            "url": "https://www.meanews.net/2692/saudi-school-mid-year-break-1448-january-2027/",
-            "source": "وكالة Mea News",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRtiSlVgn5LtNKq6NbLjJDQzn17RwBAF0xQGApkTx7aQYcnPqo8REXnDHNFuiM",
-            "og_title": "إجازة منتصف العام الدراسي 1448 تبدأ الجمعة 8 يناير 2027.. و9 أيام إجازة للطلاب - وكالة Mea News",
-            "og_desc": "وزارة التعليم تحدد بداية إجازة منتصف العام الدراسي 1448 في 30 رجب 1448 الموافق الجمعة 8 يناير 2027، وتستمر 9 أيام حتى السبت 16 يناير، مع بقية إجازات العام.",
-            "og_image": "https://www.meanews.net/wp-content/uploads/2026/12/4-art-school-break.png",
+            "title": "مكاسب الدولار في مصر تتواصل والجنيه تحت الضغط",
+            "url": "https://www.alarabiya.net/aswaq/egypt-economy/2026/12/10/%D9%85%D9%83%D8%A7%D8%B3%D8%A8-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%AA%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D9%88%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D8%AA%D8%AD%D8%AA-%D8%A7%D9%84%D8%B6%D8%BA%D8%B7",
+            "source": "العربية",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmdJ-JuPXPcxTYFTISnk0y81PPYW8ip0DQ4TtG0zDYw8LhyCvASghs-rYoeSE",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "الدولار يرتفع في 8 بنوك.. الإسكندرية الأكبر وأبو ظبي الأقل زيادة",
+            "url": "https://www.youm7.com/story/2026/12/11/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%8A%D8%B1%D8%AA%D9%81%D8%B9-%D9%81%D9%8A-8-%D8%A8%D9%86%D9%88%D9%83-%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1-%D9%88%D8%A3%D8%A8%D9%88-%D8%B8%D8%A8%D9%8A-%D8%A7%D9%84%D8%A3%D9%82%D9%84/7651500",
+            "source": "اليوم السابع",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpRXgZMX5Z3U8CboA8hF_tJ-rhZlcB18uxHKZfSwxff6WXpWyxmUOl4lOjNHc",
+            "og_title": "الدولار يرتفع في 8 بنوك.. الإسكندرية الأكبر وأبو ظبي الأقل زيادة - اليوم السابع",
+            "og_desc": "استقر سعر الدولار أمام الجنيه المصري خلال تعاملات اليوم الجمعة 11 ديسمبر 2026، وسجل الدولار في البنك المركزي المصري 54.18 جنيه للشراء و54.32 جنيه للبيع..",
+            "og_image": "https://img.youm7.com/xlarge/20241210070125125.jpg",
             "ok": true
           },
           {
-            "title": "«1 رجب».. يوم ميلاد موحد لشريحة واسعة من السعوديين.. ما القصة؟",
-            "url": "https://www.okaz.com.sa/local/saudi-arabia/2279877",
-            "source": "عكاظ",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0aBnLkrb9uiCnDMtS3JUV7bjWtEhVqUJdTAFGAN7td04C_yEMmjcdkBgS99w",
-            "og_title": "«1 رجب».. يوم ميلاد موحد لشريحة واسعة من السعوديين.. ما القصة؟",
-            "og_desc": "يحمل الأول من شهر رجب ذكرى ميلاد مشتركة لدى شريحة واسعة من السعوديين، خصوصاً ممن...",
-            "og_image": "https://www.okaz.com.sa/okaz/uploads/images/2026/12/10/2807053.webp",
-            "ok": true
-          },
-          {
-            "title": "تقاعد المعلمين من مواليد 1 رجب: نهاية مسيرة حافلة بالعطاء",
-            "url": "https://twaslnews1.twaslnews.com/9190746/",
-            "source": "شبكة تواصل الإخبارية",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwtWWKigt8XdPDQ0yM6MEvh1EZobT3ObHyYZeuuFlSPQ9EY0GZw-L-h7iRpPE",
+            "title": "سعر الدولار اليوم في مصر يواصل الصعود إلى 54.24 جنيه.. ودولار الصاغة يتخطى 56",
+            "url": "https://sa.investing.com/news/forex-news/article-3466704",
+            "source": "Investing.com",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkDsR1GQrzvvqlqFhLcsO4FB1pySd-MBJ2cLvCHwSOQ77_19WEJGYT4RtMCPY",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
@@ -1402,12 +1503,12 @@
             "error": "HTTPError"
           }
         ],
-        "category": "شخصية",
-        "icon": "👤",
-        "color": "#ffd166",
-        "reason": "شخصية لا يرد اسمها في مصدرين",
+        "category": "اقتصاد",
+        "icon": "💰",
+        "color": "#f5c542",
+        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
         "publishable": false,
-        "card": "cards/sa-2026-12-12-عام-دراسي.png"
+        "card": "cards/sa-2026-12-12-سعر-الدولار-اليوم-في-مصر.png"
       },
       {
         "title": "بيتكوين binance",
@@ -1454,6 +1555,52 @@
         "reason": "شخصية لا يرد اسمها في مصدرين",
         "publishable": false,
         "card": "cards/sa-2026-12-12-بيتكوين-binance.png"
+      },
+      {
+        "title": "thirupparankundram dargah",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "published": "Fri, 11 Dec 2026 19:40:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRm5qLWzCwXhEJt5wLuliDpZQGFn9ge5iWjeSCUAPZYDZNSM7zEV5MlNmTHoDQ",
+        "image_source": "The Hindu",
+        "news": [
+          {
+            "title": "Symbol of syncretism: on the Court interim order and Thiruppurankundram",
+            "url": "https://www.thehindu.com/opinion/editorial/symbol-of-syncretism-on-the-court-interim-order-and-thiruppurankundram/article71800012.ece",
+            "source": "The Hindu",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRm5qLWzCwXhEJt5wLuliDpZQGFn9ge5iWjeSCUAPZYDZNSM7zEV5MlNmTHoDQ",
+            "og_title": "Symbol of syncretism: on the Court interim order and Thiruppurankundram",
+            "og_desc": "The basic character of the Thirupparankundram hill as a platform for multiple faiths and their peaceful co-existence must be preserved",
+            "og_image": "https://www.thehindu.com/static/content/images/20260921062859/editorialLeadImg.jpg",
+            "ok": true
+          },
+          {
+            "title": "Understanding Article 25: The right to practise religion and when it can be restricted",
+            "url": "https://timesofindia.indiatimes.com/legal/news/understanding-article-25-the-right-to-practise-religion-and-when-it-can-be-restricted/articleshow/136651692.cms",
+            "source": "The Times of India",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR43m5UJg2841aqXg9f8TVnCdT6OodqnN4IPxBIKqL-_5OeSlNfZN0JSr03bHk",
+            "og_title": "Understanding Article 25: The right to practise religion and when it can be restricted",
+            "og_desc": "More than four decades ago, the Supreme Court was faced with an interesting question: Could a community be stopped from performing religious rituals at a place where it had an established right to worship?",
+            "og_image": "https://static.toiimg.com/thumb/msid-136652224,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+            "ok": true
+          },
+          {
+            "title": "Muslims protest across Tamil Nadu against SC restrictions on Thirupparankundram dargah",
+            "url": "https://maktoobmedia.com/post?id=117147&slug=muslims-protest-across-tamil-nadu-against-sc-restrictions-on-thirupparankundram-dargah",
+            "source": "Maktoob",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkGjB5HY0hP72SSVVv-s5tTCvot9BhT22GVmXCS79e3wo2uTsWkGjyVQV3E2w",
+            "og_title": "Muslims protest across Tamil Nadu against SC restrictions on Thirupparankundram dargah",
+            "og_desc": "Muslims across Tamil Nadu protested after Friday prayers against the Supreme Court's bar on the Thirupparankundram dargah's century-old flag-hoisting at the Kal...",
+            "og_image": "https://maktoobmedia.com/og/7096bdab3631cd7a7bea202e332469c31a262cbc.jpg",
+            "ok": true
+          }
+        ],
+        "category": "حوادث وقضايا",
+        "icon": "⛔",
+        "color": "#ff6b6b",
+        "reason": "ورد لفظ حسّاس: court",
+        "publishable": false,
+        "card": "cards/sa-2026-12-12-thirupparankundram-dargah.png"
       }
     ]
   }

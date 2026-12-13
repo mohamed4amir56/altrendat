@@ -1833,14 +1833,14 @@
         "date": "2026-12-13",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "500+",
-        "traffic_num": 500,
+        "traffic": "1000+",
+        "traffic_num": 1000,
         "category": "اقتصاد",
         "publishable": false,
         "headlines": [
-          "أعرف سعر الدولار بكام مقابل الجنيه قبل بدء التداول اليوم",
-          "تحديث رسمي.. أسعار العملات اليوم السبت 12-12-2026 في البنك المركزي",
-          "استقرار سعر الدولار في البنوك المصرية اليوم الأحد 13 ديسمبر 2026 (تفاصيل)"
+          "سعر الدولار اليوم السبت 12 ديسمبر 2026",
+          "54.15 جنيه أقل سعر للدولار مقابل الجنيه فى بنك التعمير والإسكان",
+          "تحديث رسمي.. أسعار العملات اليوم السبت 12-12-2026 في البنك المركزي"
         ]
       }
     ],
@@ -29107,10 +29107,25 @@
           "وزير الدفاع التركي يأمل من واشنطن إنهاء الخلاف بشأن مقاتلات إف-35 قبل نهاية العام",
           "وزيرا الدفاع الأمريكي والتركي يبحثان تعزيز الاستثمارات في القطاع الدفاعي"
         ]
+      },
+      {
+        "key": "2026-12-13|sa",
+        "date": "2026-12-13",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "شخصية",
+        "publishable": false,
+        "headlines": [
+          "التحالف: الدفاع الجوي يعترض ويدمّر طائرة مسيّرة أطلقتها الميليشيا الحوثية باتجاه الرياض",
+          "التحالف: ‏الدفاع الجوي اعترض ودمر طائرتين مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض",
+          "موجز الصباح — السبت 12 ديسمبر 2026"
+        ]
       }
     ],
-    "last_seen": "2026-12-02",
-    "total": 8,
+    "last_seen": "2026-12-13",
+    "total": 9,
     "countries": [
       "eg",
       "sa"
@@ -122550,9 +122565,9 @@
         "category": "شخصية",
         "publishable": false,
         "headlines": [
-          "حقيقة سرقة 487 مليار دينار من صندوق الغرامات المرورية في العراق",
-          "وكالة الإقتصاد نيوز - وزارة الداخلية تنفي سرقة 487 مليار من صندوق الغرامات",
-          "غرامات العراق المرورية في أمان.. بغداد تنفي سرقة نصف تريليون دينار من الداخلية"
+          "كاميرا مراقبة تفضح سيدة أخفت أقراطًا ذهبية في فمها داخل متجر هندي",
+          "أخفت الذهب داخل فمها.. 26 ثانية تكشف حيلة سرقة غريبة بالهند",
+          "فيديو – أمام أعين البائع.. امرأة تسرق الذهب بطريقة لا تخطر على بال"
         ]
       }
     ],
@@ -170392,14 +170407,14 @@
         "date": "2026-12-13",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "1000+",
-        "traffic_num": 1000,
+        "traffic": "500+",
+        "traffic_num": 500,
         "category": "رياضة",
         "publishable": false,
         "headlines": [
-          "Charles Oliveira's 58-second shock.",
-          "Wind At The Back Of Two Fighters Give Options",
-          "UFC 335 bonuses: Alex Pereira, 3 more earn $100,000"
+          "UFC 335 live blog: Brandon Moreno vs. Charles Johnson",
+          "UFC 335: Brandon Moreno post-fight interview",
+          "Exclusive: UFC Fighter Charles Johnson on his time at SEMO and upcoming matchup versus Brandon Moreno"
         ]
       }
     ],
@@ -199549,15 +199564,30 @@
           "11,766 SpaceX $SPCX Shares Sold by CenterBook Partners LP",
           "$17 Billion of SpaceX Stock Left Peter Thiel’s Fund Last Quarter"
         ]
+      },
+      {
+        "key": "2026-12-13|world",
+        "date": "2026-12-13",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "Thiel Associates Bought Large Mendoza Estate, Report Says",
+          "Infobae Says Peter Thiel Associates Bought Large Mendoza Estate",
+          "Associates of Peter Thiel bought large Mendoza estate, report says"
+        ]
       }
     ],
-    "last_seen": "2026-11-15",
-    "total": 3,
+    "last_seen": "2026-12-13",
+    "total": 4,
     "countries": [
       "world"
     ],
     "peak_traffic": 1000,
-    "category": "اقتصاد"
+    "category": "عام"
   },
   "dolar-hoje": {
     "slug": "dolar-hoje",
@@ -232663,8 +232693,8 @@
         "publishable": false,
         "headlines": [
           "صندوق النقد يقر المراجعتين الأخيرتين لبرنامجي مصر ويتيح 2.3 مليار دولار",
-          "صندوق النقد: مصر أحرزت تقدما ملموسا فى استعادة استقرار الاقتصاد",
-          "2.3 مليار دولار لمصر فى ختام برنامج صندوق النقد"
+          "صندوق النقد يوافق على المراجعة الأخيرة لبرنامج مصر",
+          "صندوق النقد: مصر أحرزت تقدما ملموسا فى استعادة استقرار الاقتصاد"
         ]
       }
     ],
@@ -278182,14 +278212,14 @@
         "date": "2026-12-13",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "100+",
-        "traffic_num": 100,
+        "traffic": "200+",
+        "traffic_num": 200,
         "category": "شخصية",
         "publishable": false,
         "headlines": [
-          "يسرا تكشف عمرها الحقيقي.. وتوجه رسالة إلى منتقديها",
-          "يسرا تكشف عن عمرها الحقيقي لأول مرة وتؤكد رفضها الاعتزال",
-          "يسرا: أبقى جاحدة لو أنكرت ما قدمه مبارك.. ولم أكن من المتحمسين لـ 25 يناير"
+          "تونس.. افتتاح الدورة 37 لأيام قرطاج السينمائية في ستينية المهرجان",
+          "أيام قرطاج السينمائية تحتفي بستة عقود من الإبداع",
+          "تكريم يسرا ونجوم السينما التونسية في افتتاح أيام قرطاج السينمائية"
         ]
       }
     ],
@@ -348306,10 +348336,25 @@
           "حسنى تنشر أبرز توصيات اللجنة المالية النيابية في موازنة 2027",
           "عمان جو تنشر توصيات اللجنة المالية للموازنة"
         ]
+      },
+      {
+        "key": "2026-12-13|sa",
+        "date": "2026-12-13",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "شخصية",
+        "publishable": false,
+        "headlines": [
+          "10.32 مليار دولار قيمة التبادل التجاري بين مصر ودول غرب أوروبا خلال 8 أشهر من 2026",
+          "شعبة المصدرين تكشف فرص المنتجات المصرية في الأسواق الأفريقية",
+          "حزمة التسهيلات الضريبية الثانية تدعم الأنشطة التصديرية.. والضرائب تصدر دليلاً إرشادياً شاملاً للخدمات"
+        ]
       }
     ],
-    "last_seen": "2026-12-10",
-    "total": 6,
+    "last_seen": "2026-12-13",
+    "total": 7,
     "countries": [
       "sa"
     ],
@@ -433470,15 +433515,30 @@
           "Jeffrey Dean Morgan Boards Denzel Washington Thriller Movie Ahead of New NBC TV Show",
           "Denzel Washington’s Near-Perfect Crime Thriller Officially Sets Streaming Release"
         ]
+      },
+      {
+        "key": "2026-12-13|world",
+        "date": "2026-12-13",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "تقنية",
+        "publishable": false,
+        "headlines": [
+          "Denzel Washington’s most recent Oscar-nominated drama might be one of his most polarizing, but this Coen brother's Shakespeare adaptation is one of the best movies you can stream on Apple TV",
+          "Denzel Washington’s Forgotten Boxing Masterpiece Officially Finds a New Streaming Home",
+          "‘Reacher’ Meets ‘Jason Bourne’ in Denzel Washington’s $62 Million Action Masterpiece That's Free To Stream"
+        ]
       }
     ],
-    "last_seen": "2026-12-04",
-    "total": 3,
+    "last_seen": "2026-12-13",
+    "total": 4,
     "countries": [
       "world"
     ],
     "peak_traffic": 500,
-    "category": "حوادث وقضايا"
+    "category": "تقنية"
   },
   "kavya-maran": {
     "slug": "kavya-maran",
@@ -672733,15 +672793,30 @@
           "$1 million Powerball prize won in northeast Kansas",
           "Powerball numbers are in: Did anyone win $110 million?"
         ]
+      },
+      {
+        "key": "2026-12-13|world",
+        "date": "2026-12-13",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "دول وأماكن",
+        "publishable": false,
+        "headlines": [
+          "California Lottery Powerball, Daily 3 Midday winning numbers for Dec. 12, 2026",
+          "California Daily 3 Winning Numbers for December 12, 2026: 5-6-2 Evening Draw",
+          "California Daily 3 Winning Numbers for December 11, 2026: 7-3-6 Evening Draw"
+        ]
       }
     ],
-    "last_seen": "2026-12-09",
-    "total": 3,
+    "last_seen": "2026-12-13",
+    "total": 4,
     "countries": [
       "world"
     ],
     "peak_traffic": 10000,
-    "category": "عام"
+    "category": "دول وأماكن"
   },
   "barcelona-vs-aston-villa": {
     "slug": "barcelona-vs-aston-villa",
@@ -768191,8 +768266,8 @@
         "date": "2026-12-13",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "100+",
-        "traffic_num": 100,
+        "traffic": "200+",
+        "traffic_num": 200,
         "category": "فن ومشاهير",
         "publishable": false,
         "headlines": [
@@ -853002,10 +853077,25 @@
           "‘Paper Tiger’: Read The Screenplay By James Gray That Unravels The American Dream",
           "James Gray Made a Classical Film in ‘Paper Tiger.’ In 2026, That Feels Radical"
         ]
+      },
+      {
+        "key": "2026-12-13|world",
+        "date": "2026-12-13",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "category": "فن ومشاهير",
+        "publishable": false,
+        "headlines": [
+          "‘James Caan was truly frightening. Tommy Lee Jones sends me 18lb of pecans at Christmas’: James Gray and Adam Driver compare notes on brothers, Buñuel and combustible stars",
+          "‘Paper Tiger’: Read The Screenplay By James Gray That Unravels The American Dream",
+          "James Gray Made a Classical Film in ‘Paper Tiger.’ In 2026, That Feels Radical"
+        ]
       }
     ],
-    "last_seen": "2026-12-12",
-    "total": 6,
+    "last_seen": "2026-12-13",
+    "total": 7,
     "countries": [
       "world"
     ],
@@ -895147,10 +895237,25 @@
           "\"ابتلعته الظلمة\".. الصين تحكم على مسؤول حكومي بالإعدام بتهمة تسليم أسرار دولة لعميلة أجنبية",
           "الصين تقضي بإعدام مسؤول أدين بالتجسس لصالح دولة أجنبية"
         ]
+      },
+      {
+        "key": "2026-12-13|sa",
+        "date": "2026-12-13",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "شخصية",
+        "publishable": false,
+        "headlines": [
+          "ضبط أجهزة تجسس إسرائيلية جرفتها السيول بغزة",
+          "السيول تكشف أجهزة تجسس إسرائيلية مموهة قرب مخيمات النازحين في غزة",
+          "حجر يتنصّت بين الركام.. أمن المقاومة يسقط جهاز تنصت إسرائيليًا بهيئة «هارد ديسك»"
+        ]
       }
     ],
-    "last_seen": "2026-11-24",
-    "total": 1,
+    "last_seen": "2026-12-13",
+    "total": 2,
     "countries": [
       "sa"
     ],
@@ -1058610,8 +1058715,8 @@
         "publishable": false,
         "headlines": [
           "آلاف في تل أبيب في تظاهرتين مؤيدة لحكومة آيزنكوت ومعارضة لها",
-          "فيديو.. بن غفير يتعرض للرش برذاذ المياه خلال تظاهرات تل أبيب",
-          "أعمال شغب بتل أبيب.. الشرطة ترش بن غفير بالمياه العادمة وتعتقل متظاهرين"
+          "انقسام ومظاهرات متقابلة في تل أبيب.. وإسرائيليون يشيدون بـ\"معجزة\" عقب إزاحة آيزنكوت لنتنياهو",
+          "فيديو.. بن غفير يتعرض للرش برذاذ المياه خلال تظاهرات تل أبيب"
         ]
       }
     ],
@@ -1059010,8 +1059115,8 @@
         "date": "2026-12-13",
         "country": "world",
         "country_name": "عالمي (Worldwide)",
-        "traffic": "100+",
-        "traffic_num": 100,
+        "traffic": "200+",
+        "traffic_num": 200,
         "category": "عام",
         "publishable": false,
         "headlines": [
@@ -1059026,7 +1059131,7 @@
     "countries": [
       "world"
     ],
-    "peak_traffic": 100,
+    "peak_traffic": 200,
     "category": "عام"
   },
   "തടടപപ": {
@@ -1059073,9 +1059178,9 @@
         "category": "رياضة",
         "publishable": false,
         "headlines": [
-          "موعد القرار النهائي.. يلا كورة يكشف موقف صلاح من موقعة فنربخشة",
           "قمة نارية بين طرابزون سبور وفنربخشة.. وغموض حول مشاركة صلاح",
-          "قبل مواجهة فنربخشة.. طبيب يوضح تفاصيل إصابة محمد صلاح"
+          "قبل مواجهة فنربخشة.. طبيب يوضح تفاصيل إصابة محمد صلاح",
+          "ما القنوات الناقلة لمباراة فنربخشه وطرابزون سبور في الدوري التركي 2026-2027؟ وكيف تشاهدها عبر الإنترنت؟"
         ]
       }
     ],
@@ -1059103,8 +1059208,152 @@
         "publishable": false,
         "headlines": [
           "فانس: عصر العولمة انتهى",
-          "فانس: عصر العولمة انتهى",
           "جي دي فانس يحذر من «ثورة» في أميركا إذا أخفق الجمهوريون"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-13",
+    "total": 1,
+    "countries": [
+      "sa"
+    ],
+    "peak_traffic": 100,
+    "category": "شخصية"
+  },
+  "donald-trump-jacky-liang": {
+    "slug": "donald-trump-jacky-liang",
+    "name": "donald trump jacky liang",
+    "first_seen": "2026-12-13",
+    "appearances": [
+      {
+        "key": "2026-12-13|world",
+        "date": "2026-12-13",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "category": "حوادث وقضايا",
+        "publishable": false,
+        "headlines": [
+          "What We Know About Liang Jiecai’s Fatal Subway Attack",
+          "Rallies and vigils across America demand justice in fatal NYC subway beating of Jacky Liang",
+          "‘This could happen to any one of us’: Thousands gather in Boston to mourn Chinese chef fatally beaten on NYC subway"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-13",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 1000,
+    "category": "حوادث وقضايا"
+  },
+  "snl-tonight-cold-open": {
+    "slug": "snl-tonight-cold-open",
+    "name": "snl tonight cold open",
+    "first_seen": "2026-12-13",
+    "appearances": [
+      {
+        "key": "2026-12-13|world",
+        "date": "2026-12-13",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "category": "ديني",
+        "publishable": false,
+        "headlines": [
+          "SNL Cold Open: Aziz Ansari Back With Colin Jost To Skewer Trump Cabinet For Christmas",
+          "'SNL': Pete Hegseth Bursts Into Tears Over Impeachment Fears in Cold Open: 'I’m Freaking Cooked!'",
+          "‘SNL’ Cold Open: Pete Hegseth’s Christmas Party Toast Crumbles"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-13",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 1000,
+    "category": "ديني"
+  },
+  "jamie-newton-survivor-guatemala": {
+    "slug": "jamie-newton-survivor-guatemala",
+    "name": "jamie newton survivor guatemala",
+    "first_seen": "2026-12-13",
+    "appearances": [
+      {
+        "key": "2026-12-13|world",
+        "date": "2026-12-13",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "حوادث وقضايا",
+        "publishable": false,
+        "headlines": [
+          "Survivor: Guatemala contestant Jamie Newton Dead at 45 as devastated castmates pay tribute",
+          "TV star found dead at 45 by twin brother",
+          "‘Survivor’ Star Jamie Newton Found Dead at 45 by Estranged Twin Months After Insisting ‘Life Is Good’"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-13",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 200,
+    "category": "حوادث وقضايا"
+  },
+  "alex-carey": {
+    "slug": "alex-carey",
+    "name": "alex carey",
+    "first_seen": "2026-12-13",
+    "appearances": [
+      {
+        "key": "2026-12-13|sa",
+        "date": "2026-12-13",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Ball by Ball Commentary & Live Score - AUS vs NZ, 1st Test",
+          "Australia vs New Zealand: Home side face battle to save first Test in Perth after Tom Blundell century",
+          "Will O'Rourke takes 5 as New Zealand eyes a first trans-Tasman test win since 2011"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-13",
+    "total": 1,
+    "countries": [
+      "sa"
+    ],
+    "peak_traffic": 500,
+    "category": "رياضة"
+  },
+  "কক-চন-নযশনল-ফরনট": {
+    "slug": "কক-চন-নযশনল-ফরনট",
+    "name": "কুকি-চিন ন্যাশনাল ফ্রন্ট",
+    "first_seen": "2026-12-13",
+    "appearances": [
+      {
+        "key": "2026-12-13|sa",
+        "date": "2026-12-13",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "شخصية",
+        "publishable": false,
+        "headlines": [
+          "পাহাড়ে শান্তি প্রতিষ্ঠায় সংলাপ শুরুর সুপারিশ",
+          "তিন জিম্মির মুক্তি নিয়ে অনিশ্চয়তা",
+          "আশ্বাসের ২৪ ঘণ্টা পরও মেলেনি তিন জি/ম্মির মুক্তি l KNF l Hostage Update l Kuki Chin l Deepto News"
         ]
       }
     ],

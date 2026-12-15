@@ -166558,5 +166558,48 @@
     "photo_v": 8,
     "_had_data": false,
     "_localized": false
+  },
+  "world|2026-12-15|cyber attacks australia": {
+    "headline": "Woolworths systems remain offline as 10.3 million customer records stolen by hackers",
+    "summary": "Woolworths' essential IT systems and online shopping remain down nine days after a major cyber attack resulted in the theft of 10.3 million customer records.",
+    "body": "Supermarket shelves across Australia are standing empty as the retail giant struggles to recover from a massive security breach that has kept its primary systems dark for over a week. The ongoing outage, now entering its ninth day, has forced the company to deal with the aftermath of a sophisticated intrusion that compromised sensitive data on a massive scale.\n\nThe inability to restore operations quickly highlights the severe nature of the breach. According to experts, the delay suggests that the attackers may have gained deep, privileged access to the company’s internal network. If the intruders managed to secure administrative credentials or create unauthorized access tokens, they could effectively lock security teams out of their own infrastructure. This forces the company into a precarious position where they must ensure the attacker is entirely excluded before attempting to bring critical systems back to life.\n\nCybersecurity professionals warn that the recovery timeline depends entirely on the depth of the initial compromise. Dr. Vanessa Teague of Thinking Cybersecurity noted that patching known vulnerabilities does not guarantee an attacker has been removed from a system. Similarly, David Sandell of the Critical Infrastructure Information Sharing and Analysis Centre explained that attackers capable of minting their own credentials can persist within a network by bypassing standard password security.\n\nWoolworths has not yet provided a definitive timeline for when customers can expect online shopping or stock re-ordering to resume. The company remains one of more than a dozen large Australian organizations currently grappling with the fallout from a widespread series of cyber attacks. For now, the retailer continues to withhold specific technical details as the investigation into the breach remains in its early stages.",
+    "facts": [
+      {
+        "label": "Customer records stolen",
+        "value": "10.3 million"
+      },
+      {
+        "label": "Outage duration",
+        "value": "9 days"
+      },
+      {
+        "label": "Impacted services",
+        "value": "Online shopping and stock re-ordering"
+      }
+    ],
+    "tags": [
+      "Woolworths",
+      "cyber attack",
+      "Australia",
+      "data breach",
+      "cybersecurity"
+    ],
+    "_v": 4,
+    "_by": "gemini",
+    "written_at": "2026-12-15T20:31:43.921195+00:00",
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Australia_satellite_plane.jpg/1280px-Australia_satellite_plane.jpg",
+      "width": 1280,
+      "height": 1053,
+      "artist": "Reto Stöckl / NASA Goddard Space Flight Center",
+      "license": "Public domain",
+      "license_url": "",
+      "file_page": "https://commons.wikimedia.org/wiki/File:Australia_satellite_plane.jpg",
+      "wiki_title": "Australia",
+      "wiki_lang": "en"
+    },
+    "photo_v": 8,
+    "_had_data": false,
+    "_localized": false
   }
 }

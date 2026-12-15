@@ -5,13 +5,13 @@
     "name_en": "Worldwide",
     "lang": "en",
     "flag": "🌐",
-    "generated_at": "2026-12-15T12:01:41.826507+00:00",
+    "generated_at": "2026-12-15T12:32:08.346596+00:00",
     "day": "2026-12-15",
     "trends": [
       {
         "title": "weather tomorrow",
-        "traffic": "+20100",
-        "traffic_num": 20100,
+        "traffic": "+20700",
+        "traffic_num": 20700,
         "published": "Mon, 14 Dec 2026 23:40:00 -0800",
         "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_HAsB2P0lzbDQjHrJVseGd8h9FwJeYY8vxRlvkPctY6CDFr6A7jIhiBGLBf8",
         "image_source": "NDTV",
@@ -49,33 +49,65 @@
             "error": "HTTPError"
           },
           {
-            "title": "Charlotte approves $1M contract for new commercial fire training building",
-            "url": "https://www.wsoctv.com/news/charlotte-approves-1m-contract-new-commercial-fire-training-building/2e926fec-5332-4b2f-af90-d2381747a543/",
-            "source": "WSOC TV",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfn5O0AHDqugiTauWAPPuuu06BLP52IfW1u3rtGHr8WsI2SdHQh5uI-2HJ-ck",
-            "og_title": "Charlotte approves $1M contract for new commercial fire training building",
+            "title": "Winds stay gusty as heavy rain tapers off across NYC, Tri-State | Live updates",
+            "url": "https://abc7ny.com/live-updates/heavy-rain-strong-wind-gusts-could-slam-nyc-area-monday-updates/20158006/",
+            "source": "ABC7 New York",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxOF12K1LmEKNkdTWz4d2BMikUdfdKShgPxUSyb41gkOz8t9-fdfMgT7jnFi8",
+            "og_title": "Winds stay gusty as heavy rain tapers off across NYC, Tri-State | Live updates",
+            "og_desc": "The heaviest rain has tapered off, but winds could stay gusty into the overnight hours, especially on Long Island.",
+            "og_image": "https://cdn.abcotvs.com/dip/images/20159009_121326-wabc-rainfuture-img.jpg?w=1600",
+            "ok": true
+          },
+          {
+            "title": "Another rainy day with record highs possible in NYC",
+            "url": "https://www.cbsnews.com/newyork/video/another-rainy-day-with-record-highs-possible-in-nyc/",
+            "source": "CBS News",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJOE2rDIFAn_yByMukzaeStNL-Bmldyto0YTGNeNCqzAe3vz4TwLY5N-aOnWs",
+            "og_title": "Another rainy day with record highs possible in NYC",
+            "og_desc": "The rainy weather stays with showers and downpours across the Tri-State. CBS News New York's Tony Sadiku has the forecast.",
+            "og_image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/15/a2408adf-7d52-499b-b20b-e49d79fd226c/thumbnail/1200x630/fb957672237899834c3f1e86ff1ff1f4/334f256e97aeea585d1b01e5c8555fb4.jpg",
+            "ok": true
+          },
+          {
+            "title": "Eastern storm remains for Florida, Northeast Tuesday",
+            "url": "https://weather.com/2026/12/15/forecast/regional/south-east-weekend-soaker-severe-weather-forecast",
+            "source": "The Weather Channel",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh6islQOjYsVv8g2Z13KqcSqJQIORHueZXJBuFoxuLZjsFVMCTDiwgwIZCkok",
+            "og_title": "",
             "og_desc": "",
-            "og_image": "https://cmg-cmg-tv-10030-prod.cdn.arcpublishing.com/resizer/v2/https%3A%2F%2Fd1hfln2sfez66z.cloudfront.net%2F12-14-2026%2Ft_5025b5a62d354e5eade3519ee6b347ff_name_CHARLOTTE_FIRE_BUDGET_frame_1902.jpeg?auth=ca26cd733c237f619df4a98c8476449596958524493b69b8acace3ac3c265129&width=1200&height=630&smart=true",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "Golf ball-sized hail reported as severe storms move through Southeast Texas",
+            "url": "https://www.khou.com/article/weather/weather-impact/golf-ball-sized-hail-reported-as-severe-storms-move-through-southeast-texas-houston-katy/285-ef559b8a-3d84-4feb-aa3c-efa5c2c8d456",
+            "source": "KHOU",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvPtIyJG5TiBInUovMS4cVPKKYV34RJMUb0CSul9k2Snea6ll0Qu7-kDMy2Rg",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "Houston weather: Sunday Storm Alert ahead of late-night cold front",
+            "url": "https://www.fox26houston.com/weather/houston-weather-sunday-storm-alert-ahead-late-night-cold-front",
+            "source": "FOX 26 Houston",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWmIUZxS7uKJE45B0Bcyo6yUPUz8bv2QP8cZvAKUUygUBR50LlYAt8YGiMzg4",
+            "og_title": "LIVE RADAR: Severe Thunderstorm Watch for Greater Houston",
+            "og_desc": "The main weather threats are heavy rain, large hail up to 2\" in diameter (egg size hail) and strong wind gusts.",
+            "og_image": "https://images.foxtv.com/static.fox26houston.com/www.fox26houston.com/content/uploads/2026/12/1200/630/storm_watch.jpg?ve=1&tl=1",
             "ok": true
           },
           {
-            "title": "Charlotte approves $1M contract for new commercial fire training building",
-            "url": "https://www.yahoo.com/news/us/articles/charlotte-fire-department-awaits-vote-205510533.html",
-            "source": "Yahoo",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4JcxbRad5mmFdX7jJwWUof3ER02Y80S9asdGgh9OGTNlow8FZ6UBmq1Cf4Vc",
-            "og_title": "Charlotte approves $1M contract for new commercial fire training building",
-            "og_desc": "The Charlotte Fire Department will get a new training facility where recruits can learn how to fight commercial building fires.",
-            "og_image": "https://s.yimg.com/lo/mysterio/api/cd9f6c2ccebf6244444f5eed75a3749fda33714906a7b0f67fcd38dcc2b9a0d0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwsoc_cox_articles_386%2F5e0e5d5077566ee0643212235af275f3.jpg",
-            "ok": true
-          },
-          {
-            "title": "Coldest air in weeks arrives in Charlotte Monday night",
-            "url": "https://www.yahoo.com/news/videos/coldest-air-weeks-arrives-charlotte-172905171.html",
-            "source": "Yahoo",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfAwPzjfCyzk55y_sDvsH20PWky_lOqt8uZvzWEdZP715mcEQ5b15RlkxgH1Y",
-            "og_title": "Coldest air in weeks arrives in Charlotte Monday night",
-            "og_desc": "A few showers are still lingering early this Monday morning, but conditions are improving quickly from west to east.",
-            "og_image": "https://s.yimg.com/lo/mysterio/api/c1fa21a0ba6ff225643faa0b9e617d18732bd851f62e9a47a06a2005e129c254/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwjzy_videos_752%2F345bb0827ab53696cca2703ed1e34176.jpg",
+            "title": "Keep an eye out in the fog for some strong thunderstorms in parts of the Houston area today",
+            "url": "https://spacecityweather.com/keep-an-eye-out-in-the-fog-for-some-strong-thunderstorms-in-parts-of-the-houston-area-today/",
+            "source": "Space City Weather",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYNw7Kf60l0b5KTAim2EsrjJzqqJw98Q6eQxYTubR76BHMtc4tNCEbZxrqetY",
+            "og_title": "Keep an eye out in the fog for some strong thunderstorms in parts of the Houston area today",
+            "og_desc": "In brief: Dense fog this morning will give way to scattered strong thunderstorms with large hail a possibility in a few spots today. Storms will continue off and on into the evening before tapering…",
+            "og_image": "https://spacecityweather.com/wp-content/uploads/2026/12/Screenshot-2026-12-13-101024.png",
             "ok": true
           }
         ],
@@ -137,159 +169,9 @@
         "card": "cards/world-2026-12-15-weather-tomorrow.png"
       },
       {
-        "title": "donald trump g20 summit",
-        "traffic": "5000+",
-        "traffic_num": 5000,
-        "published": "Tue, 15 Dec 2026 03:40:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjpui6NKtr5DIqw_pGppqjDNkH3Z9oXVDqKYEAvIX8Mwi4J0JayXBKDi5cIK4",
-        "image_source": "The New York Times",
-        "news": [
-          {
-            "title": "Putin Joined the G20 by Video. Then His Phantom Haunted the Summit.",
-            "url": "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html",
-            "source": "The New York Times",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjpui6NKtr5DIqw_pGppqjDNkH3Z9oXVDqKYEAvIX8Mwi4J0JayXBKDi5cIK4",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "UK stance on Ukraine unchanged, Burnham says after Johnson criticism",
-            "url": "https://www.yahoo.com/news/world/articles/uk-stance-ukraine-unchanged-burnham-111014386.html",
-            "source": "Yahoo",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvutQ3CTJkg8XxZVlC8O4d5Q2wkhdKJla4IFXxiwDIMosOqKfrwjoDBAvguJI",
-            "og_title": "UK stance on Ukraine unchanged, Burnham says after Johnson criticism",
-            "og_desc": "Former PM Boris Johnson has criticised Burnham for saying Britain does not seek \"the strategic defeat of Russia\".",
-            "og_image": "https://s.yimg.com/lo/mysterio/api/66e539b2a26144fc7ae5217a8e5edd8c6a9f6e4f1ae1fe3c7528670e65cb531b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F920d7bb330de72302bec020853f138b7.png_up.jpg",
-            "ok": true
-          },
-          {
-            "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-            "url": "https://www.bbc.com/news/articles/c5y4jzjxy7wko",
-            "source": "BBC",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7D0EZxV6T5bi8_yZn9QgwIQg4wKEJmEpIWQA1VK7vDSnpeZF8XmE_BTxm7LU",
-            "og_title": "Donald Trump says 'it takes two to tango' to end war in Ukraine after Vladimir Putin addresses G20",
-            "og_desc": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
-            "og_image": "https://ichef.bbci.co.uk/news/1024/branded_news/af62/live/00f4b580-f852-11f1-a177-cdd300155b36.jpg",
-            "ok": true
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "سياسة",
-        "icon": "🏛️",
-        "color": "#ff5c7c",
-        "reason": "حجم بحث أقل من 10000",
-        "publishable": false,
-        "card": "cards/world-2026-12-15-donald-trump-g20-summit.png"
-      },
-      {
-        "title": "jacky liang suspects",
+        "title": "cameo",
         "traffic": "2000+",
         "traffic_num": 2000,
-        "published": "Tue, 15 Dec 2026 03:40:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQEtm_yQZ8DteZDe3Tp8TQ5aYvG7RL-A2fg1FLXsVgpzCz-Xe4v9sV2r9tcn0",
-        "image_source": "CNN",
-        "news": [
-          {
-            "title": "Newly released video shows moments leading up to brutal subway attack of Jacky Liang",
-            "url": "https://www.cnn.com/2026/12/15/us/new-video-jacky-liang-subway-attack",
-            "source": "CNN",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQEtm_yQZ8DteZDe3Tp8TQ5aYvG7RL-A2fg1FLXsVgpzCz-Xe4v9sV2r9tcn0",
-            "og_title": "Newly released video shows moments leading up to brutal subway attack of Jacky Liang | CNN",
-            "og_desc": "",
-            "og_image": "https://media.cnn.com/api/v1/images/stellar/prod/23221772-jackyjiecailiang-00-00-12-24-still001.jpg?c=16x9&q=w_800,c_fill",
-            "ok": true
-          },
-          {
-            "title": "Trump puts New York liberals in a bind with Jacky Liang pressure campaign",
-            "url": "https://thehill.com/homenews/administration/6280445-trump-jacky-liang-attack-progressive-politicians/",
-            "source": "The Hill",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpI2l7vRZvOQm3fEDi1wUTQa3fnSY5AZh3OUBvGZHTMdP0eIYuy2tXKrljou4",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "17-Year-Old Pleads Not Guilty to Murder in NYC Subway Attack on Jacky Liang",
-            "url": "https://www.nytimes.com/2026/12/14/nyregion/not-guilty-murder-plea-subway-attack-liang-jiecai.html",
-            "source": "The New York Times",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9gfRtLmJV_CVhUGDSW756E9MN_SB9VNY6yc-5psQJARu2BXYEgTVaFkstbjk",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "حوادث وقضايا",
-        "icon": "⛔",
-        "color": "#ff6b6b",
-        "reason": "ورد لفظ حسّاس: murder",
-        "publishable": false,
-        "card": "cards/world-2026-12-15-jacky-liang-suspects.png"
-      },
-      {
-        "title": "samira de stefano",
-        "traffic": "500+",
-        "traffic_num": 500,
-        "published": "Tue, 15 Dec 2026 03:30:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4-pCWgVeQRojZHbhzfBWYnDHmY3qXUBq27qKzND4Fo50Ka9RSajWqChpfQ1g",
-        "image_source": "Robinhood",
-        "news": [
-          {
-            "title": "December 15, 2026: Fitriadi M Rifqi vs Robert Strombachs Tennis Prediction Market",
-            "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/46d4378a-ef06-4fb1-b746-9f0208084c55/",
-            "source": "Robinhood",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4-pCWgVeQRojZHbhzfBWYnDHmY3qXUBq27qKzND4Fo50Ka9RSajWqChpfQ1g",
-            "og_title": "",
-            "og_desc": "Who will win the Fitriadi M Rifqi vs Robert Strombachs professional tennis match originally scheduled for Dec 16, 2026? Get paid $1 per contract when your prediction is correct, or $0 if not.",
-            "og_image": "https://robinhood.com/api/public/og/event?id=46d4378a-ef06-4fb1-b746-9f0208084c55",
-            "ok": true
-          },
-          {
-            "title": "December 13, 2026: Kunanan Pantaratorn vs Jesse Delaney Prediction Market",
-            "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/627971d4-0bbd-4031-a7be-ce3573b4160a/",
-            "source": "Robinhood",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZ5PMpOToWTafR4dIX26ISIbcmLabqkrGMYu8bEpnN_TSTihmwS1Yb6Qws3hg",
-            "og_title": "",
-            "og_desc": "Who will win the Kunanan Pantaratorn vs Jesse Delaney professional tennis match originally scheduled for Dec 14, 2026? Get paid $1 per contract when your prediction is correct, or $0 if not.",
-            "og_image": "https://robinhood.com/api/public/og/event?id=627971d4-0bbd-4031-a7be-ce3573b4160a",
-            "ok": true
-          },
-          {
-            "title": "December 13, 2026: Josip Simundza vs Naoya Honda Prediction Market",
-            "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/0b77ca3f-9e57-4290-9ed5-efb6776b4348/",
-            "source": "Robinhood",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaQTqoDuzcMe_oXu_AHaoCzaGsj-_J-L5FtwaCbEc7eKtteA286fvQISLD774",
-            "og_title": "",
-            "og_desc": "Who will win the Josip Simundza vs Naoya Honda professional tennis match originally scheduled for Dec 14, 2026? Get paid $1 per contract when your prediction is correct, or $0 if not.",
-            "og_image": "https://robinhood.com/api/public/og/event?id=0b77ca3f-9e57-4290-9ed5-efb6776b4348",
-            "ok": true
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "اقتصاد",
-        "icon": "💰",
-        "color": "#f5c542",
-        "reason": "حجم بحث أقل من 10000",
-        "publishable": false,
-        "card": "cards/world-2026-12-15-samira-de-stefano.png"
-      },
-      {
-        "title": "cameo",
-        "traffic": "200+",
-        "traffic_num": 200,
         "published": "Tue, 15 Dec 2026 03:40:00 -0800",
         "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi758-kvxcIyS87yo9O9IOvtapaBp8Uo7RSBsFN6H_rNsrX647U-GXUD2gv2w",
         "image_source": "USA Today",
@@ -337,91 +219,91 @@
         "card": "cards/world-2026-12-15-cameo.png"
       },
       {
-        "title": "crime",
+        "title": "el nino",
         "traffic": "200+",
         "traffic_num": 200,
-        "published": "Tue, 15 Dec 2026 03:30:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcST6O1w5yMcf0mhlOeLWkNR50l3taPFJX5RGsOxa7kEmEFcwseMxIKtFbS41Kc",
-        "image_source": "USA Today",
+        "published": "Tue, 15 Dec 2026 04:10:00 -0800",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZCigqJ9NOOOcENbvaq3o5onXFS1F6mNSKXwGEgQnJNQLNXIg7fZ6kgQtw7cA",
+        "image_source": "CNN",
         "news": [
           {
-            "title": "US warns Americans traveling to this Caribbean island due to crime",
-            "url": "https://www.usatoday.com/story/travel/destinations/2026/12/14/barbados-travel-advisory-raised-crime/93232520007/",
-            "source": "USA Today",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcST6O1w5yMcf0mhlOeLWkNR50l3taPFJX5RGsOxa7kEmEFcwseMxIKtFbS41Kc",
+            "title": "El Niño could make or break a snowy Northeast winter. What you should watch for",
+            "url": "https://www.cnn.com/2026/12/15/climate/el-nino-noreaster-snow-storm",
+            "source": "CNN",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZCigqJ9NOOOcENbvaq3o5onXFS1F6mNSKXwGEgQnJNQLNXIg7fZ6kgQtw7cA",
+            "og_title": "El Niño could make or break a snowy Northeast winter. What you should watch for | CNN",
+            "og_desc": "",
+            "og_image": "https://media.cnn.com/api/v1/images/stellar/prod/screenshot-2026-11-26-at-5-54-54-pm.jpg?c=16x9&q=w_800,c_fill",
+            "ok": true
+          },
+          {
+            "title": "Cited by many as the strongest ever, the current El Niño is causing havoc from California to the Amazon",
+            "url": "https://www.dw.com/en/el-ni%C3%B1o-has-hit-hard-from-california-to-the-amazon-and-its-not-over/a-80191976",
+            "source": "DW.com",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSXmCcYKNG4P3YhdBABJWayv9ZNOSrFcWfawL7W15EZYFqgMo1I1DLCzzuql7g",
+            "og_title": "Cited by many as the strongest ever, the current El Niño is causing havoc from California to the Amazon",
+            "og_desc": "As El Niño persists, its impacts multiply. Some of the latest include flooding in California and shrinking rivers in the Amazon.",
+            "og_image": "https://static.dw.com/image/80062484_6.jpg",
+            "ok": true
+          },
+          {
+            "title": "One of the strongest El Niños on record is about to peak: What science can tell us",
+            "url": "https://phys.org/news/2026-12-strongest-el-nios-peak-science.html",
+            "source": "Phys.org",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrQ1bBJvvNKF9-jl4R9z7Pd92zCshz6TCX6iCplKV0sRj4_xfnT7UEVg1GgCE",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
             "ok": false,
             "error": "HTTPError"
-          },
-          {
-            "title": "Americans warned of sexual assaults, armed robbery at popular Caribbean hot spot",
-            "url": "https://www.foxnews.com/travel/americans-warned-sexual-assaults-armed-robbery-popular-caribbean-hot-spot",
-            "source": "Fox News",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtHB2tTIHjRDfYSIhMaKHktRXWUzUfAaxWjgQKQtws9jUADrm9D1u2tt12Q7U",
-            "og_title": "Americans warned of sexual assaults, armed robbery at popular Caribbean hot spot",
-            "og_desc": "The U.S. State Department raised Barbados to a Level 2 travel advisory over crime, warning travelers about rape, armed robbery, scams and slow police response times.",
-            "og_image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/barbados-tourism.jpg",
-            "ok": true
-          },
-          {
-            "title": "Sinckler responds to US travel advisory",
-            "url": "https://barbadostoday.bb/2026/12/13/sinckler-responds-to-us-travel-advisory/",
-            "source": "Barbados Today",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKVpBI3hE0Twz8xtqe8qipHf4RdtQCiyYczAZArp8-_J4ZrS0U4-7GcxXIFWA",
-            "og_title": "Sinckler responds to US travel advisory - Barbados Today",
-            "og_desc": "The United States has raised its travel advisory for Barbados from Level 1 to Level 2, urging American travellers to exercise increased caution when visiting the island.",
-            "og_image": "https://barbadostoday.bb/wp-content/uploads/2026/02/Senator-Chris-Sinckler.-SB.jpg",
-            "ok": true
           }
         ],
         "geos": [
           "US"
         ],
-        "category": "حوادث وقضايا",
-        "icon": "⛔",
-        "color": "#ff6b6b",
-        "reason": "ورد لفظ حسّاس: crime",
+        "category": "دول وأماكن",
+        "icon": "🗺️",
+        "color": "#79c0ff",
+        "reason": "حجم بحث أقل من 10000",
         "publishable": false,
-        "card": "cards/world-2026-12-15-crime.png"
+        "card": "cards/world-2026-12-15-el-nino.png"
       },
       {
-        "title": "aeropuerto internacional john f. kennedy",
+        "title": "one of a kind strands",
         "traffic": "100+",
         "traffic_num": 100,
-        "published": "Tue, 15 Dec 2026 03:40:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9Rc_RP68frysEfy8kAIxczTb3J_174c5a_HNXkXzkIYo7sf825oDeDVUft_c",
-        "image_source": "CNN en Español",
+        "published": "Tue, 15 Dec 2026 04:10:00 -0800",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSv4--6pbPYauaLyLeq56bd745eyiUnjvnDUdt4_x8N9u8YDDMlSqPpIXz1Da0",
+        "image_source": "The New York Times",
         "news": [
           {
-            "title": "Dos aviones chocaron en el aeropuerto JFK, dejando tres personas heridas, según informaron las autoridades",
-            "url": "https://cnnespanol.cnn.com/2026/12/15/eeuu/dos-aviones-chocaron-en-la-pista-del-aeropuerto-jfk-segun-informaron-las-autoridades",
-            "source": "CNN en Español",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9Rc_RP68frysEfy8kAIxczTb3J_174c5a_HNXkXzkIYo7sf825oDeDVUft_c",
-            "og_title": "Dos aviones chocaron en el aeropuerto JFK, dejando tres personas heridas, según informaron las autoridades | CNN",
-            "og_desc": "",
-            "og_image": "https://media.cnn.com/api/v1/images/stellar/prod/ls1-20261215111229205.jpg?c=16x9&q=w_800,c_fill",
+            "title": "NYT Strands Hints for December 15, 2026",
+            "url": "https://www.nytimes.com/2026/12/14/crosswords/strands-sidekick-1017.html",
+            "source": "The New York Times",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSv4--6pbPYauaLyLeq56bd745eyiUnjvnDUdt4_x8N9u8YDDMlSqPpIXz1Da0",
+            "og_title": "NYT Strands Hints for December 15, 2026",
+            "og_desc": "Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 15, 2027.",
+            "og_image": "https://static01.nyt.com/images/2026/12/14/crosswords/15strands-art-1222/15strands-art-1222-facebookJumbo.jpg",
             "ok": true
           },
           {
-            "title": "Tres heridos al colisionar dos aeronaves en el aeropuerto JFK de Nueva York",
-            "url": "https://elpais.com/internacional/2026-12-15/tres-heridos-al-colisionar-dos-aeronaves-en-una-pista-del-aeropuerto-jfk-de-nueva-york.html",
-            "source": "EL PAÍS",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvGgkTDfvJ7grd6ql7vnazp7c-kohg6mPqi3Bh8SW5kJlW91jemVTTlDM17VM",
-            "og_title": "Tres heridos al colisionar dos aeronaves en el aeropuerto JFK de Nueva York",
-            "og_desc": "Más de 140 efectivos de emergencias trabajan en el mayor aeródromo de la ciudad estadounidense",
-            "og_image": "https://imagenes.elpais.com/resizer/v2/CAZZISBHWJF5RM3QQG3P5A6Q2I.JPG?auth=3f29ef01fa10a711a0f10825e5d4ebea53684e738d764fbc3441085ea8954289&width=1200",
+            "title": "Today’s NYT Strands Hints, Spangram and Answers for Tuesday, Dec. 15, #1017",
+            "url": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-15-puzzle-1017/",
+            "source": "CNET",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE-JCWL-geJx4ZmEuJSL2MbatsaViOuWBrYsFoL_UcSGxPWQxX7f99YbDZYeQ",
+            "og_title": "Strands Hint Today: Answers for Dec. 15, No. 1017 - CNET",
+            "og_desc": "Need a Strands hint today? Get the theme hint, the spangram and every answer for NYT Strands No. 1017 on Tuesday, Dec. 15.",
+            "og_image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
             "ok": true
           },
           {
-            "title": "Dos aviones chocaron en la pista del aeropuerto JFK de Nueva York: hay tres heridos",
-            "url": "https://www.infobae.com/estados-unidos/2026/12/15/dos-aviones-chocaron-en-tierra-en-el-aeropuerto-jfk-de-nueva-york-hay-tres-heridos/",
-            "source": "Infobae",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu7TnfiLIzODyp9nCBc8Lap3nc6Jr4RaRfQiViHyvKy9aOsyKabew0I8psN2Y",
-            "og_title": "Dos aviones chocaron en la pista del aeropuerto JFK de Nueva York: hay tres heridos",
-            "og_desc": "Las colas del vuelo LY008 de El Al y el vuelo 5264 de Endeavor Air hicieron contacto en una zona de operaciones terrestres del aeropuerto John F. Kennedy pasada la medianoche del martes",
-            "og_image": "https://www.infobae.com/resizer/v2/4PD7DMQEYRBCNITMAR4QGA3MFQ.jpg?auth=7bf39cd59be8437eac60e491191728274899b87e4e86d33a1579d7017de52901&smart=true&width=1200&height=630&quality=85",
+            "title": "Strands Hints and Answers Today (December 12, 2026, #1014): Theme, Spangram and Every Theme Word",
+            "url": "https://www.theunionstar.com/strands-hints-and-answers-today-december-12-2026-1014-theme-spangram-and-every-theme-word/",
+            "source": "The Union Star",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYqNbNhexiMO2o5LjSBqUflDqVrkcnQPYHuLW3W7q7op-DuK7NeLuwrPrT7PY",
+            "og_title": "Strands Hints and Answers Today (December 12, 2026, #1014): Theme, Spangram and Every Theme Word – The Union Star",
+            "og_desc": "Today's NYT Strands puzzle is #1014, for Saturday, December 12, 2026. The hints below point you toward the theme and the spangram without naming them — the f…",
+            "og_image": "https://www.theunionstar.com/wp-content/uploads/2026/12/strands-2026-12-12.webp",
             "ok": true
           }
         ],
@@ -433,45 +315,93 @@
         "color": "#9aa4b2",
         "reason": "حجم بحث أقل من 10000",
         "publishable": false,
-        "card": "cards/world-2026-12-15-aeropuerto-internacional-john-f-kennedy.png"
+        "card": "cards/world-2026-12-15-one-of-a-kind-strands.png"
       },
       {
-        "title": "vico escorcia soap opera departure",
+        "title": "week 15 afc postseason scenarios",
         "traffic": "100+",
         "traffic_num": 100,
-        "published": "Tue, 15 Dec 2026 03:30:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt_ZZ4Y4dte8FqLe_cHQyWmNg0AaVpY_VRkGlL52cNrBEcYgC_Tgw5FgSLrXA",
-        "image_source": "People.com",
+        "published": "Tue, 15 Dec 2026 04:00:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKL_Je4dO2lBraJL-UtJ1XkCPE9dLqBmx1OyvGTpRUakzYlhNUNApvkqEivn8",
+        "image_source": "Bleacher Report",
         "news": [
           {
-            "title": "Vico Escorcia Announces She’s Leaving Days of Our Lives After 2 Seasons, Calls It ‘A Transformative Experience’",
-            "url": "https://people.com/vico-escorcia-leaving-days-of-our-lives-after-2-seasons-12380700",
-            "source": "People.com",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt_ZZ4Y4dte8FqLe_cHQyWmNg0AaVpY_VRkGlL52cNrBEcYgC_Tgw5FgSLrXA",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "Beloved Days of Our Lives Star Confirms Exit After 2 Seasons, Leaving Date Revealed",
-            "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/beloved-days-lives-star-confirms-064249622.html",
-            "source": "Yahoo",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxs-i91nnSaloq0_b08ihLeT6Ba5bfAM9KSGVZ3ZmlAb0C1ngO9kv0ZrvoaE4",
-            "og_title": "Beloved Days of Our Lives Star Confirms Exit After 2 Seasons, Leaving Date Revealed",
-            "og_desc": "Days of Our Lives star Vico Escorcia is saying goodbye to the show. The actress has confirmed her exit from the soap opera. Escorcia played Ari Horton for two seasons. She has now shared an emotional ...",
-            "og_image": "https://s.yimg.com/lo/mysterio/api/8b0fb7f783025a0e21b7c9bf1c872df472cc5d49f8c110a0a237600a63a8a88f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomingsoon_net_477%2F4c2787757d76c908be63ba2af15c55c4.jpg",
+            "title": "NFL Playoff Bracket Scenarios 2026-27 Week 15 After Steelers' Loss to Jaguars",
+            "url": "https://bleacherreport.com/articles/25545270-nfl-playoff-bracket-scenarios-2026-27-week-15-after-steelers-loss-jaguars",
+            "source": "Bleacher Report",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKL_Je4dO2lBraJL-UtJ1XkCPE9dLqBmx1OyvGTpRUakzYlhNUNApvkqEivn8",
+            "og_title": "NFL Playoff Bracket Scenarios 2026-27 Week 15 After Steelers' Loss to Jaguars",
+            "og_desc": "While both teams are still in the AFC playoff picture, the Jacksonville Jaguars' 27-9 victory over the Pittsburgh Steelers on Monday shook up the seeding.",
+            "og_image": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/2026-12/nfl-bracket---16x9,-3x2-copy-1920x1080-px_5.jpg?w=1120&h=630",
             "ok": true
           },
           {
-            "title": "Days of our Lives: Vico Escorcia Confirms Exit as Ari Horton: ‘A Transformative Experience’",
-            "url": "https://www.soapoperadigest.com/content/days-of-our-lives-vico-escorcia-confirms-exit-as-ari-horton-a-transformative-experience/",
-            "source": "Soap Opera Digest",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL-0oz3Kj1iH077XDQIm0PnKXuQ1xIE3Z16VFey60m2DZZExnfT1wEnoWJ9eQ",
-            "og_title": "Days of our Lives: Vico Escorcia Confirms Exit as Ari Horton: ‘A Transformative Experience’",
-            "og_desc": "Vico Escorcia is exiting Days of our Lives as Ari Horton. Find out when she'll last air and what she said about leaving Salem.",
-            "og_image": "https://i0.wp.com/www.soapoperadigest.com/wp-content/uploads/sites/4/2026/12/Vico-Escorcia.jpg?crop=0px%2C483px%2C3832px%2C2188px&resize=1280%2C730&ssl=1&quality=40&strip=all",
+            "title": "Patriots Receive Much-Needed Assistance From Jaguars On Monday Night",
+            "url": "https://sports.yahoo.com/nfl/articles/patriots-receive-much-needed-assistance-112853723.html",
+            "source": "Yahoo Sports",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPnLiEduG31MYe6XpKE-yvoE1lgIjTfJ0cv8uA09Czqc1S8C_gIVSz-ONgJAY",
+            "og_title": "Patriots Receive Much-Needed Assistance From Jaguars On Monday Night",
+            "og_desc": "The Pittsburgh Steelers' Monday night defeat provided the New England Patriots with another potential avenue toward securing an AFC playoff berth.",
+            "og_image": "https://s.yimg.com/lo/mysterio/api/f579c007ff426e71a3b935e2d1b3b49d5f933b4560b8c481d1eaa995c815d8b9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnesn_articles_905%2F1e3ee5e60b5893b7ea2eaf9afdcc2be9",
+            "ok": true
+          },
+          {
+            "title": "Cincinnati now a near-lock to make NFL Playoffs",
+            "url": "https://www.cincyjungle.com/cincinnati-bengals-news/208629/cincinnati-now-a-near-lock-to-make-nfl-playoffs",
+            "source": "Cincy Jungle",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgNPqzavOLpxkTIJkkouJh7YWV6Rvmro93MlkKKZrmJXGAXth64eSWkOUGZNs",
+            "og_title": "Cincinnati now a near-lock to make NFL Playoffs",
+            "og_desc": "Right in the thick of it.",
+            "og_image": "https://platform.cincyjungle.com/wp-content/uploads/sites/65/2026/12/gettyimages-2307421186.jpg?quality=90&strip=all&crop=0%2C10.720842358838%2C100%2C78.558315282324&w=1200",
+            "ok": true
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "رياضة",
+        "icon": "⚽",
+        "color": "#3ddc97",
+        "reason": "حجم بحث أقل من 10000",
+        "publishable": false,
+        "card": "cards/world-2026-12-15-week-15-afc-postseason-scenarios.png"
+      },
+      {
+        "title": "kim jong-hyeon dating rumors confirmed",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "published": "Tue, 15 Dec 2026 04:00:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwqbe4QSsv4E3y5CiTEf0mdp_-9Cz05LAgl38_DX5h9qHZhVVzpTD-jk0Qx68",
+        "image_source": "Chosunbiz",
+        "news": [
+          {
+            "title": "Kim Jong-hyun confirms relationship with Lee Hyun-joo after 4 years, apologizes to fans",
+            "url": "https://biz.chosun.com/en/en-entertainment/2026/12/15/MD4I6GZODBAG3KIM72LWOP7ROM/",
+            "source": "Chosunbiz",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwqbe4QSsv4E3y5CiTEf0mdp_-9Cz05LAgl38_DX5h9qHZhVVzpTD-jk0Qx68",
+            "og_title": "Kim Jong-hyun confirms relationship with Lee Hyun-joo after 4 years, apologizes to fans",
+            "og_desc": "Kim Jong-hyun confirms relationship with Lee Hyun-joo after 4 years, apologizes to fans",
+            "og_image": "https://biz.chosun.com/resizer/v2/MY4GCODEHBSGEOBSMRSDQYJWGE.jpg?auth=288aec452ef9d29cfd6d67d8d4213f5796e975db8c7f64b0015dbceacb9b4a17&width=650&height=341&smart=true",
+            "ok": true
+          },
+          {
+            "title": "“Heartbroken to Have Disappointed You” ... Kim Jong-hyeon Apologizes to Fans After Confirming Relationship With Lee Hyun-joo",
+            "url": "https://www.mk.co.kr/en/hot-issues/12234800",
+            "source": "매일경제",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQztf9DrFecKFvMbqV6yLDommhN2gs22veRycFt7kr_3ViqBlq6I0SeRc947A",
+            "og_title": "“Heartbroken to Have Disappointed You” ... Kim Jong-hyeon Apologizes to Fans After Confirming Relationship With Lee Hyun-joo - MK",
+            "og_desc": "Kim Jong-hyeon, formerly of the group NU'EST, personally apologized to fans after confirming his relationship with actress Lee Hyun-joo, formerly of April.On the 14th, Kim Jong-hyeon wrote on a fan co..",
+            "og_image": "https://pimg.mk.co.kr/news/cms/202612/15/news-p.v1.20261215.61cec47fb0924a77884a3ebd629fee9b_R.png",
+            "ok": true
+          },
+          {
+            "title": "NU'EST's Jonghyun and April's Lee Hyun-joo in Dating Rumors: Same Home Decor and Couple Pajamas?",
+            "url": "https://www.sportschosun.com/en/celebrity/2026-12-14/202612140100081940006323",
+            "source": "스포츠조선",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQY3NTj2PeGyBbRsHJFfipXPlCP86subP5w2m5-w8W6DQKofsp79ns7cRG6PMk",
+            "og_title": "NU'EST's Jonghyun and April's Lee Hyun-joo in Dating Rumors: Same Home Decor and Couple Pajamas?",
+            "og_desc": "Jonghyun, a former member of NU'EST, and Lee Hyun-joo, a former member of April, have become embroiled in dating rumors.",
+            "og_image": "https://www.sportschosun.com/article/html/2026/12/14/2026121401000819400063231.jpg",
             "ok": true
           }
         ],
@@ -483,7 +413,160 @@
         "color": "#c77dff",
         "reason": "حجم بحث أقل من 10000",
         "publishable": false,
-        "card": "cards/world-2026-12-15-vico-escorcia-soap-opera-departure.png"
+        "card": "cards/world-2026-12-15-kim-jong-hyeon-dating-rumors-confirmed.png"
+      },
+      {
+        "title": "measles symptoms",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "published": "Tue, 15 Dec 2026 04:00:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ33MbQHUziqZf8TQEllzCX9YRCHlH8foqpItK_GtB6TEJCDQsm7hpdbG7mCis",
+        "image_source": "Daily Sun",
+        "news": [
+          {
+            "title": "Five more children die with measles-like symptoms in 24 hours",
+            "url": "https://www.daily-sun.com/health/914986/five-more-children-die-with-measles-like-symptoms-in-24-hours",
+            "source": "Daily Sun",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ33MbQHUziqZf8TQEllzCX9YRCHlH8foqpItK_GtB6TEJCDQsm7hpdbG7mCis",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "Bangladesh Measles Death Toll Reaches 1452 After Five More Child Deaths",
+            "url": "https://www.limapagi.id/en/bangladesh-measles-deaths-rise",
+            "source": "Limapagi",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKNzmH4CalwQroRbIaE1POCZBzuqeSMrFclx7B2Ch65srcP1N9zT6Hj8MUqUo",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "Measles, dengue claim eight more lives",
+            "url": "https://www.newagebd.net/post/childrens-health/326829/measles-dengue-claim-eight-more-lives",
+            "source": "New Age BD",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2nGL1Zi27qq5El9Y-9BMotGWBs3svx1Dc3auwGzlK32CVTP8-Ne0vUTOfdtQ",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "حوادث وقضايا",
+        "icon": "⛔",
+        "color": "#ff6b6b",
+        "reason": "ورد لفظ حسّاس: death",
+        "publishable": false,
+        "card": "cards/world-2026-12-15-measles-symptoms.png"
+      },
+      {
+        "title": "bay area ice detention testimony",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "published": "Tue, 15 Dec 2026 04:00:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQupAjma23VK6ynxHrk0I4Kfn022Bize_n6xDzQIwD6Z3tHMmRR-oAHlPpAe5U",
+        "image_source": "The Guardian",
+        "news": [
+          {
+            "title": "ICE officers say Bay Area arrests were approved with heart emojis, not warrants",
+            "url": "https://www.theguardian.com/us-news/2026/dec/14/ice-bay-area-arrests-heart-emoji-warrants",
+            "source": "The Guardian",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQupAjma23VK6ynxHrk0I4Kfn022Bize_n6xDzQIwD6Z3tHMmRR-oAHlPpAe5U",
+            "og_title": "ICE officers say Bay Area arrests were approved with heart emojis, not warrants",
+            "og_desc": "Agents testified they detained immigrants after vehicle stops based on supervisors’ heart reactions to ID photos in Microsoft Teams, with arrest orders sometimes issued later",
+            "og_image": "https://i.guim.co.uk/img/media/f0232747beea9b7d3357460b82948f808f9826a5/429_0_3280_2624/master/3280.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=bf9cc4855133ed04c9538d6e9ecb8d86",
+            "ok": true
+          },
+          {
+            "title": "ICE agents say heart emojis on Microsoft Teams prompted Bay Area arrests before they saw warrants",
+            "url": "https://abc7news.com/post/ice-agents-say-heart-emojis-microsoft-teams-prompted-bay-area-arrests-before-saw-warrants/20163345/",
+            "source": "ABC7 Bay Area",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRsXfVEqMhEuJWN80q3CPFR_PU6YwjB_xi7fbBVphfZDegh_5_itLF4x91JPs8",
+            "og_title": "How heart emojis on Microsoft Teams allegedly led to Bay Area arrests by ICE agents before warrants",
+            "og_desc": "A red heart emoji is allegedly the signal for ICE agents to make an arrest, according to new testimony in federal court on Monday. Agents testified in court that they shared drivers' license plate information and ID photos through Microsoft Teams.",
+            "og_image": "https://cdn.abcotvs.com/dip/images/20164148_121426-kgo-ice-arrests-microsoft-teams-img.jpg?w=1600",
+            "ok": true
+          },
+          {
+            "title": "San Francisco ICE officials face federal court questioning",
+            "url": "https://www.kron4.com/news/bay-area-ice-raids/san-francisco-ice-officials-face-federal-court-questioning/",
+            "source": "KRON4",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4x-4T7EuanFCuKHJPBlw2tusUIF6BE7oPXPObXoOuucmkOF1D9z-wZUlHhNM",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "حوادث وقضايا",
+        "icon": "⛔",
+        "color": "#ff6b6b",
+        "reason": "ورد لفظ حسّاس: court",
+        "publishable": false,
+        "card": "cards/world-2026-12-15-bay-area-ice-detention-testimony.png"
+      },
+      {
+        "title": "kratom",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "published": "Tue, 15 Dec 2026 03:50:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQF5tKJ-v6pJeDosFnqz6cQKASA3XEIzMenN_4j9GuaLoanJrZdmUcqCvuiWZI",
+        "image_source": "KTVB",
+        "news": [
+          {
+            "title": "As local shops take synthetic kratom products off shelves, sisters push for natural plant restrictions",
+            "url": "https://www.ktvb.com/article/news/local/208/as-local-shops-synthetic-kratom-products-shelves-sisters-push-natural-plant-restrictions/277-5247ae91-736e-488b-b225-e6b437f8291a",
+            "source": "KTVB",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQF5tKJ-v6pJeDosFnqz6cQKASA3XEIzMenN_4j9GuaLoanJrZdmUcqCvuiWZI",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "Around Town: Mr. and Mrs. Claus drop by for cocoa. Plus, new law enforcement grads report for duty",
+            "url": "https://www.northwestgeorgianews.com/rome/news/local/around-town-mr-and-mrs-claus-drop-by-for-cocoa-plus-new-law-enforcement-grads/article_f95908cb-e75a-4355-9d95-282a9b66e284.html",
+            "source": "The Rome News-Tribune",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRC6uErFjqfiPqGoVH_cCKScna3cSZIvnKe9LtNe5gZYERpbT_WjsExOjXW8b0",
+            "og_title": "Around Town: Mr. and Mrs. Claus drop by for cocoa. Plus, new law enforcement grads report for duty",
+            "og_desc": "Santa and Mrs. Claus recently made an appearance at the Hospitality House Thrift Store during the organization’s Holiday Hot Cocoa party. It’s the second year in a row for the",
+            "og_image": "https://bloximages.newyork1.vip.townnews.com/northwestgeorgianews.com/content/tncms/assets/v3/editorial/c/b1/cb11f937-fd91-44b6-8f41-c815c16ceab6/6b1c70fd176de.image.jpg?crop=1079%2C567%2C0%2C135",
+            "ok": true
+          },
+          {
+            "title": "Mecklenburg County health officials hope federal kratom ban helps curb overdose calls",
+            "url": "https://www.qcnews.com/news/u-s/north-carolina/mecklenburg-county/mecklenburg-county-health-officials-hope-federal-kratom-ban-helps-curb-overdose-calls/",
+            "source": "Queen City News",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcST3DYcyT_vptFPg1mGCWZMqmVQ9wpHfD6W0KBcSPr0MlOVw5-HjMYRWYqSIsQ",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "حوادث وقضايا",
+        "icon": "⛔",
+        "color": "#ff6b6b",
+        "reason": "ورد لفظ حسّاس: overdose",
+        "publishable": false,
+        "card": "cards/world-2026-12-15-kratom.png"
       }
     ]
   },
@@ -493,7 +576,7 @@
     "name_en": "Egypt",
     "lang": "ar",
     "flag": "🇪🇬",
-    "generated_at": "2026-12-15T12:01:44.195610+00:00",
+    "generated_at": "2026-12-15T12:32:22.254540+00:00",
     "day": "2026-12-15",
     "trends": [
       {
@@ -515,6 +598,17 @@
             "ok": true
           },
           {
+            "title": "بعد ست سنوات من التطبيع.. المغرب يعين أول سفيرة له لدى إسرائيل في مستهل عهد آيزنكوت",
+            "url": "https://www.mc-doualiya.com/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/20261215-%D8%A8%D8%B9%D8%AF-%D8%B3%D8%AA-%D8%B3%D9%86%D9%88%D8%A7%D8%AA-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D8%B9-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%8A%D8%B9%D9%8A%D9%86-%D8%A3%D9%88%D9%84-%D8%B3%D9%81%D9%8A%D8%B1%D8%A9-%D9%84%D9%87-%D9%84%D8%AF%D9%89-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%81%D9%8A-%D9%85%D8%B3%D8%AA%D9%87%D9%84-%D8%B9%D9%87%D8%AF-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA",
+            "source": "مونت كارلو الدولية",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2zPzvjvIvmOsr_paVvFTkATiHrXpOBTZCoseVlAKU8bZBOCtT8GREm393oV4",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
             "title": "ما تعليق إدارة ترامب على تعيين المغرب سفيرة في إسرائيل؟",
             "url": "https://arabic.cnn.com/middle-east/article/2026/12/15/trump-administrations-comment-on-moroccos-appointment-of-an-ambassador-to-israel",
             "source": "CNN Arabic",
@@ -523,17 +617,6 @@
             "og_desc": "",
             "og_image": "https://media.cnn.com/api/v1/images/stellar/prod/352735.jpg?c=16x9&q=w_800,c_fill",
             "ok": true
-          },
-          {
-            "title": "العاهل المغربي محمد السادس يعين أول سفيرة للمغرب في إسرائيل",
-            "url": "https://www.mc-doualiya.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9/20261214-%D8%A7%D9%84%D8%B9%D8%A7%D9%87%D9%84-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A-%D9%85%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%B3-%D9%8A%D8%B9%D9%8A%D9%86-%D8%A3%D9%88%D9%84-%D8%B3%D9%81%D9%8A%D8%B1%D8%A9-%D9%84%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%81%D9%8A-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84",
-            "source": "مونت كارلو الدولية",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-LTT8-2nvho5grKq9Kq7CNnIqoLDF0xqLjp78cPRQgIeo4F8n7gD_3iO2ZK8",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
           }
         ],
         "category": "شخصية",
@@ -566,19 +649,19 @@
             "url": "https://www.argaam.com/ar/article/articledetail/id/1961019",
             "source": "Argaam",
             "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2-I4H3ViOb5RPT5nbS1meNGof0lTe4yY6cOajX4CYnCdKspb2cgDsOTvWeYo",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false
+            "og_title": "ولي العهد: المملكة تؤكد أهمية عودة الملاحة البحرية إلى طبيعتها",
+            "og_desc": "ألقى ، كلمة المملكة في افتتاح قمة قادة مجموعة العشرين G20 في مدينة ميامي الأمريكية، أكد فيها أهمية عودة الملاحة البحرية إلى طبيعتها قبل بدء الحرب.",
+            "og_image": "https://argaamplus.s3.amazonaws.com/542e97bc-d3ec-4ce5-a38d-12e667a08905.png",
+            "ok": true
           },
           {
-            "title": "محمد بن سلمان: نمو الاقتصاد العالمي يرتبط بتحقيق الأمن والاستقرار الدوليين",
-            "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/5352682-%D9%85%D8%AD%D9%85%D8%AF-%D8%A8%D9%86-%D8%B3%D9%84%D9%85%D8%A7%D9%86-%D9%86%D9%85%D9%88-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A-%D9%8A%D8%B1%D8%AA%D8%A8%D8%B7-%D8%A8%D8%AA%D8%AD%D9%82%D9%8A%D9%82-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1",
-            "source": "الشرق الأوسط",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTiobOUSnZ_zPmUHNXDTMESb3xTeTbSLZNrkFs6Zl9JFNV3uQzCga2vuaGqlUE",
-            "og_title": "محمد بن سلمان: نمو الاقتصاد العالمي يرتبط بتحقيق الأمن والاستقرار الدوليين",
-            "og_desc": "أكد ولي العهد السعودي الأمير محمد بن سلمان، خلال كلمته أمام «قمة العشرين» عبر الاتصال المرئي، أن نمو الاقتصاد العالمي يرتبط بتحقيق الأمن والاستقرار الدوليين.",
-            "og_image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1912986.jpeg.webp?VersionId=47NTQHQOkUnpbsWedqdn_HYYgk6ad6A8",
+            "title": "ولى العهد السعودى: الاستثمار فى السلام والاستقرار هو استثمار فى النمو والازدهار العالميين",
+            "url": "https://www.youm7.com/story/2026/12/15/%D9%88%D9%84%D9%89-%D8%A7%D9%84%D8%B9%D9%87%D8%AF-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%89-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D9%81%D9%89-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D9%87%D9%88-%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D9%81%D9%89/7655790",
+            "source": "اليوم السابع",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdKAjByeQHbsXm0ro1_cTWSpdK0nmVuDdMU1O8i9_dMfIyId6_wrQO3XEmvbw",
+            "og_title": "ولى العهد السعودى: الاستثمار فى السلام والاستقرار هو استثمار فى النمو والازدهار العالميين - اليوم السابع",
+            "og_desc": "أكد ولي العهد السعودي رئيس مجلس الوزراء الأمير محمد بن سلمان بن عبدالعزيز آل سعود، اليوم الإثنين، أن الاستثمار في السلام والاستقرار، هو في جوهره استثمار في النمو والازدهار العالميين.",
+            "og_image": "https://img.youm7.com/xlarge/20210105020325325.jpg",
             "ok": true
           }
         ],
@@ -594,17 +677,17 @@
         "traffic": "500+",
         "traffic_num": 500,
         "published": "Tue, 15 Dec 2026 00:30:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSOleuziLI1HRYzgx8gHtSuudv5p9GXL6SPX93Po41_A9-jOnZdJPWNP-ryUg",
-        "image_source": "جريدة المال",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRP-LSHGqYZSmmuMiUWb7Lpv1SQUwyYYYgYMzZ-4QZjNctgUK8AafvetaOpaeA",
+        "image_source": "اليوم السابع",
         "news": [
           {
-            "title": "مجلس الوزراء يؤكد ثبات أسعار باقات الإنترنت الأرضي دون أي زيادات",
-            "url": "https://almalnews.com/2153732/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%8A%D8%A4%D9%83%D8%AF-%D8%AB%D8%A8%D8%A7%D8%AA-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A8%D8%A7%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%B1%D9%86%D8%AA/",
-            "source": "جريدة المال",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSOleuziLI1HRYzgx8gHtSuudv5p9GXL6SPX93Po41_A9-jOnZdJPWNP-ryUg",
-            "og_title": "مجلس الوزراء يؤكد ثبات أسعار باقات الإنترنت الأرضي دون أي زيادات - جريدة المال",
-            "og_desc": "أكد المركز الإعلامي لمجلس الوزراء ثبات أسعار باقات الإنترنت الأرضي دون أي زيادات، نافيًا ما تم تداوله عبر بعض المنصات ومواقع التواصل الاجتماعي.",
-            "og_image": "https://media.almalnews.com/2026/6/large/2947103285714920260624100918918.jpg",
+            "title": "مجلس الوزراء: تنظيم الاتصالات يؤكد ثبات سعر باقات الإنترنت الأرضى دون زيادات",
+            "url": "https://www.youm7.com/story/2026/12/14/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%8A%D8%A4%D9%83%D8%AF-%D8%AB%D8%A8%D8%A7%D8%AA-%D8%B3%D8%B9%D8%B1-%D8%A8%D8%A7%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%B1%D9%86%D8%AA-%D8%A7%D9%84%D8%A3%D8%B1%D8%B6%D9%89/7654693",
+            "source": "اليوم السابع",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRP-LSHGqYZSmmuMiUWb7Lpv1SQUwyYYYgYMzZ-4QZjNctgUK8AafvetaOpaeA",
+            "og_title": "مجلس الوزراء: تنظيم الاتصالات يؤكد ثبات سعر باقات الإنترنت الأرضى دون زيادات - اليوم السابع",
+            "og_desc": "نشر المركز الإعلامي لمجلس الوزراء بيانًا عبر منصاته الرسمية على مواقع التواصل الاجتماعي، أوضح من خلاله حقيقة ما تم تداوله من مزاعم بشأن زيادة أسعار باقات الإنترنت الأرضي.",
+            "og_image": "https://img.youm7.com/xlarge/202505060834343434.jpg",
             "ok": true
           },
           {
@@ -618,15 +701,14 @@
             "ok": true
           },
           {
-            "title": "زيادة أسعار الإنترنت في مصر؟.. بيان رسمي بالتفاصيل",
-            "url": "https://www.alkhaleej.ae/2026-12-14/%D9%85%D9%86%D9%88%D8%B9%D8%A7%D8%AA/%D9%85%D8%AD%D8%B7%D8%A7%D8%AA/%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%B1%D9%86%D8%AA-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A8%D9%8A%D8%A7%D9%86-%D8%B1%D8%B3%D9%85%D9%8A-%D8%A8%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84",
-            "source": "صحيفة الخليج",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCJ51-niWXy2KaZ3QPRUVJ-uxKzxm4ZT-tWQ11iHBO9ffRgPy1hsIEpo3Cs5k",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
+            "title": "زيادة 35% وإلغاء التجديد المبكر.. مصدر مسئول يوضح حقيقة رفع أسعار باقات الإنترنت والمحمول",
+            "url": "https://almalnews.com/2153587/%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-35-%D9%88%D8%A5%D9%84%D8%BA%D8%A7%D8%A1-%D8%A7%D9%84%D8%AA%D8%AC%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D8%A8%D9%83%D8%B1-%D9%85%D8%B5%D8%AF%D8%B1-%D9%85%D8%B3%D8%A6%D9%88%D9%84/",
+            "source": "جريدة المال",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAoNcJMpxyTA8SI0umgyTS7OQEG5pyQTyaVZne8n4e2-LdTJj7Kw8bysgqq80",
+            "og_title": "زيادة 35% وإلغاء التجديد المبكر.. مصدر مسئول يوضح حقيقة رفع أسعار باقات الإنترنت والمحمول - جريدة المال",
+            "og_desc": "نفى مصدر مسئول بقطاع الاتصالات صحة الأنباء المتداولة عبر مواقع التواصل الاجتماعي بشأن اعتزام شركات المحمول العاملة في السوق المصرية زيادة أسعار باقات الإنترنت",
+            "og_image": "https://media.almalnews.com/2026/12/large/3012993932275202612130452235223.jpg",
+            "ok": true
           }
         ],
         "category": "اقتصاد",
@@ -641,37 +723,38 @@
         "traffic": "500+",
         "traffic_num": 500,
         "published": "Tue, 15 Dec 2026 00:30:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQn66Gj8XJHme0WJ__KC6RmXg1-cgC8-s4OoGsPxyNfcwvGUJnLMcdh6sdD8Ao",
-        "image_source": "الجزيرة نت",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2LEPAjdlmMRDsuVs2DEmbO7V3yqToNrXWYfCaUssfyuM0vMEhB5Rz2WTK7uM",
+        "image_source": "يلاكورة",
         "news": [
           {
-            "title": "بين تألق صلاح ودياز وعقم أنفيلد.. هل يدفع ليفربول ثمن التفريط في هدافيه؟",
-            "url": "https://www.ajnet.me/sport/2026/12/13/%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84-%D9%8A%D8%B9%D8%A7%D9%86%D9%8A-%D8%A8%D8%B9%D8%AF-%D9%85%D8%AD%D9%85%D8%AF-%D8%B5%D9%84%D8%A7%D8%AD-%D9%88%D9%84%D9%88%D9%8A%D8%B3-%D8%AF%D9%8A%D8%A7%D8%B2",
-            "source": "الجزيرة نت",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQn66Gj8XJHme0WJ__KC6RmXg1-cgC8-s4OoGsPxyNfcwvGUJnLMcdh6sdD8Ao",
-            "og_title": "بين تألق صلاح ودياز وعقم أنفيلد.. هل يدفع ليفربول ثمن التفريط في هدافيه؟",
-            "og_desc": "تضع الأرقام المتوهجة لمحمد صلاح ولويس دياز خارج إنجلترا إدارة ليفربول في مأزق، بالتزامن مع أزمة هجومية خانقة تطارد “الريدز” واعتراف سلوت بخطأ التفريط في الكولومبي.",
-            "og_image": "https://www.ajnet.me/wp-content/uploads/2026/12/getty_6b1dc17d3a-1797112189.jpg?resize=1920%2C1440",
+            "title": "ليفربول يبدأ محادثات تجديد عقد فان دايك",
+            "url": "https://www.yallakora.com/epl/3033/news/577973/%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84-%D9%8A%D8%A8%D8%AF%D8%A3-%D9%85%D8%AD%D8%A7%D8%AF%D8%AB%D8%A7%D8%AA-%D8%AA%D8%AC%D8%AF%D9%8A%D8%AF-%D8%B9%D9%82%D8%AF-%D9%81%D8%A7%D9%86-%D8%AF%D8%A7%D9%8A%D9%83",
+            "source": "يلاكورة",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2LEPAjdlmMRDsuVs2DEmbO7V3yqToNrXWYfCaUssfyuM0vMEhB5Rz2WTK7uM",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "لاعب وسط برينتفورد يتصدر اهتمامات طرابزون سبور في سوق الانتقالات",
+            "url": "https://www.elbalad.news/7213371",
+            "source": "صدى البلد",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb0vOg5PNhuojkxCZcdscYp-vNu04Ywu3v3ONb6i1nahYbJOO20V2mmwG-zwc",
+            "og_title": "لاعب وسط برينتفورد يتصدر اهتمامات طرابزون سبور في سوق الانتقالات",
+            "og_desc": "يتصدر ييجور يارموليوك، لاعب وسط برينتفورد، قائمة اهتمامات طرابزون سبور في سوق الانتقالات، بحسب الصحفي التركي ياغيز صابونجولو، فيما استفسر النادي عن شروط التعاقد مع دانيلو، ولا يوجد اتفاق حتى الآن مع ريتشارليسون وتوتنهام رغم رغبة اللاعب في الانتقال.",
+            "og_image": "https://media.elbalad.news/2026/12/large/568347831609202612111026192619.jpg",
             "ok": true
           },
           {
-            "title": "\"الجماهير تفتقده\".. ليفربول يحسم الجدل حول عودة محمد صلاح",
-            "url": "https://www.eremnews.com/sports/uzfhnxs",
-            "source": "إرم نيوز",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9-chEHvCylpKLZejAhLg6dofJOA8N9WmqS3sa4bLv7rMgEQCB_E2_l3NxYjA",
-            "og_title": "\"الجماهير تفتقده\".. ليفربول يحسم الجدل حول عودة محمد صلاح | إرم نيوز",
-            "og_desc": "أثارت حسابات جماهيرية كبرى في إنجلترا خلال الساعات الماضية موجة واسعة من التساؤلات عبر مواقع التواصل الاجتماعي حول إمكانية عودة النجم المصري محمد صلاح",
-            "og_image": "https://cdn.eremnews.com/media/8b401822-704c-4707-9a56-ac41a16d5a8e_v3",
-            "ok": true
-          },
-          {
-            "title": "غياب صلاح يظهر عجز ليفربول.. مقارنة \"صفرية\" تظهر الفارق الكارثي بين سلوت وإيراولا | كووورة",
-            "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%BA%D9%8A%D8%A7%D8%A8-%D8%B5%D9%84%D8%A7%D8%AD-%D9%8A%D8%B8%D9%87%D8%B1-%D8%B9%D8%AC%D8%B2-%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84--%D9%85%D9%82%D8%A7%D8%B1%D9%86%D8%A9-%D8%B5%D9%81%D8%B1%D9%8A%D8%A9-%D8%AA%D8%B8%D9%87%D8%B1-%D8%A7%D9%84%D9%81%D8%A7%D8%B1%D9%82-%D8%A7%D9%84%D9%83%D8%A7%D8%B1%D8%AB%D9%8A-%D8%A8%D9%8A%D9%86-%D8%B3%D9%84%D9%88%D8%AA-%D9%88%D8%A7%D9%95%D9%8A%D8%B1%D8%A7%D9%88%D9%84%D8%A7/bltfdf86c4ada38d1c8",
-            "source": "Kooora",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKykEYXw1vHzupFSodELjhgCW0Jm2RCPsdxce5p8sCjTAX3HILUlCUpQbyIpY",
-            "og_title": "غياب صلاح يظهر عجز ليفربول.. مقارنة \"صفرية\" تظهر الفارق الكارثي بين سلوت وإيراولا | كووورة",
-            "og_desc": "كشف الموسم الجديد لفريق ليفربول تحت قيادة المدير الفني أندوني إيراولا عن جوانب مقلقة من الناحية التهديفية، تعيد إلى الأذهان في الوقت نفسه التأثير الكبير الذي تركه أسطورة الريدز محمد صلاح.",
-            "og_image": "https://assets.kooora.com/images/v3/getty-2278174288/crop/MM5DINBYGY5DENJSGM5G433XMU5DAORSGMZQ====/GettyImages-2278174288.jpg",
+            "title": "تشوروم وسامسون يتنافسان على ضم بول أونواتشو من طرابزون",
+            "url": "https://www.elbashayer.coach/news/572706",
+            "source": "البشاير كوتش",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYVyy7VqkqBC3HTsthxjnxQ7gMKZX92_x6nyuxl9hoBWPBaGzOqvZqGSrRfMs",
+            "og_title": "تشوروم وسامسون يتنافسان على ضم بول أونواتشو من طرابزون - البشاير كوتش",
+            "og_desc": "تتزايد التكهنات داخل أروقة نادي طرابزون سبور، المحترف ضمن صفوفه الدولي المصري محمد صلاح، بعد ظهور اهتمام قوي من أحد اندية الدوري التركي بالتعاقد مع المهاجم",
+            "og_image": "https://www.elbashayer.coach/coach/uploads/2026/12/sport-20261208-210327-106650.webp",
             "ok": true
           }
         ],
@@ -728,6 +811,53 @@
         "reason": "شخصية لا يرد اسمها في مصدرين",
         "publishable": false,
         "card": "cards/eg-2026-12-15-السلوم.png"
+      },
+      {
+        "title": "مايا مرسي",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "published": "Tue, 15 Dec 2026 02:00:00 -0800",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmv0S-DW0sTxj75ktX89Z6HQsvcSIpLNPllfQ8h05tDba7fHNiOhm2d6EEoUk",
+        "image_source": "اليوم السابع",
+        "news": [
+          {
+            "title": "وزيرة التضامن تطمئن على بعثة الأولمبياد الخاص المشاركة في الألعاب الإقليمية",
+            "url": "https://www.youm7.com/story/2026/12/15/%D9%88%D8%B2%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%B6%D8%A7%D9%85%D9%86-%D8%AA%D8%B7%D9%85%D8%A6%D9%86-%D8%B9%D9%84%D9%89-%D8%A8%D8%B9%D8%AB%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%85%D8%A8%D9%8A%D8%A7%D8%AF-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D9%84%D8%B9%D8%A7%D8%A8/7656309",
+            "source": "اليوم السابع",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmv0S-DW0sTxj75ktX89Z6HQsvcSIpLNPllfQ8h05tDba7fHNiOhm2d6EEoUk",
+            "og_title": "وزيرة التضامن تطمئن على بعثة الأولمبياد الخاص المشاركة في الألعاب الإقليمية  - اليوم السابع",
+            "og_desc": "حرصت الدكتورة مايا مرسي، وزيرة التضامن الاجتماعي، على الاطمئنان على البعثة المصرية للأولمبياد الخاص المشاركة في الألعاب الإقليمية العاشرة، والمقامة في مدينة العين.",
+            "og_image": "https://img.youm7.com/xlarge/20261203090928928_493.jpg",
+            "ok": true
+          },
+          {
+            "title": "مصر تشارك فى الألعاب الإقليمية للأوليمبياد الخاص",
+            "url": "https://gate.ahram.org.eg/daily/News/205802/6/1038642/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D9%85%D8%B5%D8%B1-%D8%AA%D8%B4%D8%A7%D8%B1%D9%83-%D9%81%D9%89-%D8%A7%D9%84%D8%A3%D9%84%D8%B9%D8%A7%D8%A8-%D8%A7%D9%84%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A%D8%A9-%D9%84%D9%84%D8%A3%D9%88%D9%84%D9%8A%D9%85%D8%A8%D9%8A%D8%A7%D8%AF-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5.aspx",
+            "source": "بوابة الأهرام",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjteJbJvWf3QsuAoROF1flxhElTX4ikkSgtpe-7bJD3_O0lYIYLQ4izAAuyw",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "بمشاركة 12 دولة.. انطلاق تقسيم اللاعبين في الألعاب للأولمبياد الخاص بالعين",
+            "url": "https://www.masrawy.com/sports/sports_news/details/2026/12/14/3093839/%D8%A8%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-12-%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%AA%D9%82%D8%B3%D9%8A%D9%85-%D8%A7%D9%84%D9%84%D8%A7%D8%B9%D8%A8%D9%8A%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D9%84%D8%B9%D8%A7%D8%A8-%D9%84%D9%84%D8%A3%D9%88%D9%84%D9%85%D8%A8%D9%8A%D8%A7%D8%AF-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5-%D8%A8%D8%A7%D9%84%D8%B9%D9%8A%D9%86",
+            "source": "Masrawy",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0cMpnCuCbVDPhTDE9mbV_QXxWhx2Bk_YDZ_OQZ1gVuHWKYQc8hboOlTBsGNA",
+            "og_title": "انطلاق تقسيم وتصنيف اللاعبين في الألعاب الإقليمية للأولمبياد الخاص  | مصراوي",
+            "og_desc": "وجاءت هذه المتابعة بالتنسيق مع الدكتور شريف الفولي رئيس قطاع الألعاب والمسابقات والدكتور عماد محي الدين رئيس قطاع الرياضة والتدريب للوقوف على جاهزية مختلف الجوانب | مصراوي",
+            "og_image": "https://media.gemini.media/img/large/2026/12/14/2026_12_14_14_3_26_377.webp",
+            "ok": true
+          }
+        ],
+        "category": "شخصية",
+        "icon": "👤",
+        "color": "#ffd166",
+        "reason": "شخصية لا يرد اسمها في مصدرين",
+        "publishable": false,
+        "card": "cards/eg-2026-12-15-مايا-مرسي.png"
       },
       {
         "title": "منتخب إنجلترا لكرة القدم",
@@ -802,7 +932,8 @@
             "og_title": "",
             "og_desc": "",
             "og_image": "",
-            "ok": false
+            "ok": false,
+            "error": "TimeoutError"
           },
           {
             "title": "البرلمان الأوروبي يعاقب ريما حسن لإثارتها بلبلة في معرض عن هجوم السابع من تشرين الأول/أكتوبر",
@@ -824,42 +955,87 @@
         "card": "cards/eg-2026-12-15-ريما-حسن.png"
       },
       {
+        "title": "skydive chatgpt",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "published": "Tue, 15 Dec 2026 04:00:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKOYDsy-kgM_943kZbsT3Ka5SF_SFkXnNk0Bc6pQ-5zpKnf2_wbZQL7j0WuZ0",
+        "image_source": "OpenAI",
+        "news": [
+          {
+            "title": "Meet Skydive",
+            "url": "https://openai.com/index/meet-skydive/",
+            "source": "OpenAI",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKOYDsy-kgM_943kZbsT3Ka5SF_SFkXnNk0Bc6pQ-5zpKnf2_wbZQL7j0WuZ0",
+            "og_title": "Meet Skydive",
+            "og_desc": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+            "og_image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
+            "ok": true
+          },
+          {
+            "title": "Is OpenAI's New Blockbuster Really That Expensive at the Equivalent of 286 Yuan Per Hour?",
+            "url": "https://eu.36kr.com/en/p/4113369868633858",
+            "source": "36Kr",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREDuhz6mA8wvDwnpNlV21YCQu2rP_cINk6WBhsxS_9UNYWXnkxO2YfW11WjrY",
+            "og_title": "Is OpenAI's New Blockbuster Really That Expensive at the Equivalent of 286 Yuan Per Hour?",
+            "og_desc": "The fierce rivalry unfolding in the tech industry extends far beyond a mere competition for advanced AI tools, evolving into a high-stakes global scramble to secure the strategic entry point that will define the landscape of next-generation personal computing. As leading tech giants and innovative startups race to pioneer transformative user interaction paradigms, breakthrough AI-native operating systems, and seamless cross-device intelligent ecosystems, this pivotal competition is reshaping the future of human-digital interaction, redefining core user experiences, and determining market dominance in the upcoming era of personal computing that will revolutionize how individuals work, create, connect, and access digital services in unprecedented, intelligent-driven ways.",
+            "og_image": "https://img.36krcdn.com/hsossms/20261215/v2_25d95434047e46ee80d33a622c589c4a@5888275@ai_oswg767927oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+            "ok": true
+          },
+          {
+            "title": "OpenAI launches AI tool allowing users to control their computer by voice",
+            "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice",
+            "source": "Al Jazeera",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRmKb0xiO0YVMvm9GoKZH77S8hibDKheE9UoCWFoAl1150PQ7FI5uB5eUQvxg",
+            "og_title": "OpenAI launches AI tool allowing users to control their computer by voice",
+            "og_desc": "ChatGPT creator says Skydive works more than 10 times faster than its existing computer use capabilities.",
+            "og_image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20230605__33GZ6NX__v1__MidRes__IsraelScienceTechnologyAi-1797294748.jpg?resize=1800%2C1200&quality=80",
+            "ok": true
+          }
+        ],
+        "category": "تقنية",
+        "icon": "💻",
+        "color": "#5aa9ff",
+        "reason": "حجم بحث أقل من 2000",
+        "publishable": false,
+        "card": "cards/eg-2026-12-15-skydive-chatgpt.png"
+      },
+      {
         "title": "15 ديسمبر",
         "traffic": "100+",
         "traffic_num": 100,
         "published": "Tue, 15 Dec 2026 03:40:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-TNsjWu9sLSEjrhD5NgkCHrRxkus_yrVafo1ow5Z-mUUjnFZLCKWHKO3MSPk",
-        "image_source": "بوابة الأهرام",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzvafOTlKECMQSKn26Iu5EiASCQzQvFRsGMkqYcHjku7NAdyRLAgcRjgKECSk",
+        "image_source": "Masrawy",
         "news": [
           {
-            "title": "أسعار الذهب اليوم الثلاثاء في مصر خلال التعاملات الصباحية.. تحديث فوري",
-            "url": "https://gate.ahram.org.eg/News/6033212.aspx",
-            "source": "بوابة الأهرام",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-TNsjWu9sLSEjrhD5NgkCHrRxkus_yrVafo1ow5Z-mUUjnFZLCKWHKO3MSPk",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "ارتفاع سعر الذهب اليوم في مصر 20 جنيها.. كم سجل عيار 21؟",
-            "url": "https://www.youm7.com/story/2026/12/15/%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-20-%D8%AC%D9%86%D9%8A%D9%87%D8%A7-%D9%83%D9%85-%D8%B3%D8%AC%D9%84/7656353",
-            "source": "اليوم السابع",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQw0ZieQi4TTvV2XDQgAjAxFSSIhCj7n77LZirQrEiiVjV9NZxDFg8cGLRO6cA",
-            "og_title": "ارتفاع سعر الذهب اليوم في مصر 20 جنيها.. كم سجل عيار 21؟ - اليوم السابع",
-            "og_desc": "ارتفعت أسعار الذهب في مصر بنحو 20 جنيها خلال تعاملات اليوم الثلاثاء 15ديسمبر 2026، متأثرة باستمرار الضغوط على المعدن الأصفر في البورصات العالمية،",
-            "og_image": "https://img.youm7.com/xlarge/202612130539203920_420.jpg",
+            "title": "ماذا حدث لسعر الذهب اليوم في مصر منتصف تعاملات الثلاثاء؟",
+            "url": "https://www.masrawy.com/news/news_economy/details/2026/12/15/3094366/%D9%85%D8%A7%D8%B0%D8%A7-%D8%AD%D8%AF%D8%AB-%D9%84%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%85%D9%86%D8%AA%D8%B5%D9%81-%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1-",
+            "source": "Masrawy",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzvafOTlKECMQSKn26Iu5EiASCQzQvFRsGMkqYcHjku7NAdyRLAgcRjgKECSk",
+            "og_title": "ماذا حدث لأسعار الذهب اليوم في مصر منتصف تعاملات 15-12-2026 | مصراوي",
+            "og_desc": "سعر الذهب اليوم في مصر يستقر منتصف تعاملات الثلاثاء تعرف على سعر الذهب عيار21 وعيار18 وعيار 24 وعيار 14 وسعر الجنيه الذهب وسعر سبيكة الذهب وسعر الذهب عالمي ا | مصراوي",
+            "og_image": "https://media.gemini.media/img/large/2026/8/6/2026_8_6_20_34_32_970.webp",
             "ok": true
           },
           {
-            "title": "انخفاض عيار 24.. كم تسجل أسعار سبائك الذهب اليوم؟",
-            "url": "https://www.masrawy.com/news/news_economy/details/2026/12/14/3094075/%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6-%D8%B9%D9%8A%D8%A7%D8%B1-24-%D9%83%D9%85-%D8%AA%D8%B3%D8%AC%D9%84-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%B3%D8%A8%D8%A7%D8%A6%D9%83-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-",
-            "source": "Masrawy",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbpXgXQmtKKDIBj5FpwqPCclWIaT3AQdUguJckMVQkmQ-P-Zj3uDjlQFpPFjk",
-            "og_title": "انخفاض عيار 24.. كم تسجل أسعار سبائك الذهب اليوم 14-12-2026؟ | مصراوي",
-            "og_desc": "انخفض سعر الذهب عيار 24 بنحو 40 جنيه ا خلال تعاملات اليوم ليسجل 6702 جنيه ا جنيه ا للجرام بنهاية تعاملات اليوم تعرف على أسعار سبائك الذهب اليوم الاثنين 14 12 2026 | مصراوي",
-            "og_image": "https://media.gemini.media/img/large/2026/4/2/2026_4_2_16_40_43_338.webp",
+            "title": "تعرف على آخر تطورات سعر الذهب اليوم.. عيار 24 بـ6697 جنيها",
+            "url": "https://www.youm7.com/story/2026/12/15/%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%A2%D8%AE%D8%B1-%D8%AA%D8%B7%D9%88%D8%B1%D8%A7%D8%AA-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%B9%D9%8A%D8%A7%D8%B1-24-%D8%A8%D9%806697/7656424",
+            "source": "اليوم السابع",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8FJ1bb2K1Uez_0UfxJMH0KQIK38gkMxdIpW7sMRyO-KGg8fHn9gNUdK9KoHI",
+            "og_title": "تعرف على آخر تطورات سعر الذهب اليوم.. عيار 24 بـ6697 جنيها - اليوم السابع",
+            "og_desc": "سجل سعر جرام الذهب عيار 24 اليوم الثلاثاء 15ديسمبر 2026 وفقا لآخر تحديث سعر 6697 جنيها .",
+            "og_image": "https://img.youm7.com/xlarge/202605240740454045_22650.jpg",
+            "ok": true
+          },
+          {
+            "title": "مكاسب تتجاوز 30 دولاراً للذهب عالمياً وثبات عيار 21 محلياً عند 5850 جنيهاً",
+            "url": "https://akhbarelyom.com/news/newdetails/4923550/1/%D9%85%D9%83%D8%A7%D8%B3%D8%A8-%D8%AA%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-30-%D8%AF%D9%88%D9%84%D8%A7%D8%B1%D8%A7%D9%8B-%D9%84%D9%84%D8%B0%D9%87%D8%A8-%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A7%D9%8B-%D9%88%D8%AB",
+            "source": "بوابة أخبار اليوم الإلكترونية",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrGNm79wfGxniHUSwFnOK0opcyDoyL6KcTn71hYGUtL7pV-U-FihcYFP32qzA",
+            "og_title": "مكاسب تتجاوز 30 دولاراً للذهب عالمياً وثبات عيار 21  محلياً عند 5850 جنيهاً",
+            "og_desc": "بوابة أخبار اليوم الإلكترونية",
+            "og_image": "https://Images.akhbarelyom.com/images/images/large/20261215083035231.jpg",
             "ok": true
           }
         ],
@@ -869,100 +1045,6 @@
         "reason": "شخصية لا يرد اسمها في مصدرين",
         "publishable": false,
         "card": "cards/eg-2026-12-15-15-ديسمبر.png"
-      },
-      {
-        "title": "كرة اليد",
-        "traffic": "100+",
-        "traffic_num": 100,
-        "published": "Tue, 15 Dec 2026 00:00:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCySEZqnk8Ktnfsm4XEYfy6rJ4hk_0JBm60eU100As-9qlSa8BQDynnMcs-o8",
-        "image_source": "بوابة الأهرام",
-        "news": [
-          {
-            "title": "منتخب مصر لكرة اليد يستعد لمونديال ألمانيا 2027.. تعرّف على مواعيد مباريات الفراعنة",
-            "url": "https://gate.ahram.org.eg/News/6033156.aspx",
-            "source": "بوابة الأهرام",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCySEZqnk8Ktnfsm4XEYfy6rJ4hk_0JBm60eU100As-9qlSa8BQDynnMcs-o8",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "ناشئو اليد 2010 يهزمون الداخلية ودياً استعداداً للبحر المتوسط",
-            "url": "https://mwq3masr.com/%D9%86%D8%A7%D8%B4%D8%A6%D9%88-%D8%A7%D9%84%D9%8A%D8%AF-2010-%D9%8A%D9%87%D8%B2%D9%85%D9%88%D9%86-%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9-%D9%88%D8%AF%D9%8A%D8%A7%D9%8B-%D8%A7%D8%B3%D8%AA/",
-            "source": "موقع مصر الإخباري",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRapA5TjrrrKQUVRPbewGF67Am_HK-ZFdW1RGHzXehRDVvwig7Yv_Won2I8Js",
-            "og_title": "ناشئو اليد 2010 يهزمون الداخلية ودياً استعداداً للبحر المتوسط - موقع مصر الإخباري",
-            "og_desc": "واصل منتخب مصر لكرة اليد مواليد 2010 عروضه القوية ونتائجه اللافتة، بعدما حقق فوزه الودي الثالث على التوالي، بتغلبه على الفريق الأول «رجال» لنادي الداخلية بنتيجة 30/26، جاء ذلك في ختام معسكره الثالث الذي أقيم بالمركز الأولمبي بالمعادي خلال الفترة من 1 إلى 9 ديسمبر الجاري. وحقق المنتخب الواعد ثلاثة...",
-            "og_image": "https://mwq3masr.com/wp-content/uploads/2026/12/اليد.jpg",
-            "ok": true
-          },
-          {
-            "title": "اتحاد كرة اليد يعلن قائمة منتخب مصر لمعسكر ديسمبر استعدادًا لمونديال 2027",
-            "url": "https://www.youm7.com/story/2026/12/12/%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%8A%D8%AF-%D9%8A%D8%B9%D9%84%D9%86-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D9%85%D9%86%D8%AA%D8%AE%D8%A8-%D9%85%D8%B5%D8%B1-%D9%84%D9%85%D8%B9%D8%B3%D9%83%D8%B1-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF%D9%8B%D8%A7/7652575",
-            "source": "اليوم السابع",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQxudgUvEqJpYQO4e_Ps-SBMAIhtywkCmxbgjYB0uE3ygDj8w6Dof4iVKvHxQw",
-            "og_title": "اتحاد كرة اليد يعلن قائمة منتخب مصر لمعسكر ديسمبر استعدادًا لمونديال 2027 - اليوم السابع",
-            "og_desc": "أعلن الاتحاد المصري لكرة اليد قائمة منتخب مصر للرجال استعدادًا لمعسكر شهر ديسمبر الجاري، وذلك ضمن خطة الإعداد لبطولة العالم لكرة اليد 2027 التي تنطلق في يناير المقبل...",
-            "og_image": "https://img.youm7.com/xlarge/202309010428422842.jpg",
-            "ok": true
-          }
-        ],
-        "category": "شخصية",
-        "icon": "👤",
-        "color": "#ffd166",
-        "reason": "حجم بحث أقل من 2000",
-        "publishable": false,
-        "person": true,
-        "card": "cards/eg-2026-12-15-كرة-اليد.png"
-      },
-      {
-        "title": "منال الصيفى",
-        "traffic": "100+",
-        "traffic_num": 100,
-        "published": "Tue, 15 Dec 2026 00:00:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHsKFDw0VJLAFKNL7a9Zzk2K4cTRQ9LW9JrX7ScpZ9kxZOvXwKoMfr3o1tPAk",
-        "image_source": "المصري اليوم",
-        "news": [
-          {
-            "title": "منال الصيفي: «حنان ترك غسلت والدتي.. ووفاة أشرف مصيلحي كانت اختبارًا صعبًا»",
-            "url": "https://www.almasryalyoum.com/news/details/4438298",
-            "source": "المصري اليوم",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHsKFDw0VJLAFKNL7a9Zzk2K4cTRQ9LW9JrX7ScpZ9kxZOvXwKoMfr3o1tPAk",
-            "og_title": "منال الصيفي: «حنان ترك غسلت والدتي.. ووفاة أشرف مصيلحي كانت اختبارًا صعبًا» | المصري اليوم",
-            "og_desc": "تحدثت المخرجة منال الصيفي عن علاقتها بالفنانة حنان ترك، كاشفة عن ارتباطها بأسرتها ووالدتها الفنانة الراحلة زهرة العلا، كما استرجعت محطات صعبة من حياتها بعد وفاة زوجها الفنان...",
-            "og_image": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/14/2169719.webp",
-            "ok": true
-          },
-          {
-            "title": "منال الصيفي تستعيد ذكريات طفولتها مع زهرة العلا: جمعت بين الحنان والصرامة",
-            "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=14122026&id=e7bde5aa-6e53-4c9c-b589-c937f50dbcb6",
-            "source": "بوابة الشروق",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQh522zPD4xKJVyy3DXPiviuFXcAdRAAs2shAmXvmTlM6sQF6LQyxQRdyEz5U",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "https://www.shorouknews.com/uploadedimages/Other/original/553536666666666666.JPG",
-            "ok": false
-          },
-          {
-            "title": "منال الصيفي: حنان ترك اتحجبت في عز نجوميتها وهي اللي غسلت ماما- فيديو",
-            "url": "https://www.masrawy.com/arts/zoom/details/2026/12/14/3094081/%D9%85%D9%86%D8%A7%D9%84-%D8%A7%D9%84%D8%B5%D9%8A%D9%81%D9%8A-%D8%AD%D9%86%D8%A7%D9%86-%D8%AA%D8%B1%D9%83-%D8%A7%D8%AA%D8%AD%D8%AC%D8%A8%D8%AA-%D9%81%D9%8A-%D8%B9%D8%B2-%D9%86%D8%AC%D9%88%D9%85%D9%8A%D8%AA%D9%87%D8%A7-%D9%88%D9%87%D9%8A-%D8%A7%D9%84%D9%84%D9%8A-%D8%BA%D8%B3%D9%84%D8%AA-%D9%85%D8%A7%D9%85%D8%A7-%D9%81%D9%8A%D8%AF%D9%8A%D9%88",
-            "source": "Masrawy",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6aitBWrPVmkDYu6LNK0cp3JX4uT0bNv6fXVjhAmpG8rdYW7WRwvazyFtwHdk",
-            "og_title": "منال الصيفي تتحدث عن سبب ارتداء حنان ترك للحجاب وعلاقتها بوالدتها زهرة العلا | مصراوي",
-            "og_desc": "كشفت المخرجة منال الصيفي تفاصيل علاقتها بالفنانة حنان ترك ووالدتها الراحلة زهرة العلا وتحدثت عن قرار حنان الخاص بارتداء الحجاب وابتعادها عن التمثيل تعرف على التفاصيل | مصراوي",
-            "og_image": "https://media.gemini.media/img/large/2026/10/5/2026_10_5_21_43_40_71.webp",
-            "ok": true
-          }
-        ],
-        "category": "حوادث وقضايا",
-        "icon": "⛔",
-        "color": "#ff6b6b",
-        "reason": "ورد لفظ حسّاس: وفاة",
-        "publishable": false,
-        "card": "cards/eg-2026-12-15-منال-الصيفى.png"
       }
     ]
   },
@@ -972,32 +1054,78 @@
     "name_en": "Saudi Arabia",
     "lang": "ar",
     "flag": "🇸🇦",
-    "generated_at": "2026-12-15T12:01:58.121085+00:00",
+    "generated_at": "2026-12-15T12:32:26.792357+00:00",
     "day": "2026-12-15",
     "trends": [
       {
-        "title": "new zealand women's national cricket team vs bangladesh women's national cricket team",
+        "title": "sydney sixers vs brisbane heat standings",
         "traffic": "1000+",
         "traffic_num": 1000,
-        "published": "Tue, 15 Dec 2026 02:00:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRha_UgrLDd-0Q2GIbCYeQ77b236rEdiVd6grrUcwEHyJrsXHuX82cLH4ev8Xk",
-        "image_source": "Ommcom News",
+        "published": "Tue, 15 Dec 2026 04:10:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_TnXCx1Tzb6mX2V-7SZ2_Vg3OXqCv052IRt4wq81xLMjFOtFv2tuirCYQS2c",
+        "image_source": "BBC",
         "news": [
           {
-            "title": "ICC Rankings: Kerr Displaces Hayley Matthews To Return To T20I All-Rounders’ Summit",
-            "url": "https://ommcomnews.com/sports-news/icc-rankings-kerr-displaces-hayley-matthews-to-return-to-t20i-all-rounders-summit/",
-            "source": "Ommcom News",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRha_UgrLDd-0Q2GIbCYeQ77b236rEdiVd6grrUcwEHyJrsXHuX82cLH4ev8Xk",
-            "og_title": "ICC Rankings: Kerr Displaces Hayley Matthews To Return To T20I All-Rounders' Summit | Sports",
-            "og_desc": "Dubai: New Zealand captain Melie Kerr has returned to the top of the Women’s T20I all-rounders’ rankings, displacing West Indies skipper Hayley Matthews",
-            "og_image": "https://ommcomnews.com/wp-content/uploads/2026/12/New-Project-2026-12-15T142832.572.jpg",
+            "title": "Big Bash League 2026-27 LIVE: Brisbane Heat vs Sydney Sixers - cricket score & commentary",
+            "url": "https://www.bbc.com/sport/cricket/live/ckzd9nlm1ryzt",
+            "source": "BBC",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_TnXCx1Tzb6mX2V-7SZ2_Vg3OXqCv052IRt4wq81xLMjFOtFv2tuirCYQS2c",
+            "og_title": "Big Bash League 2026-27 LIVE: Brisbane Heat vs Sydney Sixers - cricket score & commentary",
+            "og_desc": "Brisbane Heat face Sydney Sixers in the Big Bash League - follow live scores and radio commentary.",
+            "og_image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/9ab5/live/98980080-e449-11f1-a094-5fdc692f3e33.png",
             "ok": true
           },
           {
-            "title": "AMELIA KERR RECLAIMS NO. 1 SPOT IN ICC WOMEN’S T20I ALL-ROUNDER RANKINGS",
-            "url": "https://www.icc-cricket.com/media-releases/amelia-kerr-reclaims-no-1-spot-in-icc-women-s-t20i-all-rounder-rankings",
-            "source": "ICC",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSs-4uzFqdl-4OYeWrcPGXhd15HXBWv6FjTIbNEZYO8pW0Em4kDIW66mNENl2E",
+            "title": "Edwards equals BBL record with 15 ball half-ton!",
+            "url": "https://www.cairnspost.com.au/sport/cricket/edwards-equals-bbl-record-with-15-ball-halfton/video/1e2a2c2cac865119ff136f6ec4e8cb4a",
+            "source": "The Cairns Post",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8vv5-bPd8L4O3l-ZvKDEpv6a8ITt7OxQifjTBUXerMNSRrgFlreVujF-CZHY",
+            "og_title": "No Cookies | The Cairns Post",
+            "og_desc": "No Cookies | The Cairns Post",
+            "og_image": "https://www.cairnspost.com.au/wp-content/themes/newscorpau-news-dna/dist/images/fallback/fallback-cairnspost-169.svg",
+            "ok": true
+          },
+          {
+            "title": "SANDHU LINKS WITH HEAT | Squad Set For Sixers",
+            "url": "https://www.brisbaneheat.com.au/news/4623390/sandhu-links-with-heat-squad-set-for-sixers",
+            "source": "Brisbane Heat",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSimP_wXG7emfguw0fWnb-cq0tOz3cPlGG-_fzNwEd3UjFWmCuTdtiQwDU8y1s",
+            "og_title": "SANDHU LINKS WITH HEAT | Squad Set For Sixers | Brisbane Heat",
+            "og_desc": "The Brisbane Heat have included experienced pace bowler Gurinder Sandhu in their squad for tomorrow...",
+            "og_image": "https://resources.brisbane-heat.pulselive.com/brisbane-heat/photo/2026/12/14/54b98eb4-3b4d-418e-b59c-9874baf2213d/16x9_SQUAD.jpg",
+            "ok": true
+          }
+        ],
+        "category": "رياضة",
+        "icon": "⚽",
+        "color": "#3ddc97",
+        "reason": "حجم بحث أقل من 2000",
+        "publishable": false,
+        "card": "cards/sa-2026-12-15-sydney-sixers-vs-brisbane-heat-standings.png"
+      },
+      {
+        "title": "رئيس مجلس القيادة الرئاسي اليمني",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "published": "Tue, 15 Dec 2026 04:10:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9mqgFLqeLFZaWb0txOo8tUkotjmq0uV0IDDahxHTx4xit383FFHG79kG_Umg",
+        "image_source": "عكاظ",
+        "news": [
+          {
+            "title": "رئيس مجلس القيادة الرئاسي اليمني يزور قيادة القوات المشتركة",
+            "url": "https://www.okaz.com.sa/local/na/2280740",
+            "source": "عكاظ",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9mqgFLqeLFZaWb0txOo8tUkotjmq0uV0IDDahxHTx4xit383FFHG79kG_Umg",
+            "og_title": "رئيس مجلس القيادة الرئاسي اليمني يزور قيادة القوات المشتركة",
+            "og_desc": "زار رئيس مجلس القيادة الرئاسي اليمني الدكتور رشاد محمد العليمي، أمس، قيادة القوات...",
+            "og_image": "https://www.okaz.com.sa/okaz/uploads/images/2026/12/15/2809769.webp",
+            "ok": true
+          },
+          {
+            "title": "بين السعودية واليمن.. طبيعة العلاقات تفرض الاستقرار",
+            "url": "https://www.alarabiya.net/saudi-today/views/2026/12/14/%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%B7%D8%A8%D9%8A%D8%B9%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA-%D8%AA%D9%81%D8%B1%D8%B6-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1",
+            "source": "العربية",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRBSPSRkZQxC7Re1uhirHIFhSJPhMxnU0ZQcdK3XmBRX21eBytV5_3JPwtliCs",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
@@ -1005,10 +1133,10 @@
             "error": "HTTPError"
           },
           {
-            "title": "New Zealand skipper regains top ranking for T20I all-rounders",
-            "url": "https://www.icc-cricket.com/news/new-zealand-skipper-regains-top-ranking-for-t20i-all-rounders",
-            "source": "ICC",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRi3R7ejRKdkdgmKWF-Reg7IlEYuHIBP_LBgvlL62MpiBlxY_mzGthIRT6yn5o",
+            "title": "اليمن.. عطاء سعودي بلا صدى إعلامي",
+            "url": "https://www.al-madina.com/article/1016927/",
+            "source": "جريدة المدينة",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTfxqZ1wl9zJwlLH_CE3uCJfW7OKHT9TIWkYA-xFNft-1_yVwvShJn9ZvWAJpQ",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
@@ -1016,12 +1144,12 @@
             "error": "HTTPError"
           }
         ],
-        "category": "رياضة",
-        "icon": "⚽",
-        "color": "#3ddc97",
+        "category": "سياسة",
+        "icon": "🏛️",
+        "color": "#ff5c7c",
         "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
         "publishable": false,
-        "card": "cards/sa-2026-12-15-new-zealand-womens-national-cricket-team-vs-bangladesh-womens-national-cricket-t.png"
+        "card": "cards/sa-2026-12-15-رئيس-مجلس-القيادة-الرئاسي-اليمني.png"
       },
       {
         "title": "حصار",
@@ -1043,9 +1171,9 @@
           },
           {
             "title": "سلاح تهديد إمدادات الطاقة الذي لجأت إليه إيران يرتد عليها",
-            "url": "https://www.skynewsarabia.com/video/1911411-%D8%B3%D9%84%D8%A7%D8%AD-%D8%AA%D9%87%D8%AF%D9%8A%D8%AF-%D8%A5%D9%85%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D9%84%D8%AC%D8%A3%D8%AA-%D8%A5%D9%84%D9%8A%D9%87-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%8A%D8%B1%D8%AA%D8%AF-%D8%B9%D9%84%D9%8A%D9%87%D8%A7",
+            "url": "https://www.skynewsarabia.com/live-story/1855676/81023-%D8%B3%D9%84%D8%A7%D8%AD-%D8%AA%D9%87%D8%AF%D9%8A%D8%AF-%D8%A5%D9%85%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D9%84%D8%AC%D8%A3%D8%AA-%D8%A5%D9%84%D9%8A%D9%87-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%8A%D8%B1%D8%AA%D8%AF-%D8%B9%D9%84%D9%8A%D9%87%D8%A7",
             "source": "سكاي نيوز عربية",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQxVDTioemLoAHs-Eq5r5SFTyo9onbRW2RrOaYPK8TdePwLdZcSpbQ6Bn-2hYw",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiytW2dXNS4FXoOh4iO4GYXctB6dWzqN_GWaPevex8LZUAYPH2aX66WNvx3EY",
             "og_title": "سلاح تهديد إمدادات الطاقة الذي لجأت إليه إيران يرتد عليها",
             "og_desc": "أكد وزير الخزانة الأميركي أن عودة إنتاج النفط في المنطقة إلى معدلاتها الطبيعبية تكشف حدود القدرات الإيرانية، على إبقاء أسواق الطاقة العالمية رهينةً لسياساتِها.",
             "og_image": "https://www.skynewsarabia.com/images/v1/2026/12/15/1911412/1200/630/1-1911412.jpeg?videoOverlay=true",
@@ -1118,56 +1246,9 @@
         "card": "cards/sa-2026-12-15-جورجينا-رودريغيز.png"
       },
       {
-        "title": "جامعة القصيم",
+        "title": "ناقلة غاز",
         "traffic": "200+",
         "traffic_num": 200,
-        "published": "Tue, 15 Dec 2026 03:00:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSztf71zdPzjgNSLElKESLPZtyyw2pNvUjaCOLdUqLNkiYO56RXh2nkKe0fg7Y",
-        "image_source": "صحيفة سبق الإلكترونية",
-        "news": [
-          {
-            "title": "جامعة القصيم تفتح التقديم على 15 برنامج دبلوم عن بُعد",
-            "url": "https://sabq.org/article/74lw3w4",
-            "source": "صحيفة سبق الإلكترونية",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSztf71zdPzjgNSLElKESLPZtyyw2pNvUjaCOLdUqLNkiYO56RXh2nkKe0fg7Y",
-            "og_title": "جامعة القصيم تفتح التقديم على 15 برنامج دبلوم عن بُعد | سبق",
-            "og_desc": "جامعة القصيم تفتح التقديم على 15 برنامج دبلوم عن بُعد من 13 إلى 19 ديسمبر 2026، مع اختبارات حضورية في 6 مدن وإتاحة تمويل الرسوم عبر بنك التنمية الاجتماعية.",
-            "og_image": "https://media.sabq.org/news/2026/12/4229b7aa-8bf8-4a0f-bbfa-86fc39864a1e/w1200.webp",
-            "ok": true
-          },
-          {
-            "title": "جامعة الباحة تفتح القبول في 9 دبلومات مهنية عن بُعد",
-            "url": "https://alhqyq.com/news/s/29298",
-            "source": "صحيفة الحقيقة الإلكترونية",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHBQKvp6plKA6ZuF31DLWvqUc-KxCLvhTaeKTGeRjyGj7S1gqRWGp2hHAmeUk",
-            "og_title": "جامعة الباحة تفتح القبول في 9 دبلومات مهنية عن بُعد - صحيفة الحقيقة الإلكترونية",
-            "og_desc": "أعلنت جامعة الباحة ممثلة في الكلية التطبيقية فتح باب القبول في 9 دبلومات مهنية بنظام التعليم عن بُعد بواقع 60 ساعة أكاديمية ومعتمدة من المركز الوطني للتعلي..",
-            "og_image": "https://alhqyq.com/contents/newsm/29298_1.jpg",
-            "ok": true
-          },
-          {
-            "title": "بتمويل ميسر.. 15 تخصصًا متاحًا في دبلومات جامعة القصيم عن بعد 1448هـ",
-            "url": "https://www.economy-today.com/%D8%A8%D8%AA%D9%85%D9%88%D9%8A%D9%84-%D9%85%D9%8A%D8%B3%D8%B1-15-%D8%AA%D8%AE%D8%B5%D8%B5-%D9%85%D8%AA%D8%A7%D8%AD-%D9%81%D9%8A-%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D8%AC%D8%A7%D9%85%D8%B9/",
-            "source": "الاقتصاد اليوم",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTk2Wz9Su6p1_N1JSodn5faTEBslGaXu884yDvswZLG1c7Pb4pTy5FLR16glj8",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          }
-        ],
-        "category": "تعليم",
-        "icon": "🎓",
-        "color": "#ff9f68",
-        "reason": "حجم بحث أقل من 2000",
-        "publishable": false,
-        "card": "cards/sa-2026-12-15-جامعة-القصيم.png"
-      },
-      {
-        "title": "ناقلة غاز",
-        "traffic": "100+",
-        "traffic_num": 100,
         "published": "Tue, 15 Dec 2026 03:20:00 -0800",
         "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgaNBH7oNt6ekAU9LRusAWYu_nIMTs71evjQIQUnCJUAVcB2SHTUYFQlHG-Uo",
         "image_source": "الجزيرة نت",
@@ -1212,6 +1293,100 @@
         "card": "cards/sa-2026-12-15-ناقلة-غاز.png"
       },
       {
+        "title": "جامعة القصيم",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "published": "Tue, 15 Dec 2026 03:00:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSztf71zdPzjgNSLElKESLPZtyyw2pNvUjaCOLdUqLNkiYO56RXh2nkKe0fg7Y",
+        "image_source": "صحيفة سبق الإلكترونية",
+        "news": [
+          {
+            "title": "جامعة القصيم تفتح التقديم على 15 برنامج دبلوم عن بُعد",
+            "url": "https://sabq.org/article/74lw3w4",
+            "source": "صحيفة سبق الإلكترونية",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSztf71zdPzjgNSLElKESLPZtyyw2pNvUjaCOLdUqLNkiYO56RXh2nkKe0fg7Y",
+            "og_title": "جامعة القصيم تفتح التقديم على 15 برنامج دبلوم عن بُعد | سبق",
+            "og_desc": "جامعة القصيم تفتح التقديم على 15 برنامج دبلوم عن بُعد من 13 إلى 19 ديسمبر 2026، مع اختبارات حضورية في 6 مدن وإتاحة تمويل الرسوم عبر بنك التنمية الاجتماعية.",
+            "og_image": "https://media.sabq.org/news/2026/12/4229b7aa-8bf8-4a0f-bbfa-86fc39864a1e/w1200.webp",
+            "ok": true
+          },
+          {
+            "title": "التخصصات المتاحة في دبلومات جامعة الباحة عن بعد 1448هـ.. رابط وشروط التسجيل",
+            "url": "https://www.economy-today.com/%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D8%B5%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AD%D8%A9-%D9%81%D9%8A-%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%A8/",
+            "source": "الاقتصاد اليوم",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSm4cAP5pS2GX5VyfsdbeWuc_DmiaC2szNGWG9AUPnagF3frK1nId-ooyWDa-s",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "جامعة الباحة تفتح القبول في 9 دبلومات مهنية عن بُعد",
+            "url": "https://alhqyq.com/news/s/29298",
+            "source": "صحيفة الحقيقة الإلكترونية",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHBQKvp6plKA6ZuF31DLWvqUc-KxCLvhTaeKTGeRjyGj7S1gqRWGp2hHAmeUk",
+            "og_title": "جامعة الباحة تفتح القبول في 9 دبلومات مهنية عن بُعد - صحيفة الحقيقة الإلكترونية",
+            "og_desc": "أعلنت جامعة الباحة ممثلة في الكلية التطبيقية فتح باب القبول في 9 دبلومات مهنية بنظام التعليم عن بُعد بواقع 60 ساعة أكاديمية ومعتمدة من المركز الوطني للتعلي..",
+            "og_image": "https://alhqyq.com/contents/newsm/29298_1.jpg",
+            "ok": true
+          }
+        ],
+        "category": "تعليم",
+        "icon": "🎓",
+        "color": "#ff9f68",
+        "reason": "حجم بحث أقل من 2000",
+        "publishable": false,
+        "card": "cards/sa-2026-12-15-جامعة-القصيم.png"
+      },
+      {
+        "title": "മമ്മൂട്ടി",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "published": "Tue, 15 Dec 2026 03:00:00 -0800",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZI052h-sQAE6NE5Yxqdphm52MnebIEaancQric9zshUUUjIiKxanV0AKuR-Q",
+        "image_source": "Manorama Online",
+        "news": [
+          {
+            "title": "സീരിയലുകളിലെ നിറസാന്നിധ്യമായ സുന്ദരി, സിനിമയിൽ തുടക്കം മമ്മൂട്ടിക്കൊപ്പം; നടി രാജി.പി.മേനോൻ ഇപ്പോൾ എവിടെ?",
+            "url": "https://www.manoramaonline.com/movies/movie-news/2026/12/14/actress-raji-p-menon-acting-career-journey.html",
+            "source": "Manorama Online",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZI052h-sQAE6NE5Yxqdphm52MnebIEaancQric9zshUUUjIiKxanV0AKuR-Q",
+            "og_title": "സീരിയലുകളിലെ നിറസാന്നിധ്യമായ സുന്ദരി, സിനിമയിൽ തുടക്കം മമ്മൂട്ടിക്കൊപ്പം; നടി രാജി.പി.മേനോൻ ഇപ്പോൾ എവിടെ?",
+            "og_desc": "സിനിമയിലും ടെലിവിഷൻ പരമ്പരകളിലുമായി മൂന്ന് പതിറ്റാണ്ടിലേറെക്കാലമായി അഭിനയരംഗത്ത് സജീവമായ നടി രാജി പി മേനോൻ തന്റെ കരിയറിലെ അനുഭവങ്ങളും വിശേഷങ്ങളും",
+            "og_image": "https://img-mm.manoramaonline.com/content/dam/mm/mo/archive/movies/movie-news/images/2026/12/14/raji-p-menon.jpg",
+            "ok": true
+          },
+          {
+            "title": "സ്വയം നിര്‍മ്മിച്ച സിനിമയില്‍ റേപ്പിസ്റ്റായി അഭിനയിക്കുന്നു, മമ്മൂട്ടിയെ പോലെ ഇമേജ് നോക്കാത്ത നടന്മാര്‍ തമിഴില്‍ ഇല്ല: നാസര്‍",
+            "url": "https://www.samakalikamalayalam.com/movie-news/nassar-praises-mammootty-for-choosing-roles-without-worrying-about-his-image",
+            "source": "Samakalika Malayalam",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0T9Y1BSV1H9A5V7Z2RUajVX4a3xNedVI_k4UWwgQZ4bQmR2OLI82fhkPwRcc",
+            "og_title": "സ്വയം നിര്‍മ്മിച്ച സിനിമയില്‍ റേപ്പിസ്റ്റായി അഭിനയിക്കുന്നു, മമ്മൂട്ടിയെ പോലെ ഇമേജ് നോക്കാത്ത നടന്മാര്‍ തമിഴില്‍ ഇല്ല: നാസര്‍",
+            "og_desc": "മമ്മൂട്ടിയെക്കുറിച്ചുള്ള നടന്‍ നാസറിന്റെ വാക്കുകള്‍ ചര്‍ച്ചയാവുകയാണ്. ഇപ്പോഴും തന്റെ ഇമേജ് നോക്കാതെ വേഷങ്ങള്‍ തെരഞ്ഞെടുക്കാന്‍ മമ്മൂട്ടി തയ്യാറാകുന്നതിനെ പ്രശംസ",
+            "og_image": "https://cf-images.assettype.com/samakalikamalayalam%2F2026-12-15%2F9kyyqobz%2FnASSAR.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+            "ok": true
+          },
+          {
+            "title": "'ലോക്കൽ ഗ്യാങ്സ്റ്റർ'... മമ്മൂട്ടിയുടെ 'മേള'യ്ക്കായി കാത്തിരിപ്പെന്ന് തരുൺ മൂർത്തി",
+            "url": "https://www.reporterlive.com/entertainment/entertainment-news/2026/12/14/mammootty-mela-tharun-moorthy-expectations",
+            "source": "Reporter Tv",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOuH8auID-sUcQ_iTtTTQTlmWenI20k9vZav7uZCW3Kgi1SMLNEqNP6fPHa-Y",
+            "og_title": "'ലോക്കൽ ഗ്യാങ്സ്റ്റർ'... മമ്മൂട്ടിയുടെ 'മേള'യ്ക്കായി കാത്തിരിപ്പെന്ന് തരുൺ മൂർത്തി",
+            "og_desc": "ഡോണല്ല, തനി ലോക്കൽ ഗ്യാങ്സ്റ്റർ; മമ്മൂട്ടിയുടെ 'മേള'യെക്കുറിച്ച് തരുൺ മൂർത്തി | Director Tharun Moorthy shares his expectations about Mammootty's upcoming film 'Mela' and reveals why he is looking forward to watching the movie.",
+            "og_image": "https://www.reporterlive.com/storage/gallery/2026/12/14/tharun-moorthy-10.jpg",
+            "ok": true
+          }
+        ],
+        "category": "شخصية",
+        "icon": "👤",
+        "color": "#ffd166",
+        "reason": "حجم بحث أقل من 2000",
+        "publishable": false,
+        "person": true,
+        "card": "cards/sa-2026-12-15-മമമടട.png"
+      },
+      {
         "title": "thiruvananthapuram international airport",
         "traffic": "100+",
         "traffic_num": 100,
@@ -1254,45 +1429,46 @@
         "traffic": "100+",
         "traffic_num": 100,
         "published": "Tue, 15 Dec 2026 02:30:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJ7Pq0LdaghCljWxMK2vP3mxKEDfOUFjwuWrmMxlcwzCPyk4odb5BguXyuW74",
-        "image_source": "Suprabhaatham Online",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6mQz-8kHXSN1BJtXorSCd5EZsmfp2QCwC1q5Nw6MJXVqmkl6WeHFGuokEjjQ",
+        "image_source": "Thejas News",
         "news": [
           {
-            "title": "കുവൈത്തിൽ ഉഗ്രസ്ഫോടന ശബ്ദം; യുഎസ് താവളം തകർത്തതായി ഇറാൻ",
-            "url": "https://www.suprabhaatham.com/details/479101/kuwait-explosions-iran-drone-attack-us-base-ali-al-salem",
+            "title": "'നിരാശ': അന്‍സാറുല്ലയ്‌ക്കെതിരെ സൗദി അറേബ്യ സഹായം തേടുമ്പോള്‍ ഇസ്രായേല്‍ സാധാരണവല്‍ക്കരണത്തിന്...",
+            "url": "https://www.thejasnews.com/latestnews/disappointment-saudi-arabia-wants-help-against-houthis-as-trump-presses-israel-normalisation-278032",
+            "source": "Thejas News",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6mQz-8kHXSN1BJtXorSCd5EZsmfp2QCwC1q5Nw6MJXVqmkl6WeHFGuokEjjQ",
+            "og_title": "'നിരാശ': അന്‍സാറുല്ലയ്‌ക്കെതിരെ സൗദി അറേബ്യ സഹായം തേടുമ്പോള്‍ ഇസ്രായേല്‍ സാധാരണവല്‍ക്കരണത്തിന് സമ്മര്‍ദ്ദം ചെലുത്തി ട്രംപ്",
+            "og_desc": "മയാമി: സൗദി അറേബ്യയ്ക്ക് നേരെ അന്‍സാറുല്ല നടത്തുന്ന ആക്രമണങ്ങള്‍ തടയാന്‍ അമേരിക്കയില്‍ നിന്ന് കാര്യമായ പിന്തുണ ലഭിക്കാത്തത് സൗദിക്ക് നിരാശയായി. അതേസമയം അബ്രഹാം കരാറില്‍ ചേര്‍ന്ന് ഇസ്രായേലുമായി...",
+            "og_image": "https://assets.thejasnews.com/h-upload/2026/12/15/264369-saudi-defence-minister-afp-2026jpg.jpg",
+            "ok": true
+          },
+          {
+            "title": "സൗദി അറേബ്യ വഴങ്ങുമോ? ഇസ്രായേല്‍ ബന്ധത്തില്‍ വിടാതെ ട്രംപ്, ഇരുരാജ്യങ്ങളും കുരുക്കിട്ട ഉപാധികള്‍",
+            "url": "https://malayalam.oneindia.com/news/international/why-saudi-arabia-not-ready-to-establish-relation-with-israel-despite-us-pressure-here-is-the-reasons-607061.html",
+            "source": "Oneindia Malayalam",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkLHtW804mgroIxZ2x9btkfypIlOi2yvASmkGZeCp72VNNPTSP3SRId_Gp2dc",
+            "og_title": "സൗദി അറേബ്യ വഴങ്ങുമോ? ഇസ്രായേല്‍ ബന്ധത്തില്‍ വിടാതെ ട്രംപ്, ഇരുരാജ്യങ്ങളും കുരുക്കിട്ട ഉപാധികള്‍",
+            "og_desc": "Why Saudi Arabia Not Ready To Establish Relation With Israel Despite US Pressure; Here Is The Reasons. US Put Forward Condition To Implement Civil Nuclear Deal സൗദി അറേബ്യ വഴങ്ങുമോ? ഇസ്രായേല്‍ ബന്ധത്തില്‍ വിടാതെ ട്രംപ്, ഇരുരാജ്യങ്ങളും കുരുക്കിട്ട ഉപാധികള്‍",
+            "og_image": "https://imagesvs.oneindia.com/ml/img/2026/12/saudiarabiaisraelrelationtrumppressure-50841797228361.jpg",
+            "ok": true
+          },
+          {
+            "title": "'ഇസ്രാഈലുമായി ബന്ധം സ്ഥാപിക്കണം'; ആണവകരാർ ഒപ്പിട്ട ശേഷം സൗദിക്ക് മുന്നിൽ കടുത്ത ഉപാധിവച്ച് ട്രംപ്",
+            "url": "https://www.suprabhaatham.com/details/479021/trump-puts-saudi-nuclear-deal-on-hold-israel-ties",
             "source": "Suprabhaatham Online",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJ7Pq0LdaghCljWxMK2vP3mxKEDfOUFjwuWrmMxlcwzCPyk4odb5BguXyuW74",
-            "og_title": "കുവൈത്തിൽ ഉഗ്രസ്ഫോടന ശബ്ദം; യുഎസ് താവളം തകർത്തതായി ഇറാൻ",
-            "og_desc": "കുവൈത്തിൽ ഉഗ്രസ്ഫോടന ശബ്ദം; യുഎസ് താവളം തകർത്തതായി ഇറാൻ",
-            "og_image": "https://files.suprabhaatham.com/uploads/suprabhaatham-bucket/2026-12-1409-12-52kuwait-towers-kuwait-city-skyline-arabian-gulf-780x470.jpg",
-            "ok": true
-          },
-          {
-            "title": "ഇറാന്റെ ആക്രമണത്തിൽ ഗുരുതര നാഷനഷ്ടം സംഭവിച്ചവർക്ക് നഷ്ടപരിഹാരം നൽകാൻ കുവൈത്ത് മന്ത്രി സഭയുടെ തീരുമാനം",
-            "url": "https://www.sirajlive.com/kuwait-cabinet-approves-compensation-for-property-and-personal-damages-from-iran-attack.html",
-            "source": "Siraj Daily",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStABPlPBk3LYIM4Kq5NajbWWJHu-bLn_GM-AdpPEXpHRXAhnyAGY3lmiwE7cM",
-            "og_title": "ഇറാന്റെ ആക്രമണത്തിൽ ഗുരുതര നാഷനഷ്ടം സംഭവിച്ചവർക്ക് നഷ്ടപരിഹാരം നൽകാൻ കുവൈത്ത് മന്ത്രി സഭയുടെ തീരുമാനം | Sirajlive.com",
-            "og_desc": "Kuwait Cabinet Compensation Iran Attack Kuwait Property Damage Relief Fund Kuwait കുവൈത്ത് സിറ്റി |  കുവൈത്തിൽ ഇറാന്റെ ആക്രമണത്തെ തുടർന്ന് വ്യക്തികൾക്കും സ്വത്തുക്കൾക്ക",
-            "og_image": "https://assets.sirajlive.com/2026/12/kuwayth.jpg",
-            "ok": true
-          },
-          {
-            "title": "കുവൈത്തിലെ യുഎസ് വ്യോമതാവളത്തിന് നേരെ ഇറാന്റെ ഡ്രോൺ ആക്രമണമെന്ന് അവകാശവാദം; അപലപിച്ച് കുവൈത്ത് | Iran attack Ali Al Salem airbase",
-            "url": "https://timeskerala.com/world/iran-attack-ali-al-salem-airbase/",
-            "source": "Times Kerala",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNhO9_vdjOOJXpW0u0rYUbobN0Xw1NO1r2_LXuzKdcy8K4QOpmI6Rm9j4Sn94",
-            "og_title": "കുവൈത്തിലെ യുഎസ് വ്യോമതാവളത്തിന് നേരെ ഇറാന്റെ ഡ്രോൺ ആക്രമണമെന്ന് അവകാശവാദം; അപലപിച്ച് കുവൈത്ത് | Iran attack Ali Al Salem airbase | Times Kerala",
-            "og_desc": "ടെഹ്‌റാൻ: കുവൈത്തിലെ അലി അൽ സാലം വ്യോമതാവളത്തിലെ ആശയവിനിമയ കേന്ദ്രത്തിന് നേരെ ഡ്രോൺ ആക്രമണം നടത്തിയതായി ഇറാന്റെ ഇസ്ലാമിക് റെവല്യൂഷണറി ഗാർഡ് കോർപ്സ് (ഐആർജിസി)",
-            "og_image": "https://timeskerala.com/wp-content/uploads/2026/12/2026-03-02T131608Z_2029272926_RC2BWJAQYS90_RTRMADP_3_IRAN-CRISIS-GULF-KUWAIT-1797223809.webp",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFymgswXbrE87SrNMryM7QhCJ_63VYghVvfhWll41IKIyLS_Gzksy2qkd7H8g",
+            "og_title": "'ഇസ്രാഈലുമായി ബന്ധം സ്ഥാപിക്കണം'; ആണവകരാർ ഒപ്പിട്ട ശേഷം സൗദിക്ക് മുന്നിൽ കടുത്ത ഉപാധിവച്ച് ട്രംപ്",
+            "og_desc": "'ഇസ്രാഈലുമായി ബന്ധം സ്ഥാപിക്കണം'; ആണവകരാർ ഒപ്പിട്ട ശേഷം സൗദിക്ക് മുന്നിൽ കടുത്ത ഉപാധിവച്ച് ട്രംപ്",
+            "og_image": "https://www.suprabhaatham.com/api/og-image?src=https%3A%2F%2Ffiles.suprabhaatham.com%2Fuploads%2Fsuprabhaatham-bucket%2F2025-11-2610-11-87saudi-crown-prince-rejects-us-proposal-on-israel-normalization-in-tense-trump-meeting.jpg",
             "ok": true
           }
         ],
         "category": "شخصية",
         "icon": "👤",
         "color": "#ffd166",
-        "reason": "شخصية لا يرد اسمها في مصدرين",
+        "reason": "حجم بحث أقل من 2000",
         "publishable": false,
+        "person": true,
         "card": "cards/sa-2026-12-15-സദ-അറബയ.png"
       },
       {
@@ -1341,100 +1517,6 @@
         "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
         "publishable": false,
         "card": "cards/sa-2026-12-15-pif-fund-managers-framework-agreements.png"
-      },
-      {
-        "title": "বাংলাদেশী টাকা",
-        "traffic": "100+",
-        "traffic_num": 100,
-        "published": "Tue, 15 Dec 2026 02:20:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFG3QBEaDJD8reyavlSzVFmacLYG3-3mboEGvdrYO4VopI8rR-ofUjth8Tu0o",
-        "image_source": "কালের কণ্ঠ",
-        "news": [
-          {
-            "title": "দেশে আজ যে দামে বিক্রি হচ্ছে সোনার ভরি",
-            "url": "https://www.kalerkantho.com/online/business/2026/12/15/1780684",
-            "source": "কালের কণ্ঠ",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFG3QBEaDJD8reyavlSzVFmacLYG3-3mboEGvdrYO4VopI8rR-ofUjth8Tu0o",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "১৫ ডিসেম্বর: আজকের মুদ্রা বিনিময় হার",
-            "url": "https://www.newsg24.com/economy-news/21287/",
-            "source": "newsg24",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSv2PqgNwK_1b9r8nuQ9o1FKM3uAVCn4zuikPA0Ajox6lz915UfzqMDYPTCfGY",
-            "og_title": "১৫ ডিসেম্বর: আজকের মুদ্রা বিনিময় হার",
-            "og_desc": "ঢাকা: আন্তর্জাতিক প্রেক্ষাপটে বিশ্বের বিভিন্ন দেশের সঙ্গে বাংলাদেশের ব্যবসা-বাণিজ্য দিনদিন সম্প্রসারিত হচ্ছে।",
-            "og_image": "https://www.newsg24.com/uploadFile/f3da6_d7f7c3a961_long.jpg",
-            "ok": true
-          },
-          {
-            "title": "বৈদেশিক মুদ্রার বিনিময় হার অপরিবর্তিত",
-            "url": "https://www.ntvbd.com/economy/news-1852049",
-            "source": "Ntvbd",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwZo3gwDtMRmBAD4gCwo2DZN4ErtYHTKEPowNoc1yLGer1poB_BiJUwZ-jrZc",
-            "og_title": "বৈদেশিক মুদ্রার বিনিময় হার অপরিবর্তিত",
-            "og_desc": "বিদেশি মুদ্রা ডলার, ইউরো, পাউন্ড, ইয়েন, ক্রোনা, ইউয়ান রেনমিনবিসহ রুপির বিনিময় হার অপরিবর্তিত রয়েছে। এর ফলে বিদেশ থেকে রেমিট্যান্স পাঠানো, আমদানি এবং বিদেশ ভ্রমণের ব্যয় পরিবর্তন হচ্ছে না। আজ সোমবার (১৪ ডিসেম্বর) বাংলাদেশ ব্যাংকের ওয়েবসাইটে বিভিন্ন বৈদেশিক মুদ্রার সঙ্গে টাকার বিনিময় হার পর্যালোচনা করে এসব তথ্য জানা গেছে। আজ সোমবার (১৪ ডিসেম্বর) এক ইউএস ডলার ১২৪ টাকা ৭৫ পয়সা, এক ইউরো ১৩৪ টাকা ৫১ পয়সা, এক ব্রিটিশ পাউন্ড ১৬১ টাকা ১৯ পয়সা, এক অস্ট্রেলীয় ডলার ৮১ টাকা ৩৬ পয়সা, এক জাপানি ইয়েন ৭৭ পয়সা, এক কানাডীয় ডলার ৮৬ টাকা ৭৩ পয়সা, এক সুইডিশ ক্রোনা ১১ টাকা ৯৪ পয়সা, এক সিঙ্গাপুর ডলার",
-            "og_image": "https://ncdn.ntvbd.com/sites/default/files/styles/social_gpi_ntv_game_fb_share_17nov2024/public/images/2026/12/14/2.jpg",
-            "ok": true
-          }
-        ],
-        "category": "شخصية",
-        "icon": "👤",
-        "color": "#ffd166",
-        "reason": "شخصية لا يرد اسمها في مصدرين",
-        "publishable": false,
-        "card": "cards/sa-2026-12-15-বলদশ-টক.png"
-      },
-      {
-        "title": "pakistan super league",
-        "traffic": "100+",
-        "traffic_num": 100,
-        "published": "Tue, 15 Dec 2026 02:00:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSn1UTAmSn_hlRxgQLbbCu_LGKSUHwkd5CMtJpfroGo1pjxiFBTqW7z93g4Nu8",
-        "image_source": "Al Jazeera",
-        "news": [
-          {
-            "title": "IPL vs PSL: Last-minute player withdrawals, late signings, schedules, draft",
-            "url": "https://www.aljazeera.com/sports/2026/12/15/ipl-vs-psl-last-minute-player-withdrawals-late-signings-schedules-draft",
-            "source": "Al Jazeera",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSn1UTAmSn_hlRxgQLbbCu_LGKSUHwkd5CMtJpfroGo1pjxiFBTqW7z93g4Nu8",
-            "og_title": "Why are cricketers leaving IPL for PSL, and why is the move controversial?",
-            "og_desc": "Australian captain Mitchell Marsh's decision to quit the IPL and sign for the PSL has provoked heated debate.",
-            "og_image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2306266856-1797275548.jpg?resize=1920%2C1440",
-            "ok": true
-          },
-          {
-            "title": "Explainer: How PSL has found a way to poach players from IPL",
-            "url": "https://www.cricinfo.com/story/how-psl-has-found-a-way-to-poach-players-from-ipl-1566972",
-            "source": "Cricinfo",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgA_yACU1wigQPy4QGniAJZ9neoZNLHRxtzvzri970eYqxo0_P8tqo6q0SsAI",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "Marsh signs record USD 8.4 million three-year deal with Hyderabad Kingsmen",
-            "url": "https://www.espn.in/cricket/story/_/id/50781840/psl-2027-mitchell-marsh-signs-record-usd-84-million-three-year-deal-hyderabad-kingsmen",
-            "source": "ESPN India",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDU7Qv_JyonSc3NfSOj8_x40ZF5_Bg_IZtTT0lot3rwQquvL37iuWwnkb-DAE",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false
-          }
-        ],
-        "category": "رياضة",
-        "icon": "⚽",
-        "color": "#3ddc97",
-        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
-        "publishable": false,
-        "card": "cards/sa-2026-12-15-pakistan-super-league.png"
       }
     ]
   }

@@ -8984,11 +8984,11 @@
         "traffic": "20000+",
         "traffic_num": 20000,
         "category": "طقس",
-        "publishable": false,
+        "publishable": true,
         "headlines": [
-          "IMD weather update: No relief from fog, rainfall for Northeast; Kashmir, Ladakh should brace for showers",
-          "Licensable picture: India: Delhi-NCR Witness Season First Winter Rainfall",
-          "North India seen hidden behind clouds in satellite pic"
+          "Dense fog blankets North India, IMD warns of cold days and ground frost",
+          "Weather tomorrow, December 15: Tamil Nadu, Kerala may see heavy rain; Rajashtan face severe cold wave warn",
+          "Licensable picture: India: Delhi-NCR Witness Season First Winter Rainfall"
         ]
       }
     ],
@@ -87162,14 +87162,14 @@
         "date": "2026-12-15",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "200+",
-        "traffic_num": 200,
+        "traffic": "500+",
+        "traffic_num": 500,
         "category": "شخصية",
         "publishable": false,
         "headlines": [
           "غارات إسرائيلية على البقاع اللبناني.. استهدفت مواقع لحزب الله",
-          "الجيش الإسرائيلي يستهدف بنية تحتية تابعة لـ«حزب الله» في شرق لبنان",
-          "الجيش الإسرائيلي يستهداف بنية تحتية تابعة لحزب الله في شرق لبنان"
+          "الجيش الإسرائيلي يستهداف بنية تحتية تابعة لحزب الله في شرق لبنان",
+          "الجيش الإسرائيلي يستهدف بنية تحتية تابعة لـ«حزب الله» في شرق لبنان"
         ]
       }
     ],
@@ -87178,7 +87178,7 @@
     "countries": [
       "sa"
     ],
-    "peak_traffic": 200,
+    "peak_traffic": 500,
     "category": "شخصية"
   },
   "bruins": {
@@ -130121,15 +130121,30 @@
           "One of Aaron Rodgers' favorite wide receivers returns to Pittsburgh",
           "‘Off To A Good Start’: McCarthy, Rodgers Excited By Valdes-Scantling Reunion"
         ]
+      },
+      {
+        "key": "2026-12-14|world",
+        "date": "2026-12-14",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "‘Pat (McAfee) Was Scared As Hell,’ ‘Super Awkward’ — NFL Fans React to ESPN Star’s First Exchange With Mike McCarthy Since Aaron Rodgers Interview",
+          "Mike McCarthy, Pat McAfee turn heads with pregame greeting on 'Monday Night Football'",
+          "Mike McCarthy, Pat McAfee Show Love to Each Other Before Steelers-Jaguars After Rodgers Video"
+        ]
       }
     ],
-    "last_seen": "2026-10-25",
-    "total": 2,
+    "last_seen": "2026-12-14",
+    "total": 3,
     "countries": [
       "world"
     ],
     "peak_traffic": 2000,
-    "category": "عام"
+    "category": "رياضة"
   },
   "todd-monken": {
     "slug": "todd-monken",
@@ -227114,16 +227129,31 @@
           "(وسائط متعددة) الدفاع المدني: إصابة 13 شخصا في هجوم للحوثيين على مبنى في الرياض (موسع)",
           "هجمات الحوثيين على الرياض تثير مخاوف اتساع المواجهة"
         ]
+      },
+      {
+        "key": "2026-12-15|sa",
+        "date": "2026-12-15",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "category": "حوادث وقضايا",
+        "publishable": false,
+        "headlines": [
+          "إحباط محاولة هجوم بمسيّرة في الرياض، واتهامات بين الحوثيين والحكومة اليمنية باستهداف مستشفيات",
+          "«التحالف» يحبط محاولة اعتداء استهدفت الرياض... وصواريخ الحوثي تهدد نازحي مأرب (تغطية حية)",
+          "اليمن.. 54 غارة على مواقع الحوثيين بتعز والتحالف يحبط هجوما بالرياض"
+        ]
       }
     ],
-    "last_seen": "2026-12-10",
-    "total": 11,
+    "last_seen": "2026-12-15",
+    "total": 12,
     "countries": [
       "eg",
       "sa"
     ],
     "peak_traffic": 20000,
-    "category": "دول وأماكن"
+    "category": "حوادث وقضايا"
   },
   "الرزيزاء": {
     "slug": "الرزيزاء",
@@ -323786,10 +323816,25 @@
           "Trick Williams Is The Undisputed WWE Championship Challenger Sami Zayn Cannot Avoid",
           "Sami Zayn Confronted by Men’s Money in the Bank Competitors on 10/2 SmackDown"
         ]
+      },
+      {
+        "key": "2026-12-14|world",
+        "date": "2026-12-14",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Kevin Owens vs. Shiloh Hill",
+          "Shiloh Hill Explains Decision To Leave Tesla To Join WWE",
+          "John Cena Praises NXT Competitors Ahead Of John Cena Classic"
+        ]
       }
     ],
-    "last_seen": "2026-10-10",
-    "total": 1,
+    "last_seen": "2026-12-14",
+    "total": 2,
     "countries": [
       "world"
     ],
@@ -757870,10 +757915,25 @@
           "Beaver Men's Basketball: Coach Joyner Previews Tough Upcoming Matchups",
           "Analyzing Oregon State's undefeated basketball roster: A closer look at all 13 Beavers"
         ]
+      },
+      {
+        "key": "2026-12-14|world",
+        "date": "2026-12-14",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Protege takes on mentor as Justin Joyner, Oregon State welcome Randy Bennett’s Arizona State",
+          "ASU faces Quad 1 test at Oregon State, a team familiar to both Randy Bennett and Pac-12 fans",
+          "How to Watch Arizona State vs. Undefeated Oregon State: Randy Bennett and Co. Make Big Trip to Corvallis"
+        ]
       }
     ],
-    "last_seen": "2026-12-11",
-    "total": 3,
+    "last_seen": "2026-12-14",
+    "total": 4,
     "countries": [
       "world"
     ],
@@ -775602,10 +775662,25 @@
           "How Celtics used NBA Cup and travel to rally and save season",
           "Baylor Scheierman explains how Celtics got back on winning track"
         ]
+      },
+      {
+        "key": "2026-12-14|world",
+        "date": "2026-12-14",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Baylor Scheierman is forcing Joe Mazzulla’s hand in the Celtics’ wing rotation",
+          "Should the Celtics trade youth for experience? (Topic Tuesday)",
+          "For Boston’s young wings, staying ready is becoming a full-time job"
+        ]
       }
     ],
-    "last_seen": "2026-12-11",
-    "total": 3,
+    "last_seen": "2026-12-14",
+    "total": 4,
     "countries": [
       "world"
     ],
@@ -833909,14 +833984,29 @@
           "What on Earth Is Going On?",
           "Cybersecurity expert sounds alarm over US infrastructure vulnerabilities amid widespread outages"
         ]
+      },
+      {
+        "key": "2026-12-14|world",
+        "date": "2026-12-14",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "10000+",
+        "traffic_num": 10000,
+        "category": "تقنية",
+        "publishable": true,
+        "headlines": [
+          "Cyber attacks: Kiwis told to prepare three days' worth of water, toilet paper, cash",
+          "Toilet paper, cash and water: What households should have ready for a tech outage",
+          "Stuff’s Damien Venuto on what do to with your money amid all these AI hacks"
+        ]
       }
     ],
-    "last_seen": "2026-11-19",
-    "total": 2,
+    "last_seen": "2026-12-14",
+    "total": 3,
     "countries": [
       "world"
     ],
-    "peak_traffic": 5000,
+    "peak_traffic": 10000,
     "category": "تقنية"
   },
   "japan-vs-paraguay": {
@@ -899981,15 +900071,30 @@
           "Recent history suggests only two teams might be Super Bowl contenders this season | Bobby Burack",
           "The New Kirk Cousins: More Swagger, More Risk"
         ]
+      },
+      {
+        "key": "2026-12-14|world",
+        "date": "2026-12-14",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Ranking the top 10 catches in Super Bowl history: David Tyree, Isaac Bruce, more",
+          "Steelers Legends Earn Top-Four Spots in ESPN's Super Bowl Catch Rankings",
+          "What are the best catches in Super Bowl history? Let’s rank the top 10"
+        ]
       }
     ],
-    "last_seen": "2026-12-13",
-    "total": 2,
+    "last_seen": "2026-12-14",
+    "total": 3,
     "countries": [
       "world"
     ],
     "peak_traffic": 200,
-    "category": "حوادث وقضايا"
+    "category": "رياضة"
   },
   "زيتون": {
     "slug": "زيتون",
@@ -976094,10 +976199,25 @@
           "AEW Revolution 2027 Heads to SoFi Stadium on Rumored WWE WrestleMania 43 Weekend (Exclusive)",
           "All Elite Wrestling intriguingly sets date for Revolution pay-per-view at NFL stadium"
         ]
+      },
+      {
+        "key": "2026-12-14|world",
+        "date": "2026-12-14",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "3 Better Opponents for Roman Reigns at WWE WrestleMania 43 (Not Named Oba Femi)",
+          "New Roman Reigns Opponent Pitched for WrestleMania 43",
+          "6 New WrestleMania 43 Main Event Ideas With Oba Femi vs. Roman Reigns No Longer a Guarantee"
+        ]
       }
     ],
-    "last_seen": "2026-12-02",
-    "total": 1,
+    "last_seen": "2026-12-14",
+    "total": 2,
     "countries": [
       "world"
     ],
@@ -1002741,10 +1002861,25 @@
           "Ms Now’s Rachel Maddow Reveals How to Correctly Pronounce Her Name",
           "Rachel Maddow Reveals Correct Pronunciation of Her Name"
         ]
+      },
+      {
+        "key": "2026-12-14|world",
+        "date": "2026-12-14",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "Trump Inaugural Fund Moved Nearly $170 Million to His Library",
+          "Trump’s inaugural fund transfers most of its money to Trump’s library fund",
+          "Trump’s presidential library is fake—but the bribes sure aren’t"
+        ]
       }
     ],
-    "last_seen": "2026-12-05",
-    "total": 1,
+    "last_seen": "2026-12-14",
+    "total": 2,
     "countries": [
       "world"
     ],
@@ -1080312,8 +1080447,8 @@
         "publishable": true,
         "headlines": [
           "Hull City 2-0 Tottenham Hotspur: Hosts move into Premier League top six with with against wasteful visitors",
-          "Confirmed line-ups | Hull vs Spurs",
-          "Hull City vs Tottenham LIVE! Premier League match updates, news, score and how to watch and stream"
+          "Live Commentary - Hull City vs Spurs | 12.12.2026",
+          "'We have made a Christmas gift for them' - Roberto De Zerbi rues Tottenham errors in 2-0 defeat at Hull City"
         ]
       },
       {
@@ -1080946,9 +1081081,9 @@
         "category": "رياضة",
         "publishable": false,
         "headlines": [
-          "Preview: Espanyol vs Celta Vigo - prediction, team news, lineups",
+          "Espanyol vs Celta Vigo: Spanish La Liga stats & head-to-head",
           "Puado misses in the 97th minute: «I'll keep taking them»",
-          "Espanyol Recall Urko and Hinojo for Celta Vigo Clash"
+          "Ilaix Moriba salvages point in Celta Vigo draw"
         ]
       }
     ],
@@ -1081201,14 +1081336,14 @@
         "date": "2026-12-15",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "200+",
-        "traffic_num": 200,
-        "category": "عام",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "اقتصاد",
         "publishable": false,
         "headlines": [
           "Anant Ambani reaches out to help Mumbai woman seen serving guests with one hand",
-          "One-handed woman’s viral video draws help from businessman, who offers job and home",
-          "Woman with one hand serves guests at wedding, wins praise"
+          "WATCH VIRAL VIDEO: People Are Sending Money To Help Viral Wedding Caterer Naina, But She Cannot Withdraw It - What Happened To Her Bank Account?",
+          "Viral One-Handed Girl Naina’s Kotak Mahindra Bank Account Frozen Unable To Withdraw Donated Money, Requests"
         ]
       }
     ],
@@ -1081217,8 +1081352,8 @@
     "countries": [
       "sa"
     ],
-    "peak_traffic": 200,
-    "category": "عام"
+    "peak_traffic": 500,
+    "category": "اقتصاد"
   },
   "strike": {
     "slug": "strike",
@@ -1082173,8 +1082308,8 @@
         "date": "2026-12-15",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "200+",
-        "traffic_num": 200,
+        "traffic": "500+",
+        "traffic_num": 500,
         "category": "فن ومشاهير",
         "publishable": false,
         "headlines": [
@@ -1082189,7 +1082324,7 @@
     "countries": [
       "eg"
     ],
-    "peak_traffic": 200,
+    "peak_traffic": 500,
     "category": "فن ومشاهير"
   },
   "jaguars": {
@@ -1082671,9 +1082806,9 @@
         "category": "اقتصاد",
         "publishable": true,
         "headlines": [
-          "Pyramids FC vs National Bank: Preview and Betting Tips",
+          "Pyramids FC vs National Bank prediction and betting tips 14 December 2026",
           "Egyptian Premier League: Pyramids make it 11 wins from 11",
-          "Egypt – Pyramids maintain their perfect record with eleven wins in eleven matches"
+          "Pyramids FC vs National Bank: Preview and Betting Tips"
         ]
       }
     ],
@@ -1082716,7 +1082851,7 @@
         "publishable": true,
         "headlines": [
           "Hull City 2-0 Tottenham Hotspur: Hosts move into Premier League top six with with against wasteful visitors",
-          "Hull City vs Tottenham LIVE! Premier League match updates, news, score and how to watch and stream",
+          "Live Commentary - Hull City vs Spurs | 12.12.2026",
           "Licensable picture: Premier League - Hull City v Tottenham Hotspur"
         ]
       },
@@ -1082908,7 +1083043,7 @@
         "headlines": [
           "بيراميدز يواصل الصدارة.. والأهلي ينفرد بالوصافة",
           "مدرب بوكا جونيورز يحضر مباراة بيراميدز والبنك الأهلى",
-          "الانتصار الحادي عشر.. بيراميدز يقهر البنك الأهلي ويحلق في صدارة الدوري"
+          "بيراميدز يتمسك بالعلامة الكاملة.. والأهلي يكتسح بترول أسيوط"
         ]
       }
     ],
@@ -1083122,5 +1083257,121 @@
     ],
     "peak_traffic": 2000,
     "category": "رياضة"
+  },
+  "facebook-login": {
+    "slug": "facebook-login",
+    "name": "facebook login",
+    "first_seen": "2026-12-14",
+    "appearances": [
+      {
+        "key": "2026-12-14|world",
+        "date": "2026-12-14",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "20000+",
+        "traffic_num": 20000,
+        "category": "تقنية",
+        "publishable": true,
+        "headlines": [
+          "Meta says issues 'resolved' after problems reported with Instagram, Facebook and WhatsApp",
+          "‘This was not an attack’: Facebook owner Meta says global outage was due to a ‘technical issue’",
+          "Microsoft and Meta products, including Instagram and WhatsApp, suffer outages"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-14",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 20000,
+    "category": "تقنية"
+  },
+  "aew-revolution-2027": {
+    "slug": "aew-revolution-2027",
+    "name": "aew revolution 2027",
+    "first_seen": "2026-12-14",
+    "appearances": [
+      {
+        "key": "2026-12-14|world",
+        "date": "2026-12-14",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "All Elite Experience VIP Packages for AEW Revolution at SoFi Stadium On Sale Now!",
+          "AEW ‘The Revolution is Here Tour’ to make stops in Norfolk, Fairfax",
+          "All Elite Wrestling returning to El Paso in April 2027"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-14",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 500,
+    "category": "رياضة"
+  },
+  "is-luka-playing-tonight": {
+    "slug": "is-luka-playing-tonight",
+    "name": "is luka playing tonight",
+    "first_seen": "2026-12-14",
+    "appearances": [
+      {
+        "key": "2026-12-14|world",
+        "date": "2026-12-14",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "حوادث وقضايا",
+        "publishable": false,
+        "headlines": [
+          "Lakers star Luka Doncic (calf) to miss game vs. Pelicans",
+          "Lakers hopeful Luka Doncic can return from injury against Timberwolves",
+          "Amid three-point shooting slump, Lakers not sure when Luka Doncic will return"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-14",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 500,
+    "category": "حوادث وقضايا"
+  },
+  "kyle-davis-the-voice": {
+    "slug": "kyle-davis-the-voice",
+    "name": "kyle davis the voice",
+    "first_seen": "2026-12-14",
+    "appearances": [
+      {
+        "key": "2026-12-14|world",
+        "date": "2026-12-14",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "فن ومشاهير",
+        "publishable": false,
+        "headlines": [
+          "Virginia church deacon to compete in ‘The Voice’ finale",
+          "Kyle Davis prepares for \"The Voice\" finale",
+          "62-Year-Old ‘The Voice’ Finalist Kyle Davis Delivers a Performance for the Ages During Season 30 Finale"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-14",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 500,
+    "category": "فن ومشاهير"
   }
 }

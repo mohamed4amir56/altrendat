@@ -8999,11 +8999,11 @@
         "traffic": "20000+",
         "traffic_num": 20000,
         "category": "طقس",
-        "publishable": false,
+        "publishable": true,
         "headlines": [
-          "Delhi Weather: Minimum Temperature To Hover Around 6-8 Degrees Celsius On Wednesday",
-          "IMD warns of dense fog over Punjab, other parts of North India; likely to persist till Saturday | India News",
-          "Licensable picture: India: Delhi-NCR Witness Season First Winter Rainfall"
+          "Level 5 severe storm warning for two provinces in South Africa – flooding, heavy wind, hail and lightning damage",
+          "Hot weather and high fire danger expected across Garden Route and Karoo on Reconciliation Day",
+          "Severe Thunderstorms Expected Across KZN Ahead of Busy Festive Season Weekend"
         ]
       }
     ],
@@ -128706,14 +128706,14 @@
         "date": "2026-12-15",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "200+",
-        "traffic_num": 200,
-        "category": "شخصية",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "category": "حوادث وقضايا",
         "publishable": false,
         "headlines": [
-          "انعقاد ورشة تشاورية في عدن لمناقشة مسودة خطة الاحتياجات والاستجابة الإنسانية لعام 2027م",
-          "اختتام ورشة تحليلية في عدن لمراجعة مؤشرات انعدام الأمن الغذائي الحاد في اليمن",
-          "الوكيل الشبحي يبحث مع منظمتي يمان وماري ستوبس إنجازات عام 2026 وخطط البرامج والتدخلات الصحية للعام 2027"
+          "شبح الجوع يطارد النازحين في اليمن... و85 % بحاجة إلى الغذاء",
+          "مخيم الفردوس في عدن.. محطة شقاء جديدة في رحلة نزوح اليمنيين",
+          "ضحايا بالآلاف وأمراض متفشية.. تحذير أممي من كارثة متعددة الأوجه في اليمن"
         ]
       }
     ],
@@ -128724,7 +128724,7 @@
       "sa"
     ],
     "peak_traffic": 2000,
-    "category": "شخصية"
+    "category": "حوادث وقضايا"
   },
   "deshaun-watson": {
     "slug": "deshaun-watson",
@@ -159691,8 +159691,8 @@
         "publishable": false,
         "headlines": [
           "Dos aviones chocaron en el aeropuerto JFK, dejando tres personas heridas, según informaron las autoridades",
-          "Choque entre dos aviones en el aeropuerto JFK deja tres personas heridas",
-          "Dos aviones chocan entre sí estando en tierra en el aeropuerto JFK de Nueva York; hay tres personas heridas"
+          "Dos aviones chocan entre sí estando en tierra en el aeropuerto JFK de Nueva York; hay tres personas heridas",
+          "Choque entre dos aviones en el aeropuerto JFK deja tres personas heridas"
         ]
       }
     ],
@@ -162833,10 +162833,25 @@
           "Texas Governor Election 2026 Live Results: Gina Hinojosa Wins",
           "Iowa Governor Election 2026 Live Results: Rob Sand Wins"
         ]
+      },
+      {
+        "key": "2026-12-15|world",
+        "date": "2026-12-15",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "سياسة",
+        "publishable": false,
+        "headlines": [
+          "Ohio Democrat Sherrod Brown is being sworn into office, cutting GOP's Senate majority in final days",
+          "Sherrod Brown sworn in as Ohio senator in early return to Congress",
+          "Sen. Sherrod Brown Ceremonial Swearing-In"
+        ]
       }
     ],
-    "last_seen": "2026-11-29",
-    "total": 9,
+    "last_seen": "2026-12-15",
+    "total": 10,
     "countries": [
       "world"
     ],
@@ -175289,7 +175304,7 @@
         "headlines": [
           "هيثم حسن يرحب بالانتقال إلى الأهلي في يناير",
           "هيثم حسن يعود من بعيد.. هل تكون رحلة قبرص بداية جديدة مع سلتيك؟",
-          "سلتيك يخطف فوزا قاتلا من أمونيا بالدوري الأوروبي"
+          "صفقة أوروبية مدوية تلوح في الأفق.. مفاجأة منتخب مصر تقترب من الأهلي"
         ]
       }
     ],
@@ -217238,8 +217253,8 @@
         "date": "2026-12-15",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "100+",
-        "traffic_num": 100,
+        "traffic": "200+",
+        "traffic_num": 200,
         "category": "شخصية",
         "publishable": false,
         "headlines": [
@@ -242843,10 +242858,25 @@
           "فتح حجز شقق سكن لكل المصريين 8 بطرحين جديدين.. الأسعار والشروط",
           "يهم محدودي الدخل.. الحكومة توافق على قرار جديد (تفاصيل)"
         ]
+      },
+      {
+        "key": "2026-12-15|eg",
+        "date": "2026-12-15",
+        "country": "eg",
+        "country_name": "مصر",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "شخصية",
+        "publishable": false,
+        "headlines": [
+          "حجز شقق سكن لكل المصريين 2027.. الأماكن والأسعار وموعد التسليم",
+          "200 ألف شقة في هذا الموعد.. خطة المليون وحدة ونسبة الإسكان الاجتماعي (تفاصيل)",
+          "موعد حجز شقق الإسكان 2027.. طرح 20 ألف وحدة سكنية في 8 مدن جديدة"
+        ]
       }
     ],
-    "last_seen": "2026-12-02",
-    "total": 4,
+    "last_seen": "2026-12-15",
+    "total": 5,
     "countries": [
       "eg"
     ],
@@ -278898,10 +278928,25 @@
           "مرموش في اختبار جديد ومواجهات بـ«عاصمة مصر» و«المحترفين».. تعرف على موعد مباريات اليوم",
           "مواعيد مباريات اليوم الخميس 3 ديسمبر 2026"
         ]
+      },
+      {
+        "key": "2026-12-15|sa",
+        "date": "2026-12-15",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "جدول مباريات اليوم الثلاثاء 15 ديسمبر 2026 .. القنوات الناقلة والمعلقين",
+          "مواعيد مباريات اليوم الاثنين.. مواجهات قوية في الدوريات الأوروبية والعربية",
+          "مواعيد مباريات اليوم والقنوات الناقلة.. الدوري المصري وبرشلونة ومانشستر سيتي"
+        ]
       }
     ],
-    "last_seen": "2026-12-03",
-    "total": 6,
+    "last_seen": "2026-12-15",
+    "total": 7,
     "countries": [
       "sa"
     ],
@@ -307888,9 +307933,9 @@
         "category": "شخصية",
         "publishable": false,
         "headlines": [
-          "الاقتصاد العالمي في 2027.. كيف يتسارع النمو مع تباطؤ أميركا والصين؟",
-          "حرب إيران تواصل تهديد الاقتصاد العالمي في 2027 لكن بدرجة أقل",
-          "بين صدمة الطاقة وطفرة التكنولوجيا.. هل يستمر صمود الاقتصاد في ٢٠٢٧؟"
+          "تباطؤ نمو الإنتاج الصناعي في الصين للشهر الثاني على التوالي خلال نوفمبر",
+          "الاقتصاد الصيني ينهي 2026 بأداء مخيب مع انكماش جماعي للقطاعات",
+          "اقتصاد الصين يفقد الزخم تزامناً مع لقاء شي وترمب"
         ]
       },
       {
@@ -307903,9 +307948,9 @@
         "category": "شخصية",
         "publishable": false,
         "headlines": [
-          "بالأرقام.. ما ترتيب مصر بين الاقتصادات العربية.. وما نصيب الفرد؟",
-          "تفاعل على جملة قالها ترامب لولي عهد السعودية بعد نهاية كلمته في قمة العشرين",
-          "ولي العهد: المملكة تؤكد أهمية عودة الملاحة البحرية إلى طبيعتها"
+          "أبرز أخبار الاقتصاد من العربية",
+          "ترامب: لا نفكر في عمل عسكري ضد كوبا حاليا",
+          "ترامب يستبعد تدخلا عسكريا أمريكيا وشيكا في كوبا.. ويحذر من تطورات مرتقبة"
         ]
       }
     ],
@@ -432462,9 +432507,9 @@
         "category": "شخصية",
         "publishable": false,
         "headlines": [
-          "رأي.. بارعة الأحمر تكتب عن المبادرة الأمريكية لدعم لبنان ودور القضاء في تثبيت سلطة الدولة",
-          "\"مبادرة سيادة لبنان\".. ماذا نعرف عن اقتراح واشنطن لنزع سلاح حزب الله وسط تصاعد التوتر الداخلي؟",
-          "كاتب سياسي: مبادرة «السيادة اللبنانية» جاءت لانتشال السلطة السياسية من مأزق"
+          "الخارجية الأميركية: السعودية حليف مهم.. وندين هجمات الحوثي",
+          "وزير الخارجية الأمريكي: تربطنا شراكة ممتازة مع المملكة",
+          "روبيو: إيران تدعم جماعات تهاجم السعودية والبحرين.. وسنفي بالتزاماتنا تجاه المملكة"
         ]
       }
     ],
@@ -507070,8 +507115,8 @@
         "publishable": false,
         "headlines": [
           "التموين: بدء تجربة الدعم النقدى بالبحيرة مطلع 2027 وتقسيم المستفيدين لـ3 شرائح",
-          "رئيس الوزراء يستعرض مقترحات منظومة الدعم النقدي السلعي | صور",
-          "هل تحصل على «دعم نقدي» بدلًا من سلع التموين؟ تفاصيل المنظومة الجديدة ومصير الخبز المدعم"
+          "الحكومة: منظومة الدعم النقدي السلعي ترتكز على تمييز الفئات الأولى بالرعاية",
+          "التموين تبحث طلبات الإحاطة من النواب عن الموضوعات التي تمس حياة المواطنين"
         ]
       }
     ],
@@ -597149,16 +597194,31 @@
           "Australians honor victims on first anniversary of Bondi Beach attack",
           "A year on from Bondi shooting, a divided Australia looks for hope"
         ]
+      },
+      {
+        "key": "2026-12-15|world",
+        "date": "2026-12-15",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "category": "اقتصاد",
+        "publishable": false,
+        "headlines": [
+          "Reserve Bank of Australia Sells Nearly Half of Its Gold Reserves",
+          "Australian central bank sells almost half its gold reserves",
+          "RBA Sold About 36 Tons of Gold, a Bit Under Half of Holdings"
+        ]
       }
     ],
-    "last_seen": "2026-12-14",
-    "total": 5,
+    "last_seen": "2026-12-15",
+    "total": 6,
     "countries": [
       "sa",
       "world"
     ],
     "peak_traffic": 20000,
-    "category": "حوادث وقضايا"
+    "category": "اقتصاد"
   },
   "karnali-yaks-vs-janakpur-bolts": {
     "slug": "karnali-yaks-vs-janakpur-bolts",
@@ -760881,7 +760941,7 @@
         "publishable": false,
         "headlines": [
           "مباراة سرقسطة وبرشلونة في كأس ملك إسبانيا.. الموعد وكيفية المشاهدة",
-          "برشلونة يعلن قائمته لمواجهة ريال سرقسطة فى ضربة البداية بكأس الملك",
+          "جدول مباريات برشلونة في كأس ملك إسبانيا 2026-2027.. والقنوات الناقلة",
           "برشلونة يواجه سرقسطة في مباراة غابت 14 عاماً بلا \"فار\""
         ]
       }
@@ -1086226,15 +1086286,31 @@
           "‘Blackmail not a career’ — Bobrisky defends Pastor Bolaji Idowu",
           "Bolaji Idowu’s previous comments on homosexuality reemerge amid viral footage"
         ]
+      },
+      {
+        "key": "2026-12-15|eg",
+        "date": "2026-12-15",
+        "country": "eg",
+        "country_name": "مصر",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "حوادث وقضايا",
+        "publishable": false,
+        "headlines": [
+          "If You Love Your Pastor, Never Allow Rumours Of His segxwality Make You Abandon Him - Bobrisky",
+          "“This is small compared to what I know” – Doris Ogala reacts to Pastor Bolaji’s scandal",
+          "Bobrisky Slams Blackmailers Over Pastor Bolaji Allegations, Says Blackmail Is Not A Career"
+        ]
       }
     ],
     "last_seen": "2026-12-15",
-    "total": 1,
+    "total": 2,
     "countries": [
+      "eg",
       "world"
     ],
     "peak_traffic": 10000,
-    "category": "عام"
+    "category": "حوادث وقضايا"
   },
   "cpf-basic-healthcare-sum-2027": {
     "slug": "cpf-basic-healthcare-sum-2027",
@@ -1086493,13 +1086569,13 @@
         "date": "2026-12-15",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "500+",
-        "traffic_num": 500,
+        "traffic": "100+",
+        "traffic_num": 100,
         "category": "سياسة",
         "publishable": false,
         "headlines": [
           "عشاء ترامب لقادة قمة العشرين.. قائمة الطعام والحضور",
-          "هناك قلة لا أحترمهم على الإطلاق.. تصريح صادم من ترامب لقادة العشرين.. فيديو",
+          "روسيا تنشر صور لافروف بصحبة كبار المسؤولين الأميركيين وتسخر من المروجين لـ\"عزلتها\"",
           "قمة ميامي.. رسائل سلام ومواجهات سياسية وحسابات نفطية"
         ]
       }
@@ -1087895,9 +1087971,9 @@
         "category": "رياضة",
         "publishable": true,
         "headlines": [
-          "Brisbane Heat vs Sydney Sixers - Big Bash League, KFC Big Bash League | Match Centre",
-          "Edwards, Philippe fire as Sixers topple the Heat",
-          "SANDHU LINKS WITH HEAT | Squad Set For Sixers"
+          "Brisbane Heat v Sydney Sixers: match preview",
+          "Red-hot Edwards and Philippe steer Sydney Sixers to comfortable win over Brisbane Heat",
+          "Seifert returns from ILT20 | BBL Squad Update"
         ]
       }
     ],
@@ -1088566,8 +1088642,8 @@
         "publishable": false,
         "headlines": [
           "Al Hazem vs Al Qadsiah: Saudi Pro League stats & head-to-head",
-          "Al Hazem vs Al Qadsiah Preview & Prediction",
-          "Rodgers: Attack is my priority with Al Qadisiyah a… | Yalla Shoot"
+          "Al-Hazm vs Al-Qadisiyah FC Prediction: Opportunity to chase the top spot",
+          "Al Hazem vs Al-Qadisiya head-to-head: Al-Qadisiya have won all 3 meetings"
         ]
       },
       {
@@ -1088575,14 +1088651,14 @@
         "date": "2026-12-15",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "100+",
-        "traffic_num": 100,
+        "traffic": "200+",
+        "traffic_num": 200,
         "category": "رياضة",
         "publishable": false,
         "headlines": [
           "Al Hazem vs Al Qadsiah: Saudi Pro League stats & head-to-head",
-          "Al-Hazm vs Al-Qadisiyah FC Prediction: Opportunity to chase the top spot",
-          "Al Hazem vs Al-Qadisiya head-to-head: Al-Qadisiya have won all 3 meetings"
+          "Al Hazem vs Al Qadsiah Preview & Prediction",
+          "Rodgers: Attack is my priority with Al Qadisiyah a… | Yalla Shoot"
         ]
       }
     ],
@@ -1088874,7 +1088950,7 @@
         "headlines": [
           "CM Kamal Yojana 2026: ₹20,000 Benefit Denied? Check These Eligibility Conditions That Could Disqualify You",
           "BJP's CM-Kamal scheme a 'debt trap' for UP women: Akhilesh Yadav",
-          "CM Kamal Yojana Registration 2026 Live: Direct Link to Apply Online, Eligibility, and Latest Updates"
+          "UP CM Kamla Yojana Registration 2026 Live: Direct Link to Apply Online, Eligibility, and Latest Updates"
         ]
       }
     ],
@@ -1088954,8 +1089030,8 @@
         "date": "2026-12-15",
         "country": "world",
         "country_name": "عالمي (Worldwide)",
-        "traffic": "1000+",
-        "traffic_num": 1000,
+        "traffic": "2000+",
+        "traffic_num": 2000,
         "category": "عام",
         "publishable": false,
         "headlines": [
@@ -1088970,7 +1089046,7 @@
     "countries": [
       "world"
     ],
-    "peak_traffic": 1000,
+    "peak_traffic": 2000,
     "category": "عام"
   },
   "heidi-klum-avengers-doomsday-premiere": {
@@ -1089019,7 +1089095,7 @@
         "headlines": [
           "الحزن يخيم على مواقع التواصل بعد وفاة صانع المحتوى المصري الصغير \"قلابيظو\"",
           "مرض مناعي نادر ووعكة مفاجئة..تفاصيل وفاة صانع محتوى مصري شهير",
-          "وفاة طفل مصري شهير على مواقع التواصل تشعل رسائل النعي"
+          "وفاة طفل مصري شهير"
         ]
       }
     ],
@@ -1089047,8 +1089123,8 @@
         "publishable": false,
         "headlines": [
           "صحف الدنمارك تكشف مفاجأة بشأن مستقبل إبراهيم عادل مع نوردشيلاند",
-          "مساهمة مزدوجة.. إبراهيم عادل يضع بصمته بهدف وأسيست مع نورشيلاند",
-          "إعصار إبراهيم عادل يجتاح الدوري الدنماركي.. و20 مساهمة تهديفية في 29 مباراة"
+          "إبراهيم عادل يسجل ويصنع.. ونورشيلاند يودع كأس الدنمارك",
+          "مساهمة مزدوجة.. إبراهيم عادل يضع بصمته بهدف وأسيست مع نورشيلاند"
         ]
       }
     ],
@@ -1089059,5 +1089135,92 @@
     ],
     "peak_traffic": 100,
     "category": "رياضة"
+  },
+  "curt-cignetti-comments-on-sec": {
+    "slug": "curt-cignetti-comments-on-sec",
+    "name": "curt cignetti comments on sec",
+    "first_seen": "2026-12-15",
+    "appearances": [
+      {
+        "key": "2026-12-15|world",
+        "date": "2026-12-15",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "حوادث وقضايا",
+        "publishable": false,
+        "headlines": [
+          "Curt Cignetti takes another shot at the SEC, but he does take note of Georgia",
+          "Curt Cignetti calls out CFP strength of schedule: USC would be second best team in SEC",
+          "Georgia, Indiana presidents eager for a potential Peach Bowl matchup"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-15",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 200,
+    "category": "حوادث وقضايا"
+  },
+  "الأهلي-ضد-الاتفاق": {
+    "slug": "الأهلي-ضد-الاتفاق",
+    "name": "الأهلي ضد الاتفاق",
+    "first_seen": "2026-12-15",
+    "appearances": [
+      {
+        "key": "2026-12-15|sa",
+        "date": "2026-12-15",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "الدوري السعودي: القادسية يطارد الصدارة... والأهلي يستهدف التعويض",
+          "موقعة الأهلي والاتفاق.. عودة إيبانيز واستبعاد ديمبيلي ولارسون",
+          "تغطية مباشرة لمباراة الأهلي والاتفاق في دوري روشن السعودي"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-15",
+    "total": 1,
+    "countries": [
+      "sa"
+    ],
+    "peak_traffic": 1000,
+    "category": "رياضة"
+  },
+  "إحكام": {
+    "slug": "إحكام",
+    "name": "إحكام",
+    "first_seen": "2026-12-15",
+    "appearances": [
+      {
+        "key": "2026-12-15|sa",
+        "date": "2026-12-15",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "شخصية",
+        "publishable": false,
+        "headlines": [
+          "«إحكام» تطوي سنوات الانتظار بإصدار أول صك تملك عقاري في المملكة",
+          "السعودية تُصدر أول صك تملك عقاري عبر \"إحكام\" في جازان",
+          "«إحكام» تبدأ إشعار المستفيدين بصدور صكوك التملّك"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-15",
+    "total": 1,
+    "countries": [
+      "sa"
+    ],
+    "peak_traffic": 200,
+    "category": "شخصية"
   }
 }

@@ -3036,9 +3036,9 @@
         "category": "شخصية",
         "publishable": false,
         "headlines": [
-          "فيديو.. وزارة النقل تواصل حملتها التوعوية \"سلامتك تهمنا\" لنشر الثقافة المرورية",
           "سلامة الطريق.. مسؤولية مشتركة لحماية الأرواح",
-          "احترام الطريق.. مسؤولية مشتركة لحماية الأرواح"
+          "احترام الطريق.. مسؤولية مشتركة لحماية الأرواح",
+          "«سلامتك تهمنا».. وزارة النقل تحذر قائدي السيارات من التنقل العشوائي بين الحارات (فيديو)"
         ]
       }
     ],
@@ -6822,12 +6822,12 @@
         "country_name": "السعودية",
         "traffic": "10000+",
         "traffic_num": 10000,
-        "category": "دول وأماكن",
-        "publishable": true,
+        "category": "حوادث وقضايا",
+        "publishable": false,
         "headlines": [
+          "السعودية تتولى رئاسة مجموعة العشرين وتستضيف قمة قادتها في 2030",
           "تفاعل على جملة قالها ترامب لولي عهد السعودية بعد نهاية كلمته في قمة العشرين",
-          "المملكة ترحب بتوليها رئاسة مجموعة العشرين واستضافة قمة قادتها عام 2030",
-          "السلام والاستقرار.. استثمار العالم الرابح"
+          "سياسي / نيابةً عن سمو ولي العهد.. سمو وزير الخارجية يشارك في أعمال اليوم الثاني من قمة مجموعة العشرين في ميامي"
         ]
       }
     ],
@@ -6838,7 +6838,7 @@
       "sa"
     ],
     "peak_traffic": 10000,
-    "category": "دول وأماكن"
+    "category": "حوادث وقضايا"
   },
   "iraq-vs-oman": {
     "slug": "iraq-vs-oman",
@@ -25029,7 +25029,7 @@
         "headlines": [
           "العملات الذهبية الأكثر مبيعًا فى مصر.. استقرار سعر الجنيه الذهب اليوم",
           "الجرام يسجل 6709 جنيهًا.. ارتفاع جديد في سعر الذهب بمصر",
-          "سعر الذهب اليوم الأربعاء 16- 12- 2026 في مصر صباحًا"
+          "سعر الذهب في مصر اليوم الأربعاء مع بداية التعاملات الصباحية"
         ]
       }
     ],
@@ -61730,14 +61730,14 @@
         "date": "2026-12-16",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "100+",
-        "traffic_num": 100,
+        "traffic": "200+",
+        "traffic_num": 200,
         "category": "شخصية",
         "publishable": false,
         "headlines": [
-          "بعد محاولة تهريب 67 ثعباناً لمصر.. ما سر تلك الزواحف؟",
+          "67 ثعبانا بمطار القاهرة.. من يشتري الزواحف النادرة؟",
           "متحدث الطب البيطري بالزراعة: نتخذ الاحتياطات اللازمة لتوفير مضادات للمواد السامة المستوردة أو المصنعة محليا",
-          "إحباط تهريب كمية من المكملات الغذائية والهواتف المحمولة في مطار القاهرة الدولي"
+          "جمارك مطار القاهرة الدولي تضبط محاولتى تهريب عدد من الهواتف المحمولة وكمية من المكملات الغذائية"
         ]
       }
     ],
@@ -119343,12 +119343,12 @@
         "country_name": "عالمي (Worldwide)",
         "traffic": "5000+",
         "traffic_num": 5000,
-        "category": "دول وأماكن",
+        "category": "عام",
         "publishable": false,
         "headlines": [
-          "Caldwell County 4-year-old found, AMBER alert ended",
-          "4-year-old Zorianna Powell has been found",
-          "4-year-old girl found, AMBER Alert canceled in Texas"
+          "Boy, 2, inside vehicle stolen in Philadelphia's Cobbs Creek neighborhood: Police",
+          "2-year-old child abducted after car stolen in West Philly",
+          "Amber Alert issued in abduction of 2-year-old boy in Philadelphia"
         ]
       }
     ],
@@ -119358,7 +119358,7 @@
       "world"
     ],
     "peak_traffic": 20000,
-    "category": "دول وأماكن"
+    "category": "عام"
   },
   "وزارة-الداخلية": {
     "slug": "وزارة-الداخلية",
@@ -180202,10 +180202,25 @@
           "مصدر من اتحاد الكرة لـ في الجول: قطر الأقرب لاستضافة السوبر المصري",
           "شوبير يكشف الدولة الأقرب لاستضافة السوبر المصري.. وموعد حسم القرار النهائي"
         ]
+      },
+      {
+        "key": "2026-12-16|sa",
+        "date": "2026-12-16",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "دول وأماكن",
+        "publishable": false,
+        "headlines": [
+          "سعد الخرجي: رفع مساهمة القطاع السياحي في الناتج المحلي",
+          "قطر تستقبل 3.36 مليون زائر في 11 شهرا وسط نمو شهري متسارع",
+          "الخرجي: قطر استقبلت نحو 3.5 مليون زائر العام الجاري رغم التحديات"
+        ]
       }
     ],
-    "last_seen": "2026-12-04",
-    "total": 6,
+    "last_seen": "2026-12-16",
+    "total": 7,
     "countries": [
       "eg",
       "sa"
@@ -229009,14 +229024,14 @@
         "date": "2026-12-16",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "100+",
-        "traffic_num": 100,
+        "traffic": "200+",
+        "traffic_num": 200,
         "category": "حوادث وقضايا",
         "publishable": false,
         "headlines": [
+          "أمريكا تعتمد اختبار دم للكشف عن عشرات أنواع السرطان",
           "اختراق طبي واعد.. اختبار دم يرصد السرطان قبل ظهور أعراضه",
-          "الغذاء والدواء الأمريكية توافق على أول تحليل دم للكشف المبكر عن 100 نوع من السرطان",
-          "تحليل دم جديد قد يساعد في اكتشاف ورم القولون والمستقيم مبكرًا بنسبة دقة تصل إلى 98%"
+          "أمريكا توافق على أول تحليل دم للكشف عن 100 نوع سرطان.. ما شروط استخدامه؟"
         ]
       }
     ],
@@ -353908,14 +353923,14 @@
         "date": "2026-12-16",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "500+",
-        "traffic_num": 500,
+        "traffic": "1000+",
+        "traffic_num": 1000,
         "category": "شخصية",
         "publishable": false,
         "headlines": [
           "قمة العشرين: جهود أمريكية لإنهاء الحرب في أوكرانيا، وترامب يقول إنّ \"الأمر يستغرق عشر دقائق فقط\"",
           "عشاء ترامب لقادة قمة العشرين.. قائمة الطعام والحضور",
-          "انقسامات تخيّم على قمة العشرين... وترمب يراهن على آسيا"
+          "«قمة العشرين» توسع الهوة الأطلسية"
         ]
       }
     ],
@@ -353924,7 +353939,7 @@
     "countries": [
       "sa"
     ],
-    "peak_traffic": 500,
+    "peak_traffic": 1000,
     "category": "شخصية"
   },
   "surya-kant": {
@@ -606197,15 +606212,30 @@
           "Sidy Cissoko's breakout is the most overlooked part of Blazers' hot start",
           "Sidy Cissoko is quietly taking Trail Blazers' defense from good to elite"
         ]
+      },
+      {
+        "key": "2026-12-16|world",
+        "date": "2026-12-16",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "Smash Sidy Cissoko’s 3-Point Prop Tonight",
+          "Bronny James (illness) remains out Wednesday",
+          "Trail Blazers' Sidy Cissoko: Headed to bench"
+        ]
       }
     ],
-    "last_seen": "2026-12-02",
-    "total": 5,
+    "last_seen": "2026-12-16",
+    "total": 6,
     "countries": [
       "world"
     ],
     "peak_traffic": 1000,
-    "category": "رياضة"
+    "category": "عام"
   },
   "seattle-pilots": {
     "slug": "seattle-pilots",
@@ -678819,9 +678849,9 @@
         "category": "رياضة",
         "publishable": false,
         "headlines": [
-          "Nuggets vs. Trail Blazers picks, odds, prediction: Use the Polymarket promo code CBSSPORTS and get a $25 bonus",
-          "BetMGM Promo Code MHS1500 Unlocks $1,500 NBA Tuesday First-Bet Offer",
-          "BLAZERS POSTCAST | Nuggets-Blazers Reaction"
+          "Preview: Can the Nuggets build positive momentum in late-night game at the Blazers?",
+          "Betr Promo Code FOXNEWS Unlocks a $200 Bonus and 4x Free Picks for Nuggets vs Trail Blazers",
+          "Blazers Must Focus on Free Throws, Transition vs. Nikola Jokic and the Denver Nuggets"
         ]
       }
     ],
@@ -725470,10 +725500,25 @@
           "Anthony Davis headlines 3 trade targets to fix Blazers' frontcourt",
           "Opinion: Trail Blazers show trade interest, but Dundon will ruin it"
         ]
+      },
+      {
+        "key": "2026-12-16|world",
+        "date": "2026-12-16",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "National Analysts Love Donovan Clingan",
+          "Trail Blazers' Donovan Clingan's Rapid Development Is Turning Heads Around The NBA",
+          "Donovan Clingan rated top-10 center by analysts Vecenie and Britton"
+        ]
       }
     ],
-    "last_seen": "2026-12-05",
-    "total": 4,
+    "last_seen": "2026-12-16",
+    "total": 5,
     "countries": [
       "world"
     ],
@@ -878592,15 +878637,30 @@
           "The Outages Are Just Getting Started",
           "Tech Outages May Become Routine. Experts Say Don’t Panic, but Prepare."
         ]
+      },
+      {
+        "key": "2026-12-16|world",
+        "date": "2026-12-16",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "Justin Bieber's New Skylrk Audio Line Just Dropped At Target - Here's What It Costs",
+          "Target Shoppers Fight Over Justin Bieber's $25 Earbuds in Viral Video",
+          "Justin Bieber’s SKYLRK Audio headphones have sold more than 105,000 units at Target within their first five days on shelves."
+        ]
       }
     ],
-    "last_seen": "2026-11-21",
-    "total": 1,
+    "last_seen": "2026-12-16",
+    "total": 2,
     "countries": [
       "world"
     ],
     "peak_traffic": 200,
-    "category": "تقنية"
+    "category": "عام"
   },
   "tennessee-tech-football": {
     "slug": "tennessee-tech-football",
@@ -897884,12 +897944,12 @@
         "country_name": "مصر",
         "traffic": "200+",
         "traffic_num": 200,
-        "category": "شخصية",
+        "category": "حوادث وقضايا",
         "publishable": false,
         "headlines": [
-          "الصحة العالمية تعتمد عقار سيماجلوتيد لعلاج السكر",
-          "بديل جديد لحقن التخسيس؟ أسامة حمدي يكشف دواءً للسكري وخفض الوزن",
-          "خطوة على طريق الشفاء، أستاذ بهارفارد يكشف عن دواء جديد فعال ورخيص لعلاج السكر"
+          "حقن التخسيس تنقل فنانين للمستشفى.. كيف تحولت رحلة الرشاقة إلى أزمة صحية؟",
+          "المونجارو أكثر الأدوية مبيعاً في مصر.. التفاصيل بالأرقام",
+          "هيئة الدواء تحذر من الاستخدام العشوائى لحقن التخسيس.. تفاصيل"
         ]
       }
     ],
@@ -897899,7 +897959,7 @@
       "eg"
     ],
     "peak_traffic": 200,
-    "category": "شخصية"
+    "category": "حوادث وقضايا"
   },
   "مباراة-الاتحاد": {
     "slug": "مباراة-الاتحاد",
@@ -934249,14 +934309,29 @@
           "بقوة القانون| انتهاء عقود الإيجار القديم في 2027.. هل تشمل جميع المستأجرين؟",
           "قبل نهاية المهلة الأخيرة.. 3 شروط أساسية لقبول طلب السكن البديل للإيجار القديم"
         ]
+      },
+      {
+        "key": "2026-12-16|eg",
+        "date": "2026-12-16",
+        "country": "eg",
+        "country_name": "مصر",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "category": "شخصية",
+        "publishable": false,
+        "headlines": [
+          "فسخ عقود الإيجار القديم وإخلاء الوحدات مارس المقبل.. من المتضرر؟",
+          "آخر موعد لحجز شقق الإيجار القديم 2027.. رابط التقديم على السكن البديل",
+          "فسخ عقد الإيجار القديم في مصر.. 6 حالات تتيح إخلاء الوحدة"
+        ]
       }
     ],
-    "last_seen": "2026-12-01",
-    "total": 2,
+    "last_seen": "2026-12-16",
+    "total": 3,
     "countries": [
       "eg"
     ],
-    "peak_traffic": 500,
+    "peak_traffic": 1000,
     "category": "شخصية"
   },
   "27-نوفمبر": {
@@ -975935,8 +976010,8 @@
         "publishable": true,
         "headlines": [
           "وزارة التعليم تحسم الجدل حول تعطيل الدراسة فى المحافظات بسبب الأمطار والطقس",
-          "بسبب تقلبات الطقس.. أولياء الأمور يطالبون بإعلان موقف الدراسة غدًا الأربعاء",
-          "حقيقة تعطيل الدراسة غداً الأربعاء بجميع مدارس الجمهورية بسبب الأمطار..التعليم تحسم الجدل"
+          "مصادر تكشف موقف تعطيل الدراسة بمدارس القاهرة غدًا",
+          "بسبب تقلبات الطقس.. أولياء الأمور يطالبون بإعلان موقف الدراسة غدًا الأربعاء"
         ]
       }
     ],
@@ -1096490,7 +1096565,7 @@
         "publishable": false,
         "headlines": [
           "لجنة الحكام: استشهدنا بحالة ريال مدريد ودورتموند في تحليل لعبة الزمالك والمصري",
-          "إبراهيم نور الدين يطالب بوجود حكم في مجلس إدارة اتحاد الكرة",
+          "NogoumFM هوبا: معتمد جمال لازم يعالج الأخطاء دي، والزمالك مشكلته أكبر من التحكيم!",
           "مصدر: مجلس إدارة الزمالك نادم على دعم التحكيم المصري في بداية الموسم"
         ]
       }
@@ -1096661,7 +1096736,7 @@
         "category": "طقس",
         "publishable": true,
         "headlines": [
-          "Heavy rain watches and thunderstorm risk hit North Island as east coast climbs past 30C",
+          "Heavy rain watches and thunderstorm risk hit North Island as east coast climbs to 32C",
           "Thunderstorms, heavy rain threaten much of North Island",
           "32C heat, thunderstorms and widespread rain: Wednesday's weather forecast"
         ]
@@ -1096830,14 +1096905,14 @@
         "date": "2026-12-16",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "100+",
-        "traffic_num": 100,
+        "traffic": "200+",
+        "traffic_num": 200,
         "category": "شخصية",
         "publishable": false,
         "headlines": [
           "حصة تنتقل من النصر إلى فياريال",
           "البحرينية حصة إلى فياريال الإسباني",
-          "حصة العيسى أول لاعبة بحرينية تحترف في الملاعب الإسبانية عبر بوابة فياريال"
+          "فياريال للسيدات يتعاقد مع البحرينية هيسا آل عيسى"
         ]
       }
     ],
@@ -1096846,7 +1096921,7 @@
     "countries": [
       "sa"
     ],
-    "peak_traffic": 100,
+    "peak_traffic": 200,
     "category": "شخصية"
   },
   "harry-and-meghan-christmas-card": {
@@ -1096865,8 +1096940,8 @@
         "publishable": true,
         "headlines": [
           "Harry and Meghan share Christmas card with Archie and Lilibet at their home",
-          "Prince Harry and Meghan's Christmas card gives rare glimpse of Archie, Lilibet",
-          "Sussexes ditch American slang on ‘Merry Christmas’ card"
+          "Sussexes ditch American slang on ‘Merry Christmas’ card",
+          "Prince Harry and Meghan Markle unveil family portrait for their annual Christmas card"
         ]
       }
     ],
@@ -1096946,14 +1097021,14 @@
         "date": "2026-12-16",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "200+",
-        "traffic_num": 200,
+        "traffic": "500+",
+        "traffic_num": 500,
         "category": "رياضة",
         "publishable": false,
         "headlines": [
           "Cricbuzz Live: IPL 2027 Auction Special",
           "IPL auction 2027 live: Player draft, PSL signings, withdrawals,",
-          "Nahid Rana, Taskin Ahmed, Hasan Mahmud make late entry into IPL auction shortlist"
+          "IPL Auction 2027 Live Updates: KKR bag Ben Stokes for Rs 14 crore paycheque; SRH snap up Shrimron Hetmyer and Shai Hope"
         ]
       }
     ],
@@ -1096962,7 +1097037,122 @@
     "countries": [
       "sa"
     ],
-    "peak_traffic": 200,
+    "peak_traffic": 500,
     "category": "رياضة"
+  },
+  "insurance": {
+    "slug": "insurance",
+    "name": "insurance",
+    "first_seen": "2026-12-16",
+    "appearances": [
+      {
+        "key": "2026-12-16|world",
+        "date": "2026-12-16",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "category": "تقنية",
+        "publishable": false,
+        "headlines": [
+          "Is insurance the answer?",
+          "How cyber insurance policies could change in 2027",
+          "Several Numbers, No Total: Insurance’s Exposure to an AI Correction"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-16",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 2000,
+    "category": "تقنية"
+  },
+  "alexa-musser": {
+    "slug": "alexa-musser",
+    "name": "alexa musser",
+    "first_seen": "2026-12-16",
+    "appearances": [
+      {
+        "key": "2026-12-16|world",
+        "date": "2026-12-16",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "حوادث وقضايا",
+        "publishable": false,
+        "headlines": [
+          "3 Bay Area college students killed in Nevada crash while driving home for winter break",
+          "LGHS alumni mourned following fatal crash in Nevada",
+          "Three California college girls killed in massive car crash that left six dead"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-16",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 100,
+    "category": "حوادث وقضايا"
+  },
+  "countries": {
+    "slug": "countries",
+    "name": "countries",
+    "first_seen": "2026-12-16",
+    "appearances": [
+      {
+        "key": "2026-12-16|world",
+        "date": "2026-12-16",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "تعليم",
+        "publishable": false,
+        "headlines": [
+          "Ranked: The world’s most stable places to live as the planet warms",
+          "The World’s Most Stable Place to Live Isn’t Switzerland, Norway or Even New Zealand, and the United States Ranks Behind Grenada",
+          "Posthaste: Why Canada wipes U.S. off the map in this ranking of the world's most stable places to live"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-16",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 100,
+    "category": "تعليم"
+  },
+  "overspend": {
+    "slug": "overspend",
+    "name": "overspend",
+    "first_seen": "2026-12-16",
+    "appearances": [
+      {
+        "key": "2026-12-16|sa",
+        "date": "2026-12-16",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "Don't Overspend On An Expensive PC Case When A Cheaper One Works Just As Well",
+          "New study reveals how much travelers overspend on vacation"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-16",
+    "total": 1,
+    "countries": [
+      "sa"
+    ],
+    "peak_traffic": 100,
+    "category": "عام"
   }
 }

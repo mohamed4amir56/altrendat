@@ -3935,8 +3935,8 @@
         "date": "2026-12-16",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "100+",
-        "traffic_num": 100,
+        "traffic": "200+",
+        "traffic_num": 200,
         "category": "شخصية",
         "publishable": false,
         "headlines": [
@@ -122572,12 +122572,12 @@
         "country_name": "السعودية",
         "traffic": "100+",
         "traffic_num": 100,
-        "category": "سياسة",
+        "category": "حوادث وقضايا",
         "publishable": false,
         "headlines": [
-          "اقترحت وزارة التعليم والتدريب خمس مجموعات من المنح الدراسية من صندوق المنح الدراسية الوطني.",
-          "من المتوقع أن تتلقى خمس مجموعات الدعم من صندوق المنح الدراسية الوطني، بتمويل يصل إلى 200 مليون دونغ فيتنامي سنوياً.",
-          "من المتوقع أن يقدم الصندوق الوطني للمنح الدراسية خمس مجموعات من برامج المنح الدراسية."
+          "أطفال ومراهقون يستشيرون الآلة في المرض والقلق.. تحولات تتجاوز حدود التكنولوجيا",
+          "جامعة شقراء تنظم ملتقى «من التعليم التقليدي إلى التعليم الذكي»",
+          "عاجل | موافقة ولي الأمر وحصر الاستخدام بالمعلم.. ضوابط مقترحة للذكاء الاصطناعي في التعليم"
         ]
       }
     ],
@@ -122588,7 +122588,7 @@
       "sa"
     ],
     "peak_traffic": 2000,
-    "category": "سياسة"
+    "category": "حوادث وقضايا"
   },
   "ظاهرة": {
     "slug": "ظاهرة",
@@ -137660,14 +137660,14 @@
         "date": "2026-12-16",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "200+",
-        "traffic_num": 200,
+        "traffic": "100000+",
+        "traffic_num": 100000,
         "category": "طقس",
-        "publishable": false,
+        "publishable": true,
         "headlines": [
-          "الأمطار تصل القاهرة والصعيد.. تحذير شديد من الأرصاد بشأن حالة الطقس اليوم الأربعاء (سيول تضرب هذه ...",
-          "هل تسقط أمطار خلال الساعات المقبلة؟.. حالة الطقس غدا الأربعاء 16 ديسمبر 2026 في القاهرة والمحافظات",
-          "أمطار رعدية ورياح مثيرة للأتربة.. الأرصاد تحذر من طقس اليوم في مصر"
+          "طقس غير مستقر في مصر.. أمطار رعدية وانخفاض الحرارة إلى 8 درجات",
+          "احذروا.. منخفض قطبى يضرب مصر.. الأرصاد تكشف التفاصيل.. فيديو",
+          "خريطة سقوط الأمطار غدًا الأربعاء في المحافظات: رعد وبرق وسيول محتملة"
         ]
       }
     ],
@@ -378856,10 +378856,25 @@
           "النفط يهبط بشدة وسط عزوف المستثمرين عن المخاطرة",
           "هل تتراجع أسعار النفط بعد زيادة المخزونات الأمريكية والعالمية؟"
         ]
+      },
+      {
+        "key": "2026-12-16|sa",
+        "date": "2026-12-16",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "شخصية",
+        "publishable": false,
+        "headlines": [
+          "تراجع أسعار النفط وسط مخاوف فائض المعروض",
+          "تراجع أسعار النفط",
+          "ارتفاع أسعار خام برنت بأكثر من 1%"
+        ]
       }
     ],
-    "last_seen": "2026-12-12",
-    "total": 11,
+    "last_seen": "2026-12-16",
+    "total": 12,
     "countries": [
       "eg",
       "sa"
@@ -409865,7 +409880,7 @@
         "publishable": false,
         "headlines": [
           "سعر الدولار في مصر يعود لتسجيل الخسائر",
-          "تعرف على سعر الدولار مقابل الجنيه فى البنوك اليوم الأربعاء",
+          "ثبات سعر الدولار مقابل الجنيه فى البنوك اليوم الأربعاء 16 ديسمبر 2026",
           "إلى أين وصلت أسعار العملات في البنك المركزي اليوم الثلاثاء 15-12-2026؟"
         ]
       }
@@ -456819,15 +456834,30 @@
           "Crowd Erupts in Cheers as Dave Coulier Appears on Jumbotron at Fight Cancer Night at NHL Game",
           "NHL, NHLPA DROP THE PUCK ON ANOTHER SEASON OF HOCKEY FIGHTS CANCER™ POWERED BY THE V FOUNDATION FOR CANCER RESEARCH PRESENTED BY ASTRAZENECA"
         ]
+      },
+      {
+        "key": "2026-12-15|world",
+        "date": "2026-12-15",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Game Preview: Islanders at Mammoth",
+          "Ilya Sorokin Is Only Sure Thing in NY Islanders Lineup Against Mammoth",
+          "How to watch Islanders vs. Mammoth: TV channel and streaming options for December 15"
+        ]
       }
     ],
-    "last_seen": "2026-10-18",
-    "total": 1,
+    "last_seen": "2026-12-15",
+    "total": 2,
     "countries": [
       "world"
     ],
     "peak_traffic": 500,
-    "category": "حوادث وقضايا"
+    "category": "رياضة"
   },
   "justin-timberlake": {
     "slug": "justin-timberlake",
@@ -503796,10 +503826,25 @@
           "Josh Giddey (ankle) available Tuesday vs. Knicks",
           "Julian Champagnie injury update ahead of Raptors"
         ]
+      },
+      {
+        "key": "2026-12-15|world",
+        "date": "2026-12-15",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "SAS: Castle, Vassell, Champagnie, Bryant, Wemby",
+          "Harrison Barnes News: Reverting to bench role vs. Cavs",
+          "Spurs' Carter Bryant: Starting Tuesday"
+        ]
       }
     ],
-    "last_seen": "2026-12-04",
-    "total": 6,
+    "last_seen": "2026-12-15",
+    "total": 7,
     "countries": [
       "world"
     ],
@@ -504106,15 +504151,30 @@
           "Game Recap: Spurs 123, Kings 107 (Nov. 23)",
           "Victor Wembanyama Injury Update, Latest on Spurs Star's Status and Earliest Return Date Possible"
         ]
+      },
+      {
+        "key": "2026-12-15|world",
+        "date": "2026-12-15",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "Spurs to face Cavaliers without Kornet",
+          "Luke Kornet (personal) absent from injury report",
+          "Spurs' Luke Kornet: Off injury report for Sunday"
+        ]
       }
     ],
-    "last_seen": "2026-11-26",
-    "total": 2,
+    "last_seen": "2026-12-15",
+    "total": 3,
     "countries": [
       "world"
     ],
     "peak_traffic": 500,
-    "category": "رياضة"
+    "category": "عام"
   },
   "giannis-antetokounmpo": {
     "slug": "giannis-antetokounmpo",
@@ -521718,14 +521778,29 @@
           "Nikola Jokic Voices His Frustration After Nuggets' Loss to Warriors",
           "‘That Core Needs to Be Split Up’ — NBA Analyst Raises Major Nuggets Concern Amid Nikola Jokić’s Struggles"
         ]
+      },
+      {
+        "key": "2026-12-15|world",
+        "date": "2026-12-15",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Sources--Jokic is Nuggets' only untouchable in trade talks",
+          "Nikola Jokic — Is this it?",
+          "New NBA Trade Rumors on Jamal Murray, Nuggets Having Only '1 Untouchable' at Deadline"
+        ]
       }
     ],
-    "last_seen": "2026-12-12",
-    "total": 3,
+    "last_seen": "2026-12-15",
+    "total": 4,
     "countries": [
       "world"
     ],
-    "peak_traffic": 500,
+    "peak_traffic": 1000,
     "category": "رياضة"
   },
   "santos-laguna-vs-pumas-unam-standings": {
@@ -630213,10 +630288,25 @@
           "Wild outlast Utah Mammoth in fight-filled win, but lose Jared Spurgeon to injury",
           "Wild 3-1 Mammoth (Oct 27, 2026) Game Recap"
         ]
+      },
+      {
+        "key": "2026-12-15|world",
+        "date": "2026-12-15",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Minnesota Wild Signs Forward Arthur Kaliyev to a Two-Way Contract",
+          "Wild sign controversial former top prospect",
+          "Wild's Kaliyev, Blues' Rosen hit waivers as Flames' Pachal clears"
+        ]
       }
     ],
-    "last_seen": "2026-10-29",
-    "total": 1,
+    "last_seen": "2026-12-15",
+    "total": 2,
     "countries": [
       "world"
     ],
@@ -704466,15 +704556,30 @@
           "Impact of Malachi Toney's Injury Stream of NCAA Football",
           "Game Recap: Spurs 119, Jazz 97"
         ]
+      },
+      {
+        "key": "2026-12-15|world",
+        "date": "2026-12-15",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "Kendrick Perkins calls out Victor Wembanyama for fourth quarter struggles",
+          "McGrady: Victor Wembanyama not ready to close games",
+          "McGrady Backs Fox Over Wembanyama as Spurs Closer"
+        ]
       }
     ],
-    "last_seen": "2026-11-04",
-    "total": 1,
+    "last_seen": "2026-12-15",
+    "total": 2,
     "countries": [
       "world"
     ],
-    "peak_traffic": 200,
-    "category": "رياضة"
+    "peak_traffic": 500,
+    "category": "عام"
   },
   "penrose-fire": {
     "slug": "penrose-fire",
@@ -731814,8 +731919,8 @@
         "category": "شخصية",
         "publishable": false,
         "headlines": [
-          "مانشستر سيتي يتأهل لنصف نهائي كأس الرابطة الإنجليزية بخماسية أمام برادفورد",
           "كأس الرابطة: سيتي إلى نصف النهائي بفوز كاسح",
+          "مانشستر سيتي يتأهل لنصف نهائي كأس الرابطة الإنجليزية بخماسية أمام برادفورد",
           "تعرف علي تشكيل مان سيتي ضد برادفورد في كأس انجلترا"
         ]
       }
@@ -973477,10 +973582,25 @@
           "تعطيل الدراسة غدًا الاثنين 14 ديسمبر 2026.. حقيقة الإجازة وموقف المدارس في المحافظات بسبب الطقس",
           "محافظة البحيرة: لا صحة لتعطيل الدراسة غدًا الاثنين"
         ]
+      },
+      {
+        "key": "2026-12-16|eg",
+        "date": "2026-12-16",
+        "country": "eg",
+        "country_name": "مصر",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "category": "شخصية",
+        "publishable": false,
+        "headlines": [
+          "وزارة التعليم تحسم الجدل حول تعطيل الدراسة فى المحافظات بسبب الأمطار والطقس",
+          "حقيقة تعطيل الدراسة غدًا.. ماذا قالت الأرصاد للمحافظين بشأن طقس القاهرة والجيزة؟",
+          "هل غدًا إجازة رسمية في المدارس بسبب الأمطار؟ مجلس الوزراء يحسم الجدل (آخر قرار)"
+        ]
       }
     ],
-    "last_seen": "2026-12-14",
-    "total": 7,
+    "last_seen": "2026-12-16",
+    "total": 8,
     "countries": [
       "eg"
     ],
@@ -1091961,11 +1092081,11 @@
         "traffic": "20000+",
         "traffic_num": 20000,
         "category": "رياضة",
-        "publishable": true,
+        "publishable": false,
         "headlines": [
-          "Real Zaragoza vs Barcelona EN VIVO: resultado y minuto a minuto",
-          "Ibai Gómez: “Estoy muy orgulloso; hemos defendido el escudo como merece”",
-          "El Barcelona desata la nostalgia de Primera en las gradas del Ibercaja Estadio"
+          "Cancelo, del Barcelona, ofrece disculpas tras ser expulsado por burlarse del árbitro",
+          "El 1×1 del Barça ante el Zaragoza",
+          "Un adiós copero con mucho honor"
         ]
       },
       {
@@ -1092716,9 +1092836,9 @@
         "category": "رياضة",
         "publishable": false,
         "headlines": [
-          "Adiós a la Copa",
-          "El Antequera no se pone techo: \"Hemos escrito otra página, ahora a por el siguiente\"",
-          "Iñigo Pérez: \"Tenemos que intentar que la derrota no rompa el estado de forma del equipo\""
+          "Un heroico Antequera se carga al Villarreal en los penaltis",
+          "El Villarreal y el Málaga, eliminados de la Copa",
+          "“Es un disgusto grande, muy doloroso”"
         ]
       }
     ],
@@ -1094731,7 +1094851,7 @@
         "publishable": false,
         "headlines": [
           "متفوقًا على حسام حسن.. نور السيد يعزز رقمه التاريخي في الدوري المصري",
-          "أهداف مباراة الجونة وأبو قير للأسمدة فى الدورى المصرى",
+          "أبو قير يخطف تعادلًا قاتلًا أمام الجونة ويحرمه من تحقيق فوزه الأول في الدوري",
           "الأكبر هذا الموسم.. نور السيد يسجل هدف تقدم الجونة ضد أبو قير"
         ]
       }
@@ -1095362,8 +1095482,8 @@
         "date": "2026-12-16",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "100+",
-        "traffic_num": 100,
+        "traffic": "200+",
+        "traffic_num": 200,
         "category": "شخصية",
         "publishable": false,
         "headlines": [
@@ -1095378,7 +1095498,7 @@
     "countries": [
       "sa"
     ],
-    "peak_traffic": 100,
+    "peak_traffic": 200,
     "category": "شخصية"
   },
   "nuggets-vs-trail-blazers": {
@@ -1095583,5 +1095703,121 @@
     ],
     "peak_traffic": 100,
     "category": "رياضة"
+  },
+  "anders-lee": {
+    "slug": "anders-lee",
+    "name": "anders lee",
+    "first_seen": "2026-12-15",
+    "appearances": [
+      {
+        "key": "2026-12-15|world",
+        "date": "2026-12-15",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Former Islanders captain Anders Lee emotional before first game vs. former team",
+          "Islanders @ Utah game thread: Anders Lee reunion",
+          "How a call from Nate Schmidt helped the Utah Mammoth land Anders Lee"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-15",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 200,
+    "category": "رياضة"
+  },
+  "sabonis-move-kings-mavericks-deal": {
+    "slug": "sabonis-move-kings-mavericks-deal",
+    "name": "sabonis move kings mavericks deal",
+    "first_seen": "2026-12-15",
+    "appearances": [
+      {
+        "key": "2026-12-15|world",
+        "date": "2026-12-15",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Kings and Mavericks Agreed to a Trade Ahead of Domantas Sabonis Move",
+          "NBA Trade Idea Revamps Kings and Bucks in Seven-Player Swap",
+          "NBA Trade Proposal Sends Sabonis to Bucks, Turner to Kings"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-15",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 200,
+    "category": "رياضة"
+  },
+  "unblemished": {
+    "slug": "unblemished",
+    "name": "unblemished",
+    "first_seen": "2026-12-15",
+    "appearances": [
+      {
+        "key": "2026-12-15|world",
+        "date": "2026-12-15",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "اقتصاد",
+        "publishable": false,
+        "headlines": [
+          "Gentle Mates make unblemished run to title at RLCS Club Championship 2027 Kick-Off",
+          "Rocket League returns to London with Man City and Wolves chasing $300k prize",
+          "Stock up, stock down after day five of the RLCS Club Kick-Off"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-15",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 200,
+    "category": "اقتصاد"
+  },
+  "tom-hiddleston": {
+    "slug": "tom-hiddleston",
+    "name": "tom hiddleston",
+    "first_seen": "2026-12-15",
+    "appearances": [
+      {
+        "key": "2026-12-15|world",
+        "date": "2026-12-15",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "Tom Hiddleston Reveals an Unexpected Loki & Thor Dynamic Ahead of Avengers: Doomsday",
+          "Tom Hiddleston's Last MCU Saga Is a Global Streaming Giant 8 Days Before Avengers: Doomsday",
+          "Tom Hiddleston says Loki is essential before Doomsday: Here's your quick recap"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-15",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 200,
+    "category": "عام"
   }
 }

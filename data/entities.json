@@ -548,12 +548,12 @@
         "date": "2026-12-17",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "5000+",
-        "traffic_num": 5000,
+        "traffic": "10000+",
+        "traffic_num": 10000,
         "category": "ديني",
-        "publishable": true,
+        "publishable": false,
         "headlines": [
-          "مواقيت الصلاة اليوم الخميس 17 ديسمبر",
+          "مواقيت الصلاة، موعد أذان العصر اليوم الخميس في القاهرة والمحافظات",
           "مواعيد الصلاة في مصر اليوم الأربعاء 15 ديسمبر/ كانون الأول 2026",
           "«الظهر في الإسكندرية 11.56».. جدول مواقيت الصلوات الخمسة في محافظات مصر غداً الخميس 17 ديسمبر 2026"
         ]
@@ -563,8 +563,8 @@
         "date": "2026-12-17",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "10000+",
-        "traffic_num": 10000,
+        "traffic": "+12000",
+        "traffic_num": 12000,
         "category": "ديني",
         "publishable": true,
         "headlines": [
@@ -580,7 +580,7 @@
       "eg",
       "sa"
     ],
-    "peak_traffic": 11000,
+    "peak_traffic": 12000,
     "category": "ديني"
   },
   "خليج": {
@@ -47291,8 +47291,8 @@
         "date": "2026-12-17",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "100+",
-        "traffic_num": 100,
+        "traffic": "200+",
+        "traffic_num": 200,
         "category": "شخصية",
         "publishable": false,
         "headlines": [
@@ -176919,9 +176919,9 @@
         "category": "شخصية",
         "publishable": false,
         "headlines": [
-          "شروخ وتصدعات أرضية في منطقة زراعية في مصر تثير \"الرعب\"، فما القصة؟",
-          "مصر.. ما أسباب التصدعات الأرضية في الوادي الجديد ومدى خطورتها؟",
-          "زلزال أم تكوينات جيولوجية؟.. متخصصون يكشفون سر هبوط أرضي ضخم في مصر"
+          "تطورات إصابة محمد صلاح.. فحوصات جديدة في إنجلترا ومخاوف من غياب طويل",
+          "في بيان رسمي.. طرابزون سبور يكشف مستجدات حالة محمد صلاح",
+          "محمد صلاح ينشر صورة من \"الجيم\" برفقة ابنته كيان (صورة)"
         ]
       }
     ],
@@ -195074,15 +195074,30 @@
           "CENTCOM Chief’s Letter Exposes US War Ambitions: Iranian Spokesman",
           "Top US commander asks what ‘victory’ in Iran looks like, underscoring confusion over Trump’s strategy"
         ]
+      },
+      {
+        "key": "2026-12-17|world",
+        "date": "2026-12-17",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "سياسة",
+        "publishable": false,
+        "headlines": [
+          "Watch Live: Lutnick Faces Senators on Nvidia and Jensen Huang",
+          "Howard Lutnick defends Commerce Department during Senate testimony: 'Look, smuggling happens'",
+          "Secretary Lutnick Faces Congress"
+        ]
       }
     ],
-    "last_seen": "2026-12-13",
-    "total": 3,
+    "last_seen": "2026-12-17",
+    "total": 4,
     "countries": [
       "world"
     ],
     "peak_traffic": 2000,
-    "category": "عام"
+    "category": "سياسة"
   },
   "blake-snell": {
     "slug": "blake-snell",
@@ -250305,10 +250320,25 @@
           "Wolfspeed Announces Conditional 30-Year, $1.5 Billion Loan Commitment from U.S. Department of War to Advance Domestic Wide Bandgap Supply Chain",
           "Why is Wolfspeed stock surging today? By Investing.com"
         ]
+      },
+      {
+        "key": "2026-12-17|world",
+        "date": "2026-12-17",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "اقتصاد",
+        "publishable": false,
+        "headlines": [
+          "Micron and Wolfspeed Announce $600 Million Strategic Collaboration",
+          "Micron to Invest $25B in Advanced Packing Site in New York",
+          "Micron plans $25 billion expansion at 2nd site in Central New York, creating 3,000 jobs"
+        ]
       }
     ],
-    "last_seen": "2026-10-07",
-    "total": 1,
+    "last_seen": "2026-12-17",
+    "total": 2,
     "countries": [
       "world"
     ],
@@ -365964,16 +365994,31 @@
           "«الأسود».. سجال قانوني خارج المستطيل",
           "\"كاف\" يعلن احترام قرار المحكمة الرياضية بإعادة لقب أمم إفريقيا إلى السنغال"
         ]
+      },
+      {
+        "key": "2026-12-17|sa",
+        "date": "2026-12-17",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "شخصية",
+        "publishable": false,
+        "headlines": [
+          "\"كاس\" تصعق المغرب بقرار جديد بشأن نهائي السنغال",
+          "كاس ترفض طعن المغرب ضد المحكّم الألماني هاس وتؤكد استقلاله وحياده",
+          "ثياو: لا أشعر بالندم على قرار الانسحاب من نهائي أمم أفريقيا"
+        ]
       }
     ],
-    "last_seen": "2026-11-25",
-    "total": 7,
+    "last_seen": "2026-12-17",
+    "total": 8,
     "countries": [
       "eg",
       "sa"
     ],
     "peak_traffic": 2000,
-    "category": "حوادث وقضايا"
+    "category": "شخصية"
   },
   "نيوكاسل-يونايتد": {
     "slug": "نيوكاسل-يونايتد",
@@ -497922,12 +497967,12 @@
         "country_name": "السعودية",
         "traffic": "100+",
         "traffic_num": 100,
-        "category": "رياضة",
+        "category": "سياسة",
         "publishable": false,
         "headlines": [
-          "Explainer - what's going on with Harry Brook and the PSL?",
-          "Shaking the foundation: England Test coach Stephen Fleming reacts to Marco Jansen, Mitchell Marsh retiring from IPL | Cricket",
-          "Franchise cricket can't replicate joy of England games | Bristol Post - newspaper"
+          "Licensable picture: A man walks past stray dogs on a street in Cairo",
+          "Licensable picture: German Interior Minister Dobrindt gives statement on investment protection in Berlin",
+          "Licensable picture: Press conference following the ECB Governing Council meeting, in Frankfurt"
         ]
       }
     ],
@@ -497937,7 +497982,7 @@
       "sa"
     ],
     "peak_traffic": 200,
-    "category": "رياضة"
+    "category": "سياسة"
   },
   "prince-harry-prince-william-reconciliation": {
     "slug": "prince-harry-prince-william-reconciliation",
@@ -994292,15 +994337,30 @@
         "category": "عام",
         "publishable": false,
         "headlines": []
+      },
+      {
+        "key": "2026-12-17|world",
+        "date": "2026-12-17",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "سياسة",
+        "publishable": false,
+        "headlines": [
+          "Warner plans to challenge Iran war, address AI concerns as Senate Intel chair - Live Updates",
+          "Exclusive: Sen. Mark Warner plans a 60-day \"AI sprint\" as new Senate Intel chair",
+          "Senate Intelligence Committee to review AI procurement and oversight"
+        ]
       }
     ],
-    "last_seen": "2026-12-06",
-    "total": 2,
+    "last_seen": "2026-12-17",
+    "total": 3,
     "countries": [
       "world"
     ],
     "peak_traffic": 1500,
-    "category": "عام"
+    "category": "سياسة"
   },
   "senator-tillis": {
     "slug": "senator-tillis",
@@ -994379,15 +994439,30 @@
           "🇺🇸 What should have been a routine traffic stop ended up quickly going sideways. It was like good cop, bad cop minus the good cop. Writer: Mhedi",
           "🇺🇸 Sickening footage of abuse suffered by an elderly mute dementia patient in a Louisiana care home. She allegedly kicked and abused this guy repeatedly until security cameras were checked. The perp ended up walking away with nothing but misdemeano"
         ]
+      },
+      {
+        "key": "2026-12-17|world",
+        "date": "2026-12-17",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "سياسة",
+        "publishable": false,
+        "headlines": [
+          "Reed to chair Senate Armed Services Committee",
+          "Jack Reed: to chair Senate Armed Services Committee",
+          "Changing of the Guard: Chairman Reed to Once Again Wield SASC Gavel"
+        ]
       }
     ],
-    "last_seen": "2026-12-03",
-    "total": 1,
+    "last_seen": "2026-12-17",
+    "total": 2,
     "countries": [
       "world"
     ],
     "peak_traffic": 500,
-    "category": "حوادث وقضايا"
+    "category": "سياسة"
   },
   "megaspeed-company": {
     "slug": "megaspeed-company",
@@ -1106514,14 +1106589,29 @@
           "Stock Market Today: Dow Falls, Salesforce Slides; Micron, Anthropic, Nvidia Rally (Live Coverage)",
           "U.S. Stocks Mixed As Weak Economic Data Offsets AI Rally"
         ]
+      },
+      {
+        "key": "2026-12-17|world",
+        "date": "2026-12-17",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "category": "اقتصاد",
+        "publishable": false,
+        "headlines": [
+          "S&P 500 surges 2%, Nasdaq jumps 3% as tech stock comeback gains steam: Live updates",
+          "Underlying Technology Demand Remains Strong",
+          "Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck"
+        ]
       }
     ],
-    "last_seen": "2026-12-16",
-    "total": 1,
+    "last_seen": "2026-12-17",
+    "total": 2,
     "countries": [
       "world"
     ],
-    "peak_traffic": 200,
+    "peak_traffic": 1000,
     "category": "اقتصاد"
   },
   "percy-tau": {
@@ -1114131,14 +1114221,14 @@
         "date": "2026-12-17",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "2000+",
-        "traffic_num": 2000,
+        "traffic": "500+",
+        "traffic_num": 500,
         "category": "شخصية",
-        "publishable": true,
+        "publishable": false,
         "headlines": [
-          "متى تنتهي التقلبات الجوية.. الأرصاد تكشف تفاصيل طقس الأيام المقبلة",
-          "الأرصاد: ارتفاع تدريجي في درجات الحرارة الأسبوع المقبل.. والقاهرة تسجل 23 درجة",
-          "حالة الطقس: موجة برد وأمطار تتواصل حتى نهاية الأسبوع"
+          "\"الأرصاد\": انخفاض في درجات الحرارة من الجمعة إلى الاثنين",
+          "موجة باردة تبدأ الجمعة والحرارة تنزل إلى 4 تحت الصفر",
+          "الجمعة تنطلق موجة البرد.. تشمل 8 مناطق حتى الاثنين"
         ]
       }
     ],
@@ -1114147,7 +1114237,7 @@
     "countries": [
       "eg"
     ],
-    "peak_traffic": 2000,
+    "peak_traffic": 500,
     "category": "شخصية"
   },
   "الرياض-ضد-الاتحاد": {
@@ -1114162,12 +1114252,12 @@
         "country_name": "مصر",
         "traffic": "1000+",
         "traffic_num": 1000,
-        "category": "رياضة",
+        "category": "حوادث وقضايا",
         "publishable": false,
         "headlines": [
+          "لاعب الرياض: تريزيجيه قدوتنا.. والدوري السعودي أفضل من بعض الدوريات الأوروبية",
           "تغطية مباشرة لمباراة الرياض والاتحاد في دوري روشن السعودي",
-          "تريزيجيه في مهمة صعبة مع الرياض أمام الاتحاد بالدوري السعودي",
-          "ما القنوات الناقلة لمباراة الرياض والاتحاد في دوري روشن السعودي 2026-2027؟"
+          "الاتحاد يبحث عن فك عقدة الرياض أمام أحد ضحاياه المفضلين"
         ]
       },
       {
@@ -1114181,8 +1114271,8 @@
         "publishable": true,
         "headlines": [
           "كيتا لاعب الرياض: لا تهمنا معاناة الاتحاد.. وتريزيغيه قدوتنا",
-          "النصيري يقود هجوم الاتحاد أمام الرياض المتعثر في الجولة 16 من دوري روشن بحضور بيرجوين وتريزيجيه",
-          "الاتحاد.. فيسينج يفاضل بين النصيري وإيلينيخينا"
+          "الاتحاد.. فيسينج يفاضل بين النصيري وإيلينيخينا",
+          "تغطية مباشرة لمباراة الرياض والاتحاد في دوري روشن السعودي"
         ]
       }
     ],
@@ -1114220,14 +1114310,14 @@
         "date": "2026-12-17",
         "country": "world",
         "country_name": "عالمي (Worldwide)",
-        "traffic": "200+",
-        "traffic_num": 200,
+        "traffic": "1000+",
+        "traffic_num": 1000,
         "category": "رياضة",
         "publishable": false,
         "headlines": [
           "Al Riyadh vs Al Ittihad Preview & Prediction",
           "Richard Ríos eyes return from ankle injury at Al Ittihad",
-          "Al Ittihad hold final training session before head… | Yalla Shoot"
+          "Al-Riyadh vs Al-Ittihad Club Odds: 1X2 (4.87 / 4.29 / 1.51), Asian Handicap & Over/Under | Saudi Pro League"
         ]
       },
       {
@@ -1114240,7 +1114330,7 @@
         "category": "رياضة",
         "publishable": false,
         "headlines": [
-          "Watch Al Riyadh vs Al Ittihad live today: Who is broadcasting the match on TV and via live stream?",
+          "Al Riyadh vs Al Ittihad: Where to Watch, TV Channel, Live Stream and Kick-Off Time",
           "Al Riyadh vs Al Ittihad Prediction: Goals Expected From Both Sides of the Net",
           "Prediction Al Riyadh vs Al Ittihad: analysis, odds and betting tips"
         ]
@@ -1114313,5 +1114403,179 @@
     ],
     "peak_traffic": 100,
     "category": "شخصية"
+  },
+  "taylor-swift-announcement-after-birthday": {
+    "slug": "taylor-swift-announcement-after-birthday",
+    "name": "taylor swift announcement after birthday",
+    "first_seen": "2026-12-17",
+    "appearances": [
+      {
+        "key": "2026-12-17|world",
+        "date": "2026-12-17",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "فن ومشاهير",
+        "publishable": false,
+        "headlines": [
+          "Taylor Swift Announcement Draws Attention Days After Birthday Party",
+          "Here’s Why Taylor Swift Fans Think a Big Surprise Announcement Is Coming on Her Birthday",
+          "Taylor Swift planning new album release in 2027 amid pregnancy rumors, report claims"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-17",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 200,
+    "category": "فن ومشاهير"
+  },
+  "el-chapo-isidro": {
+    "slug": "el-chapo-isidro",
+    "name": "el chapo isidro",
+    "first_seen": "2026-12-17",
+    "appearances": [
+      {
+        "key": "2026-12-17|world",
+        "date": "2026-12-17",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "Cónclave narco en Sinaloa: Mayito Flaco, El Músico, los Cabrera Sarabia y los Avendaño se deslindan de la caída de El Chapo Isidro",
+          "Cónclave del narco en Salvador Alvarado",
+          "Más de 300 afectados por captura de “El Chapo Isidro” buscan apoyos tras pérdidas en negocios y vehículos"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-17",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 200,
+    "category": "عام"
+  },
+  "lsu-tigers-football": {
+    "slug": "lsu-tigers-football",
+    "name": "lsu tigers football",
+    "first_seen": "2026-12-17",
+    "appearances": [
+      {
+        "key": "2026-12-17|world",
+        "date": "2026-12-17",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Lane Kiffin, LSU hire Minnesota’s Daniel Da Prato as new special teams coordinator",
+          "Lane Kiffin plucks next LSU special teams coordinator from Big Ten program",
+          "Report: LSU targets Minnesota special teams coordinator Daniel Da Prato"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-17",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 200,
+    "category": "رياضة"
+  },
+  "knoxville-weather": {
+    "slug": "knoxville-weather",
+    "name": "knoxville weather",
+    "first_seen": "2026-12-17",
+    "appearances": [
+      {
+        "key": "2026-12-17|world",
+        "date": "2026-12-17",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "طقس",
+        "publishable": false,
+        "headlines": [
+          "Rain & wintry mix for Thursday commute",
+          "Scattered snow Tuesday evening across Middle TN and Southern KY followed by bitter cold",
+          "First Alert Forecast: Coldest weather this season early Wednesday"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-17",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 200,
+    "category": "طقس"
+  },
+  "al-hilal-vs-abha": {
+    "slug": "al-hilal-vs-abha",
+    "name": "al-hilal vs abha",
+    "first_seen": "2026-12-17",
+    "appearances": [
+      {
+        "key": "2026-12-17|sa",
+        "date": "2026-12-17",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Al Hilal Concludes Preparations for Abha Match",
+          "Inzaghi: We are working to address the negatives a… | Yalla Shoot",
+          "Al-Hilal Saudi FC vs Abha - Prediction, where to watch, kick-off time and line-ups 17-12-2026"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-17",
+    "total": 1,
+    "countries": [
+      "sa"
+    ],
+    "peak_traffic": 200,
+    "category": "رياضة"
+  },
+  "الجنيه-البنفسجي": {
+    "slug": "الجنيه-البنفسجي",
+    "name": "الجنيه البنفسجي",
+    "first_seen": "2026-12-17",
+    "appearances": [
+      {
+        "key": "2026-12-17|sa",
+        "date": "2026-12-17",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "اقتصاد",
+        "publishable": false,
+        "headlines": [
+          "من الذهب البنفسجي النادر والأول من نوعه عالميًا.. ولي العهد يتسلّم أول نسخة من الجنيه العربي السعودي",
+          "ثلاثة قرون من التأسيس.. تخلد بالذهب والنقد",
+          "محمد بن سلمان يتسلم أول جنيه سعودي من الذهب البنفسجي النادر"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-17",
+    "total": 1,
+    "countries": [
+      "sa"
+    ],
+    "peak_traffic": 100,
+    "category": "اقتصاد"
   }
 }

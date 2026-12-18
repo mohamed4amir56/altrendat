@@ -5,9 +5,98 @@
     "name_en": "Worldwide",
     "lang": "en",
     "flag": "🌐",
-    "generated_at": "2026-12-18T06:37:17.344003+00:00",
+    "generated_at": "2026-12-18T07:01:29.600988+00:00",
     "day": "2026-12-18",
     "trends": [
+      {
+        "title": "weather",
+        "traffic": "20000+",
+        "traffic_num": 20000,
+        "published": "Thu, 17 Dec 2026 22:30:00 -0800",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQw5qctO1gCRvXMK0xpVQkyO-uni0aS0K4I6cHx5Ajl67t_LMWHBM2jbNiecKg",
+        "image_source": "BBC",
+        "news": [
+          {
+            "title": "With one week to go will it be a white Christmas?",
+            "url": "https://www.bbc.co.uk/weather/articles/cq4gnne4p849o",
+            "source": "BBC",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQw5qctO1gCRvXMK0xpVQkyO-uni0aS0K4I6cHx5Ajl67t_LMWHBM2jbNiecKg",
+            "og_title": "With one week to go will it be a white Christmas?",
+            "og_desc": "The Christmas Day forecast is not yet set in stone, but does it look like snow will be likely or not? BBC Weather Presenter Matt Taylor offers his expertise.",
+            "og_image": "https://ichef.bbci.co.uk/ace/branded_weather/1200/cpsprodpb/37d3/live/4abd2800-fa0f-11f1-83aa-1be806eb3ef7.jpg",
+            "ok": true
+          },
+          {
+            "title": "Dreaming of a white Christmas? Here's how the forecast looks",
+            "url": "https://news.sky.com/video/will-the-uk-have-a-white-christmas-this-year-13624977",
+            "source": "Sky News",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShA9cSS19qNFnAR0m2i0manzTASBOwuijGyDkB63uqC-ULBoNomKgr66KQ24k",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "Met Office issues fresh Christmas snow verdict in latest 10-day forecast",
+            "url": "https://www.independent.co.uk/bulletin/news/christmas-snow-forecast-met-office-b3104781.html",
+            "source": "The Independent",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCEDufEmQ-c1wKIVDgvednK1sJCc1yF3AQo_fwxG5VJx2PE58n9Z-pUzsqa2Y",
+            "og_title": "Met Office issues fresh Christmas snow verdict in latest 10-day forecast",
+            "og_desc": "",
+            "og_image": "https://static.independent.co.uk/2026/11/17/07/01M7M6KDZJWFYJYMG3H6RVDSE2.jpg?trim=0,315,0,315&width=1200&height=800&crop=1200:800",
+            "ok": true
+          }
+        ],
+        "geos": [
+          "GB"
+        ],
+        "category": "طقس",
+        "icon": "🌤️",
+        "color": "#7fd8ff",
+        "reason": "العنوان يطابق: weather",
+        "publishable": true,
+        "article": {
+          "headline": "High pressure system dampens hopes for widespread white Christmas across United Kingdom",
+          "summary": "Current European and American weather models suggest a largely dry Christmas Day with snow unlikely for most parts of the country.",
+          "body": "Since the turn of the century, more than half of all Christmas Days in the UK have recorded at least one snowflake falling at an official observation station. While the prospect of a white Christmas remains a seasonal tradition, the current data offers little confidence for those hoping for a snowy landscape. The Met Office defines a white Christmas as the observation of a single snowflake falling at specific monitoring locations, a threshold that has been met in previous years at sites including Edinburgh Castle, Downing Street, and even the Channel Islands.\n\nFor readers seeking a picturesque holiday, the current atmospheric outlook presents a conflict between two major models. Both the European and American systems indicate that an area of high pressure will dominate, leading to a largely dry forecast. This shift makes a widespread covering of deep, crisp, and even snow—a phenomenon that has not occurred across the UK since 2010—highly improbable for this year.\n\nThe European model predicts that low pressure centered to the south-east will introduce milder winds, potentially bringing drizzle to hills in the west while allowing for occasional sunshine in the east. In contrast, the American model suggests the high pressure area may slowly shift east, creating conditions for a frosty start to the day. This scenario could lead to lower temperatures due to a flow of air arriving from the continent, though it falls short of promising a snowfall. As the holiday approaches, the forecasts continue to oscillate between colder and milder prospects, leaving the exact conditions for the big day uncertain as meteorological teams monitor the evolving pressure systems.",
+          "facts": [
+            {
+              "label": "Official definition",
+              "value": "A single snowflake falling at an observation station"
+            },
+            {
+              "label": "Last widespread snow",
+              "value": "2010"
+            }
+          ],
+          "tags": [
+            "UK Weather",
+            "Christmas",
+            "Snow",
+            "Met Office",
+            "Forecast"
+          ],
+          "_v": 4,
+          "_by": "gemini",
+          "written_at": "2026-12-18T07:01:35.894181+00:00",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Cloud_cumulonimbus_at_baltic_sea%281%29.jpg/1280px-Cloud_cumulonimbus_at_baltic_sea%281%29.jpg",
+            "width": 1280,
+            "height": 960,
+            "artist": "Arnold Paul",
+            "license": "CC BY-SA 2.5",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+            "file_page": "https://commons.wikimedia.org/wiki/File:Cloud_cumulonimbus_at_baltic_sea(1).jpg",
+            "stock": true,
+            "topic": "weather"
+          },
+          "photo_v": 8,
+          "_had_data": false,
+          "_localized": false
+        },
+        "card": "cards/world-2026-12-18-weather.png"
+      },
       {
         "title": "water storage",
         "traffic": "10000+",
@@ -27,16 +116,6 @@
             "ok": true
           },
           {
-            "title": "Town low on water after teens swimming in council water tank introduce 'faecal contamination' risk",
-            "url": "https://www.nzherald.co.nz/hawkes-bay-today/news/havelock-north-reservoir-tank-offline-for-up-to-seven-days-after-teens-break-in-and-swim/4TPPNGYFKFASRCMTY4L6KLIQ5Q/",
-            "source": "NZ Herald",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBTPUHq7LFTbJj0ByUiVkxOUmY6smFqCofSew2-XWBh8sK_i03yBWKw8Oaawo",
-            "og_title": "Town low on water after teens swimming in council water tank introduce 'faecal contamination' risk",
-            "og_desc": "'If they'd got too close to the outlet pipe, the draw would likely have trapped them'.",
-            "og_image": "https://www.nzherald.co.nz/resizer/v2/RJGW5YREYZGQDB22BYNO3LJV4E.jpg?auth=6fc60329c2e8efcfe7c2128651a69710233aad1b876f9c68e0b950f2d3158f0d&width=1200&height=675&quality=70&smart=true",
-            "ok": true
-          },
-          {
             "title": "Havelock North drinking water reservoir being drained after teens break in",
             "url": "https://www.rnz.co.nz/news/regions_hawkes-bay/3268153/havelock-north-drinking-water-reservoir-being-drained-after-teens-break-in",
             "source": "RNZ",
@@ -44,6 +123,16 @@
             "og_title": "Havelock North drinking water reservoir being drained after teens break in",
             "og_desc": "Millions of litres of water are being drained from a Havelock North reservoir after three teens broke in and swam in the tank.",
             "og_image": "https://media.rnztools.nz/rnz/image/upload/s--kBg2MIMK--/t_tohu-badge-facebook/f_auto/q_auto/4JDF5EM_Havelock_North_reservoir_2_med_jpeg",
+            "ok": true
+          },
+          {
+            "title": "Town low on water after teens swimming in council water tank introduce 'faecal contamination' risk",
+            "url": "https://www.nzherald.co.nz/hawkes-bay-today/news/havelock-north-reservoir-tank-offline-for-up-to-seven-days-after-teens-break-in-and-swim/4TPPNGYFKFASRCMTY4L6KLIQ5Q/",
+            "source": "NZ Herald",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBTPUHq7LFTbJj0ByUiVkxOUmY6smFqCofSew2-XWBh8sK_i03yBWKw8Oaawo",
+            "og_title": "Town low on water after teens swimming in council water tank introduce 'faecal contamination' risk",
+            "og_desc": "'If they'd got too close to the outlet pipe, the draw would likely have trapped them'.",
+            "og_image": "https://www.nzherald.co.nz/resizer/v2/RJGW5YREYZGQDB22BYNO3LJV4E.jpg?auth=6fc60329c2e8efcfe7c2128651a69710233aad1b876f9c68e0b950f2d3158f0d&width=1200&height=675&quality=70&smart=true",
             "ok": true
           }
         ],
@@ -104,93 +193,42 @@
         "card": "cards/world-2026-12-18-water-storage.png"
       },
       {
-        "title": "next marvel movie after doomsday",
+        "title": "tom hiddleston",
         "traffic": "500+",
         "traffic_num": 500,
-        "published": "Thu, 17 Dec 2026 21:10:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRL0GWA0QfDnVZZNbgkqkxmoqkG9581IIPC4yMxUDI4bWrkguFpFXelZ_TKEWU",
-        "image_source": "MovieWeb",
+        "published": "Thu, 17 Dec 2026 21:30:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiv3jXqlkKW8ewPcEGhVz2_3ZLn_XLVHNm65laTnUpXk9IJ3axrUrqMz4nOcE",
+        "image_source": "The Root",
         "news": [
           {
-            "title": "All 6 Upcoming Marvel Movies After 'Avengers: Doomsday'",
-            "url": "https://movieweb.com/marvel-movies-upcoming-after-avengers-doomsday/",
-            "source": "MovieWeb",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRL0GWA0QfDnVZZNbgkqkxmoqkG9581IIPC4yMxUDI4bWrkguFpFXelZ_TKEWU",
-            "og_title": "All 6 Upcoming Marvel Movies After 'Avengers: Doomsday'",
-            "og_desc": "The most exciting movie slate Marvel has had since 2018.",
-            "og_image": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/08/instar55881444-1.jpg?w=1600&h=900&fit=crop",
+            "title": "All About Tom Hiddleston’s Black Fiance Zawe Ashton’s Love Story",
+            "url": "https://www.theroot.com/all-about-tom-hiddlestons-black-fiance-zawe-ashtons-lov-2000140407",
+            "source": "The Root",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiv3jXqlkKW8ewPcEGhVz2_3ZLn_XLVHNm65laTnUpXk9IJ3axrUrqMz4nOcE",
+            "og_title": "All About Tom Hiddleston's Black Fiance Zawe Ashton's Love Story – The Root",
+            "og_desc": "Tom Hiddleston, who plays Loki in the Marvel Cinematic Universe and his fiancé were the talk of the timelines due to their adorable interactions! Here's what we know about her and their love story!",
+            "og_image": "https://assets-server.theroot.com/wp-content/uploads/2026/12/16161402/GettyImages-2309934629-scaled.jpg",
             "ok": true
           },
           {
-            "title": "‘Avengers: Secret Wars’ Headlines The Upcoming MCU Movies And TV Shows Releasing In 2027",
-            "url": "https://www.augustman.com/my/entertainment/film-tv/upcoming-mcu-movies-and-tv-shows-releasing-in-2027-avengers-spider-man/",
-            "source": "AugustMan Singapore",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOD2SPgsnth7AV6U0Mkv19u9AfIRzPrWnuPe-f3lbNIPOqAeebIFOlL4uBxqI",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false
-          },
-          {
-            "title": "Every Upcoming Marvel Movie After ‘Avengers: Doomsday’: Full Release Schedule for 2027 & Beyond",
-            "url": "https://www.imdb.com/news/ni66158906/?ref_=nwc_art_perm",
-            "source": "IMDb",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTC8KhpiOxz4DQx4jwxLNef4LzVlALHZUKKYyiCWaqinYV6g9NWxzCu9fH2C2E",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "فن ومشاهير",
-        "icon": "🎬",
-        "color": "#c77dff",
-        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
-        "publishable": false,
-        "card": "cards/world-2026-12-18-next-marvel-movie-after-doomsday.png"
-      },
-      {
-        "title": "james marsden",
-        "traffic": "200+",
-        "traffic_num": 200,
-        "published": "Thu, 17 Dec 2026 22:20:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjiEyZis8Dn8vQQ1wxPrQtDhIUVyZq5TLwlps3mc5jQg8Mc1X3WMdXw-YP1WY",
-        "image_source": "People.com",
-        "news": [
-          {
-            "title": "James Marsden’s Kids Make a Rare Red Carpet Appearance at Avengers: Doomsday Premiere in Los Angeles",
-            "url": "https://people.com/james-marsden-makes-rare-appearance-with-his-kids-at-avengers-doomsday-premiere-12382584",
-            "source": "People.com",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjiEyZis8Dn8vQQ1wxPrQtDhIUVyZq5TLwlps3mc5jQg8Mc1X3WMdXw-YP1WY",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "Avengers: Doomsday - James Marsden, Rebecca Romijn and Kelsey Grammer Say Goodbye to X-Men",
-            "url": "https://www.denofgeek.com/movies/avengers-doomsday-james-marsden-rebecca-romijn-kelsey-grammer-goodybe-x-men/",
-            "source": "Den of Geek",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHhUiPheSsUnDI8Uu-yJxgZI6-LTpWuoNU5qJ-a2SAT-3yBUxaQ57TIsUCVE0",
-            "og_title": "Avengers: Doomsday - James Marsden, Rebecca Romijn and Kelsey Grammer Say Goodbye to X-Men | Den of Geek",
-            "og_desc": "Exclusive: James Marsden, Rebecca Romjin, and Kelsey Grammer consider their X-Men legacy and why they still prefer blue paint and makeup over motion-capture.",
-            "og_image": "https://www.denofgeek.com/wp-content/uploads/2026/11/James-Marsden-as-Cyclops-in-Avengers_-Doomsday.jpg?fit=1200%2C675",
+            "title": "Are Zawe Ashton and Tom Hiddleston Married? Clearing Up Their Relationship Status for Anyone Confused",
+            "url": "https://www.cosmopolitan.com/entertainment/celebs/a74736040/are-tom-hiddleston-and-zawe-ashton-married/",
+            "source": "Cosmopolitan",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd42k5Mo5CHYrhHuEFAtXMYsz29s_WDBLJTwR2ijmoSH2IFBf4JKALwPm-bfc",
+            "og_title": "Are Zawe Ashton and Tom Hiddleston Married? Their Relationship Status Is Surprisingly Confusing",
+            "og_desc": "Zawe says she and Tom are in no rush to marry, and honestly? Fair!",
+            "og_image": "https://hips.hearstapps.com/hmg-prod/images/6c62526f-5b0d-465f-99cd-f8fb096df99c.jpeg?crop=1xw:0.377xh;0xw,0.054xh&resize=1200:*",
             "ok": true
           },
           {
-            "title": "X-Men Reboot Gains Stars as Actors Discuss Their Roles",
-            "url": "https://cwibc.co.id/en/x-men-reboot-cast-actors",
-            "source": "cwibc.co.id",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOtlY0bDS1f5VIKr3p6r-s1mO_3qzciURHCtkc-Sr_FTOORx3xtPWVkjlz2QI",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
+            "title": "Hiddleston and Ashton Maintain Engagement While Raising Two Children",
+            "url": "https://demokratis.co.id/en/hiddleston-ashton-engagement-two-children",
+            "source": "Demokratis.co.id",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEVReG-Ri2HJFJuOBvb47M5keakVb9zgwwakrVC7XNk8MHOFUJmUPa0gW-JQU",
+            "og_title": "Hiddleston and Ashton Maintain Engagement While Raising Two Children",
+            "og_desc": "Tom Hiddleston and Zawe Ashton continue raising two children while remaining engaged, with Ashton explaining why they have not rushed into marriage.",
+            "og_image": "https://cdn.demokratis.co.id/media/images/2026/12/W1TImIf9nD.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+            "ok": true
           }
         ],
         "geos": [
@@ -199,9 +237,58 @@
         "category": "عام",
         "icon": "🌐",
         "color": "#9aa4b2",
-        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+        "reason": "حجم بحث أقل من 10000",
         "publishable": false,
-        "card": "cards/world-2026-12-18-james-marsden.png"
+        "card": "cards/world-2026-12-18-tom-hiddleston.png"
+      },
+      {
+        "title": "lluvia",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "published": "Thu, 17 Dec 2026 22:10:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_eIgniHZGJWh6Bk8SGZUeZK6acjsWYk0n64u7BxHluE23V0ypLiuI1rrGeOE",
+        "image_source": "El Confidencial",
+        "news": [
+          {
+            "title": "Prepárate antes de salir: conoce el pronóstico del tiempo en Sevilla",
+            "url": "https://www.elconfidencial.com/el-tiempo/2026-12-18/el-tiempo-en-sevilla-viernes_4487097/",
+            "source": "El Confidencial",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_eIgniHZGJWh6Bk8SGZUeZK6acjsWYk0n64u7BxHluE23V0ypLiuI1rrGeOE",
+            "og_title": "Prepárate antes de salir: conoce el pronóstico del tiempo en Sevilla",
+            "og_desc": "AEMET publica su pronóstico para hoy: descubre si hará sol, lloverá o bajarán las temperaturas",
+            "og_image": "https://images.ecestaticos.com/AS_Nep_f2kUqzb2K57kr_oSYI_I=/0x0:0x0/600x315/filters:fill(white):format(jpg):quality(99):watermark(f.elconfidencial.com/file/65c/43d/0ca/65c43d0ca5dbd5ff8f19b44167343db9.png,0,275,1)/f.elconfidencial.com/original/8f1/6b3/397/8f16b3397b9efbdeda0aec65b6fa6b6a.jpg",
+            "ok": true
+          },
+          {
+            "title": "Fin de semana de lluvias y bajada de temperaturas en Andalucía: Los lugares con avisos amarillo y naranja por el temporal",
+            "url": "https://www.diariodesevilla.es/andalucia/tiempo-andalucia-fin-semana-18-diciembre_0_2008766151.html",
+            "source": "Diario de Sevilla",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNqoGBBASQQZRnZICj0qnPhaIjl1k8gKlU5A99zQcPtudFRSzZwyGS2iPObU0",
+            "og_title": "Fin de semana de lluvias y bajada de temperaturas en Andalucía: Los lugares con avisos amarillo y naranja por el temporal",
+            "og_desc": "Lugares como Granada o Almería mantendrán activos los avisos por tiempo adverso",
+            "og_image": "https://static.grupojoly.com/clip/81b95956-9213-4abc-86dd-0f658dc320ab_facebook-aspect-ratio_default_0.jpg",
+            "ok": true
+          },
+          {
+            "title": "EL TIEMPO: La borrasca llega con cielos muy nubosos, lluvias y tormentas en la provincia de Granada",
+            "url": "https://www.elfaromotril.es/el-tiempo-la-borrasca-llega-con-cielos-muy-nubosos-lluvias-y-tormentas-en-la-provincia-de-granada",
+            "source": "El Faro Motril",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHt7v-Fa-4cyoWTh4bq0EYsRvjX5GXJZioUm0cyHnU_yWE40FYSrqqAxsc4_k",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "عام",
+        "icon": "🌐",
+        "color": "#9aa4b2",
+        "reason": "حجم بحث أقل من 10000",
+        "publishable": false,
+        "card": "cards/world-2026-12-18-lluvia.png"
       },
       {
         "title": "seth meyers",
@@ -271,16 +358,6 @@
             "ok": true
           },
           {
-            "title": "‘Calm through the storm’: D Gukesh hints at relationship with Hungarian chess player Kata Karácsonyi | Hindustan Times",
-            "url": "https://www.hindustantimes.com/sports/world-chess-championship/calm-through-the-storm-d-gukesh-hints-at-relationship-with-hungarian-chess-player-kata-karcsonyi-101797560380730.html",
-            "source": "Hindustan Times",
-            "thumb": "",
-            "og_title": "‘Calm through the storm’: D Gukesh hints at relationship with Hungarian chess player Kata Karácsonyi",
-            "og_desc": "In an Instagram post on Friday, the former world champion shared pictures with Hungarian Woman International Master Kata Karacsonyi.",
-            "og_image": "https://www.hindustantimes.com/ht-img/img/2026/12/18/1600x900/logo/Gukesh_1797560625281_pmHc_1797560625370_Yfbi_e0a4c3ea-40b7-4018-b72c-be39f8b76b99_nV0L.jpg",
-            "ok": true
-          },
-          {
             "title": "No Stalemate In Love: D Gukesh's Pictures With Hungarian Chess Star Kata Karacsonyi Stump Internet",
             "url": "https://sports.ndtv.com/chess/d-gukesh-shares-picture-with-hungarian-chess-prodigy-kata-karacsonyi-fans-are-curious-12480771",
             "source": "NDTV Sports",
@@ -290,6 +367,16 @@
             "og_image": "",
             "ok": false,
             "error": "HTTPError"
+          },
+          {
+            "title": "‘Calm through the storm’: D Gukesh hints at relationship with Hungarian chess player Kata Karácsonyi | Hindustan Times",
+            "url": "https://www.hindustantimes.com/sports/world-chess-championship/calm-through-the-storm-d-gukesh-hints-at-relationship-with-hungarian-chess-player-kata-karcsonyi-101797560380730.html",
+            "source": "Hindustan Times",
+            "thumb": "",
+            "og_title": "‘Calm through the storm’: D Gukesh hints at relationship with Hungarian chess player Kata Karácsonyi",
+            "og_desc": "In an Instagram post on Friday, the former world champion shared pictures with Hungarian Woman International Master Kata Karacsonyi.",
+            "og_image": "https://www.hindustantimes.com/ht-img/img/2026/12/18/1600x900/logo/Gukesh_1797560625281_pmHc_1797560625370_Yfbi_e0a4c3ea-40b7-4018-b72c-be39f8b76b99_nV0L.jpg",
+            "ok": true
           }
         ],
         "geos": [
@@ -353,56 +440,6 @@
         "card": "cards/world-2026-12-18-dexter-resurrection-season-2-episode-8.png"
       },
       {
-        "title": "tom hiddleston",
-        "traffic": "200+",
-        "traffic_num": 200,
-        "published": "Thu, 17 Dec 2026 21:30:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiv3jXqlkKW8ewPcEGhVz2_3ZLn_XLVHNm65laTnUpXk9IJ3axrUrqMz4nOcE",
-        "image_source": "The Root",
-        "news": [
-          {
-            "title": "All About Tom Hiddleston’s Black Fiance Zawe Ashton’s Love Story",
-            "url": "https://www.theroot.com/all-about-tom-hiddlestons-black-fiance-zawe-ashtons-lov-2000140407",
-            "source": "The Root",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiv3jXqlkKW8ewPcEGhVz2_3ZLn_XLVHNm65laTnUpXk9IJ3axrUrqMz4nOcE",
-            "og_title": "All About Tom Hiddleston's Black Fiance Zawe Ashton's Love Story – The Root",
-            "og_desc": "Tom Hiddleston, who plays Loki in the Marvel Cinematic Universe and his fiancé were the talk of the timelines due to their adorable interactions! Here's what we know about her and their love story!",
-            "og_image": "https://assets-server.theroot.com/wp-content/uploads/2026/12/16161402/GettyImages-2309934629-scaled.jpg",
-            "ok": true
-          },
-          {
-            "title": "Are Zawe Ashton and Tom Hiddleston Married? Clearing Up Their Relationship Status for Anyone Confused",
-            "url": "https://www.cosmopolitan.com/entertainment/celebs/a74736040/are-tom-hiddleston-and-zawe-ashton-married/",
-            "source": "Cosmopolitan",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd42k5Mo5CHYrhHuEFAtXMYsz29s_WDBLJTwR2ijmoSH2IFBf4JKALwPm-bfc",
-            "og_title": "Are Zawe Ashton and Tom Hiddleston Married? Their Relationship Status Is Surprisingly Confusing",
-            "og_desc": "Zawe says she and Tom are in no rush to marry, and honestly? Fair!",
-            "og_image": "https://hips.hearstapps.com/hmg-prod/images/6c62526f-5b0d-465f-99cd-f8fb096df99c.jpeg?crop=1xw:0.377xh;0xw,0.054xh&resize=1200:*",
-            "ok": true
-          },
-          {
-            "title": "Hiddleston and Ashton Maintain Engagement While Raising Two Children",
-            "url": "https://demokratis.co.id/en/hiddleston-ashton-engagement-two-children",
-            "source": "Demokratis.co.id",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEVReG-Ri2HJFJuOBvb47M5keakVb9zgwwakrVC7XNk8MHOFUJmUPa0gW-JQU",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "عام",
-        "icon": "🌐",
-        "color": "#9aa4b2",
-        "reason": "حجم بحث أقل من 10000",
-        "publishable": false,
-        "card": "cards/world-2026-12-18-tom-hiddleston.png"
-      },
-      {
         "title": "kendall jenner",
         "traffic": "200+",
         "traffic_num": 200,
@@ -453,53 +490,83 @@
         "card": "cards/world-2026-12-18-kendall-jenner.png"
       },
       {
-        "title": "lluvia",
+        "title": "kathryn newton",
         "traffic": "100+",
         "traffic_num": 100,
-        "published": "Thu, 17 Dec 2026 22:10:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMGb5hsYR_IeQMX6mIfJZ4jMxXRSzj2H5NFkjGsVy553JsH2JWcerpwXAxkBg",
-        "image_source": "MONCLOA.COM",
+        "published": "Thu, 17 Dec 2026 22:40:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAc7B5BW_uQwO-rv61qbDD0U0a7HkTbnQ79PVO_ipnLwsZxSHolMYVEjcS5rM",
+        "image_source": "People.com",
         "news": [
           {
-            "title": "El temporal de lluvias deja 40 incidencias y dos carreteras cortadas en Sevilla y Huelva con hasta 48 litros",
-            "url": "https://www.moncloa.com/2026/12/17/temporal-lluvias-sevilla-huelva-carreteras-3488753/",
-            "source": "MONCLOA.COM",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMGb5hsYR_IeQMX6mIfJZ4jMxXRSzj2H5NFkjGsVy553JsH2JWcerpwXAxkBg",
-            "og_title": "El temporal de lluvias deja 40 incidencias y dos carreteras cortadas en Sevilla y Huelva con hasta 48 litros",
-            "og_desc": "El temporal de lluvias en Sevilla y Huelva deja más de 40 incidencias y dos carreteras cortadas, con 47,8 litros en Carrión de los Céspedes.",
-            "og_image": "https://static.moncloa.com/wp-content/uploads/2026/12/temporal-lluvias-sevilla-huelva-carreter-portada-1920x1280.webp",
+            "title": "Kathryn Newton Reveals the Advice Paul Rudd Gave Her on Her First Day Working on a Marvel Movie (Exclusive)",
+            "url": "https://people.com/kathryn-newton-reveals-the-advice-paul-rudd-gave-her-on-her-first-day-on-a-marvel-set-exclusive-12383450",
+            "source": "People.com",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAc7B5BW_uQwO-rv61qbDD0U0a7HkTbnQ79PVO_ipnLwsZxSHolMYVEjcS5rM",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "Kathryn Newton Talks Highly Anticipated ‘Avengers: Doomsday’",
+            "url": "https://www.today.com/video/kathryn-newton-talks-highly-anticipated-avengers-doomsday-275368517977",
+            "source": "TODAY.com",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYzBlMKZmJhM91Zwj3O62lD7G9_7bkQhYfdcejY3WANxJl8_rRi6YueIJMoZU",
+            "og_title": "Kathryn Newton Talks Highly Anticipated ‘Avengers: Doomsday’",
+            "og_desc": "Kathryn Newton joins TODAY’s Jenna Bush Hager and Sheinelle Jones to talk about reprising her role in the star-studded Marvel movie, “Avengers: Doomsday.” She opens up about the advice she got from Robert Downey Jr., reacts to a throwback video of herself fanning out over the Jonas Brothers, dishes on Season 3 of “Big Little Lies,” and more.",
+            "og_image": "https://media-cldnry.s-nbcnews.com/image/upload/t_social_share_1200x630_center,f_auto,q_auto:best/mpx/2704722219/2026_12/1797435460285_tdy_pop_10a_kathryn_newton_doomsday_261216_S3_1920x1080-pt4y0p.jpg",
             "ok": true
           },
           {
-            "title": "La lluvia inunda varias viviendas y el túnel de la autovía de Coria y deja dos acciones de tráfico en la A-49 y la A-92",
-            "url": "https://www.abc.es/sevilla/provincia/lluvia-inunda-varias-viviendas-tunel-autovia-coria-20261217165324-nts.html",
-            "source": "ABC",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtZsQeRuiNOBU-gPgkh3h1ZvPMejXYrI-zifa0fjztgSKnM_XB-2JLpUvGSok",
-            "og_title": "La lluvia inunda varias viviendas y el túnel de la autovía de Coria y deja dos acciones de tráfico en la A-49 y la A-92",
-            "og_desc": "Los bomberos del Consorcio Provincial han intervenido en 17 incidencias surgidas en 15 municipios sevillanos",
-            "og_image": "https://s1.abcstatics.com/abc/www/multimedia/sevilla/2026/12/17/WhatsApp%20Image%202026-12-17%20at%2010.29.50-U77022772483xOR-1200x630@diario_abc.jpeg",
-            "ok": true
-          },
+            "title": "Kathryn Newton storms the Avengers red carpet in totally backless, see-through dress for world premiere in LA",
+            "url": "https://www.the-sun.com/entertainment/17447387/kathryn-newton-backless-see-through-dress-avengers-premiere/",
+            "source": "The Sun",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRReiUy_TzQYdXvyGhEQJnqqk4dH-cVwfMGMLQIbQTzDCa4QtdkOzWDMkPr1A",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "فن ومشاهير",
+        "icon": "🎬",
+        "color": "#c77dff",
+        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+        "publishable": false,
+        "card": "cards/world-2026-12-18-kathryn-newton.png"
+      },
+      {
+        "title": "trisha paytas",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "published": "Thu, 17 Dec 2026 22:30:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz24tNrkKJFGXfBl_wzPX3O_qxMJMUXSVx0UHsMZygjtq-F5EKWWUFbJem7lo",
+        "image_source": "LADbible",
+        "news": [
           {
-            "title": "Un accidente de madrugada corta un carril de la A-92 en Alcalá",
-            "url": "https://www.lavozdealcala.com/noticias/147195-un-accidente-de-madrugada-corta-un-carril-de-la-a-92-en-alcala/",
-            "source": "La Voz de Alcalá",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSp0QmQbcw_GQ2Z6QK7-EhrDYv6KxQVk-Ud_vYI7eH3SQjQLGIeqUBcnRVvho",
-            "og_title": "Un accidente de madrugada corta un carril de la A-92 en Alcalá | La Voz de Alcalá",
-            "og_desc": "Un accidente esta madrugada en la A-92 ha obligado a cortar el carril derecho a su paso por Alcalá de Guadaíra este jueves 17 de diciembre.",
-            "og_image": "https://www.lavozdealcala.com/wp-content/uploads/2026/05/accidente-a-92-alcala-de-guadaira.jpg",
+            "title": "Trisha Paytas reveals what appearing in Eminem video as 'fat Jessica Simpson' was like",
+            "url": "https://www.ladbible.com/entertainment/music/trisha-paytas-eminem-music-video-241154-20261217",
+            "source": "LADbible",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz24tNrkKJFGXfBl_wzPX3O_qxMJMUXSVx0UHsMZygjtq-F5EKWWUFbJem7lo",
+            "og_title": "Trisha Paytas reveals what appearing in Eminem video as 'fat Jessica Simpson' was like",
+            "og_desc": "She said that the casting call asked for someone 'obese'",
+            "og_image": "https://resizer.ladbiblegroup.com/ogimage/v3/assets/bltcd74acc1d0a99f3a/blt59a73d5dc7344ca7/6b2425fa9ef161884c589951/tp.jpg",
             "ok": true
           }
         ],
         "geos": [
           "US"
         ],
-        "category": "سياسة",
-        "icon": "🏛️",
-        "color": "#ff5c7c",
-        "reason": "حجم بحث أقل من 10000",
+        "category": "عام",
+        "icon": "🌐",
+        "color": "#9aa4b2",
+        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
         "publishable": false,
-        "card": "cards/world-2026-12-18-lluvia.png"
+        "card": "cards/world-2026-12-18-trisha-paytas.png"
       },
       {
         "title": "anthropic ceo frontier ai risks",
@@ -599,47 +666,125 @@
     "name_en": "Egypt",
     "lang": "ar",
     "flag": "🇪🇬",
-    "generated_at": "2026-12-18T06:37:29.882876+00:00",
+    "generated_at": "2026-12-18T07:01:31.062819+00:00",
     "day": "2026-12-18",
     "trends": [
       {
-        "title": "فائدة",
-        "traffic": "1000+",
-        "traffic_num": 1000,
-        "published": "Thu, 17 Dec 2026 20:40:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXc7CDLpec9Q6it4MlKLPI9ej8FT6mzExfr-1taKZDlzu5kgbk8LYFPOV5JKA",
-        "image_source": "Euronews.com",
+        "title": "عنبر الموت",
+        "traffic": "+1500",
+        "traffic_num": 1500,
+        "published": "Thu, 17 Dec 2026 15:00:00 -0800",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQytQh_RbzXTjhmqRrkHEKNF7SxBFa00zHXq8U_rofmBnsrpSQmXTNRtgjUqeA",
+        "image_source": "المصري اليوم",
         "news": [
           {
-            "title": "بنك اليابان يرفع سعر الفائدة الرئيسي إلى نحو 1.5% في أعلى مستوى منذ 31 عاماً",
-            "url": "https://arabic.euronews.com/2026/12/18/japans-central-bank-raises-benchmark-interest-rate-in-a-bid-to-stabilise-inflation-marking",
-            "source": "Euronews.com",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXc7CDLpec9Q6it4MlKLPI9ej8FT6mzExfr-1taKZDlzu5kgbk8LYFPOV5JKA",
-            "og_title": "بنك اليابان يرفع سعر الفائدة الرئيسي إلى نحو 1.5% في أعلى مستوى منذ 31 عاماً",
-            "og_desc": "يشهد الين الياباني تراجعًا منذ أشهر بسبب الضغوط الاقتصادية الداخلية المستمرة والعوامل الخارجية، وعلى رأسها الحرب في إيران وما تسببه من أزمة طاقة.",
-            "og_image": "https://images.euronews.com/articles/stories/10/04/00/49/1200x675_cmsv2_10d14810-89ca-5a36-bb22-991866190ec7-10040049.jpg",
+            "title": "«مش حمد لله على سلامتي ولا إيه؟» مفاجأة صادمة في الحلقة الأخيرة من «عنبر الموت»",
+            "url": "https://www.almasryalyoum.com/news/details/4441264",
+            "source": "المصري اليوم",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQytQh_RbzXTjhmqRrkHEKNF7SxBFa00zHXq8U_rofmBnsrpSQmXTNRtgjUqeA",
+            "og_title": "«مش حمد لله على سلامتي ولا إيه؟» مفاجأة صادمة في الحلقة الأخيرة من «عنبر الموت» | المصري اليوم",
+            "og_desc": "فاجأت الفنانة منة شلبي جمهور مسلسل «عنبر الموت» بمشهد لافت من الحلقة الأخيرة، بعدما ظهرت في نهاية الأحداث عقب خروجها من السجن، في مواجهة غير متوقعة مع الفنان علي قاسم، الذي...",
+            "og_image": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/18/2176155.webp",
             "ok": true
           },
           {
-            "title": "الين يتراجع والدولار يتجه لتسجيل أطول سلسلة مكاسب منذ 2023",
-            "url": "https://www.alquds.co.uk/%D8%A7%D9%84%D9%8A%D9%86-%D9%8A%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%88%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%8A%D8%AA%D8%AC%D9%87-%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D8%A3%D8%B7%D9%88%D9%84/",
-            "source": "القدس العربي",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSni4GponngnHlKSv-znN1H0CL6EYblNMy5f3ZcsXfPITSVYDxfB9UEPzlhxck",
-            "og_title": "الين يتراجع والدولار يتجه لتسجيل أطول سلسلة مكاسب منذ 2023",
-            "og_desc": "هونج كونج: تراجع الين اليوم الجمعة مقتربا من أدنى مستوى له في أربعة أشهر في الوقت الذي يترقب فيه المستثمرون قرار بنك اليابان المركزي بشأن السياسة النقدية، بينما يتجه الدولار ‌لتسجيل أطول سلسلة مكاسب في ثلاث سنوات. ووصل الين في أحدث التداولات إلى 161.59 مقابل الدولار، وحوم قرب أدنى مستوى له منذ يوليو تموز، ويتجه […]",
-            "og_image": "https://www.alquds.co.uk/wp-content/uploads/2026/12/dollar-graph-scaled.jpg",
-            "ok": true
-          },
-          {
-            "title": "رفع الفائدة يعزز قيمة الين الياباني.. 161.41 أحدث سعر مقابل الدولار",
-            "url": "https://www.alkhaleej.ae/2026-12-18/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D9%8A%D8%B9%D8%B2%D8%B2-%D9%82%D9%8A%D9%85%D8%A9-%D8%A7%D9%84%D9%8A%D9%86-%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86%D9%8A-16141-%D8%A3%D8%AD%D8%AF%D8%AB-%D8%B3%D8%B9%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1",
-            "source": "صحيفة الخليج",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ13LsdExEijlbXJ-umyXFbDrgtT4bBJ7WBKwlnrD7pVw2pyr9bNAgdFjzqOLM",
+            "title": "«كنت فين يا على»؟",
+            "url": "https://gate.ahram.org.eg/daily/News/205804/4/1038846/%D9%82%D8%B6%D8%A7%D9%8A%D8%A7-%D9%88%D8%A7%D8%B1%D8%A7%D8%A1/%C2%AB%D9%83%D9%86%D8%AA-%D9%81%D9%8A%D9%86-%D9%8A%D8%A7-%D8%B9%D9%84%D9%89%C2%BB%D8%9F.aspx",
+            "source": "بوابة الأهرام",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxD80pe_k329RlFa4iE5YT9yD_bq8hrAb0On-j30MQsp8CrGf-kOsOmtBEhfQ",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
             "ok": false,
             "error": "HTTPError"
+          },
+          {
+            "title": "محامي ممرضة الإسكندرية: مسلسل عنبر الموت مستوحى من القضية الأصلية بنسبة لا تزيد على 80%",
+            "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=15122026&id=150709a1-993e-40c5-b326-44719e86cb04",
+            "source": "بوابة الشروق",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkFYAAl6UoGcng0Hqiqe7ONjMXRUICxzFeNr7n85iRDLQI0sLVGqJgO0L3J6g",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "https://www.shorouknews.com/uploadedimages/Other/original/97867565645786970-.JPG",
+            "ok": false
+          },
+          {
+            "title": "من \"عنبر الموت\" إلى \"الممرضة الصالحة\".. دراما تستكشف سيكولوجيا القتلة في الثياب البيضاء",
+            "url": "https://www.ajnet.me/arts/2026/12/17/%D9%85%D9%86-%D8%B9%D9%86%D8%A8%D8%B1-%D8%A7%D9%84%D9%85%D9%88%D8%AA-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%85%D9%85%D8%B1%D8%B6%D8%A9-%D8%A7%D9%84%D8%B5%D8%A7%D9%84%D8%AD%D8%A9",
+            "source": "الجزيرة نت",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2wuYkrf3T0LQVgiN72a9zqVyDh_PUg0ktUA4iPbk7i_i2QqzG0Iz4iFB6iiw",
+            "og_title": "من \"عنبر الموت\" إلى \"الممرضة الصالحة\".. دراما تستكشف سيكولوجيا القتلة في الثياب البيضاء",
+            "og_desc": "يثير التفكير في جرائم القتل التي قد يقدم عليها مقدمو الرعاية الصحية رعبا هائلا في كل منا، فالضحايا هنا في أشد حالاتهم ضعفا، والجريمة تحدث على يد من يُفترض أنهم مؤتمنون على حياتهم.",
+            "og_image": "https://www.ajnet.me/wp-content/uploads/2026/11/6798-1795882095.jpg?resize=1920%2C1280&quality=80",
+            "ok": true
+          },
+          {
+            "title": "دراما الواقع.. هل تعد أكثر جذبًا للجمهور أم تثير المشكلات؟",
+            "url": "https://darelhilal.com/Kawakeb/News/3363789.aspx",
+            "source": "بوابة دار الهلال",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSU4_7b9twMjHmYBbEwgTZW_Y2Ii7uvKvThFpswk0tf5bxheeruDuPuAHo2thU",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "إبراهيم أبو ذكري يكتب: «عنبر الموت» وأوبرا عايدة!",
+            "url": "https://shahrayar-stars.com/2026/12/129171/",
+            "source": "شهريار النجوم",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoWzw7ER1zVOOSthQ27HL92PXgiy45x7YkhvQ5USB_yS6VFZRMuwc72MFjj9E",
+            "og_title": "إبراهيم أبو ذكري يكتب: «عنبر الموت» وأوبرا عايدة! – شهريار النجوم",
+            "og_desc": "في لحظة إقليمية تبدو فيها نشرات الأخبار أثقل من أن تُحتمل، وتبدو فيها المشاهد اليومية في العالم العربي كأنها اختبار مستمر لأعصاب البشر وقدرتهم على الصمود، يطل السؤال القديم الجديد برأسه بقوة: ماذا نُصدّر للناس عبر الشاشة؟ وهل تكفي المهارة الفنية وحدها لتبرير كل ما نعرضه، أم أن للضمير العام وللسلام النفسي حقاً أصيلاً في معادلة الإنتاج الدرامي؟ وسط هذا الجدل الذي يتجدد كلما عادت إلى الواجهة ثنائية المقارنة بين مسلسل «أوبرا عايدة» ببطولة العبقري يحيى الفخراني وحنان ترك، ومسلسل «عنبر الموت» ببطولة المتمكنة منة شلبي والمفاجأة علي قاسم، نجد أنفسنا أمام مشهد درامي ثري ومثير للتأمل؛ عملان ينتميان إلى زمنين ومزاجين فنيين مختلفين. وكلاهما يلامس ظلال قضية الممرضة الشهيرة في تسعينيات القرن الماضي، لكن كلّاً منهما يذهب في اتجاه مختلف جذرياً، ويفتح باباً واسعاً للنقاش حول الفن، والمحتوى، ومسؤولية الصنّاع تجاه جمهور يبحث عن شيء يهدّئ روعه. أولاً: إشادة مستحقة بصنّاع العملين.. وقولا واحداً لا غبار على الحرفة لأنه من الضروري ومن الإنصاف والموضوعية أن نبدأ بالإشادة الواضحة بالجهد الفني المبذول في كلا المسلسلين؛ فالمتابِع المنصف لا يمكنه أن ينكر أننا أمام تجربتين إنتاجيا صُنعتا بحرفية واضحة، وأن عناصر الكتابة، والتمثيل، والإدارة الفنية، والأداء في العملين لا غبار عليها من حيث الاجتهاد والحضور.",
+            "og_image": "https://shahrayar-stars.com/wp-content/uploads/2026/12/file-copy-copy-26-copy-25.jpg",
+            "ok": true
+          }
+        ],
+        "category": "حوادث وقضايا",
+        "icon": "⛔",
+        "color": "#ff6b6b",
+        "reason": "ورد لفظ حسّاس: قضية",
+        "publishable": false,
+        "card": "cards/eg-2026-12-18-عنبر-الموت.png"
+      },
+      {
+        "title": "فائدة",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "published": "Thu, 17 Dec 2026 20:40:00 -0800",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSnigUstZEa1Iv8K8cHnZqlqkYTe-LFA9hjXl36aBmB2wqcoVvkQVFFL_AqHM",
+        "image_source": "المتداول العربي",
+        "news": [
+          {
+            "title": "ترامب: «أشعر بخيبة أمل حتى الآن» من رئيس الفيدرالي وارش",
+            "url": "https://www.arabictrader.com/ar/news/central-banks/239450/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%C2%AB%D8%A3%D8%B4%D8%B9%D8%B1-%D8%A8%D8%AE%D9%8A%D8%A8%D8%A9-%D8%A3%D9%85%D9%84-%D8%AD%D8%AA%D9%89-%D8%A7%D9%84%D8%A2%D9%86%C2%BB-%D9%85%D9%86-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A-%D9%88%D8%A7%D8%B1%D8%B4",
+            "source": "المتداول العربي",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSnigUstZEa1Iv8K8cHnZqlqkYTe-LFA9hjXl36aBmB2wqcoVvkQVFFL_AqHM",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "ترامب: خفض أسعار الفائدة قد يساعد في سداد الديون",
+            "url": "https://www.aljarida.com/article/153864",
+            "source": "جريدة الجريدة الكويتية",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqkjoZpA2Uo7UI2TucmouFD3moFmccKfL98L_ZBmXV0DYWEiIa2Mwmvie_jPs",
+            "og_title": "ترامب: خفض أسعار الفائدة قد يساعد في سداد الديون",
+            "og_desc": "⁠قال ⁠الرئيس الأمريكي ‌دونالد ترامب ​اليوم ‌الأربعاء ​إنه ‌يشعر ‌بخيبة أمل حتى ​الآن تجاه رئيس ​مجلس الاحتياطي ‌الاتحادي (البنك المركزي الأمريكي) كيفن وورش. وأضاف ⁠أن خفض ⁠أسعار ‌الفائدة...",
+            "og_image": "https://www.aljarida.com/jarida/uploads/images/2026/12/18/thumbs/650x650/603561.jpg",
+            "ok": true
+          },
+          {
+            "title": "ترامب يضغط لخفض اسعار الفائدة لتقليص الديون الامريكية",
+            "url": "https://alwakaai.com/article/770631",
+            "source": "الوقائع الإخبارية",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnS3DwCyuxnh-y8jeUJJjGQOZHZG6iqRfSPZEiW95enDSNpe4-l2Cycw0sJJQ",
+            "og_title": "ترامب يضغط لخفض اسعار الفائدة لتقليص الديون الامريكية",
+            "og_desc": "كشف الرئيس الامريكي دونالد ترامب عن حالة من عدم الرضا تجاه اداء رئيس مجلس الاحتياطي الاتحادي كيفن ورش، مشددا على ان استراتيجية خفض اسعار الفائدة تمثل حلا",
+            "og_image": "https://cdn.alwakaai.com/2026-12-18/images/9agnt62fl5_2-3y-y1797543904.jpg",
+            "ok": true
           }
         ],
         "category": "اقتصاد",
@@ -648,52 +793,6 @@
         "reason": "حجم بحث أقل من 2000",
         "publishable": false,
         "card": "cards/eg-2026-12-18-فائدة.png"
-      },
-      {
-        "title": "جنيه",
-        "traffic": "1000+",
-        "traffic_num": 1000,
-        "published": "Thu, 17 Dec 2026 20:20:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyEQGhcadFhDZh9wgqz6RVP1FmymS4VXuXn7Hd5DKhWPTVPQx1fjxeNOPmZLg",
-        "image_source": "اليوم السابع",
-        "news": [
-          {
-            "title": "لحظة بلحظة.. سعر الدولار الأمريكى فى البنوك المصرية اليوم الجمعة 18 ديسمبر 2026",
-            "url": "https://www.youm7.com/story/2026/12/18/%D9%84%D8%AD%D8%B8%D8%A9-%D8%A8%D9%84%D8%AD%D8%B8%D8%A9-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%89-%D9%81%D9%89-%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9/7659423",
-            "source": "اليوم السابع",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyEQGhcadFhDZh9wgqz6RVP1FmymS4VXuXn7Hd5DKhWPTVPQx1fjxeNOPmZLg",
-            "og_title": "لحظة بلحظة.. سعر الدولار الأمريكى فى البنوك المصرية اليوم الجمعة 18 ديسمبر 2026 - اليوم السابع",
-            "og_desc": "‏بلغ سعر الدولار الأمريكي في البنك الأهلى المصري اليوم الجمعة 18 ديسمبر 2026 نحو 54.10 للشراء، 54.20 جنيه للبيع، وفقا لآخر تعاملات رسمية مسجلة في البنوك المصرية.",
-            "og_image": "https://img.youm7.com/xlarge/20261008074305435_420.jpg",
-            "ok": true
-          },
-          {
-            "title": "كيف تحركت أسعار العملات في البنك المركزي قبل اجتماعه اليوم؟",
-            "url": "https://almalnews.com/2154604/%D9%83%D9%8A%D9%81-%D8%AA%D8%AD%D8%B1%D9%83%D8%AA-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A/",
-            "source": "جريدة المال",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5E1XZrz2WKaGEmHxrSKiTpnwzEfyg1LB-T1odyh-YcxXEv11AD3QlN5zVaYI",
-            "og_title": "كيف تحركت أسعار العملات في البنك المركزي قبل اجتماعه اليوم؟ - جريدة المال",
-            "og_desc": "استقرت أسعار العملات الأجنبية والعربية أمام الجنيه بالبنك المركزي الخميس 17-12-2026، وسجل الدولار 54.14 جنيه للشراء و54.28 جنيه للبيع.",
-            "og_image": "https://media.almalnews.com/2025/12/47099/large/aamlat-1.jpg",
-            "ok": true
-          },
-          {
-            "title": "الخميس17 ديسمبر 2026.. الدولار يتراجع 4 قروش في ختام تعاملات اليوم",
-            "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=17122026&id=286e5a53-b35f-4afa-8bad-0d49ae1b375a",
-            "source": "بوابة الشروق",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnulLo5RcOJU5e-X_TnKgibysZH3DG6Z9_1ZxKBhBw_t742JCp0Hhqjf_eiCA",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "https://www.shorouknews.com/uploadedimages/Sections/Money and Business/original/elaosboa17308.jpeg",
-            "ok": false
-          }
-        ],
-        "category": "اقتصاد",
-        "icon": "💰",
-        "color": "#f5c542",
-        "reason": "حجم بحث أقل من 2000",
-        "publishable": false,
-        "card": "cards/eg-2026-12-18-جنيه.png"
       },
       {
         "title": "كأس العالم للأندية",
@@ -708,21 +807,20 @@
             "url": "https://www.yallakora.com/fivb-volleyball-mens-club-world-championship/3076/news/578403/%D8%A3%D9%85%D8%A7%D9%85-%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D8%A3%D8%B1%D8%B6-%D9%85%D9%88%D8%B9%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9-%D9%81%D9%8A-%D9%86%D8%B5%D9%81-%D9%86%D9%87%D8%A7%D8%A6%D9%8A-%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%84%D9%84%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9",
             "source": "يلاكورة",
             "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVwAqFLRPuJxa6x7sX8OccayUoGy2Jfyrfeu4QyqMH67dsxDmKVm_nGWiPGk4",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
+            "og_title": "موعد مباراة الأهلي في نصف نهائي كأس العالم للطائرة",
+            "og_desc": "يستعد الفريق الأول للكرة الطائرة رجال بالنادي الأهلي، لخوض واحدة من أبرز مبارياته على مدار التاريخ، عندما يشارك في الدور نصف النهائي لبطولة كأس العالم للأندية",
+            "og_image": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/12/17/new-project-5-2026_12_17_23_6.webp",
+            "ok": true
           },
           {
             "title": "«رجال طائرة الأهلي» يواجه «سادا كروزيرو» البرازيلي في كأس العالم للأندية",
             "url": "https://www.alahlyegypt.com/ar/news/article/%D8%B1%D8%AC%D8%A7%D9%84-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%8A%D9%88%D8%A7%D8%AC%D9%87-%D8%B3%D8%A7%D8%AF%D8%A7-%D9%83%D8%B1%D9%88%D8%B2%D9%8A%D8%B1%D9%88-%D8%A7%D9%84%D8%A8%D8%B1%D8%A7%D8%B2%D9%8A%D9%84%D9%8A-%D9%81%D9%8A-%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%84%D9%84%D8%A3%D9%86%D8%AF%D9%8A%D8%A9",
             "source": "الموقع الرسمي للنادي الأهلي المصري",
             "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBg8TFfNJYFEozVYdxmwJIUAHB-gIMHemzzxEgnUtwGsQ2yixEGC6-8MN3bJI",
-            "og_title": "«رجال طائرة الأهلي» يواجه «سادا كروزيرو» البرازيلي في كأس العالم للأندية",
-            "og_desc": "الفريق الأول للكرة الطائرة رجال بالنادي الأهلي يواجه فريق سادا كروزيرو البرازيلي، اليوم الخميس، في المباراة التي تقام بين الفريقين في السادسة مساءً بتوقيت القاهرة، ضمن الجولة الثالثة للمجموعة الثانية، من بطولة كأس العالم للأندية",
-            "og_image": "https://alahly-images.s3.us-east-2.amazonaws.com/Article/original/FB_IMG_1797509034336-6b23d06275f03.jpg",
-            "ok": true
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false
           },
           {
             "title": "الأهلي يصعد لوصافة مجموعته في بطولة العالم للكرة الطائرة \"رجال\"",
@@ -789,56 +887,9 @@
         "card": "cards/eg-2026-12-18-باناثينايكوس-برايتون-أند-هوف-ألبيون.png"
       },
       {
-        "title": "عنبر الموت",
-        "traffic": "1000+",
-        "traffic_num": 1000,
-        "published": "Thu, 17 Dec 2026 15:00:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQytQh_RbzXTjhmqRrkHEKNF7SxBFa00zHXq8U_rofmBnsrpSQmXTNRtgjUqeA",
-        "image_source": "المصري اليوم",
-        "news": [
-          {
-            "title": "«مش حمد لله على سلامتي ولا إيه؟» مفاجأة صادمة في الحلقة الأخيرة من «عنبر الموت»",
-            "url": "https://www.almasryalyoum.com/news/details/4441264",
-            "source": "المصري اليوم",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQytQh_RbzXTjhmqRrkHEKNF7SxBFa00zHXq8U_rofmBnsrpSQmXTNRtgjUqeA",
-            "og_title": "«مش حمد لله على سلامتي ولا إيه؟» مفاجأة صادمة في الحلقة الأخيرة من «عنبر الموت» | المصري اليوم",
-            "og_desc": "فاجأت الفنانة منة شلبي جمهور مسلسل «عنبر الموت» بمشهد لافت من الحلقة الأخيرة، بعدما ظهرت في نهاية الأحداث عقب خروجها من السجن، في مواجهة غير متوقعة مع الفنان علي قاسم، الذي...",
-            "og_image": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/18/2176155.webp",
-            "ok": true
-          },
-          {
-            "title": "«كنت فين يا على»؟",
-            "url": "https://gate.ahram.org.eg/daily/News/205804/4/1038846/%D9%82%D8%B6%D8%A7%D9%8A%D8%A7-%D9%88%D8%A7%D8%B1%D8%A7%D8%A1/%C2%AB%D9%83%D9%86%D8%AA-%D9%81%D9%8A%D9%86-%D9%8A%D8%A7-%D8%B9%D9%84%D9%89%C2%BB%D8%9F.aspx",
-            "source": "بوابة الأهرام",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxD80pe_k329RlFa4iE5YT9yD_bq8hrAb0On-j30MQsp8CrGf-kOsOmtBEhfQ",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "محامي ممرضة الإسكندرية: مسلسل عنبر الموت مستوحى من القضية الأصلية بنسبة لا تزيد على 80%",
-            "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=15122026&id=150709a1-993e-40c5-b326-44719e86cb04",
-            "source": "بوابة الشروق",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkFYAAl6UoGcng0Hqiqe7ONjMXRUICxzFeNr7n85iRDLQI0sLVGqJgO0L3J6g",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "https://www.shorouknews.com/uploadedimages/Other/original/97867565645786970-.JPG",
-            "ok": false
-          }
-        ],
-        "category": "حوادث وقضايا",
-        "icon": "⛔",
-        "color": "#ff6b6b",
-        "reason": "ورد لفظ حسّاس: قضية",
-        "publishable": false,
-        "card": "cards/eg-2026-12-18-عنبر-الموت.png"
-      },
-      {
         "title": "مصرف",
-        "traffic": "200+",
-        "traffic_num": 200,
+        "traffic": "500+",
+        "traffic_num": 500,
         "published": "Thu, 17 Dec 2026 21:50:00 -0800",
         "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPjcV15FGOx7r5-Ma_C-RW_rHChMKykxqiSyYuaDMgERpEjMK8T4tadt7xtH0",
         "image_source": "اليوم السابع",
@@ -881,6 +932,52 @@
         "reason": "شخصية لا يرد اسمها في مصدرين",
         "publishable": false,
         "card": "cards/eg-2026-12-18-مصرف.png"
+      },
+      {
+        "title": "جنيه",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "published": "Thu, 17 Dec 2026 20:20:00 -0800",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyEQGhcadFhDZh9wgqz6RVP1FmymS4VXuXn7Hd5DKhWPTVPQx1fjxeNOPmZLg",
+        "image_source": "اليوم السابع",
+        "news": [
+          {
+            "title": "لحظة بلحظة.. سعر الدولار الأمريكى فى البنوك المصرية اليوم الجمعة 18 ديسمبر 2026",
+            "url": "https://www.youm7.com/story/2026/12/18/%D9%84%D8%AD%D8%B8%D8%A9-%D8%A8%D9%84%D8%AD%D8%B8%D8%A9-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%89-%D9%81%D9%89-%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9/7659423",
+            "source": "اليوم السابع",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyEQGhcadFhDZh9wgqz6RVP1FmymS4VXuXn7Hd5DKhWPTVPQx1fjxeNOPmZLg",
+            "og_title": "لحظة بلحظة.. سعر الدولار الأمريكى فى البنوك المصرية اليوم الجمعة 18 ديسمبر 2026 - اليوم السابع",
+            "og_desc": "‏بلغ سعر الدولار الأمريكي في البنك الأهلى المصري اليوم الجمعة 18 ديسمبر 2026 نحو 54.10 للشراء، 54.20 جنيه للبيع، وفقا لآخر تعاملات رسمية مسجلة في البنوك المصرية.",
+            "og_image": "https://img.youm7.com/xlarge/20261008074305435_420.jpg",
+            "ok": true
+          },
+          {
+            "title": "كيف تحركت أسعار العملات في البنك المركزي قبل اجتماعه اليوم؟",
+            "url": "https://almalnews.com/2154604/%D9%83%D9%8A%D9%81-%D8%AA%D8%AD%D8%B1%D9%83%D8%AA-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A/",
+            "source": "جريدة المال",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5E1XZrz2WKaGEmHxrSKiTpnwzEfyg1LB-T1odyh-YcxXEv11AD3QlN5zVaYI",
+            "og_title": "كيف تحركت أسعار العملات في البنك المركزي قبل اجتماعه اليوم؟ - جريدة المال",
+            "og_desc": "استقرت أسعار العملات الأجنبية والعربية أمام الجنيه بالبنك المركزي الخميس 17-12-2026، وسجل الدولار 54.14 جنيه للشراء و54.28 جنيه للبيع.",
+            "og_image": "https://media.almalnews.com/2025/12/47099/large/aamlat-1.jpg",
+            "ok": true
+          },
+          {
+            "title": "الخميس17 ديسمبر 2026.. الدولار يتراجع 4 قروش في ختام تعاملات اليوم",
+            "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=17122026&id=286e5a53-b35f-4afa-8bad-0d49ae1b375a",
+            "source": "بوابة الشروق",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnulLo5RcOJU5e-X_TnKgibysZH3DG6Z9_1ZxKBhBw_t742JCp0Hhqjf_eiCA",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "https://www.shorouknews.com/uploadedimages/Sections/Money and Business/original/elaosboa17308.jpeg",
+            "ok": false
+          }
+        ],
+        "category": "اقتصاد",
+        "icon": "💰",
+        "color": "#f5c542",
+        "reason": "حجم بحث أقل من 2000",
+        "publishable": false,
+        "card": "cards/eg-2026-12-18-جنيه.png"
       },
       {
         "title": "وديعة بنك مصر",
@@ -930,41 +1027,42 @@
         "card": "cards/eg-2026-12-18-وديعة-بنك-مصر.png"
       },
       {
-        "title": "بورصة الدواجن اليوم أسعار الفراخ البيضاء",
-        "traffic": "200+",
-        "traffic_num": 200,
-        "published": "Thu, 17 Dec 2026 14:20:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbwAVvOqheOcVkBJwP4jrt8gWOAJ4TC9U8Edq3IWZgbqwZ0RTofoo5VH-tg-M",
+        "title": "اسعار الذهب الان",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "published": "Thu, 17 Dec 2026 22:10:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQw0ZieQi4TTvV2XDQgAjAxFSSIhCj7n77LZirQrEiiVjV9NZxDFg8cGLRO6cA",
         "image_source": "اليوم السابع",
         "news": [
           {
-            "title": "انخفاض جديد ببورصة أسعار الدواجن بالأقصر.. اليوم الخميس 17 ديسمبر 2026",
-            "url": "https://www.youm7.com/story/2026/12/17/%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6-%D8%AC%D8%AF%D9%8A%D8%AF-%D8%A8%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D8%A7%D8%AC%D9%86-%D8%A8%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-17-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1/7658787",
+            "title": "هل يواصل الانخفاض؟.. آخر تطورات أسعار الذهب اليوم الجمعة 18 ديسمبر 2026",
+            "url": "https://www.youm7.com/story/2026/12/18/%D9%87%D9%84-%D9%8A%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D9%84%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6-%D8%A2%D8%AE%D8%B1-%D8%AA%D8%B7%D9%88%D8%B1%D8%A7%D8%AA-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-18/7659437",
             "source": "اليوم السابع",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbwAVvOqheOcVkBJwP4jrt8gWOAJ4TC9U8Edq3IWZgbqwZ0RTofoo5VH-tg-M",
-            "og_title": "انخفاض جديد ببورصة أسعار الدواجن بالأقصر.. اليوم الخميس 17 ديسمبر 2026 - اليوم السابع",
-            "og_desc": "شهدت بورصة أسعار الدواجن البيضاء والبلدى في محافظة الأقصر، اليوم الخميس 17 ديسمبر 2026، حالة من الإنخفاض في الأسعار مع توافر كافة المعروضات أمام المواطنين.",
-            "og_image": "https://img.youm7.com/xlarge/202610080738173817_420.jpg",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQw0ZieQi4TTvV2XDQgAjAxFSSIhCj7n77LZirQrEiiVjV9NZxDFg8cGLRO6cA",
+            "og_title": "هل يواصل الانخفاض؟.. آخر تطورات أسعار الذهب اليوم الجمعة 18 ديسمبر 2026 - اليوم السابع",
+            "og_desc": "وفقا لآخر تحديث لسعر الذهب المحلى سجل سعر جرام الذهب عيار 14 في تعاملات اليوم الجمعة 18 ديسمبر سعر 3880  جنيهًا، مع تحرك متوازن في باقي الأعيرة.",
+            "og_image": "https://img.youm7.com/xlarge/202612130539203920_420.jpg",
             "ok": true
           },
           {
-            "title": "بعد التراجع الأخير.. أسعار الفراخ والبيض في أسواق الشرقية اليوم الجمعة 18 ديسمبر 2026",
-            "url": "https://www.almasryalyoum.com/news/details/4441377",
+            "title": "عيار 24 بـ 6680 جنيهًا| سعر الذهب اليوم الخميس 17-12-2026 في مصر بعد التراجع",
+            "url": "https://gate.ahram.org.eg/News/6035241.aspx",
+            "source": "بوابة الأهرام",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeTqORPP3yjFlwtOayQ1kJlVHOuzHDCqWE00E_n15gRp3ktyJjdkDThu9A0qk",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "عيار 21 الآن بعد الارتفاع الجديد.. سعر الذهب اليوم الجمعة 18 ديسمبر 2026 بالصاغة",
+            "url": "https://www.almasryalyoum.com/news/details/4441195",
             "source": "المصري اليوم",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSh_idt3s62JWYhojUK3Qw5telWiWmA6WvVtQzl3vEtqu-YjvcgfG4ShQOqaGo",
-            "og_title": "بعد التراجع الأخير.. أسعار الفراخ والبيض في أسواق الشرقية اليوم الجمعة 18 ديسمبر 2026 | المصري اليوم",
-            "og_desc": "استقرت أسعار الفراخ البيضاء والحمراء،اليوم الجمعة 18 ديسمبر 2026،خلال تعاملات بورصة الدواجن والأسواق في الشرقية، وذلك بعد أن تذبذبت أسعار الدواجن والبيض بأنواعها بين الإرتفاع...",
-            "og_image": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/18/2176203.webp",
-            "ok": true
-          },
-          {
-            "title": "انخفاض أسعار الدواجن وارتفاع البيض اليوم بالأسواق (موقع رسمي)",
-            "url": "https://www.masrawy.com/news/news_economy/details/2026/12/17/3095328/%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D8%A7%D8%AC%D9%86-%D9%88%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D8%A8%D9%8A%D8%B6-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A8%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D9%85%D9%88%D9%82%D8%B9-%D8%B1%D8%B3%D9%85%D9%8A-",
-            "source": "Masrawy",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPNGm87FRfx0llKwPdipxNg98hHBP_PjGF0AchPd2kqNlFfFNyItn47rrC14c",
-            "og_title": "انخفاض أسعار الدواجن وارتفاع البيض اليوم 17-12-2026 بالأسواق | مصراوي",
-            "og_desc": "متوسط أسعار الفراخ الحية ينخفض ومتوسط أسعار كرتونة البيض يرتفع خلال تعاملات اليوم الخميس 17 12 2026 وفق بوابة الأسعار المحلية والعالمية | مصراوي",
-            "og_image": "https://media.gemini.media/img/large/2026/7/22/2026_7_22_16_19_24_712.webp",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaB84ZrG6GkohvqK_Vv2S4WIbkIyvxNNRHsPeVjBi5UOD-nhVrtcQCaKiFAio",
+            "og_title": "عيار 21 الآن بعد الارتفاع الجديد.. سعر الذهب اليوم الجمعة 18 ديسمبر 2026 بالصاغة | المصري اليوم",
+            "og_desc": "حافظ سعر الذهب اليوم الجمعة 18 ديسمبر 2026 على ارتفاعه في الأسواق المحليّة، ليصعد سعر جرام الذهب عيار 21 بنحو 20 جنيهًا، فيما ارتفع سعر الجنيه الذهب بنحو 160 جنيهًا، وجاء ذلك بعد...",
+            "og_image": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/18/2176017.webp",
             "ok": true
           }
         ],
@@ -973,7 +1071,7 @@
         "color": "#f5c542",
         "reason": "حجم بحث أقل من 2000",
         "publishable": false,
-        "card": "cards/eg-2026-12-18-بورصة-الدواجن-اليوم-أسعار-الفراخ-البيضاء.png"
+        "card": "cards/eg-2026-12-18-اسعار-الذهب-الان.png"
       },
       {
         "title": "صلاة الجمعة",
@@ -988,11 +1086,10 @@
             "url": "https://alarabinuk.com/news/%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9-%D9%81%D9%8A-%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A7/%D9%85%D9%88%D8%A7%D9%82%D9%8A%D8%AA-%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A7-18-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026/",
             "source": "العرب في بريطانيا",
             "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvQtzfPCMoOfrJbH1CDMBJTH8UFQvQD3rRO074uRVqmS086kRmshL_AK-4orw",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "URLError"
+            "og_title": "مواقيت صلاة الجمعة في بريطانيا غدًا 18 ديسمبر 2026",
+            "og_desc": "تعرف على مواقيت صلاة الجمعة في بريطانيا يوم 18 ديسمبر 2026 في لندن وبرمنغهام ومانشستر وإدنبرة وكارديف وبورنموث وليدز، مع عناوين المساجد ومواعيد الجماعات.",
+            "og_image": "https://alarabinuk.com/og-media/og-273940.jpg",
+            "ok": true
           },
           {
             "title": "مواقيت الصلاة اليوم الجمعة 18 ديسمبر 2026 بمحافظات الجمهورية",
@@ -1021,52 +1118,6 @@
         "reason": "حجم بحث أقل من 2000",
         "publishable": false,
         "card": "cards/eg-2026-12-18-صلاة-الجمعة.png"
-      },
-      {
-        "title": "فادي خفاجة",
-        "traffic": "100+",
-        "traffic_num": 100,
-        "published": "Thu, 17 Dec 2026 14:50:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQUVGKNcp4xWcU6_RDRAPXEghRYLnqdtqWf779z5r4pAo4N0HsfuEEhq3jAJqA",
-        "image_source": "اليوم السابع",
-        "news": [
-          {
-            "title": "عزاء والدة الأشقاء فادى وشادى وهادى خفاجة بالتجمع الخامس.. غداً",
-            "url": "https://www.youm7.com/story/2026/12/17/%D8%B9%D8%B2%D8%A7%D8%A1-%D9%88%D8%A7%D9%84%D8%AF%D8%A9-%D8%A7%D9%84%D8%A3%D8%B4%D9%82%D8%A7%D8%A1-%D9%81%D8%A7%D8%AF%D9%89-%D9%88%D8%B4%D8%A7%D8%AF%D9%89-%D9%88%D9%87%D8%A7%D8%AF%D9%89-%D8%AE%D9%81%D8%A7%D8%AC%D8%A9-%D8%A8%D8%A7%D9%84%D8%AA%D8%AC%D9%85%D8%B9-%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3-%D8%BA%D8%AF%D8%A7%D9%8B/7659476",
-            "source": "اليوم السابع",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQUVGKNcp4xWcU6_RDRAPXEghRYLnqdtqWf779z5r4pAo4N0HsfuEEhq3jAJqA",
-            "og_title": "عزاء والدة الأشقاء فادى وشادى وهادى خفاجة بالتجمع الخامس.. غداً - اليوم السابع",
-            "og_desc": "أعلن الفنان شادي خفاجة عن موعد ومكان عزاء والدته عبر حسابه على موقع التواصل الاجتماعي \"فيس بوك\"",
-            "og_image": "https://img.youm7.com/xlarge/202612160315291529_36.jpg",
-            "ok": true
-          },
-          {
-            "title": "فادي خفاجة يعلن وفاة والدته: «أمي الغالية في ذمة الله»",
-            "url": "https://www.almasryalyoum.com/news/details/4440382",
-            "source": "المصري اليوم",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfwGEpd3HJ8qpT9Yqo_P_TD5SCwt5WOL81G2vhyXU_Xnb3osp_58-WtKoCYII",
-            "og_title": "فادي خفاجة يعلن وفاة والدته: «أمي الغالية في ذمة الله» | المصري اليوم",
-            "og_desc": "أعلن الفنان فادي خفاجة وفاة والدته، من خلال منشور عبر حسابه الرسمي على موقع التواصل الاجتماعي «فيسبوك»، حيث نعاها بكلمات مؤثرة، طالبًا من متابعيه الدعاء لها بالرحمة...",
-            "og_image": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/17/2173945.webp",
-            "ok": true
-          },
-          {
-            "title": "الوسط الفني يستعد لمواساة الأشقاء خفاجة في رحيل والدتهم.. العزاء اليوم بالتجمع الخامس",
-            "url": "https://almalnews.com/2154728/%D8%A7%D9%84%D9%88%D8%B3%D8%B7-%D8%A7%D9%84%D9%81%D9%86%D9%8A-%D9%8A%D8%B3%D8%AA%D8%B9%D8%AF-%D9%84%D9%85%D9%88%D8%A7%D8%B3%D8%A7%D8%A9-%D8%A7%D9%84%D8%A3%D8%B4%D9%82%D8%A7%D8%A1-%D8%AE%D9%81%D8%A7%D8%AC%D8%A9-%D9%81%D9%8A/",
-            "source": "جريدة المال",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIMjvvdg7uDzn6MMBbbeZEiLk6FOar14z79tseE8B4w2zWImxQRE769IZeZx0",
-            "og_title": "الوسط الفني يستعد لمواساة الأشقاء خفاجة في رحيل والدتهم.. العزاء اليوم بالتجمع الخامس - جريدة المال",
-            "og_desc": "يقام عزاء والدة الأشقاء فادي وشادي وهادي خفاجة الجمعة بالتجمع الخامس بمسجد الحمد",
-            "og_image": "https://media.almalnews.com/2026/12/large/2973188009030620261217100623623.jpg",
-            "ok": true
-          }
-        ],
-        "category": "حوادث وقضايا",
-        "icon": "⛔",
-        "color": "#ff6b6b",
-        "reason": "ورد لفظ حسّاس: وفاة",
-        "publishable": false,
-        "card": "cards/eg-2026-12-18-فادي-خفاجة.png"
       }
     ]
   },
@@ -1076,7 +1127,7 @@
     "name_en": "Saudi Arabia",
     "lang": "ar",
     "flag": "🇸🇦",
-    "generated_at": "2026-12-18T06:37:31.515888+00:00",
+    "generated_at": "2026-12-18T07:01:32.642539+00:00",
     "day": "2026-12-18",
     "trends": [
       {
@@ -1112,11 +1163,10 @@
             "url": "https://www.cricket.com.au/news/4623550/sophie-molineux-australia-odi-captaincy-tour-of-sri-lanka-approach-selection",
             "source": "cricket.com.au",
             "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-OINortrWZ_3St4yS_dwTsiZ15D-cMubjpLE95ziYqXDSQ_8pyc4DCGXpbJ8",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
+            "og_title": "One-dayers in focus as captain Soph re-takes the reins | cricket.com.au",
+            "og_desc": "After missing five straight one-dayers, Sophie Molineux is ready to lead Australia in a rare...",
+            "og_image": "https://resources.cricket-australia.pulselive.com/cricket-australia/photo/2026/12/14/2035b406-ba6f-44d3-b11a-f3bd2e8e9e86/soph-m.jpg",
+            "ok": true
           }
         ],
         "category": "رياضة",
@@ -1125,6 +1175,53 @@
         "reason": "حجم بحث أقل من 2000",
         "publishable": false,
         "card": "cards/sa-2026-12-18-australia-vs-sri-lanka.png"
+      },
+      {
+        "title": "riyadh",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "published": "Thu, 17 Dec 2026 21:10:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwkTJh8sJV7HIoHQ1JSywJVkhCYsJagrlKa8-2XgnYBxPsSyp8daYhtFaL38I",
+        "image_source": "houseofsaud.com",
+        "news": [
+          {
+            "title": "Bin Saedan awards work on 24 Riyadh logistics units, with signing still ahead",
+            "url": "https://houseofsaud.com/bin-saedan-riyadh-al-nazim-logistics-24-units-award-december-2026/",
+            "source": "houseofsaud.com",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwkTJh8sJV7HIoHQ1JSywJVkhCYsJagrlKa8-2XgnYBxPsSyp8daYhtFaL38I",
+            "og_title": "Bin Saedan awards work on 24 Riyadh logistics units, with signing still ahead - House of Saud",
+            "og_desc": "The SAR 40.49 million award covers construction in Al-Nadheem. It does not establish when the space will open or whether it has tenants.",
+            "og_image": "https://houseofsaud.com/wp-content/uploads/2026/12/hos-cloud-3abc024bc964d856300a1222a44e9845.webp",
+            "ok": true
+          },
+          {
+            "title": "Hamad Bin Saedan awards SAR40.5 M logistics project",
+            "url": "https://www.argaam.com/en/article/articledetail/id/1961919",
+            "source": "Argaam",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXFylpSMdyRBQ_JzHZHPzgZWxmPkNxsLN8Oi3zjGazfvoNefPcmGFe1t3vVJ0",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false
+          },
+          {
+            "title": "Houthi drones, missiles launched toward Saudi Arabia intercepted, coalition says",
+            "url": "https://www.arabnews.com/saudi-arabia/houthi-drones-missiles-launched-toward-saudi-arabia-intercepted-coalition-says-3016877",
+            "source": "Arab News",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTysTchUy4k9sWwH1UHgxRW_bi_oyjNhWSSnunyKgcBnte6k1frymoAI4-rr3Y",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          }
+        ],
+        "category": "عام",
+        "icon": "🌐",
+        "color": "#9aa4b2",
+        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+        "publishable": false,
+        "card": "cards/sa-2026-12-18-riyadh.png"
       },
       {
         "title": "كوبا",
@@ -1186,10 +1283,10 @@
             "url": "https://www.argaam.com/ar/article/articledetail/id/1961869",
             "source": "Argaam",
             "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjgNFFXOddtTgQX3tKc7qqSP_F6tlWVbRWcXqw_ICUa97y9IHnjIErbf1MXGI",
-            "og_title": "بي إس إف كابيتال تحدد توصيتها لسهم مصرف الراجحي",
-            "og_desc": "أبقت شركة بي إس إف كابيتال على توصيتها بالاحتفاظ تجاه سهم مصرف الراجحي، وحددت سعره المستهدف خلال 12 شهرًا عند 55.60 ريال.\r\n\r\n\r\n\r\nوقالت شركة بي إس إف ك",
-            "og_image": "https://argaamplus.s3.amazonaws.com/372481ca-7e5b-42c3-a37e-57c35e5c7182.png",
-            "ok": true
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false
           },
           {
             "title": "\"محمد الحبيب العقارية\" ومصرف \"الراجحي\" يوقِّعان اتفاقية تمويل لمستفيدي \"إيال الفرسان\" بمعدل نسبة سنوي يبدأ من 1%",
@@ -1234,53 +1331,6 @@
         "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
         "publishable": false,
         "card": "cards/sa-2026-12-18-وكالة-الأنباء-السعودية.png"
-      },
-      {
-        "title": "riyadh",
-        "traffic": "200+",
-        "traffic_num": 200,
-        "published": "Thu, 17 Dec 2026 21:10:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwkTJh8sJV7HIoHQ1JSywJVkhCYsJagrlKa8-2XgnYBxPsSyp8daYhtFaL38I",
-        "image_source": "houseofsaud.com",
-        "news": [
-          {
-            "title": "Bin Saedan awards work on 24 Riyadh logistics units, with signing still ahead",
-            "url": "https://houseofsaud.com/bin-saedan-riyadh-al-nazim-logistics-24-units-award-december-2026/",
-            "source": "houseofsaud.com",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwkTJh8sJV7HIoHQ1JSywJVkhCYsJagrlKa8-2XgnYBxPsSyp8daYhtFaL38I",
-            "og_title": "Bin Saedan awards work on 24 Riyadh logistics units, with signing still ahead - House of Saud",
-            "og_desc": "The SAR 40.49 million award covers construction in Al-Nadheem. It does not establish when the space will open or whether it has tenants.",
-            "og_image": "https://houseofsaud.com/wp-content/uploads/2026/12/hos-cloud-3abc024bc964d856300a1222a44e9845.webp",
-            "ok": true
-          },
-          {
-            "title": "Hamad Bin Saedan awards SAR40.5 M logistics project",
-            "url": "https://www.argaam.com/en/article/articledetail/id/1961919",
-            "source": "Argaam",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXFylpSMdyRBQ_JzHZHPzgZWxmPkNxsLN8Oi3zjGazfvoNefPcmGFe1t3vVJ0",
-            "og_title": "Hamad Bin Saedan awards SAR40.5 M logistics project",
-            "og_desc": "Hamad Mohammed Bin Saedan Real Estate Co. awarded the HS Logistics 3-4-5-6 project to Lamsat Injaz Contracting Co. for the construction of 24 logistic",
-            "og_image": "https://argaamplus.s3.amazonaws.com/2a84aba5-17d1-4d34-823e-89df45fe8f9f.png",
-            "ok": true
-          },
-          {
-            "title": "Houthi drones, missiles launched toward Saudi Arabia intercepted, coalition says",
-            "url": "https://www.arabnews.com/saudi-arabia/houthi-drones-missiles-launched-toward-saudi-arabia-intercepted-coalition-says-3016877",
-            "source": "Arab News",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTysTchUy4k9sWwH1UHgxRW_bi_oyjNhWSSnunyKgcBnte6k1frymoAI4-rr3Y",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          }
-        ],
-        "category": "عام",
-        "icon": "🌐",
-        "color": "#9aa4b2",
-        "reason": "حجم بحث أقل من 2000",
-        "publishable": false,
-        "card": "cards/sa-2026-12-18-riyadh.png"
       },
       {
         "title": "لانا نسيبة",
@@ -1330,42 +1380,41 @@
         "card": "cards/sa-2026-12-18-لانا-نسيبة.png"
       },
       {
-        "title": "موسم",
+        "title": "إجازة",
         "traffic": "100+",
         "traffic_num": 100,
-        "published": "Thu, 17 Dec 2026 20:00:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_lWm0h-5wka3m8EbvsgvM6PCOv_oR1MwU54eWh-Ifwi9JFDaIrxvN_vvOusE",
-        "image_source": "عكاظ",
+        "published": "Thu, 17 Dec 2026 20:50:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCflMgjr1IykhXD9vutxd--fxjLl5oIH7-Lb_JvcnXE_Sg2kPQJv3YpQko3l8",
+        "image_source": "اليوم السابع",
         "news": [
           {
-            "title": "إليسا تحيي حفل الرياض منفردة بعد الأزمة الصحية لوائل جسار",
-            "url": "https://www.okaz.com.sa/culture/art/2281184",
-            "source": "عكاظ",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_lWm0h-5wka3m8EbvsgvM6PCOv_oR1MwU54eWh-Ifwi9JFDaIrxvN_vvOusE",
-            "og_title": "إليسا تحيي حفل الرياض منفردة بعد الأزمة الصحية لوائل جسار",
-            "og_desc": "تغيرت خريطة الحفل الغنائي الذي كان يجمع الفنانة اللبنانية إليسا بمواطنها وائل جسار، مساء الخميس 17 ديسمبر، على مسرح أبو بكر سالم ضمن فعاليات موسم الرياض، بعدما تعرض جسار لعارض صحي طارئ حال دون مشاركته، ليعاد ترتيب البرنامج وتنفرد إليسا بإحياء الأمسية أمام جمهورها.",
-            "og_image": "https://www.okaz.com.sa/okaz/uploads/images/2026/12/17/2811163.webp",
+            "title": "موعد إجازة منتصف العام.. هل يتم تأجيل عودة الدراسة بسبب شهر رمضان؟",
+            "url": "https://www.youm7.com/story/2026/12/17/%D9%85%D9%88%D8%B9%D8%AF-%D8%A5%D8%AC%D8%A7%D8%B2%D8%A9-%D9%85%D9%86%D8%AA%D8%B5%D9%81-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D9%87%D9%84-%D9%8A%D8%AA%D9%85-%D8%AA%D8%A3%D8%AC%D9%8A%D9%84-%D8%B9%D9%88%D8%AF%D8%A9-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%A8%D8%B3%D8%A8%D8%A8/7658624",
+            "source": "اليوم السابع",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCflMgjr1IykhXD9vutxd--fxjLl5oIH7-Lb_JvcnXE_Sg2kPQJv3YpQko3l8",
+            "og_title": "موعد إجازة منتصف العام.. هل يتم تأجيل عودة الدراسة بسبب شهر رمضان؟ - اليوم السابع",
+            "og_desc": "زادت معدلات البحث خلال الساعات الماضية عن إجازة منتصف العام ومواعيد امتحانات الترم الأول، وهل يتم مد إجازة نصف العام او تأجيل بدء الفصل الدراسى الثانى بسبب شهر رمضان.",
+            "og_image": "https://img.youm7.com/xlarge/202501241044514451.jpg",
             "ok": true
           },
           {
-            "title": "تفاعل جماهيري.. إليسا تستهل حفلها في موسم الرياض بـ'كل يوم في عمري'",
-            "url": "https://www.alyaum.com/articles/6694696/%D8%A7%D9%84%D8%AB%D9%82%D8%A7%D9%81%D8%A9-%D9%88%D8%A7%D9%84%D9%81%D9%86/%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%89/%D8%AA%D9%81%D8%A7%D8%B9%D9%84-%D8%AC%D9%85%D8%A7%D9%87%D9%8A%D8%B1%D9%8A-%D8%A5%D9%84%D9%8A%D8%B3%D8%A7-%D8%AA%D8%B3%D8%AA%D9%87%D9%84-%D8%AD%D9%81%D9%84%D9%87%D8%A7-%D9%81%D9%8A-%D9%85%D9%88%D8%B3%D9%85-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D8%A8%D9%83%D9%84-%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D8%B9%D9%85%D8%B1%D9%8A",
-            "source": "alyaum",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROzWEDXuZ3JISz7DFFTjgv9kxGhMsGS-pUDDBuOeobBQNEzxYRwISjmfPnZhE",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
+            "title": "هل يتم مد إجازة نصف العام 2027 بسبب رمضان؟",
+            "url": "https://www.youlyou.com/120833",
+            "source": "https://www.youlyou.com/",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUxVuaBA2a0muNEejL21sc0KMP6IcbEQ559Ql5SG0VTk5F03a0Bkoay2CU-FU",
+            "og_title": "هل يتم مد إجازة نصف العام 2027 بسبب رمضان؟ - يوليو",
+            "og_desc": "أكدت وزارة التربية والتعليم عدم وجود تغيير في موعد إجازة نصف العام أو بدء الفصل الدراسي الثاني، تبدأ الإجازة يوم 23 يناير 2027 وتستمر حتى 4 فبراير.",
+            "og_image": "https://media.youlyou.com/2026/11/Landscape/2991483112693202611240420362036.jpg",
+            "ok": true
           },
           {
-            "title": "جولة على إطلالات إليسا في حفلات السعودية.. أناقة تتجدد مع كل ظهور",
-            "url": "https://www.sayidaty.net/%D8%A3%D9%86%D8%A7%D9%82%D8%A9/%D8%A5%D8%B7%D9%84%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D9%87%D9%8A%D8%B1/1843552-%D8%A5%D8%B7%D9%84%D8%A7%D9%84%D8%A7%D8%AA-%D8%A5%D9%84%D9%8A%D8%B3%D8%A7-%D9%81%D9%8A-%D8%AD%D9%81%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
-            "source": "مجلة سيدتي",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-pzmPkj2NNdb7KD4Fyj04K7orIusoObdQE_jTquaHywlSMZkiUiRNcvwU4ag",
-            "og_title": "جولة على إطلالات إليسا في حفلات السعودية.. أناقة تتجدد مع كل ظهور",
-            "og_desc": "تعود النجمة إليسا إلى الرياض اليوم، 17 ديسمبر، لإحياء حفل غنائي على مسرح أبو بكر سالم، ضمن فعاليات موسم الرياض، تستعيد «سيدتي» أبرز إطلالات إليسا في المملكة",
-            "og_image": "https://static.sayidaty.net/styles/1375_scale/public/2026-12/474751_2.jpg?VersionId=QY1K4Q36rPPSnawC4MjXQ9VlpefReI8H",
+            "title": "تنويه بخصوص عطلة طلبة المدارس",
+            "url": "https://factjo.com/news/154676",
+            "source": "الحقيقة الدولية",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQR6gyK5_BbwXJQ621_lL88NREuNneBH1OJfYrRhzP-YqFTRmAaT63zczNd_Gc",
+            "og_title": "تنويه بخصوص عطلة طلبة المدارس",
+            "og_desc": "الحقيقة الدولية - جدد مصدر في وزارة التربية والتعليم وتنمية الموارد البشرية التأكيد على أن العطلة الشتوية لطلبة المدارس ستبدأ يوم الثلاثاء الموافق 5 كانون الثان",
+            "og_image": "https://factjo.com/storage/articles/og_RpMI6o8fFMBySsj4b3s1gaN8ebYTAGvwbOEBrdU2.jpg",
             "ok": true
           }
         ],
@@ -1375,7 +1424,7 @@
         "reason": "حجم بحث أقل من 2000",
         "publishable": false,
         "person": true,
-        "card": "cards/sa-2026-12-18-موسم.png"
+        "card": "cards/sa-2026-12-18-إجازة.png"
       },
       {
         "title": "جرف الصخر",
@@ -1454,13 +1503,13 @@
             "ok": true
           },
           {
-            "title": "Strykers Hang On for First Home Win",
-            "url": "https://www.maslsoccer.com/news/strykers-hang-on-for-first-home-win",
-            "source": "Major Arena Soccer League",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUM7QAYc_Bu0Jrs0tXNal5YdrbUirpkIUoIl1VnUx9ofYkAeTn1zV9CpepAnc",
-            "og_title": "Strykers Hang On for First Home Win - Major Arena Soccer League",
-            "og_desc": "",
-            "og_image": "https://digitalshift-assets.sfo2.cdn.digitaloceanspaces.com/pw/52a4447e-3bb2-40af-b051-2d68f227347e/p-900e4bb2-b9ba-4f3f-bbaa-1e1c53ae0fb9/1797574056-1223.jpg",
+            "title": "Han Hye-jin still struggles with soccer rules after 14 years of marriage to Ki Sung-yueng",
+            "url": "https://biz.chosun.com/en/en-entertainment/2026/12/18/HJSQHBCGFND6FIFVXFAICJMKGY/",
+            "source": "Chosunbiz",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvgvcUIES9P_Jd9aUXdYkNgdjs5UTiTFIbpPUBS6WovfyyK_CI6NDqAY-TjxA",
+            "og_title": "Han Hye-jin still struggles with soccer rules after 14 years of marriage to Ki Sung-yueng",
+            "og_desc": "Han Hye-jin still struggles with soccer rules after 14 years of marriage to Ki Sung-yueng",
+            "og_image": "https://biz.chosun.com/resizer/v2/MY4TMOJWMEZGINBRMRSDOODBG4.jpg?auth=f4ded8edb33b2d8e21829927ec375168e39bab1689dfa50a674197c1c5932483&width=650&height=341&smart=true",
             "ok": true
           }
         ],

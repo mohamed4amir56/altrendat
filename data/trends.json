@@ -5,9 +5,60 @@
     "name_en": "Worldwide",
     "lang": "en",
     "flag": "🌐",
-    "generated_at": "2026-12-19T10:01:46.023781+00:00",
+    "generated_at": "2026-12-19T10:31:50.764413+00:00",
     "day": "2026-12-19",
     "trends": [
+      {
+        "title": "weather tomorrow",
+        "traffic": "20000+",
+        "traffic_num": 20000,
+        "published": "Sat, 19 Dec 2026 01:50:00 -0800",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2imgUMkJRhJyGj1fn69nFv-jcI-yDW0Eq8lyHgroVFrWylUijYSjK7Lzgb60",
+        "image_source": "The Seattle Times",
+        "news": [
+          {
+            "title": "Seattle weather: A glimpse of snow this weekend is possible",
+            "url": "https://www.seattletimes.com/seattle-news/seattle-weather-a-glimpse-of-snow-this-weekend-is-possible/",
+            "source": "The Seattle Times",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2imgUMkJRhJyGj1fn69nFv-jcI-yDW0Eq8lyHgroVFrWylUijYSjK7Lzgb60",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false
+          },
+          {
+            "title": "Atmospheric river to drench western Oregon this weekend",
+            "url": "https://www.oregonlive.com/weather/2026/12/atmospheric-river-will-bring-weekend-of-relentless-rain.html",
+            "source": "OregonLive.com",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQz-2kOU5R-VSnOFrIOok0jSOSsOvJeoAaC9MHlE3tNOtIg3lSBuns_Nd11ysg",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "Winter Storm Warning for Cascades issued as storm takes aim at Oregon: What to know",
+            "url": "https://www.koin.com/weather/winter-storm-warning-for-cascades-issued-as-storm-takes-aim-at-oregon-what-to-know-12182026/",
+            "source": "KOIN.com",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR885rWJdpMT5A_auCQGHhgZdl94_u7sM8Qk8ZyrKpG6KgiP_v0ISbZdROgTMg",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          }
+        ],
+        "geos": [
+          "AU"
+        ],
+        "category": "طقس",
+        "icon": "🌤️",
+        "color": "#7fd8ff",
+        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+        "publishable": false,
+        "card": "cards/world-2026-12-19-weather-tomorrow.png"
+      },
       {
         "title": "sl vs ind",
         "traffic": "10000+",
@@ -161,56 +212,6 @@
         "card": "cards/world-2026-12-19-rattle.png"
       },
       {
-        "title": "snow storm weather forecast",
-        "traffic": "2000+",
-        "traffic_num": 2000,
-        "published": "Sat, 19 Dec 2026 00:10:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRg2B5wy8Y83h9NHbAZo8p1YAt4pWSEaEvPi_iz91z29HtovRJ5MIIXwNMnqu8",
-        "image_source": "FOX Weather",
-        "news": [
-          {
-            "title": "Powerful Christmas week storm threatens holiday travel for millions with snow, severe storms and flooding",
-            "url": "https://www.foxweather.com/weather-news/powerful-christmas-week-storm-threatens-travel-across-35-states",
-            "source": "FOX Weather",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRg2B5wy8Y83h9NHbAZo8p1YAt4pWSEaEvPi_iz91z29HtovRJ5MIIXwNMnqu8",
-            "og_title": "Powerful Christmas week storm threatens holiday travel for millions with snow, severe storms and flooding",
-            "og_desc": "A powerful Christmas week storm could complicate holiday travel across the U.S., bringing snow to the Plains and Midwest, back-to-back days of severe weather to the South and widespread rain to the East Coast ahead of Christmas Day.",
-            "og_image": "https://images.foxweather.com/static.foxweather.com/www.foxweather.com/content/uploads/2023/03/1024/512/b-override-6.jpg?ve=1&tl=1",
-            "ok": true
-          },
-          {
-            "title": "The weather outside could get frightful: Christmas Eve storm could snarl holiday travel",
-            "url": "https://www.bostonglobe.com/2026/12/16/metro/new-england-christmas-week-travel-forecast/",
-            "source": "The Boston Globe",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYsuglZW0QhXLW93SSzB2xsHOA7AhDr3cpqgHjSRqN56e3lT9I6RvKqG1wCFs",
-            "og_title": "The weather outside could get frightful: Christmas Eve storm could snarl holiday travel - The Boston Globe",
-            "og_desc": "A storm could bring rain and gusty winds to New England around Christmas Eve, potentially affecting holiday travel. Here's the latest forecast.",
-            "og_image": "https://bostonglobe-prod.cdn.arcpublishing.com/resizer/v2/HRNPOEZYYZHCKGLVQ54GCBT44E.jpg?auth=d0f93231c32134f28aa91737497a5c6471d0321449d43c4091e3cbec61b6a485&width=1440",
-            "ok": true
-          },
-          {
-            "title": "What we know about a storm system brewing ahead of Christmas",
-            "url": "https://www.washingtonpost.com/weather/2026/12/18/what-we-know-about-storm-system-brewing-ahead-christmas/",
-            "source": "The Washington Post",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKcp8EptvTFb55AnSdmuMqUSKnpdiqdxyE6K4Nj0qpxi_o61HJKnBDE6JNjRQ",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "TimeoutError"
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "طقس",
-        "icon": "🌤️",
-        "color": "#7fd8ff",
-        "reason": "حجم بحث أقل من 10000",
-        "publishable": false,
-        "card": "cards/world-2026-12-19-snow-storm-weather-forecast.png"
-      },
-      {
         "title": "stranger things",
         "traffic": "1000+",
         "traffic_num": 1000,
@@ -260,10 +261,10 @@
         "card": "cards/world-2026-12-19-stranger-things.png"
       },
       {
-        "title": "rocket launch today",
-        "traffic": "500+",
-        "traffic_num": 500,
-        "published": "Sat, 19 Dec 2026 00:50:00 -0800",
+        "title": "spacex launch today",
+        "traffic": "+1000",
+        "traffic_num": 1000,
+        "published": "Sat, 19 Dec 2026 01:20:00 -0800",
         "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSZuFYzWG3INrF-Luwew5drK-oI1jgTALmLbQinMECnc0qWwLh-lKptwA2o6g",
         "image_source": "Spaceflight Now",
         "news": [
@@ -273,7 +274,7 @@
             "source": "Spaceflight Now",
             "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSZuFYzWG3INrF-Luwew5drK-oI1jgTALmLbQinMECnc0qWwLh-lKptwA2o6g",
             "og_title": "Live coverage: SpaceX to launch Amazon Leo satellites from Florida",
-            "og_desc": "The Leo Falcon 4 mission is the fourth out of 13 launches booked by Amazon onboard SpaceX Falcon 9 rockets. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled for 5:52 a.m. EST …",
+            "og_desc": "The Leo Falcon 4 mission is the fourth out of 13 launches booked by Amazon onboard SpaceX Falcon 9 rockets. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled for 6:18 a.m. EST …",
             "og_image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261218_Leo_Falcon-4_fairing.jpeg",
             "ok": true
           },
@@ -289,25 +290,107 @@
             "error": "HTTPError"
           },
           {
-            "title": "SpaceX launches from Cape as flights dwindle on Space Coast",
-            "url": "https://www.chronicleonline.com/weeklies/levy_county_citizen/lifestyles/spacex-launches-from-cape-as-flights-dwindle-on-space-coast/article_6a155473-c94c-57da-8567-0e3fe7303aa4.html",
-            "source": "chronicleonline.com",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrqTA6roMgWjco6sPmsvaGBhyfZw5qqYYXTVFD1VTJFQjP__ENktbvU95khk0",
-            "og_title": "SpaceX launches from Cape as flights dwindle on Space Coast",
-            "og_desc": "ORLANDO, Fla. — SpaceX knocked out a Friday morning launch on what has been a rare sight of late on the Space Coast.",
-            "og_image": "https://bloximages.newyork1.vip.townnews.com/chronicleonline.com/content/tncms/assets/v3/editorial/6/e9/6e9633a6-e873-5c3f-969f-b5ddbc0f2378/6b12f07120c88.image.jpg?crop=1958%2C1028%2C0%2C29&resize=1200%2C630&order=crop%2Cresize",
+            "title": "Why Elon Musk’s SpaceX is launching satellites for Jeff Bezos’ Starlink rival",
+            "url": "https://news.az/news/why-elon-musks-spacex-is-launching-sat-ellites-for-jeff-bezos-starlink-rival",
+            "source": "Latest news from Azerbaijan",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSktqBr9qeVJcnESHL1NraleG89Xy2970-gGUkkWtM5n0dbkXjf2mNFctDZk1A",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)",
+            "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
+            "source": "Space",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgvyRgI6QKTbkh5D3qMySLkPL10wL0INlmTywJSu8Sfg7zpaxnRPV1sHFdN3s",
+            "og_title": "What time will SpaceX launch Starship Flight 16 double landing test on Dec. 20? (Full timeline)",
+            "og_desc": "SpaceX's last Starship flight of 2026 will launch on Dec. 20 to attempt a historic double landing. Here's what time to see it.",
+            "og_image": "https://cdn.mos.cms.futurecdn.net/rQqq3NpyFi8zFkh5qhxykn-1280-80.png",
+            "ok": true
+          },
+          {
+            "title": "SpaceX goes for first-ever Starship double rocket catch this weekend",
+            "url": "https://finance.yahoo.com/markets/stocks/article/spacex-goes-for-first-ever-starship-double-rocket-catch-this-weekend-170542585.html",
+            "source": "Yahoo Finance",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBOObAQ-DXrQ5WbXqVG0RcT0l1aUJ0bktNjnHL8OiynDLA97fY8UOBlk-V9kQ",
+            "og_title": "SpaceX goes for first-ever Starship double rocket catch this weekend",
+            "og_desc": "SpaceX is going for another unprecedented feat in the space industry.",
+            "og_image": "https://s.yimg.com/lo/mysterio/api/8ecab4075499f8e4c8432a04830568f124e74c294e6ff55094363ac67fd0b80f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F702653e6-43ff-4416-b0b4-c073af18cc63",
+            "ok": true
+          },
+          {
+            "title": "Here’s the roadmap for Starship’s first flight from Florida’s Space Coast",
+            "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+            "source": "Ars Technica",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmd6CPSVPZomj26gQ9RVeZMM6IR3dYQhe7AGHTlNUj3Y-6hc9M80VheKY5HgE",
+            "og_title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+            "og_desc": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+            "og_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/booster_ksc_gigabay-1152x648.jpg",
             "ok": true
           }
         ],
         "geos": [
           "US"
         ],
-        "category": "فضول عام",
-        "icon": "🐾",
-        "color": "#8fd694",
+        "category": "دول وأماكن",
+        "icon": "🗺️",
+        "color": "#79c0ff",
         "reason": "حجم بحث أقل من 10000",
         "publishable": false,
-        "card": "cards/world-2026-12-19-rocket-launch-today.png"
+        "card": "cards/world-2026-12-19-spacex-launch-today.png"
+      },
+      {
+        "title": "dc judge comey indictment dispute",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "published": "Sat, 19 Dec 2026 02:10:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcHWq9vXWYkO2aHIZRGi6AZxJeJjWoWKoIZNP6lA0PcZrTQ7PoIiNZUpnvXmI",
+        "image_source": "CNN",
+        "news": [
+          {
+            "title": "Justice Department shifts blame for why judge was never informed of its latest failed Comey indictment",
+            "url": "https://www.cnn.com/2026/12/18/politics/justice-department-comey-shift-blame-failed-indictment",
+            "source": "CNN",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcHWq9vXWYkO2aHIZRGi6AZxJeJjWoWKoIZNP6lA0PcZrTQ7PoIiNZUpnvXmI",
+            "og_title": "Justice Department shifts blame for why judge was never informed of its latest failed Comey indictment | CNN Politics",
+            "og_desc": "",
+            "og_image": "https://media.cnn.com/api/v1/images/stellar/prod/c-gettyimages-693750932-20261026211558835.jpg?c=16x9&q=w_800,c_fill",
+            "ok": true
+          },
+          {
+            "title": "Judge bristles at DOJ explanation for Comey grand jury ‘irregularities’",
+            "url": "https://thehill.com/regulation/court-battles/6292056-judge-justice-department-james-comey-grand-jury/",
+            "source": "The Hill",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRW8AwEc-Ls9K1AUbnJVRb8U3IWcSSjF2JPapOXaxfJ3qgsE1tF1QVc0fEPce0",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "Judge chides prosecutor for delay in reporting rejection of Comey indictment",
+            "url": "https://www.washingtonpost.com/politics/2026/12/18/judge-chides-prosecutor-delay-reporting-rejection-comey-indictment/",
+            "source": "The Washington Post",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY5-WgsykgTwc7DT_K7Z6R9BFTf5mUr8Znl2C2D-5LJ1Lltf1uYBWL6ofyOUI",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "TimeoutError"
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "عام",
+        "icon": "🌐",
+        "color": "#9aa4b2",
+        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+        "publishable": false,
+        "card": "cards/world-2026-12-19-dc-judge-comey-indictment-dispute.png"
       },
       {
         "title": "saturday night live timothee chalamet / charli xcx",
@@ -359,6 +442,56 @@
         "card": "cards/world-2026-12-19-saturday-night-live-timothee-chalamet-charli-xcx.png"
       },
       {
+        "title": "icc",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "published": "Sat, 19 Dec 2026 01:10:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPgG13bSci5D_AOudHOF20NMuP1DiR_krOSUNB2nLHlO9_XmHQddjsMaQUXLU",
+        "image_source": "ICC",
+        "news": [
+          {
+            "title": "Nepal confirm CWC27 Qualifier berth with win over Namibia",
+            "url": "https://www.icc-cricket.com/news/nepal-confirm-cwc27-qualifier-berth-with-win-over-namibia",
+            "source": "ICC",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPgG13bSci5D_AOudHOF20NMuP1DiR_krOSUNB2nLHlO9_XmHQddjsMaQUXLU",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "Nepal improves in ICC ODI rankings",
+            "url": "https://risingnepaldaily.com/news/89952",
+            "source": "The Rising Nepal",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6vejJo0Xfo0ZqTdPo2gi5fy1ZNCDsQE9wGR_a92aZwEVe16GGrZbSFrFcwkM",
+            "og_title": "Nepal improves in ICC ODI rankings",
+            "og_desc": "The Nepal national men's cricket team has improved in the International Cricket Council (ICC) One Day rankings.",
+            "og_image": "https://risingnepaldaily.com/storage/media/113785/team-nepal.jpg",
+            "ok": true
+          },
+          {
+            "title": "Qualified Namibia aim to finish in style",
+            "url": "https://www.namibian.com.na/qualified-namibia-aim-to-finish-in-style/",
+            "source": "The Namibian",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOvL5jyQHhdrjnOQgB1yXYc_1j7tjU6MVREcmHj9OWH3cQgwBLdYGexLRSIH8",
+            "og_title": "Qualified Namibia aim to finish in style  - The Namibian",
+            "og_desc": "Namibia will be going all out to beat Nepal in their Cricket World Cup Qualifying Playoff series in Kirtipur today, despite having qualified for the final",
+            "og_image": "https://www.namibian.com.na/wp-content/uploads/2026/12/NEPAL-1.jpeg",
+            "ok": true
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "عام",
+        "icon": "🌐",
+        "color": "#9aa4b2",
+        "reason": "حجم بحث أقل من 10000",
+        "publishable": false,
+        "card": "cards/world-2026-12-19-icc.png"
+      },
+      {
         "title": "kathryn newton",
         "traffic": "100+",
         "traffic_num": 100,
@@ -394,7 +527,7 @@
             "thumb": "",
             "og_title": "‏‏٢٣ ألف‏ مشاهدة‏ · ‏‏١٠٠‏ تفاعل‏ | Kathryn Newton takes the carpet for the #AvengersDoomsday LA premiere | Deadline Hollywood",
             "og_desc": "Kathryn Newton takes the carpet for the #AvengersDoomsday LA premiere",
-            "og_image": "https://scontent-dfw5-1.xx.fbcdn.net/v/t51.82787-15/958334688_18658328305031084_687483796541955370_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a27664&_nc_ohc=IaI6mKpZdfYQ7kNvwEZSDRX&_nc_oc=AdpBLcPPL_H-UqhFc1ZPDyz0fFXn3lCgIdb0rbONVK7zcrwYebQ87HBO5d8WFr0A_XE&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=o42lK7kquMfxeRn7cdAB4w&_nc_ss=7030f&oh=00_AQWeJtUAxu4WZW4Q5ejQnmwGoauY5coIaHGwf9MOH6JXAA&oe=6B2C2697",
+            "og_image": "https://scontent-ord5-2.xx.fbcdn.net/v/t51.82787-15/958334688_18658328305031084_687483796541955370_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a27664&_nc_ohc=IaI6mKpZdfYQ7kNvwFzUkEw&_nc_oc=AdoYlsBJfVZ-sIq7dfdU4Ps_mhXjsd80klCJBvWcCsBl3O_xDpK1lq6TDJwo_vmUNfc&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=WHie9DPGicgppzhBXXvkgQ&_nc_ss=7030f&oh=00_AQVt5BDI-dPoWcIQxcFdJgLiW8mIM7wcuYvRtNOTL4sSzw&oe=6B2C2697",
             "ok": true
           }
         ],
@@ -407,106 +540,6 @@
         "reason": "حجم بحث أقل من 10000",
         "publishable": false,
         "card": "cards/world-2026-12-19-kathryn-newton.png"
-      },
-      {
-        "title": "spacex",
-        "traffic": "100+",
-        "traffic_num": 100,
-        "published": "Sat, 19 Dec 2026 00:40:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgvyRgI6QKTbkh5D3qMySLkPL10wL0INlmTywJSu8Sfg7zpaxnRPV1sHFdN3s",
-        "image_source": "Space",
-        "news": [
-          {
-            "title": "What time will SpaceX launch Starship Flight 16 on double landing test on Dec. 20? (Full mission timeline)",
-            "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
-            "source": "Space",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgvyRgI6QKTbkh5D3qMySLkPL10wL0INlmTywJSu8Sfg7zpaxnRPV1sHFdN3s",
-            "og_title": "What time will SpaceX launch Starship Flight 16 double landing test on Dec. 20? (Full timeline)",
-            "og_desc": "SpaceX's last Starship flight of 2026 will launch on Dec. 20 to attempt a historic double landing. Here's what time to see it.",
-            "og_image": "https://cdn.mos.cms.futurecdn.net/rQqq3NpyFi8zFkh5qhxykn-1280-80.png",
-            "ok": true
-          },
-          {
-            "title": "SpaceX goes for first-ever Starship double rocket catch this weekend",
-            "url": "https://finance.yahoo.com/markets/stocks/article/spacex-goes-for-first-ever-starship-double-rocket-catch-this-weekend-170542585.html",
-            "source": "Yahoo Finance",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBOObAQ-DXrQ5WbXqVG0RcT0l1aUJ0bktNjnHL8OiynDLA97fY8UOBlk-V9kQ",
-            "og_title": "SpaceX goes for first-ever Starship double rocket catch this weekend",
-            "og_desc": "SpaceX is going for another unprecedented feat in the space industry.",
-            "og_image": "https://s.yimg.com/lo/mysterio/api/8ecab4075499f8e4c8432a04830568f124e74c294e6ff55094363ac67fd0b80f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F702653e6-43ff-4416-b0b4-c073af18cc63",
-            "ok": true
-          },
-          {
-            "title": "Here’s the roadmap for Starship’s first flight from Florida’s Space Coast",
-            "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-            "source": "Ars Technica",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmd6CPSVPZomj26gQ9RVeZMM6IR3dYQhe7AGHTlNUj3Y-6hc9M80VheKY5HgE",
-            "og_title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-            "og_desc": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
-            "og_image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/booster_ksc_gigabay-1152x648.jpg",
-            "ok": true
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "فضول عام",
-        "icon": "🐾",
-        "color": "#8fd694",
-        "reason": "حجم بحث أقل من 10000",
-        "publishable": false,
-        "card": "cards/world-2026-12-19-spacex.png"
-      },
-      {
-        "title": "end game",
-        "traffic": "100+",
-        "traffic_num": 100,
-        "published": "Sat, 19 Dec 2026 00:30:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRn3jyCOUpIXhcrNl5mJ5mJV3z3pnRMcjDGmcatPVB0ezd3A39KBtemfd2Og84",
-        "image_source": "Entertainment Weekly",
-        "news": [
-          {
-            "title": "Samuel L. Jackson is confused by the lack of Nick Fury in Avengers films: ‘They know how I feel about it’",
-            "url": "https://ew.com/samuel-l-jackson-confused-lack-of-nick-fury-avengers-films-12365329",
-            "source": "Entertainment Weekly",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRn3jyCOUpIXhcrNl5mJ5mJV3z3pnRMcjDGmcatPVB0ezd3A39KBtemfd2Og84",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "Samuel L. Jackson Grills Marvel After Nick Fury Misses Out on ‘Avengers: Doomsday,’ ‘Endgame’ and More: ‘How the F— Did I Miss That?’",
-            "url": "https://variety.com/2026/film/news/samuel-l-jackson-marvel-avengers-doomsday-endgame-missing-nick-fury-1236979425/",
-            "source": "Variety",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQlbXIDbj4LEbVjWm1TUEp6kVyzSv0L4wXkIZZHMt_XowrV0owciBQjiJoaIU",
-            "og_title": "Samuel L. Jackson Grills Marvel After Nick Fury Misses Out on ‘Avengers: Doomsday,’ ‘Endgame’ and More: ‘How the F— Did I Miss That?’",
-            "og_desc": "Samuel L. Jackson has a bone to pick with Marvel after he was forced to sit out as Nick Fury in recent 'Avengers' movies like 'Doomsday' and 'Endgame'",
-            "og_image": "https://variety.com/wp-content/uploads/2026/12/MCDMARV_WD016.jpg?w=1000&h=563&crop=1",
-            "ok": true
-          },
-          {
-            "title": "Samuel L. Jackson Calls Out Marvel Over Lack of Nick Fury in Avengers Movies: ‘They Know How I Feel About It’",
-            "url": "https://people.com/samuel-l-jackson-calls-out-nick-fury-absence-from-avengers-movies-12393899",
-            "source": "People.com",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXIwcFYfdPCEL08JFTr-FVE9EjUtci9q-WL-uHwbB1MpZuKWVTYfdYRjeKmSc",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "رياضة",
-        "icon": "⚽",
-        "color": "#3ddc97",
-        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
-        "publishable": false,
-        "card": "cards/world-2026-12-19-end-game.png"
       },
       {
         "title": "invincible",
@@ -565,27 +598,17 @@
     "name_en": "Egypt",
     "lang": "ar",
     "flag": "🇪🇬",
-    "generated_at": "2026-12-19T10:01:48.964577+00:00",
+    "generated_at": "2026-12-19T10:31:52.164121+00:00",
     "day": "2026-12-19",
     "trends": [
       {
         "title": "دواجن",
-        "traffic": "2000+",
-        "traffic_num": 2000,
+        "traffic": "5000+",
+        "traffic_num": 5000,
         "published": "Fri, 18 Dec 2026 22:30:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbwAVvOqheOcVkBJwP4jrt8gWOAJ4TC9U8Edq3IWZgbqwZ0RTofoo5VH-tg-M",
-        "image_source": "اليوم السابع",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSVGKNI6N5iTyyUe9OsTzK5rDdhhtb052XPSYASy6fLRqskMhm2-OxVAOFcTM",
+        "image_source": "المصري اليوم",
         "news": [
-          {
-            "title": "كيلو الفراخ بالقليوبية السبت 19 – 12 - 2026.. البيضا بـ68 جنيها للكيلو",
-            "url": "https://www.youm7.com/story/2026/12/19/%D9%83%D9%8A%D9%84%D9%88-%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%AE-%D8%A8%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-19-%E2%80%93-12-2026-%D8%A7%D9%84%D8%A8%D9%8A%D8%B6%D8%A7-%D8%A8%D9%8068/7660455",
-            "source": "اليوم السابع",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbwAVvOqheOcVkBJwP4jrt8gWOAJ4TC9U8Edq3IWZgbqwZ0RTofoo5VH-tg-M",
-            "og_title": "كيلو الفراخ بالقليوبية السبت 19 – 12 - 2026.. البيضا بـ68 جنيها للكيلو - اليوم السابع",
-            "og_desc": "في إطار الخدمات التي يقدمها \"اليوم السابع\" لقرائه على مدار اليوم، ينشر أسعار الدواجن بمحافظة القليوبية، اليوم السبت 19 – 12 - 2026، والتي تختلف وفقا للأسواق المنتشرة على مستوى المحافظة",
-            "og_image": "https://img.youm7.com/xlarge/202610080738173817_420.jpg",
-            "ok": true
-          },
           {
             "title": "سعر كيلو الفراخ البيضاء الآن بعد الارتفاع الكبير.. أسعار الدواجن والبيض اليوم السبت 19-12-2026",
             "url": "https://www.almasryalyoum.com/news/details/4442073",
@@ -594,6 +617,16 @@
             "og_title": "سعر كيلو الفراخ البيضاء الآن بعد الارتفاع الكبير.. أسعار الدواجن والبيض اليوم السبت 19-12-2026 | المصري اليوم",
             "og_desc": "شهدت أسعار الدواجن اليوم السبت 19 ديسمبر 2026 تحركات جديدة داخل الأسواق المصرية، مع تسجيل ارتفاع كبير في أسعار الفراخ اليوم للمستهلك بعدد من المناطق، تراوحت قيمتها بين 3 و5...",
             "og_image": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/19/2177530.webp",
+            "ok": true
+          },
+          {
+            "title": "كيلو الفراخ بالقليوبية السبت 19 – 12 - 2026.. البيضا بـ68 جنيها للكيلو",
+            "url": "https://www.youm7.com/story/2026/12/19/%D9%83%D9%8A%D9%84%D9%88-%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%AE-%D8%A8%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-19-%E2%80%93-12-2026-%D8%A7%D9%84%D8%A8%D9%8A%D8%B6%D8%A7-%D8%A8%D9%8068/7660455",
+            "source": "اليوم السابع",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbwAVvOqheOcVkBJwP4jrt8gWOAJ4TC9U8Edq3IWZgbqwZ0RTofoo5VH-tg-M",
+            "og_title": "كيلو الفراخ بالقليوبية السبت 19 – 12 - 2026.. البيضا بـ68 جنيها للكيلو - اليوم السابع",
+            "og_desc": "في إطار الخدمات التي يقدمها \"اليوم السابع\" لقرائه على مدار اليوم، ينشر أسعار الدواجن بمحافظة القليوبية، اليوم السبت 19 – 12 - 2026، والتي تختلف وفقا للأسواق المنتشرة على مستوى المحافظة",
+            "og_image": "https://img.youm7.com/xlarge/202610080738173817_420.jpg",
             "ok": true
           },
           {
@@ -667,91 +700,98 @@
         "card": "cards/eg-2026-12-19-دواجن.png"
       },
       {
-        "title": "إيران",
-        "traffic": "2000+",
-        "traffic_num": 2000,
-        "published": "Fri, 18 Dec 2026 21:30:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsOSt5gkrDJHjO5X_kMclB0ZUSUhv-zVRkUDoBcEK8TnD5Nehk8E1Jc_7QYbk",
-        "image_source": "سكاي نيوز عربية",
+        "title": "سعر الذهب اليوم عيار 21 بيع",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "published": "Sat, 19 Dec 2026 02:00:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQw0ZieQi4TTvV2XDQgAjAxFSSIhCj7n77LZirQrEiiVjV9NZxDFg8cGLRO6cA",
+        "image_source": "اليوم السابع",
         "news": [
           {
-            "title": "ترامب: نريد استكمال ما بدأناه في إيران",
-            "url": "https://www.skynewsarabia.com/middle-east/1912296-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%86%D8%B1%D9%8A%D8%AF-%D8%A7%D8%B3%D8%AA%D9%83%D9%85%D8%A7%D9%84-%D8%A8%D8%AF%D8%A3%D9%86%D8%A7%D9%87-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
-            "source": "سكاي نيوز عربية",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsOSt5gkrDJHjO5X_kMclB0ZUSUhv-zVRkUDoBcEK8TnD5Nehk8E1Jc_7QYbk",
-            "og_title": "ترامب: نريد استكمال ما بدأناه في إيران",
-            "og_desc": "قال الرئيس الأميركي دونالد ترامب، الجمعة، إن على الكونغرس إقرار مشروع قانون دفاعي يسمح لإدارته بـ\"إنجاز المهمة\" فيما يتعلق بإيران، في تلميح جديد لاحتمال استئناف العمليات العسكرية ضدها.",
-            "og_image": "https://www.skynewsarabia.com/images/v1/2026/12/19/1912295/1200/630/1-1912295.jpg",
-            "ok": true
-          },
-          {
-            "title": "ترامب يتعهد بـ\"إنهاء المهمة\" في إيران ويصف الحصار البحري بالأعظم",
-            "url": "https://www.youm7.com/story/2026/12/19/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AA%D8%B9%D9%87%D8%AF-%D8%A8%D9%80-%D8%A5%D9%86%D9%87%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D9%87%D9%85%D8%A9-%D9%81%D9%8A-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D9%8A%D8%B5%D9%81-%D8%A7%D9%84%D8%AD%D8%B5%D8%A7%D8%B1-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A/7660418",
+            "title": "أسعار الذهب في مصر.. عيار 21 يسجل هذا المستوى مستهل التداولات",
+            "url": "https://www.youm7.com/story/2026/12/19/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%B9%D9%8A%D8%A7%D8%B1-21-%D9%8A%D8%B3%D8%AC%D9%84-%D9%87%D8%B0%D8%A7-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D9%85%D8%B3%D8%AA%D9%87%D9%84/7658049",
             "source": "اليوم السابع",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxSNBa8sok8OL0w0fiAL-pyiJvuFH6pzOz-fpwv14fZONmdfrw-7SybT6kgx0",
-            "og_title": "ترامب يتعهد بـ\"إنهاء المهمة\" في إيران ويصف الحصار البحري بالأعظم - اليوم السابع",
-            "og_desc": "أكد الرئيس الأمريكي دونالد ترامب، في تصريحات أدلى بها من منتجعه في مارالاجو بولاية فلوريدا، عزم إدارته على \"إنهاء المهمة\" في إيران واستكمال ما بدأته الولايات المتحدة هناك.",
-            "og_image": "https://img.youm7.com/xlarge/202612150656565656_37.jpg",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQw0ZieQi4TTvV2XDQgAjAxFSSIhCj7n77LZirQrEiiVjV9NZxDFg8cGLRO6cA",
+            "og_title": "أسعار الذهب في مصر.. عيار 21 يسجل هذا المستوى مستهل التداولات  - اليوم السابع",
+            "og_desc": "استقرت أسعار الذهب في مصر، وسجل عيار 21، الأكثر تداولا في السوق المصري، نحو 5820 جنيها، وسط ترقب لتحركات أسعار الذهب عالميا وسعر صرف الدولار أمام الجنيه",
+            "og_image": "https://img.youm7.com/xlarge/202612130539203920_420.jpg",
             "ok": true
           },
           {
-            "title": "\"لا يريد إيران نووية\".. ترامب يكشف ما دار مع شي خلف الأبواب المغلقة",
-            "url": "https://www.alarabiya.net/arab-and-world/american-elections-2016/2026/12/17/%D9%84%D8%A7-%D9%8A%D8%B1%D9%8A%D8%AF-%D8%A7%D9%8A%D8%B1%D8%A7%D9%86-%D9%86%D9%88%D9%88%D9%8A%D8%A9-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%83%D8%B4%D9%81-%D9%85%D8%A7-%D8%AF%D8%A7%D8%B1-%D9%85%D8%B9-%D8%B4%D9%8A-%D8%AE%D9%84%D9%81-%D8%A7%D9%84%D8%A7%D8%A8%D9%88%D8%A7%D8%A8-%D8%A7%D9%84%D9%85%D8%BA%D9%84%D9%82%D8%A9",
-            "source": "العربية",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTl9rVacxV6as91Mt0H28PEz21PIjA9stKqnFLi6ODrbGU3vn5suAJGAkgtyUM",
+            "title": "سعر الذهب اليوم السبت 19-12-2026 في مصر صباحًا",
+            "url": "https://gate.ahram.org.eg/News/6035743.aspx",
+            "source": "بوابة الأهرام",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBwh1befX6dc9Pd7Cvr_UlBBQmJHkXy2_ElqCNpgFVo3SEWrf6-xnT6MDfDnI",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
             "ok": false,
             "error": "HTTPError"
+          },
+          {
+            "title": "أسعار الذهب ترتفع 15 جنيهًا في مصر مع بداية تعاملات السبت",
+            "url": "https://www.mubasher.info/news/21593684/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%AA%D8%B1%D8%AA%D9%81%D8%B9-15-%D8%AC%D9%86%D9%8A%D9%87%D8%A7-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%85%D8%B9-%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA",
+            "source": "مباشر",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3ETzFRbRfH6Mj2eKjLHUSI6W-qb00JMOEKPTnIGjs6tjbGWEbe1GU8QgVJbY",
+            "og_title": "أسعار الذهب ترتفع 15 جنيهًا في مصر مع بداية تعاملات السبت | مباشر",
+            "og_desc": "ارتفعت أسعار الذهب في مصر اليوم السبت بزيادة قدرها 15 جنيهاً للجرام مقارنة بأسعار الإغلاق السابق. وسجل جرام الذهب عيار 24 حوالي 6645 جنيهاً، بينما بلغ عيار 21…",
+            "og_image": "https://resources-community.mubasher.info/static-resources/news/21593684.png",
+            "ok": true
           }
         ],
-        "category": "دول وأماكن",
-        "icon": "🗺️",
-        "color": "#79c0ff",
-        "reason": "العنوان يطابق: إيران",
-        "publishable": true,
-        "article": {
-          "headline": "ترامب يتعهد باستكمال العمليات ضد إيران وإنهاء المهمة بشكل حاسم",
-          "summary": "أكد الرئيس الأمريكي دونالد ترامب عزمه إنهاء الملف الإيراني، مطالباً الكونغرس بإقرار قانون دفاعي جديد يمنح إدارته صلاحيات إضافية.",
-          "body": "وصف الرئيس الأمريكي دونالد ترامب إيران بأنها دولة فاشلة لا تملك جيشاً ولا أموالاً، متوقعاً ألا تمتلك نفطاً بعد أسبوعين من الآن، وذلك في مستهل لقائه مع الرئيس الكوري الجنوبي لي جاي ميونغ في فلوريدا. وأشاد ترامب بالحصار البحري الذي يفرضه جيشه على الموانئ الإيرانية، معتبراً إياه الأعظم والأنجح في التاريخ.\n\nتكتسب هذه التصريحات أهمية بالغة كونها تأتي في ظل جمود العمليات العسكرية الكبيرة منذ أشهر، ومساعي طهران لعرقلة الملاحة في مضيق هرمز، إلى جانب العقوبات الاقتصادية المشددة. ويرقب المهتمون بالسياسة الدولية الخطوات المقبلة، خاصة مع التضارب المرتقب بين طموحات ترامب وأجندة الكونغرس الجديد.\n\nبحسب سكاي نيوز عربية، طالب ترامب الكونغرس بإقرار مشروع قانون دفاعي يتيح له إنجاز المهمة، في تلميح جديد لاستئناف العمليات العسكرية ضد إيران التي بدأت منذ فبراير الماضي. ومن جانبه، أوضح اليوم السابع أن ترامب أكد أن التشريع المرتقب سيمنح إدارته الصلاحيات اللازمة للتحرك بشكل حاسم تجاه طهران.\n\nفي المقابل، يضع الحزب الديمقراطي وقف حرب إيران على رأس أولوياته، حيث كشف حكيم جيفريز، المرشح لرئاسة مجلس النواب، عن أجندة المائة ساعة الأولى من عمل الكونغرس الجديد التي تركز على إنهاء هذه الحرب. ومن المقرر أن يبدأ الكونغرس أعماله في 3 يناير المقبل، وهو التاريخ الذي سيشهد بدء المواجهة التشريعية حول الملف الإيراني وتوجهات الإدارة الأمريكية في هذا الشأن.",
-          "facts": [
-            {
-              "label": "موعد بدء أعمال الكونغرس",
-              "value": "3 يناير المقبل"
-            },
-            {
-              "label": "أبرز أهداف الديمقراطيين في الكونغرس",
-              "value": "إنهاء حرب إيران"
-            }
-          ],
-          "tags": [
-            "إيران",
-            "ترامب",
-            "الولايات المتحدة",
-            "الكونغرس",
-            "مضيق هرمز",
-            "أخبار دولية"
-          ],
-          "_v": 4,
-          "_by": "gemini",
-          "written_at": "2026-12-19T09:02:14.638289+00:00",
-          "photo": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Vecteezy_stack-of-newspaper_1961329.jpg/1280px-Vecteezy_stack-of-newspaper_1961329.jpg",
-            "width": 1280,
-            "height": 853,
-            "artist": "Bernerlover",
-            "license": "CC BY 4.0",
-            "license_url": "https://creativecommons.org/licenses/by/4.0",
-            "file_page": "https://commons.wikimedia.org/wiki/File:Vecteezy_stack-of-newspaper_1961329.jpg",
-            "stock": true,
-            "topic": null
+        "category": "اقتصاد",
+        "icon": "💰",
+        "color": "#f5c542",
+        "reason": "حجم بحث أقل من 2000",
+        "publishable": false,
+        "card": "cards/eg-2026-12-19-سعر-الذهب-اليوم-عيار-21-بيع.png"
+      },
+      {
+        "title": "سبيكة",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "published": "Fri, 18 Dec 2026 22:50:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRS6GhA-Irmv9t6f766HEv2wdBjiKFc2R2RC6A1EE4-Jp_rRSoCwmi2ZQJALmI",
+        "image_source": "المصري اليوم",
+        "news": [
+          {
+            "title": "سعر سبيكة الذهب اليوم السبت في محلات الصاغة.. تحديث جديد بعد تراجع الأسعار",
+            "url": "https://www.almasryalyoum.com/news/details/4442047",
+            "source": "المصري اليوم",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRS6GhA-Irmv9t6f766HEv2wdBjiKFc2R2RC6A1EE4-Jp_rRSoCwmi2ZQJALmI",
+            "og_title": "سعر سبيكة الذهب اليوم السبت في محلات الصاغة.. تحديث جديد بعد تراجع الأسعار | المصري اليوم",
+            "og_desc": "استقرت أسعار سبائك الذهب في مصر خلال تعاملات صباح اليوم السبت 19 ديسمبر 2026، داخل محلات الصاغة والأسواق المحلية، بالتزامن مع استقرار سعر الذهب بمختلف الأعيرة، ليسجل جرام الذهب...",
+            "og_image": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/19/2177497.webp",
+            "ok": true
           },
-          "photo_v": 8,
-          "_had_data": false,
-          "_localized": false
-        },
-        "card": "cards/eg-2026-12-19-إيران.png"
+          {
+            "title": "أسعار سبائك BTC في مصر اليوم الاثنين 14-12-2026 بعد تراجع أسعار الذهب",
+            "url": "https://www.elwatannews.com/news/details/8416709",
+            "source": "الوطن",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVup0YzOeiBqrmsSmJnZCLtvP0Kx5lmp3YwzwZNw7dId-e8CDVk1VRSKlfvyY",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "سعر سبيكة الذهب في مصر اليوم الثلاثاء.. ترقب عودة المكاسب",
+            "url": "https://www.almashhad.com/article/174515324408726-economy/666453502350706-%D8%B3%D8%B9%D8%B1-%D8%B3%D8%A8%D9%8A%D9%83%D8%A9-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1-%D8%AA%D8%B1%D9%82%D8%A8-%D8%B9%D9%88%D8%AF%D8%A9-%D8%A7%D9%84%D9%85%D9%83%D8%A7%D8%B3%D8%A8/",
+            "source": "قناة ومنصة المشهد - أخبار العالم اليوم",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcOBppDdf6avAyZS7nUm6DufgwE3DD0WcB-xE-RscIXD3pU4z3u8BRovhLFLg",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false
+          }
+        ],
+        "category": "شخصية",
+        "icon": "👤",
+        "color": "#ffd166",
+        "reason": "شخصية بأقل من مصدرين",
+        "publishable": false,
+        "card": "cards/eg-2026-12-19-سبيكة.png"
       },
       {
         "title": "ماركو روبيو",
@@ -867,30 +907,31 @@
             "error": "HTTPError"
           },
           {
-            "title": "الجريدة الرسمية تنشر قرار بالسماح لـ63 مصريًا بالتجنس بجنسيات أجنبية",
-            "url": "https://www.youm7.com/story/2026/12/17/%D8%A7%D9%84%D8%AC%D8%B1%D9%8A%D8%AF%D8%A9-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9-%D8%AA%D9%86%D8%B4%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1-%D8%A8%D8%A7%D9%84%D8%B3%D9%85%D8%A7%D8%AD-%D9%84%D9%8063-%D9%85%D8%B5%D8%B1%D9%8A%D9%8B%D8%A7-%D8%A8%D8%A7%D9%84%D8%AA%D8%AC%D9%86%D8%B3-%D8%A8%D8%AC%D9%86%D8%B3%D9%8A%D8%A7%D8%AA-%D8%A3%D8%AC%D9%86%D8%A8%D9%8A%D8%A9/7658530",
+            "title": "ضبط أكثر من 99 ألف مخالفة مرورية وحالات تعاط للمخدرات خلال 24 ساعة",
+            "url": "https://www.youm7.com/story/2026/12/18/%D8%B6%D8%A8%D8%B7-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-99-%D8%A3%D9%84%D9%81-%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%A9-%D9%85%D8%B1%D9%88%D8%B1%D9%8A%D8%A9-%D9%88%D8%AD%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D8%B9%D8%A7%D8%B7-%D9%84%D9%84%D9%85%D8%AE%D8%AF%D8%B1%D8%A7%D8%AA/7659932",
             "source": "اليوم السابع",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQyWCiv-WtKB_YOL4D3c0AITkeBBPVwH5dgaKPwm53nb8wvm2HEtkjkQXaFcg",
-            "og_title": "الجريدة الرسمية تنشر قرار بالسماح لـ63 مصريًا بالتجنس بجنسيات أجنبية - اليوم السابع",
-            "og_desc": "نشرت الجريدة الرسمية قرار وزارة الداخلية بالإذن لـ63 مواطنًا مصريًا بالتجنس بجنسيات أجنبية مع الاحتفاظ بالجنسية المصرية، ورد الجنسية المصرية لـ21 آخرين.",
-            "og_image": "https://img.youm7.com/xlarge/202305291054125412.jpg",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0iTi0BSjbwvsL73z1qP8Zo29MnhVW6ABfPD9H6PJLEnw78koowVH9OyXK4f0",
+            "og_title": "ضبط أكثر من 99 ألف مخالفة مرورية وحالات تعاط للمخدرات خلال 24 ساعة - اليوم السابع",
+            "og_desc": "واصلت وزارة الداخلية حملاتها المرورية بكافة الطرق والمحاور على مستوى الجمهورية، وتمكنت خلال 24 ساعة من ضبط (99391) مخالفة مرورية متنوعة.",
+            "og_image": "https://img.youm7.com/xlarge/201703180217501750.jpg",
             "ok": true
           },
           {
-            "title": "الجريدة الرسمية تنشر أسماء 84 مواطنًا في قرارات التجنس ورد الجنسية المصرية",
-            "url": "https://www.masrawy.com/news/news_cases/details/2026/12/17/3095324/%D8%A7%D9%84%D8%AC%D8%B1%D9%8A%D8%AF%D8%A9-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9-%D8%AA%D9%86%D8%B4%D8%B1-%D8%A3%D8%B3%D9%85%D8%A7%D8%A1-84-%D9%85%D9%88%D8%A7%D8%B7%D9%86-%D8%A7-%D9%81%D9%8A-%D9%82%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%AC%D9%86%D8%B3-%D9%88%D8%B1%D8%AF-%D8%A7%D9%84%D8%AC%D9%86%D8%B3%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9",
-            "source": "Masrawy",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyQ5BsyEsN0XRPROSTHbyJW4ZAFK4gevJ5ngROAOoKKkCh8zyQCeEfgR8NJw0",
-            "og_title": "الداخلية تسمح لـ63 مصريًا بحمل جنسيات أجنبية وترد الجنسية لـ21 آخرين | مصراوي",
-            "og_desc": "أصدرت وزارة الداخلية 4 قرارات بالإذن لـ63 مواطن ا بالتجنس بجنسيات أجنبية مع الاحتفاظ بالمصرية ورد الجنسية لـ21 شخص ا آخرين | مصراوي",
-            "og_image": "https://media.gemini.media/img/large/2026/11/11/2026_11_11_8_57_19_199.webp",
-            "ok": true
+            "title": "ضبط 3317 مخالفة مرورية على الطريقين الدائري والإقليمي خلال 24 ساعة",
+            "url": "https://gate.ahram.org.eg/News/6035012.aspx",
+            "source": "بوابة الأهرام",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgcCaWcXS9qdAoX5wKOojPT016LkYR8ZeHYuyVbJQZvfyb-N1nXRXxApaQjLk",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
           }
         ],
-        "category": "سياسة",
-        "icon": "🏛️",
-        "color": "#ff5c7c",
-        "reason": "حجم بحث أقل من 2000",
+        "category": "حوادث وقضايا",
+        "icon": "⛔",
+        "color": "#ff6b6b",
+        "reason": "ورد لفظ حسّاس: مخدرات",
         "publishable": false,
         "card": "cards/eg-2026-12-19-وزارة-الداخلية.png"
       },
@@ -941,28 +982,75 @@
         "card": "cards/eg-2026-12-19-مواعيد-صرف-مرتبات-شهر-ديسمبر-2026.png"
       },
       {
-        "title": "سبيكة",
-        "traffic": "200+",
-        "traffic_num": 200,
-        "published": "Fri, 18 Dec 2026 22:50:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRS6GhA-Irmv9t6f766HEv2wdBjiKFc2R2RC6A1EE4-Jp_rRSoCwmi2ZQJALmI",
-        "image_source": "المصري اليوم",
+        "title": "شهادات البنك الأهلي المصري",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "published": "Sat, 19 Dec 2026 01:10:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnEWnzMI3bF6EW33gxdV1_yG2fmNSMo5M-HcoQ4s1uR1MqSkF5Z4u18pup2Ac",
+        "image_source": "اليوم السابع",
         "news": [
           {
-            "title": "سعر سبيكة الذهب اليوم السبت في محلات الصاغة.. تحديث جديد بعد تراجع الأسعار",
-            "url": "https://www.almasryalyoum.com/news/details/4442047",
-            "source": "المصري اليوم",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRS6GhA-Irmv9t6f766HEv2wdBjiKFc2R2RC6A1EE4-Jp_rRSoCwmi2ZQJALmI",
-            "og_title": "سعر سبيكة الذهب اليوم السبت في محلات الصاغة.. تحديث جديد بعد تراجع الأسعار | المصري اليوم",
-            "og_desc": "استقرت أسعار سبائك الذهب في مصر خلال تعاملات صباح اليوم السبت 19 ديسمبر 2026، داخل محلات الصاغة والأسواق المحلية، بالتزامن مع استقرار سعر الذهب بمختلف الأعيرة، ليسجل جرام الذهب...",
-            "og_image": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/19/2177497.webp",
+            "title": "لو معاك ألف جنيه.. تعرف على شهادات CIB الجديدة والعائد ودورية الصرف",
+            "url": "https://www.youm7.com/story/2026/12/18/%D9%84%D9%88-%D9%85%D8%B9%D8%A7%D9%83-%D8%A3%D9%84%D9%81-%D8%AC%D9%86%D9%8A%D9%87-%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%B4%D9%87%D8%A7%D8%AF%D8%A7%D8%AA-CIB-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D8%A6%D8%AF/7660181",
+            "source": "اليوم السابع",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnEWnzMI3bF6EW33gxdV1_yG2fmNSMo5M-HcoQ4s1uR1MqSkF5Z4u18pup2Ac",
+            "og_title": "لو معاك ألف جنيه.. تعرف على شهادات CIB الجديدة والعائد ودورية الصرف - اليوم السابع",
+            "og_desc": "بعد قرار البنك المركزي المصري تثبيت أسعار الفائدة الأساسية، أعلن البنك التجاري الدولي – مصر CIB عن مجموعة من شهادات الادخار لمدة 3 سنوات، بعوائد ثابتة ومتغيرة..",
+            "og_image": "https://img.youm7.com/xlarge/202611240138443844_325.jpg",
             "ok": true
           },
           {
-            "title": "أسعار سبائك BTC في مصر اليوم الاثنين 14-12-2026 بعد تراجع أسعار الذهب",
-            "url": "https://www.elwatannews.com/news/details/8416709",
-            "source": "الوطن",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVup0YzOeiBqrmsSmJnZCLtvP0Kx5lmp3YwzwZNw7dId-e8CDVk1VRSKlfvyY",
+            "title": "هتقبض كام من 100 ألف جنيه؟.. أرباح شهادات البنك الأهلي بعد تثبيت الفائدة",
+            "url": "https://www.almasryalyoum.com/news/details/4441933",
+            "source": "المصري اليوم",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTpmaA1kUj9_S_vQCSQznp0aEQ8Ku4S_VvuuTDGO2jY4a44Owb7K6c08W5AMA",
+            "og_title": "هتقبض كام من 100 ألف جنيه؟.. أرباح شهادات البنك الأهلي بعد تثبيت الفائدة | المصري اليوم",
+            "og_desc": "أبقى البنك المركزي المصري أسعار الفائدة الأساسية دون تغيير خلال اجتماع لجنة السياسة النقدية، أمس الخميس 17 ديسمبر 2026، لتظل عند 20% للإيداع و21% للإقراض و20.5% للعملية الرئيسية، كما...",
+            "og_image": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/18/2177248.webp",
+            "ok": true
+          },
+          {
+            "title": "بنك القاهرة يطرح شهادتي «بريمو» الثلاثية بعائد 20.50% سنويًا يُصرف شهريًا.. و20.25% سنويا يصرف يوميا",
+            "url": "https://gate.ahram.org.eg/News/6035279.aspx",
+            "source": "بوابة الأهرام",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZoUIf5J3vIjwBBKWO5FqBybYSYPFkwmLW690CUOlmDNvzZqC6YU2KKYiET60",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          }
+        ],
+        "category": "اقتصاد",
+        "icon": "💰",
+        "color": "#f5c542",
+        "reason": "حجم بحث أقل من 2000",
+        "publishable": false,
+        "card": "cards/eg-2026-12-19-شهادات-البنك-الأهلي-المصري.png"
+      },
+      {
+        "title": "luigi mangione",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "published": "Sat, 19 Dec 2026 00:40:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSHMKv0avZia0pQEKoggIndCBoOOgC9n3d59wzY5eDBKPXl3jHuSLVLeHYaks",
+        "image_source": "il Nord Est",
+        "news": [
+          {
+            "title": "Luigi Mangione chiede scusa in aula, 'mi dispiace'",
+            "url": "https://www.ilnordest.it/italia-ed-esteri/luigi-mangione-chiede-scusa-in-aula-mi-dispiace-wszn9dx0",
+            "source": "il Nord Est",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSHMKv0avZia0pQEKoggIndCBoOOgC9n3d59wzY5eDBKPXl3jHuSLVLeHYaks",
+            "og_title": "Luigi Mangione chiede scusa in aula, 'mi dispiace'",
+            "og_desc": "'Il mio un gesto debole, sbagliato dire che io sono un eroe e Thompson il cattivo'",
+            "og_image": "https://images.ilnordest.it/view/acePublic/alias/contentid/1vuwnj9eni60pyg2kgq/0/usa-luigi-mangione-sentcning.webp?f=16%3A9&w=840",
+            "ok": true
+          },
+          {
+            "title": "Ampliamento | Luigi Mangione riceve una condanna di 35 anni e quattro mesi per aver ucciso il CEO di UnitedHealthCare",
+            "url": "https://www.democrata.es/it/internazionale/ampliamento-luigi-mangione-riceve-una-condanna-di-35-anni-e-quattro-mesi-per-aver-ucciso-il-ceo-di-unitedhealthcare/",
+            "source": "Demócrata",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxITh-We_rnnoiuczWTF_IftQ8phSbO7zDp5C-ejuRs9dK8jll9NJ1yIwEAQo",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
@@ -970,22 +1058,22 @@
             "error": "HTTPError"
           },
           {
-            "title": "سعر سبيكة الذهب في مصر اليوم الثلاثاء.. ترقب عودة المكاسب",
-            "url": "https://www.almashhad.com/article/174515324408726-economy/666453502350706-%D8%B3%D8%B9%D8%B1-%D8%B3%D8%A8%D9%8A%D9%83%D8%A9-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1-%D8%AA%D8%B1%D9%82%D8%A8-%D8%B9%D9%88%D8%AF%D8%A9-%D8%A7%D9%84%D9%85%D9%83%D8%A7%D8%B3%D8%A8/",
-            "source": "قناة ومنصة المشهد - أخبار العالم اليوم",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcOBppDdf6avAyZS7nUm6DufgwE3DD0WcB-xE-RscIXD3pU4z3u8BRovhLFLg",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false
+            "title": "Mangione, 35 anni e 5 mesi per stalking: a febbraio il processo",
+            "url": "https://www.ilpoliticoweb.it/mangione-condanna-35-anni-processo-statale-febbraio/",
+            "source": "Il Politico Web",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdzuETvuHf2dTIScBRxHrGCi7Jn3wZn--_ry5lcn52HNvsiHd4gLsInc7CpXc",
+            "og_title": "Mangione, 35 anni e 5 mesi per stalking: a febbraio il processo",
+            "og_desc": "Luigi Mangione condannato a 35 anni e 5 mesi dalla giudice federale Garnett: più dei 25 chiesti dalla difesa, non l'ergastolo. A febbraio il processo statale.",
+            "og_image": "https://www.ilpoliticoweb.it/wp-content/uploads/2026/12/29792-og.jpg",
+            "ok": true
           }
         ],
-        "category": "شخصية",
-        "icon": "👤",
-        "color": "#ffd166",
-        "reason": "شخصية بأقل من مصدرين",
+        "category": "عام",
+        "icon": "🌐",
+        "color": "#9aa4b2",
+        "reason": "حجم بحث أقل من 2000",
         "publishable": false,
-        "card": "cards/eg-2026-12-19-سبيكة.png"
+        "card": "cards/eg-2026-12-19-luigi-mangione.png"
       },
       {
         "title": "somaliland",
@@ -1033,98 +1121,6 @@
         "reason": "حجم بحث أقل من 2000",
         "publishable": false,
         "card": "cards/eg-2026-12-19-somaliland.png"
-      },
-      {
-        "title": "10",
-        "traffic": "100+",
-        "traffic_num": 100,
-        "published": "Fri, 18 Dec 2026 21:30:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSf_DfmMKwzIYGKNvv8EPOwrhRsOMHiKSumU_db4UDnV5UxgLn0efCM_joFthE",
-        "image_source": "ESPN",
-        "news": [
-          {
-            "title": "2027 NFL offseason: 10 players who could be surprise cuts, trade candidates",
-            "url": "https://www.espn.com/nfl/story/_/id/50809766/2027-offseason-surprise-cuts-trades-cap-move-graziano",
-            "source": "ESPN",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSf_DfmMKwzIYGKNvv8EPOwrhRsOMHiKSumU_db4UDnV5UxgLn0efCM_joFthE",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false
-          },
-          {
-            "title": "Early NFL free agency rankings: The top 50 players who will be available in 2027",
-            "url": "https://fansided.com/nfl/early-nfl-free-agency-rankings-the-top-50-players-who-will-be-available-in-2027",
-            "source": "FanSided",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScOM40z7JxywtAwbzamAcGwm7BvEc5Ig5h8MP8uTHI01tu1ZQD6Gz2qUwpJq8",
-            "og_title": "Early NFL free agency rankings: The top 50 players who will be available in 2027",
-            "og_desc": "We’re three quarters of the way through the 2026 season, and we’re going to start seeing teams drop from playoff contention like flies. That means for some of u",
-            "og_image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_90,w_4531,h_2548/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/GettyImages/mmsport/229/01m9xsxbzs15hdntej4p.jpg",
-            "ok": true
-          },
-          {
-            "title": "NFL Teams Could Move on From These 6 Veterans During the 2027 Offseason",
-            "url": "https://www.newsbreak.com/essentially-sports-363861119/5076809159000-nfl-teams-could-move-on-from-these-6-veterans-during-the-2027-offseason",
-            "source": "NewsBreak: Local News & Alerts",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSo3EhT9_G-SKyJIbyKfXyG8rzxV0FNIs7NCmqU-lHgOlAgF1mWTn6bWoChbK8",
-            "og_title": "NFL Teams Could Move on From These 6 Veterans During the 2027 Offseason - NewsBreak",
-            "og_desc": "The NFL offseason is always full of surprises. Some teams will go all-in and add pieces to make a championship run. Others are looking ahead to a full rebu",
-            "og_image": "https://img.particlenews.com/img/id/1MGfK7_1ICVVbN500",
-            "ok": true
-          }
-        ],
-        "category": "شخصية",
-        "icon": "👤",
-        "color": "#ffd166",
-        "reason": "شخصية لا يرد اسمها في مصدرين",
-        "publishable": false,
-        "card": "cards/eg-2026-12-19-10.png"
-      },
-      {
-        "title": "سباحة",
-        "traffic": "100+",
-        "traffic_num": 100,
-        "published": "Fri, 18 Dec 2026 21:20:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLEEAV8z-VGIcQjK38cpEQtX-2CVxhp_2LvP-XWUYQiYbW8aHzEbeZl1XSLgI",
-        "image_source": "بوابة الشروق",
-        "news": [
-          {
-            "title": "رئيسة المجلس القومي للمرأة تنعى السباحة العالمية نجوى غراب",
-            "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=18122026&id=fc13f5f4-5a22-4924-b3fb-719bcf0857c1",
-            "source": "بوابة الشروق",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLEEAV8z-VGIcQjK38cpEQtX-2CVxhp_2LvP-XWUYQiYbW8aHzEbeZl1XSLgI",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "https://www.shorouknews.com/uploadedimages/Other/original/724843194497202612180247534753.jpg",
-            "ok": false
-          },
-          {
-            "title": "صاحبة الـ11 ميدالية عالمية.. وفاة السباحة المصرية نجوى غراب",
-            "url": "https://www.masrawy.com/sports/sports-others/details/2026/12/18/3096025/%D8%B5%D8%A7%D8%AD%D8%A8%D8%A9-%D8%A7%D9%84%D9%8011-%D9%85%D9%8A%D8%AF%D8%A7%D9%84%D9%8A%D8%A9-%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-%D9%88%D9%81%D8%A7%D8%A9-%D8%A7%D9%84%D8%B3%D8%A8%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D9%86%D8%AC%D9%88%D9%89-%D8%BA%D8%B1%D8%A7%D8%A8",
-            "source": "Masrawy",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKR9EY_DaigloT7wZ7FpFymmxvCxfqNgR4ieyzKJTWmbm9eDjEUuf5ax_gyKI",
-            "og_title": "وفاة السباحة المصرية نجوى غراب | مصراوي",
-            "og_desc": "توفيت السباحة المصرية نجوى غراب لاعبة نادي هليوبوليس بعد مسيرة رياضية حافلة بالإنجازات والبطولات نجحت خلالها في حصد 11 ميدالية عالمية | مصراوي",
-            "og_image": "https://media.gemini.media/img/large/2026/12/18/2026_12_18_20_44_6_444.webp",
-            "ok": true
-          },
-          {
-            "title": "القومي للمرأة ينعى السباحة العالمية نجوى غراب: نموذج ملهم للمرأة المصرية في العزيمة والإنجاز",
-            "url": "https://elghad.news/316868/",
-            "source": "بوابة الغد",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5U81zHSyJaalQ_NjmYwCxDRUF1NVMnFGxUXW7rYv1fmEiwUfLe_dYmE9VY88",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false
-          }
-        ],
-        "category": "حوادث وقضايا",
-        "icon": "⛔",
-        "color": "#ff6b6b",
-        "reason": "ورد لفظ حسّاس: وفاة",
-        "publishable": false,
-        "card": "cards/eg-2026-12-19-سباحة.png"
       }
     ]
   },
@@ -1134,159 +1130,13 @@
     "name_en": "Saudi Arabia",
     "lang": "ar",
     "flag": "🇸🇦",
-    "generated_at": "2026-12-19T10:01:53.555296+00:00",
+    "generated_at": "2026-12-19T10:31:54.804865+00:00",
     "day": "2026-12-19",
     "trends": [
       {
-        "title": "sri lanka vs india",
-        "traffic": "+30000",
-        "traffic_num": 30000,
-        "published": "Sat, 19 Dec 2026 00:00:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgHKZRBsq60ArIGgthmOedrEFyysCKjM1ACmlSRGCDQQQ66LbPeU35LXXihrA",
-        "image_source": "Cricinfo",
-        "news": [
-          {
-            "title": "Ind vs SL 3rd ODI LIVE - Which way will the series go?",
-            "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-odi-1529237/live-match-blog",
-            "source": "Cricinfo",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgHKZRBsq60ArIGgthmOedrEFyysCKjM1ACmlSRGCDQQQ66LbPeU35LXXihrA",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "India Bowl First as Sri Lanka Make Strong Start in Ahmedabad",
-            "url": "https://cwibc.co.id/en/india-sri-lanka-third-odi",
-            "source": "cwibc.co.id",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCfbTJNTQnHviIvHrv3DBukMgB6RFBS1GWyQ1KOrD0bfrno6DW-zCFUU6MeYc",
-            "og_title": "India Bowl First as Sri Lanka Make Strong Start in Ahmedabad",
-            "og_desc": "Sri Lanka made an aggressive start against India in the third ODI in Ahmedabad after Shubman Gill won the toss and elected to bowl first.",
-            "og_image": "https://cdn.cwibc.co.id/media/images/2026/12/ZoDPuJAsda.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
-            "ok": true
-          },
-          {
-            "title": "India Sri Lanka Cricket",
-            "url": "https://www.dailyrecordnews.com/ap_news/sports/india-sri-lanka-cricket/image_ce2a01e3-8835-5b8b-99b4-50e34ee99022.html",
-            "source": "dailyrecordnews.com",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRh8Z89HujGLiL1y3e3ujjaY1_OU6fqUEmWVupRNHKdQRe11Nv7hurGyR0cXO0",
-            "og_title": "India Sri Lanka Cricket",
-            "og_desc": "Sri Lanka's Pathum Nissanka plays a shot during the third one-day international cricket match between India and Sri Lanka in Ahmedabad, India, Saturday, Dec. 19, 2026. (AP Photo/Ajit Solanki)",
-            "og_image": "https://bloximages.chicago2.vip.townnews.com/dailyrecordnews.com/content/tncms/assets/v3/editorial/c/e2/ce2a01e3-8835-5b8b-99b4-50e34ee99022/6b26459c27d56.image.jpg?crop=1763%2C926%2C0%2C124&resize=1200%2C630&order=crop%2Cresize",
-            "ok": true
-          },
-          {
-            "title": "Rohit's 179 takes India to series-levelling win despite late Wellalage fight",
-            "url": "https://www.cricbuzz.com/cricket-news/141322/rohits-179-takes-india-to-series-levelling-win-despite-late-wellalage-fight-cricbuzzcom",
-            "source": "Cricbuzz",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTj0ZCwwXR-RX59dl3eG5tK69ThfC19OcYm52zZ9T_0-2K2aQT_VoYiK5H-dyc",
-            "og_title": "Rohit's 179 takes India to series-levelling win despite late Wellalage fight",
-            "og_desc": "After Rohit's marathon knock, Siraj took three, but Wellalage pushed India with a valiant 94 from No.8",
-            "og_image": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1149352/rohits-179-set-the-tone-for-indias-win.jpg",
-            "ok": true
-          },
-          {
-            "title": "Rohit Sharma, unshackled",
-            "url": "https://www.cricinfo.com/story/ind-vs-sl-2nd-odi-the-six-hitting-powerplay-controlling-rohit-sharma-was-on-show-at-the-chinnaswamy-1567402",
-            "source": "Cricinfo",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7DVlrh-mBN81BmfW8deAEdKHtj209y7hRFzUUG0JKhf76qjDxWb1273-5Guk",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "Men's Cricket: India beat Sri Lanka by 96 runs in second ODI in Bengaluru",
-            "url": "https://firstdespatch.com/fdn/mens-cricket-india-beat-sri-lanka-by-96-runs-in-second-odi-in-bengaluru-31149.html",
-            "source": "First Despatch",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSe6zOsdcgUJ_kkYXLiTUAlYmf4kLVAVdY8QwY_OXA4kAoCCCdKzvra6WRL08",
-            "og_title": "Men's Cricket: India beat Sri Lanka by 96 runs in second ODI in Bengaluru",
-            "og_desc": "In Men’s Cricket, India defeated Sri Lanka by 96 runs in their second One-Day International (ODI) of the three-match series at the M. Chinnaswamy Stadium in Ben...",
-            "og_image": "https://firstdespatch.com/Media/NewsImages/31149.jpg",
-            "ok": true
-          }
-        ],
-        "category": "رياضة",
-        "icon": "⚽",
-        "color": "#3ddc97",
-        "reason": "كريكيت — بحث الجالية بالإنجليزي، لا يُكتب بالعربي",
-        "publishable": false,
-        "card": "cards/sa-2026-12-19-sri-lanka-vs-india.png"
-      },
-      {
-        "title": "cricket",
-        "traffic": "+2200",
-        "traffic_num": 2200,
-        "published": "Sat, 19 Dec 2026 00:00:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmPpQVFDwgOqqs_yRkGI5ZpyUaYRhmGyH-RZTCzCq2U9LTUdMbfjZSKLgOp_A",
-        "image_source": "Cricinfo",
-        "news": [
-          {
-            "title": "Travis Head adds fresh chapter to his love story with Adelaide Oval",
-            "url": "https://www.cricinfo.com/story/aus-vs-nz-2nd-test-wtc-new-chapter-added-to-travis-head-s-adelaide-oval-love-story-1567639",
-            "source": "Cricinfo",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmPpQVFDwgOqqs_yRkGI5ZpyUaYRhmGyH-RZTCzCq2U9LTUdMbfjZSKLgOp_A",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "Black Caps take slender lead as Australian lower order fights back in Adelaide",
-            "url": "https://www.nzherald.co.nz/sport/cricket/black-caps/black-caps-v-australia-new-zealand-take-slender-first-innings-lead-as-hosts-lower-order-fights-back-in-adelaide/6OF3YJUT6RGRJIQGGUXW4FSVME/",
-            "source": "NZ Herald",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSoDo9jEiaul7uqbWrXran3IQ8ZaeFDeAsJw2Uo1bLfHn7jOpWqbKSAqsa9ZeU",
-            "og_title": "Black Caps take slender lead as Australian lower order fights back in Adelaide",
-            "og_desc": "A five-wicket haul from Nathan Smith saw NZ finish day three with their noses in front.",
-            "og_image": "https://www.nzherald.co.nz/resizer/v2/NJ5RC6LRTND5XCBPR4DJFWLBLA.jpg?auth=5bd88a5d998c754d42091c3debed6264d3a62f337fdb28ae0d3ad09171281894&width=1200&height=675&quality=70&focal=668%2C199&smart=false",
-            "ok": true
-          },
-          {
-            "title": "GONE FOR 99: Inglis falls short of brilliant hundred",
-            "url": "https://www.ntnews.com.au/sport/gone-for-99-inglis-falls-short-of-brilliant-hundred/video/f852b7d77625baef9773207acce652eb",
-            "source": "NT News",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToxbYLFfo2-nDf2KJSUyMvTmY3rDeMHaQC-dwlNi63RAYqY4UUeBrJZ7dJrbI",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "THAI 101/3 (14) vs PHI 121/7 (Austin Lazarus 16(16) Chaloemwong Chatphaisan 3(4)) | Thailand vs Philippines, 2nd Match, Thailand T20I Tri-Series, 2026 Live Cricket Stream, live scores, ball-by-ball commentary, highlights, videos, news, and more in USA &",
-            "url": "https://www.cricbuzz.com/live-cricket-scores/185798/thai-vs-phi-2nd-match-thailand-t20i-tri-series-2026",
-            "source": "Cricbuzz",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZLlTIvn3FU24BThHf5OBKdkm715p-sj4W1hIjFAdNtgHaQ21hVYPRP9OVB-s",
-            "og_title": "THAI 122/5 (17.3) vs PHI\n                121/7 (Phanuphong Thongsa 6(4) Austin Lazarus 27(23)) | Thailand vs Philippines, 2nd Match, Thailand T20I Tri-Series, 2026 Live Cricket Stream, live scores, ball-by-ball commentary, highlights, videos, news, and more in USA & Canada | Cricbuzz",
-            "og_desc": "Follow THAI 122/5 (17.3) vs PHI\n                121/7 (Phanuphong Thongsa 6(4) Austin Lazarus 27(23)) | Thailand vs Philippines, 2nd Match, Thailand T20I Tri-Series, 2026 live with live scores, ball-by-ball commentary, highlights, videos, news, and more on Cricbuzz in USA & Canada.",
-            "og_image": "https://static.cricbuzz.com/a/img/v1/i1/c860589/willow.jpg?d=high&p=det",
-            "ok": true
-          },
-          {
-            "title": "Latest News, Breaking News Today - Entertainment, Cricket, Business, Politics",
-            "url": "https://www.indiatoday.in/live-score/cricket/singapore-philippines-live-cricket-scorecard-276954",
-            "source": "India Today",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZ2TVozts-0Ge02psZu9KvOdbuRDoT_S71yLsaCwVyMgieFDWc0C1mYOAcuw4",
-            "og_title": "Singapore vs Philippines Live Scorecard: Live Cricket Score SIN vs PHI, Match 3, Singapore and Philippines tour of Thailand, 2026 - India Today",
-            "og_desc": "Singapore vs Philippines live cricket scorecard (SIN vs PHI): Get Singapore vs Philippines live score with ball-by-ball updates full scorecard, key stats and match highlights from Match 3 of the T20I Tri-Series in Thailand 2026 at Terdthai Cricket Ground, Bangkok on IndiaToday.in.",
-            "og_image": "https://akm-img-a-in.tosshub.com/sites/live-score/resources-live/images/cricket-default3.png",
-            "ok": true
-          }
-        ],
-        "category": "عام",
-        "icon": "🌐",
-        "color": "#9aa4b2",
-        "reason": "كريكيت — بحث الجالية بالإنجليزي، لا يُكتب بالعربي",
-        "publishable": false,
-        "card": "cards/sa-2026-12-19-cricket.png"
-      },
-      {
         "title": "kusal mendis",
-        "traffic": "200+",
-        "traffic_num": 200,
+        "traffic": "500+",
+        "traffic_num": 500,
         "published": "Sat, 19 Dec 2026 01:30:00 -0800",
         "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnAAYmfMqOBqNpaIgnp-1dZZoe2sTmIiBE_cRJyFkdWiSMgbDySDViaFd3mOg",
         "image_source": "Mid-Day",
@@ -1312,13 +1162,13 @@
             "ok": true
           },
           {
-            "title": "Sri Lanka close to settling World Cup squad: Kirsten",
-            "url": "https://www.ahmedabadmirror.com/sri-lanka-close-to-settling-world-cup-squad-kirsten/81928166.html",
-            "source": "Ahmedabad Mirror",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-nmZtspbzi_Sg0aId6-Ov2q9MtAn0m1dI8wUaC4ujaZPeC4ChS3c4IiJMV1U",
-            "og_title": "Sri Lanka close to settling World Cup squad: Kirsten",
-            "og_desc": "Sri Lanka head coach Gary Kirsten emphasises continuity and confidence as the team prepares for the 2027 ODI World Cup after taking a 1-0 lead against India.",
-            "og_image": "https://media.ahmedabadmirror.com/am/uploads/mediaGallery/image/1797423875880.png-org",
+            "title": "Not a one-trick pony: Have Sri Lanka cracked the code of ODI World Cup preparation?",
+            "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sl-2nd-odi-sri-lanka-crack-code-world-cup-preparation-bengaluru-3062108-2026-12-16",
+            "source": "India Today",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQp4B-bpNVJW07_eXSpoSjOELm4NVMkwLfg5WVKvOAYhpKFno9d9yGKUlhUONI",
+            "og_title": "Not a one-trick pony: Have Sri Lanka cracked the code of ODI World Cup preparation?",
+            "og_desc": "Sri Lanka have spent the past eight months building an ODI bowling attack with the variety to handle different conditions, with the 2027 World Cup in South Africa firmly in mind. As India stick to a specific fast-bowling blueprint, Sri Lanka's fast bowling coach explains how they are preparing for the tournament.",
+            "og_image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/sri-lanka-cricket-team-15144724-16x9_0.png?VersionId=zk7oPqusc5FkpUmJdrbhN9G6WOA7nEcZ",
             "ok": true
           }
         ],
@@ -1330,77 +1180,21 @@
         "card": "cards/sa-2026-12-19-kusal-mendis.png"
       },
       {
-        "title": "icc",
-        "traffic": "200+",
-        "traffic_num": 200,
-        "published": "Sat, 19 Dec 2026 01:10:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmp8nNpHouTjhCyj3XdVkrfWMVtos7KcvS09638odjH2zPYyXQClRCUnn4f7s",
-        "image_source": "NHKニュース",
-        "news": [
-          {
-            "title": "Japan is expected to join ICC contact group | NHK WORLD-JAPAN News",
-            "url": "https://www3.nhk.or.jp/nhkworld/news/20261219de94289/",
-            "source": "NHKニュース",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmp8nNpHouTjhCyj3XdVkrfWMVtos7KcvS09638odjH2zPYyXQClRCUnn4f7s",
-            "og_title": "Japan is expected to join ICC contact group | NHK WORLD-JAPAN News",
-            "og_desc": "NHK has learned Japan is expected to join a contact group to be established under the Assembly of States Parties to the Rome Statute of the International Criminal Court. The group aims to facilitate dialogue with the United States.",
-            "og_image": "https://www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261219de94289_E0000291642_L.jpg",
-            "ok": true
-          },
-          {
-            "title": "Japan Should Uphold, Not Undermine, ICC’s Independence",
-            "url": "https://www.hrw.org/news/2026/12/18/japan-should-uphold-not-undermine-iccs-independence",
-            "source": "Human Rights Watch",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSY3JOdhjtxaci1-6fperSpkpqBEO7yZO3kZ5lHzzz0TPw2EOg0p058Sgp_C2M",
-            "og_title": "Japan Should Uphold, Not Undermine, ICC’s Independence",
-            "og_desc": "Member countries of the International Criminal Court (ICC) gathered in The Hague in early December for their annual meeting, the Assembly of States Parties. They used this opportunity to strongly reaffirm their support for the court and condemn US sanctions against the ICC, its officials – including President Tomoko Akane of Japan – and those cooperating with it.",
-            "og_image": "https://www.hrw.org/sites/default/files/styles/opengraph/public/media_2026/12/202612ij_netherlands_icc.jpg?h=9eb0d413&itok=ClJenxFA",
-            "ok": true
-          },
-          {
-            "title": "ICC Vice Pres. Expects Japan to Work for Membership Expansion",
-            "url": "https://www.nippon.com/en/articles/-/59093",
-            "source": "Nippon.com",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzgCyJo6sTg7qgnkwcKPVeTQ4856ODA-dQTPfjXmTPU7-1IHpLZLKI42PSqZM",
-            "og_title": "ICC Vice Pres. Expects Japan to Work for Membership Expansion | Nippon.com",
-            "og_desc": "A multilingual, nonprofit site with content on Japanese culture, destinations, entertainment, and more.",
-            "og_image": "https://nippon.ismcdn.jp/mwimgs/5/3/1200wm/img_533817c39ea1ecf1575210f31d864b5436063.jpg",
-            "ok": true
-          }
-        ],
-        "category": "دول وأماكن",
-        "icon": "🗺️",
-        "color": "#79c0ff",
-        "reason": "حجم بحث أقل من 2000",
-        "publishable": false,
-        "card": "cards/sa-2026-12-19-icc.png"
-      },
-      {
-        "title": "mohammed siraj",
-        "traffic": "200+",
-        "traffic_num": 200,
-        "published": "Sat, 19 Dec 2026 00:50:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuxX4tsSyG_QAwEkiwqnuG1ChcXjWUuteOZ8hCbFXAh9XmxJkQSC82VLTdRag",
+        "title": "india national cricket team",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "published": "Sat, 19 Dec 2026 01:00:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQh-TMmS1pniRhiprLZD9oI6mq09FigOfc1mo4-5n3c9hFu0jF39oe1jlankdg",
         "image_source": "Cricbuzz",
         "news": [
           {
-            "title": "Siraj definitely in contention for WC spot: Sairaj Bahutule",
-            "url": "https://www.cricbuzz.com/cricket-videos/224950/siraj-definitely-in-contention-for-wc-spot-sairaj-bahutule",
+            "title": "India's selection questions remain in focus ahead of series decider",
+            "url": "https://www.cricbuzz.com/cricket-news/141346/india-vs-sri-lanka-ahmedabad-series-decider-offers-more-selection-clues-for-india-cricbuzzcom",
             "source": "Cricbuzz",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuxX4tsSyG_QAwEkiwqnuG1ChcXjWUuteOZ8hCbFXAh9XmxJkQSC82VLTdRag",
-            "og_title": "Siraj definitely in contention for WC spot: Sairaj Bahutule | Cricbuzz.com",
-            "og_desc": "Sairaj Bahutule discusses India's bowling plans, selection calls around Ishan Kishan, Siraj, challenges of bowling in dew & more, in press conference ahead of 3rd ODI",
-            "og_image": "https://static.cricbuzz.com/a/img/v1/1200x630/i1/c1150020/siraj-definitely-in-contention-for-wc-spot-sairaj-bahutule.jpg",
-            "ok": true
-          },
-          {
-            "title": "India Tests Pace Attack in Sri Lanka ODI Decider",
-            "url": "https://cwibc.co.id/en/india-sri-lanka-odi-decider",
-            "source": "cwibc.co.id",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSv5OB8WESx3ProKMY38c-x3SaikPVOKpSxZir2iCXYrPgyYJBvflnhcRFjdUY",
-            "og_title": "India Tests Pace Attack in Sri Lanka ODI Decider",
-            "og_desc": "India faces Sri Lanka in Ahmedabad with the ODI series tied 1-1 as selectors assess pace bowling options ahead of the 2027 World Cup.",
-            "og_image": "https://cdn.cwibc.co.id/media/images/2026/12/WdRRNZFrSd.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQh-TMmS1pniRhiprLZD9oI6mq09FigOfc1mo4-5n3c9hFu0jF39oe1jlankdg",
+            "og_title": "India's selection questions remain in focus ahead of series decider",
+            "og_desc": "Amid a series on the line, India have questions to address around their pace options and the role of their all-rounders.",
+            "og_image": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1149982/could-india-return-to-using-bumrah-siraj-as-a-new-ball-pairing.jpg",
             "ok": true
           },
           {
@@ -1413,6 +1207,63 @@
             "og_image": "",
             "ok": false,
             "error": "HTTPError"
+          },
+          {
+            "title": "Indefatigable Siraj has teammates in his corner after crucial three-wicket haul",
+            "url": "https://www.telegraphindia.com/sports/cricket/indefatigable-mohammed-siraj-has-teammates-in-his-corner-after-crucial-three-wicket-haul-prnt/cid/2194937",
+            "source": "Telegraph India",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSD_jmPOySU8tZaCCZboOvGhdUAjsUTdhDYd095vGK6IcDkouytYJH6TWGZ6uQ",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          }
+        ],
+        "category": "رياضة",
+        "icon": "⚽",
+        "color": "#3ddc97",
+        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+        "publishable": false,
+        "card": "cards/sa-2026-12-19-india-national-cricket-team.png"
+      },
+      {
+        "title": "pathum nissanka",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "published": "Sat, 19 Dec 2026 00:50:00 -0800",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEbW_oc29lcU5DmtGzUw3d5qqbKC1lG1a20vydmEF9DNWLEk2qCZS3ssHBM10",
+        "image_source": "Cricbuzz",
+        "news": [
+          {
+            "title": "Cricbuzz Comm Box: Jadeja strikes | Can India build pressure?",
+            "url": "https://www.cricbuzz.com/cricket-videos/225085/cricbuzz-comm-box-jadeja-strikes-can-india-build-pressure",
+            "source": "Cricbuzz",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEbW_oc29lcU5DmtGzUw3d5qqbKC1lG1a20vydmEF9DNWLEk2qCZS3ssHBM10",
+            "og_title": "Cricbuzz Comm Box: Jadeja strikes | Can India build pressure? | Cricbuzz.com",
+            "og_desc": "The breakthrough arrives through Jadeja, and India will want to make it count. Ajinkya Rahane & Saiyami Kher discuss, on Cricbuzz Commbox",
+            "og_image": "https://static.cricbuzz.com/a/img/v1/1200x630/i1/c1150266/cricbuzz-comm-box-jadeja-strikes-can-india-build-pressure.jpg",
+            "ok": true
+          },
+          {
+            "title": "India vs Sri Lanka 3rd ODI LIVE score: Nissanka scores fifty; Jadeja removes Kamindu; SL 91/1 (17) vs IND",
+            "url": "https://sportstar.thehindu.com/cricket/india-vs-sri-lanka-live-score-3rd-odi-ind-sl-updates-commentary-runs-wickets/article71834214.ece",
+            "source": "Sportstar",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwy6m9k0Aicc0SxNip7M-Coc4OEHpihR7txRqT-7EZSAvIozA4QYRGed5Hi-Q",
+            "og_title": "India vs Sri Lanka 3rd ODI LIVE score: SL 139/3 (27); Mendis, Liyanage at crease after Bumrah's double strike",
+            "og_desc": "IND vs SL Live: Follow the updates of the third ODI between India and Sri Lanka, with the series level 1-1.",
+            "og_image": "https://ss-i.thgim.com/public/incoming/io5fuc/article71834669.ece/alternates/LANDSCAPE_1200/jadeja.jpg",
+            "ok": true
+          },
+          {
+            "title": "Jadeja Breaks Sri Lanka Partnership as India Tighten Control",
+            "url": "https://cwibc.co.id/en/jadeja-breaks-sri-lanka-partnership",
+            "source": "cwibc.co.id",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8WJq3rWDOf2JR2_hlEpB2D1VMq97-ytuBCU4CPn5PJh9olJpC2uQOrZMcp3o",
+            "og_title": "Jadeja Breaks Sri Lanka Partnership as India Tighten Control",
+            "og_desc": "Ravindra Jadeja takes a crucial wicket as Sri Lanka struggle against India's spin attack in the third ODI, reaching 95 for 2 after 18.3 overs.",
+            "og_image": "https://cdn.cwibc.co.id/media/images/2026/12/X2ojD2o6xO.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+            "ok": true
           }
         ],
         "category": "رياضة",
@@ -1420,7 +1271,148 @@
         "color": "#3ddc97",
         "reason": "حجم بحث أقل من 2000",
         "publishable": false,
-        "card": "cards/sa-2026-12-19-mohammed-siraj.png"
+        "card": "cards/sa-2026-12-19-pathum-nissanka.png"
+      },
+      {
+        "title": "pavan rathnayake",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "published": "Sat, 19 Dec 2026 02:00:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3cdkvSNSb7xyjG9z6-LCwWJGaanwUOc6SPI8MJKji6yLXUJhMw_WFdwerypk",
+        "image_source": "Cricinfo",
+        "news": [
+          {
+            "title": "Kohli, Rathnayake and Kusal progress in ODI rankings for batters",
+            "url": "https://www.cricinfo.com/story/virat-kohli-pavan-rathnayake-and-kusal-mendis-progress-in-odi-rankings-for-batters-1567268",
+            "source": "Cricinfo",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3cdkvSNSb7xyjG9z6-LCwWJGaanwUOc6SPI8MJKji6yLXUJhMw_WFdwerypk",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "Virat Kohli closes in on No.1 ODI ranking after Vizag ODI century",
+            "url": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-icc-odi-ranking-16-points-behind-shubman-gill-3062609-2026-12-16",
+            "source": "India Today",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRg1OMe0BOdaxxAiH2itTSDKruxt0bqoQBszXaGn5OKpbV9AA6eLBmZR_jLxN8",
+            "og_title": "Virat Kohli closes in on No.1 ODI ranking after Vizag ODI century",
+            "og_desc": "Virat Kohli has moved to joint second in the ICC Men's ODI batting rankings after his 56th ODI century against Sri Lanka in Visakhapatnam, closing the gap on No.1 Shubman Gill to just 16 rating points.",
+            "og_image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/virat-kohli-130603934-16x9_1.jpg?VersionId=L_heIGVjg7i3ixDYM7IMQy0cOurQiEZA",
+            "ok": true
+          },
+          {
+            "title": "Mendis, Rathnayake lead Sri Lanka's rise in latest ICC ODI rankings",
+            "url": "https://adaderana.lk/news/253486",
+            "source": "Ada Derana",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSt2Js1LzGRWdJn4Tn0iNo0FHGp8rns-eSuLch0IkkbIAqW4HkMhy1wS9N0WEg",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          }
+        ],
+        "category": "تعليم",
+        "icon": "🎓",
+        "color": "#ff9f68",
+        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+        "publishable": false,
+        "card": "cards/sa-2026-12-19-pavan-rathnayake.png"
+      },
+      {
+        "title": "live cricket",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "published": "Sat, 19 Dec 2026 01:20:00 -0800",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGThzc5iAblSx0sw2hVlZUb49eVT7g5n-Vq21__RYWelzxhbwc0eloSJ8ATDg",
+        "image_source": "Cricbuzz",
+        "news": [
+          {
+            "title": "BTN vs MDV, 5th Match, Bhutan T20I Tri-Series, 2026 - Commentary",
+            "url": "https://www.cricbuzz.com/live-cricket-scores/185742/btn-vs-mdv-5th-match-bhutan-t20i-tri-series-2026",
+            "source": "Cricbuzz",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGThzc5iAblSx0sw2hVlZUb49eVT7g5n-Vq21__RYWelzxhbwc0eloSJ8ATDg",
+            "og_title": "BTN 141/5 (19.3) vs MDV\n                138/9 (Tenjin Rabgey 55(50) Tashi Dorji 16(8)) | Bhutan vs Maldives, 5th Match, Bhutan T20I Tri-Series, 2026 Live Cricket Stream, live scores, ball-by-ball commentary, highlights, videos, news, and more in USA & Canada | Cricbuzz",
+            "og_desc": "Follow BTN 141/5 (19.3) vs MDV\n                138/9 (Tenjin Rabgey 55(50) Tashi Dorji 16(8)) | Bhutan vs Maldives, 5th Match, Bhutan T20I Tri-Series, 2026 live with live scores, ball-by-ball commentary, highlights, videos, news, and more on Cricbuzz in USA & Canada.",
+            "og_image": "https://static.cricbuzz.com/a/img/v1/i1/c860589/willow.jpg?d=high&p=det",
+            "ok": true
+          },
+          {
+            "title": "5th Match, Bhutan Tri-Nation T20I Series at Gelephu, Dec 18 2026",
+            "url": "https://www.espn.com/cricket/series/1565655/scorecard/1565665/bhutan-vs-maldives-5th-match-bhutan-tri-nation-t20i-series-2026-27",
+            "source": "ESPN",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEWapRM03h0E5hb-3NspdI1QySqIl2hMPgtZHGTLLfU9uBgGPH5UNpES-KZG8",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false
+          },
+          {
+            "title": "Latest News, Breaking News Today - Entertainment, Cricket, Business, Politics",
+            "url": "https://www.indiatoday.in/live-score/cricket/bhutan-maldives-live-cricket-scorecard-276659",
+            "source": "India Today",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZ2TVozts-0Ge02psZu9KvOdbuRDoT_S71yLsaCwVyMgieFDWc0C1mYOAcuw4",
+            "og_title": "Bhutan vs Maldives Live Scorecard: Live Cricket Score BHU vs MDV, Eliminator, Bahrain and Maldives tour of Bhutan, 2026 - India Today",
+            "og_desc": "Bhutan vs Maldives live cricket scorecard (BHU vs MDV): Get Bhutan vs Maldives live score with ball-by-ball updates full scorecard, key stats and match highlights from Eliminator of the T20I Tri-Series in Bhutan 2026 at Gelephu International Cricket Ground, Gelephu on IndiaToday.in.",
+            "og_image": "https://akm-img-a-in.tosshub.com/sites/live-score/resources-live/images/cricket-default3.png",
+            "ok": true
+          }
+        ],
+        "category": "رياضة",
+        "icon": "⚽",
+        "color": "#3ddc97",
+        "reason": "حجم بحث أقل من 2000",
+        "publishable": false,
+        "card": "cards/sa-2026-12-19-live-cricket.png"
+      },
+      {
+        "title": "icc",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "published": "Sat, 19 Dec 2026 01:10:00 -0800",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOZ1t6DIPQgNOuxq8Zy606ohXQQ1R2r8sCntbHiaRtoDHlv1i8ivz1EXtQPAo",
+        "image_source": "Inquirer.net",
+        "news": [
+          {
+            "title": "ICC reduces Rodrigo Duterte trial days, sessions",
+            "url": "https://globalnation.inquirer.net/353161/icc-reduces-rodrigo-duterte-trial-days-sessions",
+            "source": "Inquirer.net",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOZ1t6DIPQgNOuxq8Zy606ohXQQ1R2r8sCntbHiaRtoDHlv1i8ivz1EXtQPAo",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "ICC Registry submits 2nd report on Duterte case email rulings",
+            "url": "https://www.abs-cbn.com/news/nation/2026/12/17/icc-registry-submits-2nd-report-on-duterte-case-email-rulings-0021",
+            "source": "ABS-CBN",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLh-p0BJMll1ELx9omF9NQB2S8ar03ULJ0duBKPXDHUBwefGC1kPe7gC54hZs",
+            "og_title": "ICC Registry submits 2nd report on Duterte case email rulings | ABS-CBN News",
+            "og_desc": "The International Criminal Court Registry has filed its second quarterly report covering 50 email decisions issued between September 1 and November 30, 2026, in the case against Rodrigo Roa Duterte, according to a filing dated December 15, 2026.",
+            "og_image": "https://od2-image-api.abs-cbn.com/prod/20261216161216/09f2499e3f1705339e8e750b31dab27327719309712c361a0b3f064b113a5f6a.jpg?w=1200&h=800",
+            "ok": true
+          },
+          {
+            "title": "ICC Trial Chamber defines rules ahead of Duterte’s arraignment",
+            "url": "https://manilastandard.net/news/314831934/icc-trial-chamber-defines-rules-ahead-of-dutertes-arraignment.html",
+            "source": "Manila Standard",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHUeVMiPYL4tw_9uNldPJiMi7i1EXgAZN_QVKhtQrMIweWt6OfJg119mhLak8",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false
+          }
+        ],
+        "category": "حوادث وقضايا",
+        "icon": "⛔",
+        "color": "#ff6b6b",
+        "reason": "ورد لفظ حسّاس: trial",
+        "publishable": false,
+        "card": "cards/sa-2026-12-19-icc.png"
       },
       {
         "title": "sydney thunder vs sydney sixers",
@@ -1459,42 +1451,89 @@
         "card": "cards/sa-2026-12-19-sydney-thunder-vs-sydney-sixers.png"
       },
       {
-        "title": "غسل الأموال",
-        "traffic": "200+",
-        "traffic_num": 200,
-        "published": "Fri, 18 Dec 2026 23:50:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiFHNufLOCz_JYX8ch0HZpeg7P-tMraBn1Z0OUQT7662QuS86-ZS51nOVcWdw",
-        "image_source": "الشرق بلومبرغ",
+        "title": "دونالد ترمب",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "published": "Sat, 19 Dec 2026 02:20:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ8Ca1yaZjP22ggZaT-Abngj7oECsBDADJeMDKdQ66lHqIER7oUHnbPkFCE4g",
+        "image_source": "الجزيرة نت",
         "news": [
           {
-            "title": "تُقدّر بمليارات الريالات.. السعودية تتجه لاستثمار أصول غسل الأموال المصادرة",
-            "url": "https://asharqbusiness.com/economics/161025/%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%AA%D8%AC%D9%87-%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D8%A3%D8%B5%D9%88%D9%84-%D8%BA%D8%B3%D9%84-%D8%A7%D9%84%D8%A3%D9%85%D9%88%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%AF%D8%B1%D8%A9/",
-            "source": "الشرق بلومبرغ",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiFHNufLOCz_JYX8ch0HZpeg7P-tMraBn1Z0OUQT7662QuS86-ZS51nOVcWdw",
-            "og_title": "تُقدّر بالمليارات.. السعودية تتجه لاستثمار أصول غسل الأموال المصادرة",
-            "og_desc": "تقدر بمليارات الريالات... السعودية تتجه لاستثمار أصول غسل الأموال المصادرة",
-            "og_image": "https://assets.asharqbusiness.com/images/articles/1200x630/social-image/xxOrLCrh2e_1797621183.jpg",
+            "title": "ترمب يحذر سول ويهدد طهران ويبعث برسائل لهافانا",
+            "url": "https://www.aljazeera.net/news/2026/12/19/%D8%AA%D8%B1%D9%85%D8%A8-%D9%8A%D8%AD%D8%B0%D8%B1-%D8%B3%D9%88%D9%84-%D9%88%D9%8A%D9%87%D8%AF%D8%AF-%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D9%88%D9%8A%D8%BA%D8%A7%D8%B2%D9%84-%D8%A7%D9%84%D8%B5%D9%8A%D9%86",
+            "source": "الجزيرة نت",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ8Ca1yaZjP22ggZaT-Abngj7oECsBDADJeMDKdQ66lHqIER7oUHnbPkFCE4g",
+            "og_title": "ترمب يحذر سول ويهدد طهران ويبعث برسائل لهافانا",
+            "og_desc": "حذّر الرئيس الأمريكي دونالد ترمب من أنه سيسحب قوات بلاده من كوريا الجنوبية إذا لم تعمل سول على تقليص عجزها التجاري مع الولايات المتحدة، وجاء ذلك خلال لقائه نظيره الكوري الجنوبي لي جاي ميونغ الجمعة.",
+            "og_image": "https://www.aljazeera.net/wp-content/uploads/2026/12/afp_6b25bbeca3ee-1797635052.jpg?resize=1920%2C1440",
             "ok": true
           },
           {
-            "title": "السعودية تعتمد آليات لإدارة الأصول المصادرة واستثمارها وتوريد عوائدها للخزينة",
-            "url": "https://aawsat.com/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/5354458-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B9%D8%AA%D9%85%D8%AF-%D8%A2%D9%84%D9%8A%D8%A7%D8%AA-%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D8%B5%D9%88%D9%84-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%AF%D8%B1%D8%A9-%D9%88%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D9%87%D8%A7-%D9%88%D8%AA%D9%88%D8%B1%D9%8A%D8%AF-%D8%B9%D9%88%D8%A7%D8%A6%D8%AF%D9%87%D8%A7-%D9%84%D9%84%D8%AE%D8%B2%D9%8A%D9%86%D8%A9",
-            "source": "الشرق الأوسط",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo4DrqWORirSmIJZX92WnOL8G2cJ5nE0R2gtaFdTZNLvesVje920XKiJTd3sM",
-            "og_title": "السعودية تعتمد آليات لإدارة الأصول المصادرة واستثمارها وتوريد عوائدها للخزينة",
-            "og_desc": "اعتمدت السعودية آليات تنفيذية تنظم إدارة الأصول المصادرة في جرائم غسل الأموال والجرائم الأصلية المرتبطة بها وجرائم تمويل الإرهاب.",
-            "og_image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1917801.jpeg.webp?VersionId=Gc3Su66QteWqjqDSvOxqMIKok839ps_U",
-            "ok": true
-          },
-          {
-            "title": "اعتماد الآليات لإنفاذ المادة 11 من نظام إدارة الأموال المصادرة في جرائم غسل الأموال وتمويل الإرهاب",
-            "url": "https://www.argaam.com/ar/article/articledetail/id/1962162",
-            "source": "Argaam",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMzuE91QA-v2gInnYbLS2MvYP87hNGoOUPsbBKOHZgq6KNdNuA_gysA8ysFbM",
+            "title": "ترامب يلتقي كيم في 2027.. ويطلب تشريعاً لحسم \"مهمة إيران\"",
+            "url": "https://www.alarabiya.net/arab-and-world/american-elections-2016/2026/12/19/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%B9%D9%84%D9%86-%D9%84%D9%82%D8%A7%D8%A1-%D9%83%D9%8A%D9%85-%D9%81%D9%8A-2027-%D9%88%D9%8A%D9%84%D9%88%D8%AD-%D8%A8%D8%A7%D9%84%D8%AD%D8%B3%D9%85-%D9%81%D9%8A-%D8%A7%D9%8A%D8%B1%D8%A7%D9%86",
+            "source": "العربية",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTyo-iDhfjAI_36jjEMl5FEBOMHlwUp5nGVMT6tDDcCCqaMIDxhZx6i7fSJes",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
-            "ok": false
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "ترامب خلال لقاء رئيس كوريا الجنوبية: لحسن حظهم أو لسوئه تربطني علاقة جيدة بكيم جونغ أون",
+            "url": "https://arabic.cnn.com/world/article/2026/12/19/trump-says-meeting-with-kim-jong-un-will-be-scheduled-sometime-next-year",
+            "source": "CNN Arabic",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpqXvZ1_lKJPX1Zc89sRNVdREIsusQ-_P40xfNvz7D2wpQnVnXQ27pADroGZw",
+            "og_title": "ترامب: لحسن حظ كوريا الجنوبية أو لسوئه علاقتي جيدة بكيم جونغ أون | CNN Arabic | CNN",
+            "og_desc": "",
+            "og_image": "https://media.cnn.com/api/v1/images/stellar/prod/353106.jpg?c=16x9&q=w_800,c_fill",
+            "ok": true
+          }
+        ],
+        "category": "شخصية",
+        "icon": "👤",
+        "color": "#ffd166",
+        "reason": "شخصية لا يرد اسمها في مصدرين",
+        "publishable": false,
+        "card": "cards/sa-2026-12-19-دونالد-ترمب.png"
+      },
+      {
+        "title": "وليد الفراج",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "published": "Sat, 19 Dec 2026 02:00:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyZKB6QA720OktG4ejeiEjVc2oMyQGzTPv6OS2pkY6m9c88sOxvnZjb7WBEac",
+        "image_source": "Kooora",
+        "news": [
+          {
+            "title": "فيديو: وليد الفراج يفجرها: الهلال سيشهد تغييرًا في الشهر القادم",
+            "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D9%88%D9%84%D9%8A%D8%AF-%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D8%AC-%D9%8A%D9%81%D8%AC%D8%B1%D9%87%D8%A7-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%B3%D9%8A%D8%B4%D9%87%D8%AF-%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1%D9%8B%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D8%B4%D9%87%D8%B1-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D9%85/bltea1ff7eb2b9154af",
+            "source": "Kooora",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyZKB6QA720OktG4ejeiEjVc2oMyQGzTPv6OS2pkY6m9c88sOxvnZjb7WBEac",
+            "og_title": "فيديو: وليد الفراج يفجرها: الهلال سيشهد تغييرًا في الشهر القادم | كووورة",
+            "og_desc": "فجر الإعلامي السعودي وليد الفراج مفاجأة من العيار الثقيل، بعدما أكد أن نادي الهلال سيشهد تغييرًا على شكله الفني في الشهر المقبل، دون الكشف عن طبيعة هذا التغيير بالتحديد.",
+            "og_image": "https://assets.kooora.com/images/v3/blta831e2c044d8b239/crop/MM5DCMRWGA5DOMBZHJXG653FHIZTSORQ/555.png",
+            "ok": true
+          },
+          {
+            "title": "ختام الجولة الـ16 من دوري روشن.. الهلال والنصر في الصدارة والقادسية ثالثًا",
+            "url": "https://www.almowaten.net/2026/12/%D8%AE%D8%AA%D8%A7%D9%85-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-%D8%A7%D9%8416-%D9%85%D9%86-%D8%AF%D9%88%D8%B1%D9%8A-%D8%B1%D9%88%D8%B4%D9%86-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D9%86%D8%B5%D8%B1/",
+            "source": "صحيفة المواطن",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxsAiGmc98K7xL26otGqhLnMeIvsoXAJkHQ4y2PdzEpfdGKYrOWURM_eaCUUw",
+            "og_title": "ختام الجولة الـ16 من دوري روشن.. الهلال والنصر في الصدارة والقادسية ثالثًا | صحيفة المواطن",
+            "og_desc": "“المواطن” منصة إخبارية سعودية تابعة لشركة المواطن للنشر والتوزيع مقرها مدينة الرياض ، دشنت في 4- أبريل 2013 و تعنى بالشأن المحلي وتناول القضايا السعودية…",
+            "og_image": "https://www.almowaten.net/api/media/images/الهلال-3.webp",
+            "ok": true
+          },
+          {
+            "title": "محمد العنزي: عدم تتويج الهلال بالدوري هذا الموسم سيكون كارثة .. فيديو",
+            "url": "https://slaati.com/2026/12/19/p2887310.html",
+            "source": "صحيفة صدى الالكترونية",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRrXtrns1UI31k7Q-lG2isY1BKtxFNekZTU-UFPDKfED0KH-WqK8Isv23mWTYg",
+            "og_title": "محمد العنزي: عدم تتويج الهلال بالدوري هذا الموسم سيكون كارثة .. فيديو",
+            "og_desc": "توقع الإعلامي وليد الفراج حدوث تغييرات داخل نادي الهلال خلال الشهر المقبل، وذلك خلال حديثه.",
+            "og_image": "https://cp.slaati.com//wp-content/uploads/2026/12/7896687f-4aba-4a7c-a577-ba26b76eb5bb.jpg",
+            "ok": true
           }
         ],
         "category": "شخصية",
@@ -1503,7 +1542,7 @@
         "reason": "حجم بحث أقل من 2000",
         "publishable": false,
         "person": true,
-        "card": "cards/sa-2026-12-19-غسل-الأموال.png"
+        "card": "cards/sa-2026-12-19-وليد-الفراج.png"
       },
       {
         "title": "ramadan",
@@ -1518,36 +1557,36 @@
             "url": "https://www.sarawaktribune.com/hotel-operators-urged-to-get-halal-certification-for-food-premises/",
             "source": "Sarawak Tribune",
             "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK49ZpfDy2bLAAaJtjRdCHHfwds3cJjRRzyIzUVqGyEAb0xO1WxRwyO29qIwA",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false
+            "og_title": "Hotel Operators Urged To Get Halal Certification For Food Premises | Sarawak Tribune",
+            "og_desc": "KUCHING: Hotel operators across Sarawak, including those running budget hotels, have been urged to obtain Malaysia Halal Certification (SPHM) for their food",
+            "og_image": "https://www.sarawaktribune.com/wp-content/uploads/2026/12/Sarawak-Tribune-Watermark-2-14.jpg",
+            "ok": true
           },
           {
             "title": "Halal-certified Hotels Up Ahead Of SEA Games, Ramadan",
             "url": "https://www.sarawaktribune.com/halal-certified-hotels-up-ahead-of-sea-games-ramadan/",
             "source": "Sarawak Tribune",
             "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQuiCJk7mHydk7izC0bV-D4Dbzj6GdfXtA_1tjI7aeAoKFZU9D1eymlSwwt0MM",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false
+            "og_title": "Halal-certified Hotels Up Ahead Of SEA Games, Ramadan | Sarawak Tribune",
+            "og_desc": "KUCHING: The Everly Lhesson Hotel and Voco Kuching Hotel received their Malaysia Halal Certificates (SPHM) today (Dec. 19), bringing halal-certified hotels in",
+            "og_image": "https://www.sarawaktribune.com/wp-content/uploads/2026/12/Sarawak-Tribune-Watermark-1-22.jpg",
+            "ok": true
           },
           {
-            "title": "Deputy minister: 1.3 mil Malaysians yet to make use of one-off RM100 cash aid as of Dec 15",
-            "url": "https://theedgemalaysia.com/node/829954",
-            "source": "The Edge Malaysia",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWQMMRI_CG7MssCJ1ow038B5A_dvcL2ubJF4R_5NcnpQqhl_sQq-WwrJ5DC88",
-            "og_title": "Deputy minister: 1.3 mil Malaysians yet to make use of one-off RM100 cash aid as of Dec 15",
-            "og_desc": "A total of 94% of recipients have utilised their Sumbangan Asas Rahmah  Untuk Semua (Sara For All) credits, while the remaining six % amounting to 1.3 million recipients had yet to use theirs as of Dec 15, 2026.",
-            "og_image": "https://assets.theedgemarkets.com/Liew_Chin_Tong_parliament_Bernama_20251007144616__2.jpg",
+            "title": "Photos: Commemoration of infant martyrs of 12-day war and Ramadan war",
+            "url": "https://en.abna24.com/photo/1903174/Photos-Commemoration-of-infant-martyrs-of-12-day-war-and-Ramadan",
+            "source": "ABNA English",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-9EWscWHKdWt8MWOQX99DOF64r1-7pGmZKHLkf653MpEM-sy05_vMs9DO2mg",
+            "og_title": "Photos: Commemoration of infant martyrs of 12-day war and Ramadan war",
+            "og_desc": "AhlulBayt News Agency: The commemoration ceremony for the infant martyrs of the 12-day war and the Ramadan war, titled \"Not Yet Two Years Old,\" was held on Friday, December 18, 2026, with the presence of a group of female students from holy Mashhad in the Dar al-Zikr portico of the Holy Shrine of Imam Reza (a.s.).",
+            "og_image": "https://media.abna24.com/d/2026/12/19/4/3373804.jpg?ts=1797664707000",
             "ok": true
           }
         ],
         "category": "ديني",
         "icon": "🕌",
         "color": "#4dd0b1",
-        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+        "reason": "حجم بحث أقل من 2000",
         "publishable": false,
         "card": "cards/sa-2026-12-19-ramadan.png"
       }

@@ -4,17 +4,49 @@
   "name_en": "Worldwide",
   "lang": "en",
   "flag": "🌐",
-  "generated_at": "2026-12-20T05:32:03.600156+00:00",
+  "generated_at": "2026-12-20T06:01:40.211783+00:00",
   "day": "2026-12-20",
   "trends": [
     {
       "title": "weather",
-      "traffic": "50000+",
-      "traffic_num": 50000,
+      "traffic": "200000+",
+      "traffic_num": 200000,
       "published": "Sat, 19 Dec 2026 20:30:00 -0800",
-      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjHS27WXafCDNvEyzPYYxjm1ih2xQTAH53Oa_KzaXo6zJckz5CW1xe62Ui7vs",
-      "image_source": "FOX 4 News Dallas-Fort Worth",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRIBIQ0cU3xcdNpDUnrotP9BoDCWXH3Cwm0MVBzp2u8QCik5wvenHh75g1s4ms",
+      "image_source": "SABC News",
       "news": [
+        {
+          "title": "SAWS issues Yellow Level 4 thunderstorm warning for parts of KZN",
+          "url": "https://www.sabcnews.com/sabcnews/saws-issues-yellow-level-4-thunderstorm-warning-for-parts-of-kzn/",
+          "source": "SABC News",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRIBIQ0cU3xcdNpDUnrotP9BoDCWXH3Cwm0MVBzp2u8QCik5wvenHh75g1s4ms",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "URLError"
+        },
+        {
+          "title": "Severe storm warning for South Africa after heatwave, and government paying independent power producers not to generate electricity",
+          "url": "https://businesstech.co.za/news/5-things/889194/severe-storm-warning-for-gauteng-after-heatwave-and-south-africa-paying-independent-power-producers-not-to-generate-electricity/",
+          "source": "businesstech.co.za",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFgVK9uK5VIo7esfFHsGS245ALYZFZM4E0CNbRUYZRhede3aq_9iMzmhjpYqY",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        },
+        {
+          "title": "The warning signs of heat exhaustion and heatstroke",
+          "url": "https://iol.co.za/travel/travel-tips/2026-12-19-the-warning-signs-of-heat-exhaustion-and-heatstroke/",
+          "source": "IOL",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQI0oHKjqlxOmOCSpHKgLW-NrO4jVexD9yUqy37dpnRycoKIuzGs6Ne7doCGFg",
+          "og_title": "The warning signs of heat exhaustion and heatstroke",
+          "og_desc": "How to spot deadly heatstroke as weekend temperatures near 40°C in Gauteng, Limpopo and Mpumalanga.",
+          "og_image": "https://iol-prod.appspot.com/image/bbbd78658955c632c6852cd3dc0130ab7c512aba/1000/jpeg",
+          "ok": true
+        },
         {
           "title": "Dallas Weather: North Texas faces brief warmup into the 70s before big temperature drop for Christmas",
           "url": "https://www.fox4news.com/weather/dallas-weather-north-texas-faces-brief-warmup-70s-before-big-temperature-drop-christmas",
@@ -46,27 +78,6 @@
           "ok": true
         },
         {
-          "title": "SAWS issues Yellow Level 4 thunderstorm warning for parts of KZN",
-          "url": "https://www.sabcnews.com/sabcnews/saws-issues-yellow-level-4-thunderstorm-warning-for-parts-of-kzn/",
-          "source": "SABC News",
-          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRIBIQ0cU3xcdNpDUnrotP9BoDCWXH3Cwm0MVBzp2u8QCik5wvenHh75g1s4ms",
-          "og_title": "",
-          "og_desc": "",
-          "og_image": "",
-          "ok": false,
-          "error": "URLError"
-        },
-        {
-          "title": "The warning signs of heat exhaustion and heatstroke",
-          "url": "https://iol.co.za/travel/travel-tips/2026-12-19-the-warning-signs-of-heat-exhaustion-and-heatstroke/",
-          "source": "IOL",
-          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQI0oHKjqlxOmOCSpHKgLW-NrO4jVexD9yUqy37dpnRycoKIuzGs6Ne7doCGFg",
-          "og_title": "The warning signs of heat exhaustion and heatstroke",
-          "og_desc": "How to spot deadly heatstroke as weekend temperatures near 40°C in Gauteng, Limpopo and Mpumalanga.",
-          "og_image": "https://iol-prod.appspot.com/image/bbbd78658955c632c6852cd3dc0130ab7c512aba/1000/jpeg",
-          "ok": true
-        },
-        {
           "title": "Stormy weekend ahead as KZN hit with Level 4 weather warning",
           "url": "https://witness.co.za/news/2026/12/19/stormy-weekend-ahead-as-kzn-hit-with-level-4-weather-warning/",
           "source": "The Witness | Your compass in the community",
@@ -83,8 +94,8 @@
       "category": "طقس",
       "icon": "🌤️",
       "color": "#7fd8ff",
-      "reason": "العنوان يطابق: weather",
-      "publishable": true,
+      "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+      "publishable": false,
       "article": {
         "headline": "South Africa braces for 40°C heatwave and severe Level 4 thunderstorms",
         "summary": "The South African Weather Service has issued extreme temperature warnings across northern provinces and a Level 4 storm alert for KwaZulu-Natal.",
@@ -141,8 +152,8 @@
     },
     {
       "title": "nfl standings",
-      "traffic": "50000+",
-      "traffic_num": 50000,
+      "traffic": "+50500",
+      "traffic_num": 50500,
       "published": "Sat, 19 Dec 2026 20:30:00 -0800",
       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_X_Aus21-hjvsVxT_aI4l97QzPBKQFtrgqKEyKSrXHV0gC3ztrSC1kxLrBmI",
       "image_source": "ESPN",
@@ -176,6 +187,37 @@
           "og_desc": "The NFL would prefer that all playoff spots remain unclinched until the final week of the regular season.",
           "og_image": "https://nbcsports.brightspotcdn.com/dims4/default/136723d/2147483647/strip/true/crop/3000x1688+0+84/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3f%2Fa8%2Fe6d25b15416c94aae3ea1fe04b9a%2Fhttps-delivery-gettyimages.com%2Fdownloads%2F2196480883",
           "ok": true
+        },
+        {
+          "title": "2027 NFL mock draft: Yates predicts all 32 first-round picks, QB landing spots",
+          "url": "https://www.espn.com/nfl/draft2027/story/_/id/50792623/2027-nfl-mock-draft-yates-32-first-round-predictions",
+          "source": "ESPN",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR83CwfOcQ141gkCSODTOvLwRUSclCBsZ4UKWPzrbBryTS25aXeU0RdAEu0NIY",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false
+        },
+        {
+          "title": "Why the Dolphins Should Prioritize Quarterback Over Any Other Position (or Player)",
+          "url": "https://www.si.com/nfl/dolphins/onsi/why-the-dolphins-should-prioritize-quarterback-over-any-other-position-or-player-01ma59vvgk3h",
+          "source": "Sports Illustrated",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8lUNPFy1ZuBYU5GMh5ynj5P2ErMJLlKkrAmQjd6xz3Mhsoai55thx-Y2k4XM",
+          "og_title": "Why the Dolphins Should Prioritize Quarterback Over Any Other Position (or Player)",
+          "og_desc": "Jeremiah Smith was the best player in college football in 2026, and maybe even last season as well, and that's why a lot of Miami Dolphins fans want the team to",
+          "og_image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_99,w_4500,h_2531/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_dolphins/01ma59zzcffk640rjhqk.jpg",
+          "ok": true
+        },
+        {
+          "title": "2027 NFL mock draft includes Darian Mensah, 3 more QBs in first round as CFP starts",
+          "url": "https://www.usatoday.com/story/sports/nfl/draft/2026/12/18/nfl-mock-draft-2027-quarterbacks-darian-mensah-cfp/93279336007/",
+          "source": "USA Today",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6DHLSIBCC6Guv6EVlBSVYc5Mm2ZUksBN87tM5qnFEjkz58OMpMQrF6LdrdWo",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
         }
       ],
       "geos": [
@@ -237,9 +279,39 @@
       "traffic": "20000+",
       "traffic_num": 20000,
       "published": "Sat, 19 Dec 2026 13:20:00 -0800",
-      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTgTb1OuRzGOG63j-B5vZk2zHNg-giisRGl7NqiloTWfFs6zQGEDOZRANNxKo",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3UQz99QXrvBOh4aMSyTzK3YMzH-xSLgIiM0Z4m-0H5YwDVPOD2alZFSNqi4k",
       "image_source": "FC Barcelona",
       "news": [
+        {
+          "title": "FC Barcelona 3-0 Real Sociedad: Winning end to 2026",
+          "url": "https://www.fcbarcelona.com/en/football/first-team/news/4626254/fc-barcelona-3-0-real-sociedad-winning-end-to-2026",
+          "source": "FC Barcelona",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3UQz99QXrvBOh4aMSyTzK3YMzH-xSLgIiM0Z4m-0H5YwDVPOD2alZFSNqi4k",
+          "og_title": "FC Barcelona 3-0 Real Sociedad: Winning end to 2026",
+          "og_desc": "An early Raphinha brace and a stunning strike from João Cancelo seal a twelfth consecutive victory despite the first-half dismissal of Gerard Martín",
+          "og_image": "https://www.fcbarcelona.com/fcbarcelona/photo/2026/12/19/47c971dc-5874-43d5-b365-bab5469fe6ff/_MGA8832.jpg",
+          "ok": true
+        },
+        {
+          "title": "Raphinha got on Márquez’s motorbike",
+          "url": "https://www.marca.com/en/football/spanish-football/2026/12/19/raphinha-got-on-marquez-s-motorbike.html",
+          "source": "MARCA",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdZa4KJ7xNbyB3NOkYFtqjuqdyOY0JyC3rxoboxonbhgujZZIIZqMJCu3psfs",
+          "og_title": "Raphinha got on Márquez’s motorbike",
+          "og_desc": "The MotoGP world champion took the ceremonial kick-off and the Brazilian scored twice in the first five minutes. Real, playing with an extra man from the 38th minute following Gerard Martín’s sending-off",
+          "og_image": "https://e00-xlk-ue-marca-en.uecdn.es/files/article_main_microformat/uploads/2026/12/19/6b27034071711.jpeg",
+          "ok": true
+        },
+        {
+          "title": "‘I’m in love with my team’ - Hansi Flick hails Barcelona after Real Sociedad win",
+          "url": "https://www.barcablaugranes.com/barcelona-la-liga/141393/hansi-flick-hails-barcelona-after-real-sociedad",
+          "source": "Barca Blaugranes",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjZOLlqwczoc9TSJShpCu6GDpue_RDcb9WYDDoiea7ocUPWJHhEEEo0i-y_Hg",
+          "og_title": "‘I’m in love with my team’ - Hansi Flick hails Barcelona after Real Sociedad win",
+          "og_desc": "The boss saw his team sign off the year in style.",
+          "og_image": "https://platform.barcablaugranes.com/wp-content/uploads/sites/21/2026/12/gettyimages-2310732446.jpg?quality=90&strip=all&crop=0%2C15.173378530549%2C100%2C69.653242938902&w=1200",
+          "ok": true
+        },
         {
           "title": "Best run of wins in the Flick era",
           "url": "https://www.fcbarcelona.com/en/football/first-team/news/4625269/best-run-of-wins-in-the-flick-era/featured",
@@ -258,16 +330,6 @@
           "og_title": "Four talking points from Barcelona 3-0 Real Sociedad as Raphinha stars again with double",
           "og_desc": "A great win to end 2026.",
           "og_image": "https://platform.barcablaugranes.com/wp-content/uploads/sites/21/2026/12/gettyimages-2308900467.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-          "ok": true
-        },
-        {
-          "title": "Raphinha got on Márquez’s motorbike",
-          "url": "https://www.marca.com/en/football/spanish-football/2026/12/19/raphinha-got-on-marquez-s-motorbike.html",
-          "source": "MARCA",
-          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdZa4KJ7xNbyB3NOkYFtqjuqdyOY0JyC3rxoboxonbhgujZZIIZqMJCu3psfs",
-          "og_title": "Raphinha got on Márquez’s motorbike",
-          "og_desc": "The MotoGP world champion took the ceremonial kick-off and the Brazilian scored twice in the first five minutes. Real, playing with an extra man from the 38th minute following Gerard Martín’s sending-off",
-          "og_image": "https://e00-xlk-ue-marca-en.uecdn.es/files/article_main_microformat/uploads/2026/12/19/6b27034071711.jpeg",
           "ok": true
         },
         {
@@ -741,6 +803,109 @@
       "published_at": "2026-12-20T05:32:03.600156+00:00"
     },
     {
+      "title": "tom hiddleston",
+      "traffic": "1000+",
+      "traffic_num": 1000,
+      "published": "Sat, 19 Dec 2026 21:30:00 -0800",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLon1WkklVL5-mBlZ6dSsFP1ZAFoVue_NIuKqFLbnkmIdDq263uXQXnzpD2T0",
+      "image_source": "Yahoo News Singapore",
+      "news": [
+        {
+          "title": "Are Zawe Ashton and Tom Hiddleston Married? Their Relationship Status Is Surprisingly Confusing",
+          "url": "https://sg.news.yahoo.com/zawe-ashton-tom-hiddleston-married-210907578.html",
+          "source": "Yahoo News Singapore",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLon1WkklVL5-mBlZ6dSsFP1ZAFoVue_NIuKqFLbnkmIdDq263uXQXnzpD2T0",
+          "og_title": "Are Zawe Ashton and Tom Hiddleston Married? Their Relationship Status Is Surprisingly Confusing",
+          "og_desc": "Zawe Ashton and Tom Hiddleston share two kids and have been engaged since 2022, but she says they’re in no rush to get married.",
+          "og_image": "https://s.yimg.com/lo/mysterio/api/f7067bc0d45101b2261470889630de335bfdaeb76dd0ba82bb6686778a9febf9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcosmopolitan_438%2F40cba349337313979dc01ae5b1cc5841.jpg_up.jpg",
+          "ok": true
+        },
+        {
+          "title": "Tom Hiddleston and Zawe Ashton Keep Engagement Unchanged",
+          "url": "https://cwibc.co.id/en/hiddleston-ashton-long-engagement",
+          "source": "cwibc.co.id",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRg8qNO1g6PulM3lRM81Tg8lHuZ2YNrF9LVKH-DjZrlSAZyo-tWgpnDHBUHzbE",
+          "og_title": "Tom Hiddleston and Zawe Ashton Keep Engagement Unchanged",
+          "og_desc": "Tom Hiddleston and Zawe Ashton remain engaged and raise two children together without rushing into marriage.",
+          "og_image": "https://cdn.cwibc.co.id/media/images/2026/12/NhLUums11w.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+          "ok": true
+        },
+        {
+          "title": "All About Tom Hiddleston’s Black Fiance Zawe Ashton’s Love Story",
+          "url": "https://www.theroot.com/all-about-tom-hiddlestons-black-fiance-zawe-ashtons-lov-2000140407",
+          "source": "The Root",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiv3jXqlkKW8ewPcEGhVz2_3ZLn_XLVHNm65laTnUpXk9IJ3axrUrqMz4nOcE",
+          "og_title": "All About Tom Hiddleston's Black Fiance Zawe Ashton's Love Story – The Root",
+          "og_desc": "Tom Hiddleston, who plays Loki in the Marvel Cinematic Universe and his fiancé were the talk of the timelines due to their adorable interactions! Here's what we know about her and their love story!",
+          "og_image": "https://assets-server.theroot.com/wp-content/uploads/2026/12/16161402/GettyImages-2309934629-scaled.jpg",
+          "ok": true
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "عام",
+      "icon": "🌐",
+      "color": "#9aa4b2",
+      "reason": "حجم بحث أقل من 10000",
+      "publishable": false,
+      "card": "cards/world-2026-12-20-tom-hiddleston.png",
+      "published_at": "2026-12-20T06:01:40.211783+00:00"
+    },
+    {
+      "title": "tucker carlson",
+      "traffic": "1000+",
+      "traffic_num": 1000,
+      "published": "Sat, 19 Dec 2026 21:20:00 -0800",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4bSjgNcomSWcOCr3986UkVpZb3pCST605iHMR55DA-kB3Gh6ertUvfHxdaH8",
+      "image_source": "The Hill",
+      "news": [
+        {
+          "title": "Carlson says Trump, Miller ‘betrayed’ voters",
+          "url": "https://thehill.com/homenews/administration/6292859-carlson-accuses-trump-miller-betrayal/",
+          "source": "The Hill",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4bSjgNcomSWcOCr3986UkVpZb3pCST605iHMR55DA-kB3Gh6ertUvfHxdaH8",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        },
+        {
+          "title": "Tucker Carlson Says Trump AND Stephen Miller ‘Betrayed Their Voters’",
+          "url": "https://www.mediaite.com/politics/tucker-carlson-says-trump-and-stephen-miller-betrayed-their-voters/",
+          "source": "Mediaite",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpZkacSBVzJ5T4D3Pjr0Lq0qLemDMGwhECxZlujyY3FXRDhiKiIqHVCsQqBeo",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        },
+        {
+          "title": "Tucker Carlson Says Trump, Stephen Miller 'Betrayed Their Voters' Over Iran War: 'Only Cared About...'",
+          "url": "https://www.benzinga.com/news/politics/26/12/64326414/tucker-carlson-slams-trump-stephen-miller-iran-war-israel-betrayed-voters",
+          "source": "Benzinga",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhNnEFl8NRAbQ-E5hS3us7Ddbcg4y1FLhkB_rYc3PQs7vPUUk-DsxrXGVq78E",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "عام",
+      "icon": "🌐",
+      "color": "#9aa4b2",
+      "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+      "publishable": false,
+      "card": "cards/world-2026-12-20-tucker-carlson.png",
+      "published_at": "2026-12-20T06:01:40.211783+00:00"
+    },
+    {
       "title": "miami head coach",
       "traffic": "+700",
       "traffic_num": 700,
@@ -1126,6 +1291,136 @@
       "published_at": "2026-12-20T05:32:03.600156+00:00"
     },
     {
+      "title": "hannah hidalgo",
+      "traffic": "500+",
+      "traffic_num": 500,
+      "published": "Sat, 19 Dec 2026 21:30:00 -0800",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRLGq9PH2z1iTkxckj_xXiozhS3YGczfdDPWPcBAKVtH6_QuPeutgX2BfFmIc",
+      "image_source": "TSN",
+      "news": [
+        {
+          "title": "Better fit for the Toronto Tempo: JuJu Watkins or Hannah Hidalgo?",
+          "url": "https://www.tsn.ca/ncaa/video/2026/12/19/better-fit-for-the-toronto-tempo-juju-watkins-or-hannah-hidalgo/",
+          "source": "TSN",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRLGq9PH2z1iTkxckj_xXiozhS3YGczfdDPWPcBAKVtH6_QuPeutgX2BfFmIc",
+          "og_title": "- TSN",
+          "og_desc": "Two potential top prospects in the upcoming WNBA draft will face off on Saturday as JuJu Watkins and Hannah Hidalgo go head-to-head in the game between USC and Notre Dame. With the Tempo holding the first overall pick, Tamika Nurse joins SportsCentre to take a closer look at who would be a better fit in Toronto next season.",
+          "og_image": "https://www.tsn.ca/resizer/v2/https%3A%2F%2Fd3g70guqh4mw9g.cloudfront.net%2F12-19-2026%2Ft_767f7f7c8de24c38b3bf7706a45a1b99_name_2026_12_18_d2e8d40d_4cea_4847_828c_b5835aac8d96_jpg_1920x1080.jpg?smart=true&auth=0f8901f6b86912de8cd43151decb002580c2b1ddc4750c93b433861dfa8b40ba&width=1200&height=630",
+          "ok": true
+        },
+        {
+          "title": "Updated WNBA Mock Draft as WBB Conference play begins: Hannah Hidalgo surging",
+          "url": "https://fansided.com/wnba/updated-wnba-mock-draft-as-wbb-conference-play-begins-hannah-hidalgo-surging",
+          "source": "FanSided",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ187w46X_TZ-4yvWxXIQ1GEKekL5sFucDPFH74VXS-PSTbM3J78oTBoIQWyLk",
+          "og_title": "Updated WNBA Mock Draft as WBB Conference play begins: Hannah Hidalgo surging",
+          "og_desc": "Is JuJu Watkins still the No. 1 pick?",
+          "og_image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_565,w_5422,h_3049/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/229/01ma3f6az8d7zcfkvymw.jpg",
+          "ok": true
+        },
+        {
+          "title": "JuJu Watkins, Hannah Hidalgo + Tessa Johnson’s BEST WNBA Fits | Chiney Today",
+          "url": "https://bvmsports.com/2026/12/17/juju-watkins-hannah-hidalgo-tessa-johnsons-best-wnba-fits-chiney-today/",
+          "source": "BVM Sports",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQz8xlTVC3YtlPJQ56jWhJgcLa6YLq16bcZywHD2woTzPJeqBzeV60ntgAZZ3g",
+          "og_title": "JuJu Watkins, Hannah Hidalgo + Tessa Johnson’s BEST WNBA Fits | Chiney Today",
+          "og_desc": "JuJu Watkins staying in LA? Hannah Hidalgo reuniting with Sonia Citron in Washington? Tessa Johnson joining Seattle’s young core? Chiney Ogwumike breaks down th",
+          "og_image": "https://i1.ytimg.com/vi/DVHCLf11-zg/hqdefault.jpg",
+          "ok": true
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "عام",
+      "icon": "🌐",
+      "color": "#9aa4b2",
+      "reason": "حجم بحث أقل من 10000",
+      "publishable": false,
+      "card": "cards/world-2026-12-20-hannah-hidalgo.png",
+      "published_at": "2026-12-20T06:01:40.211783+00:00"
+    },
+    {
+      "title": "sharks game",
+      "traffic": "+400",
+      "traffic_num": 400,
+      "published": "Sat, 19 Dec 2026 21:40:00 -0800",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZKCWDrJsJ5GiSLGrBzEyk7srj6f8hEqy6ZOoeMTofs2HGRCt1fNYRaglWJxw",
+      "image_source": "ESPN",
+      "news": [
+        {
+          "title": "NHL Tonight: From Bruins-Devils through Sharks-Canucks, what to know for every Saturday game",
+          "url": "https://www.espn.com/nhl/story/_/id/50820102/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
+          "source": "ESPN",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZKCWDrJsJ5GiSLGrBzEyk7srj6f8hEqy6ZOoeMTofs2HGRCt1fNYRaglWJxw",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false
+        },
+        {
+          "title": "NHL Predictions and Moneyline Picks: Saturday, Dec. 19",
+          "url": "https://www.covers.com/nhl/moneyline-picks-dec-19-2026",
+          "source": "Covers.com",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShcTY5ti6eSpjzNy4pjQxhhIAOYrAw9re08SqcaFTk2RredStzk9kbASbiK6A",
+          "og_title": "NHL Predictions and Moneyline Picks: Saturday, Dec. 19",
+          "og_desc": "My NHL predictions and moneyline picks expects the Oilers, Sharks, and Devils to win during a huge Saturday slate.",
+          "og_image": "https://img.covers.com/cms/covers/8ec81c1e-8bfc-49cb-83b5-747171235a70.webp",
+          "ok": true
+        },
+        {
+          "title": "Saturday’s Picks: Goncalves for Shots, Celebrini for Goals",
+          "url": "https://dobberhockey.com/2026/12/19/saturdays-picks-goncalves-for-shots-celebrini-for-goals/",
+          "source": "DobberHockey",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5vgH30JT2Ld-mKNMKJrd1mykHiYstdu0c4OdGjgocCJ8BIpObiEadod33DlE",
+          "og_title": "Saturday’s Picks: Goncalves for Shots, Celebrini for Goals",
+          "og_desc": "Morning, all! Another solid week, but we need to pick things up with our Silver Bets. I really felt good about St. Louis last week, and while they managed to put up four goals, they also allowed eight. That math isn't mathing for the Blues.\n\n\n\nWe've got an interesting board",
+          "og_image": "https://dobberhockey.com/wp-content/uploads/2025/11/USATSI_27581451-scaled.jpg",
+          "ok": true
+        },
+        {
+          "title": "Sharks say locker room visit by controversial rapper Tekashi69 was ‘regrettable’",
+          "url": "https://www.latimes.com/sports/story/2026-12-18/tekashi69-6ix9ine-san-jose-sharks-locker-room",
+          "source": "Los Angeles Times",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvga_S5BhexWDdKP_YKAdIXSM6Ccyzu5picJsWwwXZnZIQvnJZMsoZHIPDzs0",
+          "og_title": "Sharks say locker room visit by controversial rapper Tekashi69 was 'regrettable'",
+          "og_desc": "San Jose Sharks players invited Tekashi69 to visit their locker room. Center Barclay Goodrow said they didn't know the criminal history of the rapper also known as 6ix9ine.",
+          "og_image": "https://ca-times.brightspotcdn.com/dims4/default/909cf39/2147483647/strip/true/crop/6000x3150+0+325/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Fc7%2F18%2F89e98f884471a9b926e1aa8174ed%2F2246445212.jpg",
+          "ok": true
+        },
+        {
+          "title": "Tekashi 6ix9ine visit to locker room regrettable, say San Jose Sharks",
+          "url": "https://www.bbc.com/sport/ice-hockey/articles/c9j3kk43z1m3o",
+          "source": "BBC",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRtM6hvGlFZWFBzOeqnCVBMT-OebFZ5RcMwlYO7XquBqRtIHIsh5x6FUzg_Uc",
+          "og_title": "Tekashi 6ix9ine visit to locker room regrettable, say San Jose Sharks",
+          "og_desc": "The San Jose Sharks say it is \"regrettable\" that rapper Tekashi 6ix9ine, who has a criminal record, visited their locker room after a game.",
+          "og_image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/512b/live/db5b4890-fac5-11f1-ae35-e9a3296410f4.jpg",
+          "ok": true
+        },
+        {
+          "title": "Goodrow Regrets Inviting Tekashi69 Into Sharks Locker Room",
+          "url": "https://sanjosehockeynow.com/san-jose-sharks-barclay-goodrow-tekashi69-6ix9ine-locker-room/",
+          "source": "San Jose Hockey Now",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK_3Dz0-LINKw6e-zLADeezKOYxetJe4Q20mz2nNUGicOPBtPC2T2qKlTRW8M",
+          "og_title": "Goodrow Regrets Inviting Tekashi69 Into Sharks Locker Room | San Jose Hockey Now",
+          "og_desc": "Barclay Goodrow expresses regret about how controversial rapper Tekashi69 got into the San Jose Sharks locker room.",
+          "og_image": "https://media.sanjosehockeynow.com/wp-content/uploads/2026/12/Goodrow-HS_Sharks_vs_Devils_1898-scaled-1600x900.jpg",
+          "ok": true
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "رياضة",
+      "icon": "⚽",
+      "color": "#3ddc97",
+      "reason": "حجم بحث أقل من 10000",
+      "publishable": false,
+      "card": "cards/world-2026-12-20-sharks-game.png",
+      "published_at": "2026-12-20T06:01:40.211783+00:00"
+    },
+    {
       "title": "ben roberts",
       "traffic": "200+",
       "traffic_num": 200,
@@ -1265,6 +1560,207 @@
       "publishable": false,
       "card": "cards/world-2026-12-20-dampier.png",
       "published_at": "2026-12-20T05:32:03.600156+00:00"
+    },
+    {
+      "title": "logan cooley",
+      "traffic": "200+",
+      "traffic_num": 200,
+      "published": "Sat, 19 Dec 2026 21:40:00 -0800",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStTzUmRegVZ-Y9OrrgHGtzJFEU05DC509DPZlqKbFcz3FGqJiJy3NfAoWVR2Y",
+      "image_source": "NHL.com",
+      "news": [
+        {
+          "title": "Vejmelka stops 29, Mammoth slow down Hurricanes in shutout",
+          "url": "https://www.nhl.com/news/carolina-hurricanes-utah-mammoth-game-recap-december-17-2026",
+          "source": "NHL.com",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStTzUmRegVZ-Y9OrrgHGtzJFEU05DC509DPZlqKbFcz3FGqJiJy3NfAoWVR2Y",
+          "og_title": "Vejmelka stops 29, Mammoth slow down Hurricanes in shutout | NHL.com",
+          "og_desc": "Cooley scores lone goal for Utah, which pushes point streak to five; Carolina had won five straight",
+          "og_image": "https://media.d3.nhle.com/image/private/t_ratio16_9-size50/v1797569797/prd/aqage3cbmcylz7txhlah.png",
+          "ok": true
+        },
+        {
+          "title": "Mammoth 1-0 Hurricanes (Dec 17, 2026) Game Recap",
+          "url": "https://www.espn.com/nhl/recap/_/gameId/401892953",
+          "source": "ESPN",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQM0Y6N208w_ONIQDhob1NMZdr5J5n3g5qtorchA0HC9KiNLbb42O2Xj834LXU",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false
+        },
+        {
+          "title": "Karel Vejmelka’s brilliance powers Utah Mammoth past reigning Stanley Cup Champions",
+          "url": "https://sports.ksl.com/nhl/utah-mammoth/utah-mammoth-take-down-carolina-hurricanes/579623",
+          "source": "KSL Sports",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwAMNFV_GXBvwfRGN4Qq2-gFKbMf4aDv7YNG17ls3QCnfCnbDlQE8HmgRJIiI",
+          "og_title": "Vejmelka's Brilliance Lifts Utah Mammoth Past Carolina Hurricanes - KSL Sports",
+          "og_desc": "Utah Mammoth earn statement victory over Carolina Hurricanes.",
+          "og_image": "https://sports.ksl.com/wp-content/uploads/2026/12/Resizing-photos-for-stories-4-1.jpg",
+          "ok": true
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "رياضة",
+      "icon": "⚽",
+      "color": "#3ddc97",
+      "reason": "حجم بحث أقل من 10000",
+      "publishable": false,
+      "card": "cards/world-2026-12-20-logan-cooley.png",
+      "published_at": "2026-12-20T06:01:40.211783+00:00"
+    },
+    {
+      "title": "joseph quinn",
+      "traffic": "200+",
+      "traffic_num": 200,
+      "published": "Sat, 19 Dec 2026 21:40:00 -0800",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWk6XC4Ibz8_3Hed-qJbC2UCfhmmXNoQPmLUSlfil9Xf6aCCHJn6_96OIexPs",
+      "image_source": "Yahoo",
+      "news": [
+        {
+          "title": "‘Avengers: Doomsday’ Features Beatles Joke Ahead of Joseph Quinn’s George Harrison Role",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-features-beatles-joke-230000908.html",
+          "source": "Yahoo",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWk6XC4Ibz8_3Hed-qJbC2UCfhmmXNoQPmLUSlfil9Xf6aCCHJn6_96OIexPs",
+          "og_title": "‘Avengers: Doomsday’ Features Beatles Joke Ahead of Joseph Quinn’s George Harrison Role",
+          "og_desc": "The new film features a Beatles reference in a scene with the Fantastic Four.",
+          "og_image": "https://s.yimg.com/lo/mysterio/api/9bc3efbe7918df71f669af701d2aa3ac71e9f636e1b1bc8daa18acbbd52698b2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmen_s_journal_718%2Ffa7da51881f2084170412fa112d326fc.jpg",
+          "ok": true
+        },
+        {
+          "title": "Avengers Doomsday Features Beatles Joke Before Joseph Quinn’s George Harrison Role",
+          "url": "https://gadget.qoo10.co.id/en/news/avengers-doomsday-beatles-joke-joseph-quinn-george-harrison/",
+          "source": "gadget.qoo10.co.id",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQp4lwH9Yn6OUbC0ZkAebqlIUc62CjIbFVaQMvCxTUpRfZFw6OxgVyWu5GN5Kk",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        },
+        {
+          "title": "Lewis Pullman Recalls Joseph Quinn’s ‘Meta’ Wellness Check on Avengers: Doomsday Set",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/lewis-pullman-recalls-joseph-quinn-225625750.html",
+          "source": "Yahoo",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSO4_8xuv_GfmLLs4aaV6esbzr2bwuupbpe6VSw7WBeRNr3jTs6aJ9rV9a3irU",
+          "og_title": "Lewis Pullman Recalls Joseph Quinn’s ‘Meta’ Wellness Check on Avengers: Doomsday Set",
+          "og_desc": "Lewis Pullman‘s first real meeting with Joseph Quinn on Avengers: Doomsday was “meta.” Pullman revealed that Quinn approached him after the scene where all the heroes were assembled in Avengers Tower....",
+          "og_image": "https://s.yimg.com/lo/mysterio/api/f44db3c5201630321b1cf78f535727c1f68b7f33faba2c77b59a498eb5baf110/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fwww.superherohype.com%2Fwp-content%2Fuploads%2Fsites%2F4%2F2026%2F12%2FLewis-Pullman-Avengers-Doomsday.jpg%3Fw%3D1024",
+          "ok": true
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "عام",
+      "icon": "🌐",
+      "color": "#9aa4b2",
+      "reason": "حجم بحث أقل من 10000",
+      "publishable": false,
+      "card": "cards/world-2026-12-20-joseph-quinn.png",
+      "published_at": "2026-12-20T06:01:40.211783+00:00"
+    },
+    {
+      "title": "miami running backs",
+      "traffic": "200+",
+      "traffic_num": 200,
+      "published": "Sat, 19 Dec 2026 21:40:00 -0800",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_SFMwUE0DBwTokCDV-JF8Ne_u1-u65gdB3neXYz-u5r7PKhQQ7SzIC5cuVDQ",
+      "image_source": "Miami Dolphins",
+      "news": [
+        {
+          "title": "Dolphins make roster moves",
+          "url": "https://www.miamidolphins.com/news/dolphins-make-roster-moves-x3664",
+          "source": "Miami Dolphins",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_SFMwUE0DBwTokCDV-JF8Ne_u1-u65gdB3neXYz-u5r7PKhQQ7SzIC5cuVDQ",
+          "og_title": "Dolphins make roster moves",
+          "og_desc": "The Miami Dolphins announced today that they have activated quarterback Malik Willis off the injured reserve list and signed running back Carlos Washington Jr. to the active roster off the practice squad. The team also elevated safety Major Burns and defe",
+          "og_image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/dolphins/lxvxgb0ddb0oqc3kamu9",
+          "ok": true
+        },
+        {
+          "title": "Carlos Washington Jr. Signed to Miami's 53-man roster",
+          "url": "https://www.thefantasyfootballers.com/news/654044/carlos-washington-jr-signed-to-miamis-53-man-roster/",
+          "source": "Fantasy Footballers Podcast",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS52XwxwDpwm91wuXjvPtQZRsVGP7BD4HyVmwK3eWa3bpOvPnyFjJDPlGlihc8",
+          "og_title": "Carlos Washington Jr. Signed to Miami's 53-man roster - Fantasy Football News",
+          "og_desc": "The Dolphins signed Washington off the practice squad to the active roster Saturday.",
+          "og_image": "https://cloud.thefantasyfootballers.com/images/web-profile/headshots/fdbg24304.jpg",
+          "ok": true
+        },
+        {
+          "title": "Dolphins Elevated RB Carlos Washington & DL Matthew Butler",
+          "url": "https://nfltraderumors.co/dolphins-elevated-rb-carlos-washington-dl-matthew-butler/",
+          "source": "NFLTradeRumors.co",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-jHkjeUifmm4CtxzX8bzHYQl3BxoqoV7iEU3BKQVVDn50-QUGmaz9HiUb5Hs",
+          "og_title": "Dolphins Elevated RB Carlos Washington & DL Matthew Butler",
+          "og_desc": "The Dolphins announced the elevation of RB Carlos Washington and DL Matthew Butler for Week 14. Washington, 27, signed with the Falcons as an undrafted free agent out of Southeastern Louisiana following the 2023 draft.",
+          "og_image": "https://i0.wp.com/nfltraderumors.co/wp-content/uploads/2025/11/USATSI_27568891_168383805_lowres-scaled.jpg?fit=2560%2C1706&ssl=1",
+          "ok": true
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "عام",
+      "icon": "🌐",
+      "color": "#9aa4b2",
+      "reason": "حجم بحث أقل من 10000",
+      "publishable": false,
+      "card": "cards/world-2026-12-20-miami-running-backs.png",
+      "published_at": "2026-12-20T06:01:40.211783+00:00"
+    },
+    {
+      "title": "john mulaney",
+      "traffic": "200+",
+      "traffic_num": 200,
+      "published": "Sat, 19 Dec 2026 21:30:00 -0800",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcv82URV8W3Y4uJD80DaGDG4nMHr6wsXXwDBQtUdbkEvGlWC9e73w41ATs0d8",
+      "image_source": "Vogue",
+      "news": [
+        {
+          "title": "Not Even Olivia Munn and John Mulaney Can Escape Elf on the Shelf",
+          "url": "https://www.vogue.com/article/olivia-munn-and-john-mulaney-elf-on-the-shelf-2026-12-18",
+          "source": "Vogue",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcv82URV8W3Y4uJD80DaGDG4nMHr6wsXXwDBQtUdbkEvGlWC9e73w41ATs0d8",
+          "og_title": "Not Even Olivia Munn and John Mulaney Can Escape Elf on the Shelf",
+          "og_desc": "“He’s like an international Radio City Rockette who does a new spectacular every morning,” John Mulaney says of the family’s festive addition, Henry the Elf.",
+          "og_image": "https://assets.vogue.com/photos/6b242d4c45b7854c7903cbba/16:9/w_1280,c_limit/IMG_9748.JPG",
+          "ok": true
+        },
+        {
+          "title": "A Certain Kind of Performer Excels at Hosting SNL. Amanda Seyfried Is Further Proof of It.",
+          "url": "https://slate.com/culture/2026/12/snl-saturday-night-live-amanda-seyfried-opening-monologue-musical-john-mulaney-cynthia-erivo.html",
+          "source": "Slate",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXhSxuO7s5TY1KNREq4Kv5yL1U-_GPXGrEAOCG5SFL3f2WeIl9MhxT-04chXY",
+          "og_title": "A Certain Kind of Performer Excels at Hosting SNL. Amanda Seyfried Is Further Proof of It.",
+          "og_desc": "Amanda Seyfried, John Mulaney, and Cynthia Erivo all share something in common.",
+          "og_image": "https://compote.slate.com/images/a572051a-86b4-422c-ab6c-6e39012f0ffc.jpeg?crop=1560%2C1040%2Cx0%2Cy0&width=1560",
+          "ok": true
+        },
+        {
+          "title": "Watch All of Amanda Seyfried's SNL Sketches & Monologue from December 5, 2026",
+          "url": "https://www.nbc.com/nbc-insider/watch-amanda-seyfried-snl-sketches-december-5-monologue",
+          "source": "NBC TV",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQz_rd6XV-GrcpfqOs3QJsTA6lPAXPSSDW3mvXyok1bkbnjS29HBeIg4YplBk",
+          "og_title": "Watch All of Amanda Seyfried's SNL Sketches & Monologue from December 5, 2026",
+          "og_desc": "Watch Amanda Seyfried's SNL hosting debut, featuring a musical Mamma Mia 3 pitch, hilarious sketches, and returning cast favorites.",
+          "og_image": "https://www.nbc.com/sites/nbcblog/files/2026/12/nup_212488_00006.jpg",
+          "ok": true
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "عام",
+      "icon": "🌐",
+      "color": "#9aa4b2",
+      "reason": "حجم بحث أقل من 10000",
+      "publishable": false,
+      "card": "cards/world-2026-12-20-john-mulaney.png",
+      "published_at": "2026-12-20T06:01:40.211783+00:00"
     }
   ]
 }

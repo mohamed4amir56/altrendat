@@ -4,13 +4,13 @@
   "name_en": "Saudi Arabia",
   "lang": "ar",
   "flag": "🇸🇦",
-  "generated_at": "2026-12-20T01:02:54.907701+00:00",
+  "generated_at": "2026-12-20T01:32:44.296877+00:00",
   "day": "2026-12-20",
   "trends": [
     {
       "title": "barcelona vs real sociedad",
-      "traffic": "+31000",
-      "traffic_num": 31000,
+      "traffic": "+33000",
+      "traffic_num": 33000,
       "published": "Sat, 19 Dec 2026 11:10:00 -0800",
       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDFP47GGjnbz0RK34DtY039heRWktw_FwFY1pCkf04Hm1-BWRK95zptxZQIs8",
       "image_source": "Diario AS",
@@ -407,8 +407,8 @@
     },
     {
       "title": "roma vs juventus",
-      "traffic": "+5200",
-      "traffic_num": 5200,
+      "traffic": "+5700",
+      "traffic_num": 5700,
       "published": "Sat, 19 Dec 2026 11:00:00 -0800",
       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmLCAQDnXkDcqPYzwLaqKP2dgOFcNIk9u_5ViXZnry96TSm1urOrBw9lSgo20",
       "image_source": "Football Italia",
@@ -949,18 +949,18 @@
           "url": "https://www.gerasanews.com/article/614694",
           "source": "وكالة جراسا",
           "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRg3Y4xILSodlLQ4CfBDXscnSTYNRQ19UYPLOgsTz6p4frC_oEhMnHrvaZnLoI",
-          "og_title": "الحكومة تتحمل زيادة اشتراكات العسكريين بالضمان اعتبارا من 2032",
-          "og_desc": "قال مدير عام المؤسسة العامة للضمان الاجتماعي حازم الرحاحلة، إن الحكومة ستتحمل كلفة الزيادة في اشتراكات المؤمن عليهم العسكريين اعتباراً من عام 2032،...",
-          "og_image": "https://www.gerasanews.com/image.php?token=4967410db0e31913c8c9f7eb47e73484&size=",
-          "ok": true
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "URLError"
         }
       ],
       "category": "شخصية",
       "icon": "👤",
       "color": "#ffd166",
-      "reason": "حجم بحث أقل من 2000",
+      "reason": "شخصية لا يرد اسمها في مصدرين",
       "publishable": false,
-      "person": true,
       "card": "cards/sa-2026-12-20-الضمان-الاجتماعي.png",
       "published_at": "2026-12-20T00:01:59.539294+00:00"
     },
@@ -1205,6 +1205,54 @@
       "published_at": "2026-12-19T22:32:38.800520+00:00"
     },
     {
+      "title": "طقس تبوك",
+      "traffic": "+200",
+      "traffic_num": 200,
+      "published": "Sat, 19 Dec 2026 16:50:00 -0800",
+      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTkyv__xpvWNPx1R45WQ7AtqK-IUp_zM59VHackNfjzzeNg4QTmXz734xQiZdo",
+      "image_source": "سبق",
+      "news": [
+        {
+          "title": "الأرصاد ينبّه من رياح شديدة على أملج وأتربة مثارة على شرورة",
+          "url": "https://sabq.org/article/k6v74nj",
+          "source": "سبق",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTkyv__xpvWNPx1R45WQ7AtqK-IUp_zM59VHackNfjzzeNg4QTmXz734xQiZdo",
+          "og_title": "الأرصاد ينبّه من رياح شديدة على أملج وأتربة مثارة على شرورة | سبق",
+          "og_desc": "نبّه المركز الوطني للأرصاد من رياح شديدة وشبه انعدام للرؤية في أملج حتى السادسة مساءً، وأتربة مثارة ورياح نشطة في شرورة حتى السابعة مساءً.",
+          "og_image": "https://media.sabq.org/news/2026/12/8ef85d41-e743-4fb8-a2a6-662a21c6b409/w674.webp",
+          "ok": true
+        },
+        {
+          "title": "بيئي / حالة الطقس المتوقعة اليوم في المملكة",
+          "url": "https://www.spa.gov.sa/en/N2756648",
+          "source": "وكالة الأنباء السعودية",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOdt4fEt1n4wi89Je8-UoVbhcGJH_7v9-egJJW7Be1hYi6nY4xXdDhvb70ooI",
+          "og_title": "بيئي / حالة الطقس المتوقعة اليوم في المملكة",
+          "og_desc": "الرياض 08 رجب 1448 هـ الموافق 17 ديسمبر 2026 م واس\n    توقّع المركز الوطني للأرصاد في تقريره عن حالة الطقس اليوم -بمشيئة الله تعالى-، سماء غائمة جزئيًا إلى غائمة مع فرصة هطول أمطار خفيفة وتكوّن الضباب على أجزاء من مناطق تبوك والجوف والحدود الشمالية والشرقية والرياض، كذلك على أجزاء من مناطق المدينة المنورة ومكة المكرمة والباحة وعسير، في حين تؤثر الرياح النشطة المثيرة للأتربة والغبار على أجزاء من تلك المناطق، ولا يستبعد تكوّن الصقيع خلال ساعات الصباح الباكر على أجزاء من مرتفعات منطقة تبوك.\n    وأشار التقرير إلى أنَّ حركة الرياح السطحية على البحر الأحمر شمالية غربية إلى شمالية بسرعة 20 - 45 كم/ساعة، وجنوبية إلى جنوبية شرقية تتحول مساءً شمالية إلى شمالية غربية بسرعة 15 - 45 كم/ساعة، وارتفاع الموج من متر إلى مترين ونصف، وحالة البحر متوسط الموج إلى مائج.\n    وتكون حركة الرياح السطحية على الخليج العربي جنوبية شرقية إلى جنوبية تتحول بعد الظهيرة إلى شمالية غربية بسرعة 20 - 40 كم/ساعة، وشرقية إلى جنوبية شرقية بسرعة 10 - 30 كم/ساعة، وارتفاع الموج من نصف المتر إلى متر، وحالة البحر خفيف إلى متوسط الموج.\n    // انتهى //\r\n05:59 ت مـ \r\n0027",
+          "og_image": "https://portalcdn.spa.gov.sa/backend/original/202612/F11484961.jpg",
+          "ok": true
+        },
+        {
+          "title": "«الأرصاد»: أمطار وضباب على 9 مناطق.. وصقيع على مرتفعات تبوك",
+          "url": "https://www.okaz.com.sa/local/na/2281129",
+          "source": "عكاظ",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbK2fcvot-40UFZ-ctvQubsBa6BTRdPy921Hk0CkCP5bfns04SlyLaGulsrjo",
+          "og_title": "«الأرصاد»: أمطار وضباب على 9 مناطق.. وصقيع على مرتفعات تبوك",
+          "og_desc": "توقّع المركز الوطني للأرصاد في تقريره عن حالة الطقس اليوم (الخميس)، أن تكون السماء غائمة جزئياً إلى غائمة، مع فرصة هطول أمطار خفيفة وتكوّن الضباب على أجزاء من مناطق تبوك، والجوف، والحدود الشمالية، والشرقية، والرياض، والمدينة المنورة، ومكة المكرمة، والباحة، وعسير.",
+          "og_image": "https://www.okaz.com.sa/okaz/uploads/images/2026/12/17/2811012.webp",
+          "ok": true
+        }
+      ],
+      "category": "طقس",
+      "icon": "🌤️",
+      "color": "#7fd8ff",
+      "reason": "حجم بحث أقل من 2000",
+      "publishable": false,
+      "local_only": true,
+      "card": "cards/sa-2026-12-20-طقس-تبوك.png",
+      "published_at": "2026-12-20T01:02:54.907701+00:00"
+    },
+    {
       "title": "قرار البنك المركزي المصري اليوم",
       "traffic": "100+",
       "traffic_num": 100,
@@ -1280,13 +1328,13 @@
           "ok": true
         },
         {
-          "title": "موهبتان مغربيتان في قائمة باريس سان جيرمان.. يونس إدّار يقترب من الظهور الرسمي الأول",
-          "url": "https://inews.ma/news/8873147",
-          "source": "https://inews.ma/",
-          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRq4ipHRoyd4v31nZtBv8gO5I1fwkLu74dmRbmJK-leT96SWKlbEQGWDU0puFs",
-          "og_title": "أخبار المغرب العاجلة",
-          "og_desc": "موهبتان مغربيتان في قائمة باريس سان جيرمان.. يونس إدّار يقترب من الظهور الرسمي الأول",
-          "og_image": "https://cdn.almountakhab.com/uploads/node/images/2026/12/img-17976872156h.jpg",
+          "title": "باريس سان جيرمان يبلغ دور الـ32 من كأس فرنسا",
+          "url": "https://www.beinsports.com/ar-mena/%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85/%D9%83%D8%A3%D8%B3-%D9%81%D8%B1%D9%86%D8%B3%D8%A7/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88/%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3-%D8%B3%D8%A7%D9%86-%D8%AC%D9%8A%D8%B1%D9%85%D8%A7%D9%86-%D9%8A%D8%A8%D9%84%D8%BA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%84%D9%8032-%D9%85%D9%86-%D9%83%D8%A3%D8%B3-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-2026-12-19",
+          "source": "beIN SPORTS",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSl9DkUe9o43a567ZSwwHLz9FF7ApTQ5opk2-r6XYiydQ4A1IDxTtX7BpH2D_U",
+          "og_title": "باريس سان جيرمان يبلغ دور الـ32 من كأس فرنسا",
+          "og_desc": "بلغ باريس سان جيرمان دور الإثنين والثلاثين من كأس فرنسا بفوزه على مستضيفه سان بيير ميليزاك بستة أهداف دون رد.",
+          "og_image": "https://prod-media.beinsports.com/image/%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3%20%D8%B3%D8%A7%D9%86%20%D8%AC%D9%8A%D8%B1%D9%85%D8%A7%D9%86%20%D9%8A%D8%A8%D9%84%D8%BA%20%D8%AF%D9%88%D8%B1%20%D8%A7%D9%84%D9%8032%20%D9%85%D9%86%20%D9%83%D8%A3%D8%B3%20%D9%81%D8%B1%D9%86%D8%B3%D8%A7.1080.png",
           "ok": true
         }
       ],
@@ -1321,26 +1369,26 @@
           "url": "https://es-us.noticias.yahoo.com/deportes/libr%C3%B3-jugador-real-sociedad-expulsi%C3%B3n-214958532.html",
           "source": "Yahoo",
           "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWbHBpsHA4zOLoUuCUv0zJ3ML8mLUTGO7iMwdu9YbRo_qTAlSIHHmgGMLCLeI",
-          "og_title": "¿Se libró el jugador de la Real Sociedad de la expulsión ante el Barcelona?",
-          "og_desc": "La acción del defensa de la Real Sociedad Sar sobre Raphinha desató la polémica arbitral en el partido ante el Barcelona, después de que el capitán azulgrana cayera al suelo cuando el defensor le puso...",
-          "og_image": "https://s.yimg.com/lo/mysterio/api/825dcd8588af62c1f4910f1a4b317a5a81fc268f71ed61fb3eadf27ca9c4405e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Fgoal_739%2Fd58f3624379fa552c564b50ff4ff2f42.jpg",
-          "ok": true
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false
         },
         {
-          "title": "Es peligroso jugar con fuego",
-          "url": "https://www.marca.com/futbol/barcelona/2026/12/19/peligroso-jugar-fuego.html",
-          "source": "MARCA",
-          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdEVcz_67INTt2BDPdv7_2KwdePmmkq0uuh3Xz4L_WiPK4VmIAGSXLyI1ZiuI",
-          "og_title": "Es peligroso jugar con fuego",
-          "og_desc": "La contracrónica del Barcelona-Real Sociedad",
-          "og_image": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/12/19/6b26fa1a9126f.jpeg",
-          "ok": true
+          "title": "FC Barcelona 2 - 0 Real Sociedad (19/12): Resumen del partido",
+          "url": "https://www.365scores.com/es/football/match/espa-a-laliga-11/barcelona-real-sociedad-132-154-11",
+          "source": "365Scores",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWwsyotgE39LYmb2wAZUnlxmJT3QSCnlQCYMwGfaZyPsssgxQAImSXLx-Uk14",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false
         }
       ],
-      "category": "عام",
-      "icon": "🌐",
-      "color": "#9aa4b2",
-      "reason": "حجم بحث أقل من 2000",
+      "category": "رياضة",
+      "icon": "⚽",
+      "color": "#3ddc97",
+      "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
       "publishable": false,
       "card": "cards/sa-2026-12-20-gerard-martín.png",
       "published_at": "2026-12-19T22:10:21.936259+00:00"
@@ -1441,52 +1489,52 @@
       "published_at": "2026-12-20T00:01:59.539294+00:00"
     },
     {
-      "title": "طقس تبوك",
+      "title": "جدة",
       "traffic": "100+",
       "traffic_num": 100,
-      "published": "Sat, 19 Dec 2026 16:50:00 -0800",
-      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTkyv__xpvWNPx1R45WQ7AtqK-IUp_zM59VHackNfjzzeNg4QTmXz734xQiZdo",
-      "image_source": "سبق",
+      "published": "Sat, 19 Dec 2026 16:00:00 -0800",
+      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQosoRvUAqlSrUD5Of51bCwF-fFB6Q5y6FArNNFi33qIe9KtuqM6YoE46IuxDc",
+      "image_source": "وكالة الأنباء السعودية",
       "news": [
         {
-          "title": "الأرصاد ينبّه من رياح شديدة على أملج وأتربة مثارة على شرورة",
-          "url": "https://sabq.org/article/k6v74nj",
-          "source": "سبق",
-          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTkyv__xpvWNPx1R45WQ7AtqK-IUp_zM59VHackNfjzzeNg4QTmXz734xQiZdo",
-          "og_title": "الأرصاد ينبّه من رياح شديدة على أملج وأتربة مثارة على شرورة | سبق",
-          "og_desc": "نبّه المركز الوطني للأرصاد من رياح شديدة وشبه انعدام للرؤية في أملج حتى السادسة مساءً، وأتربة مثارة ورياح نشطة في شرورة حتى السابعة مساءً.",
-          "og_image": "https://media.sabq.org/news/2026/12/8ef85d41-e743-4fb8-a2a6-662a21c6b409/w674.webp",
-          "ok": true
-        },
-        {
-          "title": "بيئي / حالة الطقس المتوقعة اليوم في المملكة",
-          "url": "https://www.spa.gov.sa/en/N2756648",
+          "title": "عام / أمير الحدود الشمالية يوجّه بتأخير بداية اليوم الدراسي في جميع مدارس المنطقة",
+          "url": "https://www.spa.gov.sa/N2759540",
           "source": "وكالة الأنباء السعودية",
-          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOdt4fEt1n4wi89Je8-UoVbhcGJH_7v9-egJJW7Be1hYi6nY4xXdDhvb70ooI",
-          "og_title": "بيئي / حالة الطقس المتوقعة اليوم في المملكة",
-          "og_desc": "الرياض 08 رجب 1448 هـ الموافق 17 ديسمبر 2026 م واس\n    توقّع المركز الوطني للأرصاد في تقريره عن حالة الطقس اليوم -بمشيئة الله تعالى-، سماء غائمة جزئيًا إلى غائمة مع فرصة هطول أمطار خفيفة وتكوّن الضباب على أجزاء من مناطق تبوك والجوف والحدود الشمالية والشرقية والرياض، كذلك على أجزاء من مناطق المدينة المنورة ومكة المكرمة والباحة وعسير، في حين تؤثر الرياح النشطة المثيرة للأتربة والغبار على أجزاء من تلك المناطق، ولا يستبعد تكوّن الصقيع خلال ساعات الصباح الباكر على أجزاء من مرتفعات منطقة تبوك.\n    وأشار التقرير إلى أنَّ حركة الرياح السطحية على البحر الأحمر شمالية غربية إلى شمالية بسرعة 20 - 45 كم/ساعة، وجنوبية إلى جنوبية شرقية تتحول مساءً شمالية إلى شمالية غربية بسرعة 15 - 45 كم/ساعة، وارتفاع الموج من متر إلى مترين ونصف، وحالة البحر متوسط الموج إلى مائج.\n    وتكون حركة الرياح السطحية على الخليج العربي جنوبية شرقية إلى جنوبية تتحول بعد الظهيرة إلى شمالية غربية بسرعة 20 - 40 كم/ساعة، وشرقية إلى جنوبية شرقية بسرعة 10 - 30 كم/ساعة، وارتفاع الموج من نصف المتر إلى متر، وحالة البحر خفيف إلى متوسط الموج.\n    // انتهى //\r\n05:59 ت مـ \r\n0027",
-          "og_image": "https://portalcdn.spa.gov.sa/backend/original/202612/F11484961.jpg",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQosoRvUAqlSrUD5Of51bCwF-fFB6Q5y6FArNNFi33qIe9KtuqM6YoE46IuxDc",
+          "og_title": "عام / أمير الحدود الشمالية يوجّه بتأخير بداية اليوم الدراسي في جميع مدارس المنطقة",
+          "og_desc": "عرعر 10 رجب 1448 هـ الموافق 19 ديسمبر 2026 م واس\n    وجّه صاحب السمو الملكي الأمير فيصل بن خالد بن سلطان بن عبدالعزيز أمير منطقة الحدود الشمالية بتأخير بداية اليوم الدراسي في جميع مدارس المنطقة ومحافظاتها ومراكزها إلى الساعة التاسعة صباحًا، اعتبارًا من غدٍ الأحد 20 ديسمبر وحتى الخميس 24 ديسمبر 2026م.\n    ويأتي توجيه سموه حرصًا على سلامة الطلاب والطالبات، في ظل موجة البرد التي تشهدها المنطقة.\n    // انتهى //\r\n21:21 ت مـ \r\n0133",
+          "og_image": "https://portalcdn.spa.gov.sa/backend/original/202612/F11502545.jpg",
           "ok": true
         },
         {
-          "title": "«الأرصاد»: أمطار وضباب على 9 مناطق.. وصقيع على مرتفعات تبوك",
-          "url": "https://www.okaz.com.sa/local/na/2281129",
+          "title": "أتربة مثيرة تضرب جدة ورابغ وثول.. وتحذيرات من انعدام الرؤية",
+          "url": "https://www.okaz.com.sa/local/saudi-arabia/2281568",
           "source": "عكاظ",
-          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbK2fcvot-40UFZ-ctvQubsBa6BTRdPy921Hk0CkCP5bfns04SlyLaGulsrjo",
-          "og_title": "«الأرصاد»: أمطار وضباب على 9 مناطق.. وصقيع على مرتفعات تبوك",
-          "og_desc": "توقّع المركز الوطني للأرصاد في تقريره عن حالة الطقس اليوم (الخميس)، أن تكون السماء غائمة جزئياً إلى غائمة، مع فرصة هطول أمطار خفيفة وتكوّن الضباب على أجزاء من مناطق تبوك، والجوف، والحدود الشمالية، والشرقية، والرياض، والمدينة المنورة، ومكة المكرمة، والباحة، وعسير.",
-          "og_image": "https://www.okaz.com.sa/okaz/uploads/images/2026/12/17/2811012.webp",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPa9vjLqkntRgk_qqisW2lrQwYmgOlLxCTp52GBRdSCYXSDVYuHrJTwOSQuDo",
+          "og_title": "أتربة مثيرة تضرب جدة ورابغ وثول.. وتحذيرات من انعدام الرؤية",
+          "og_desc": "نبّه المركز الوطني للأرصاد، في تقريره الصادر اليوم، من أتربة مثيرة مصحوبة برياح شديدة...",
+          "og_image": "https://www.okaz.com.sa/okaz/uploads/images/2026/12/20/2812292.webp",
           "ok": true
+        },
+        {
+          "title": "أمير حائل يوجّه بتأخير بداية الدراسة إلى 8:30 صباحاً غداً الأحد",
+          "url": "https://www.alriyadh.com/2220028",
+          "source": "جريدة الرياض",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfRwvQmyq8M9NuTAC0Kn5cN3Psayof2DL7b2C0gwqsyEHNOYOuM1YVnnRMdho",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "URLError"
         }
       ],
-      "category": "طقس",
-      "icon": "🌤️",
-      "color": "#7fd8ff",
+      "category": "دول وأماكن",
+      "icon": "🗺️",
+      "color": "#79c0ff",
       "reason": "حجم بحث أقل من 2000",
       "publishable": false,
-      "local_only": true,
-      "card": "cards/sa-2026-12-20-طقس-تبوك.png",
-      "published_at": "2026-12-20T01:02:54.907701+00:00"
+      "card": "cards/sa-2026-12-20-جدة.png",
+      "published_at": "2026-12-20T01:32:44.296877+00:00"
     }
   ]
 }

@@ -3620,9 +3620,9 @@
         "category": "دول وأماكن",
         "publishable": false,
         "headlines": [
-          "السعودية.. قنصلية السودان توضح إجراءات الترحيل الطوعي للمواطنين بالمنطقة الغربية",
-          "هل تشمل حالتك؟ القنصلية السودانية تحدد شروط الترحيل الطوعي من السعودية",
-          "\"حشود عسكرية شرق السودان\".. 8 دول منها 6 عربية تصدر بيانا"
+          "السودان يطلب التأهل مباشرة إلى مونديال 2030 لإعادة الأمل إلى شعبه",
+          "بسبب الحرب.. السودان يطالب بمقعد استثنائي في مونديال 2030",
+          "منتخب عربي يطلب من \"فيفا\" التأهل إلى كأس العالم 2030 من دون خوض التصفيات | تلفزيون سوريا"
         ]
       }
     ],
@@ -5984,8 +5984,8 @@
         "publishable": false,
         "headlines": [
           "نتنياهو يتوعد.. والحكومة تتهمه بجر إسرائيل لحرب أهلية",
-          "تل أبيب تشتعل.. احتجاجات عنيفة وفيديوهات توثق",
-          "نتانياهو يتعهد لمناصريه مواجهة حكومة آيزنكوت \"في كل مكان\""
+          "بعد فقدانه السلطة.. نتنياهو ينقل حملته ضد حكومة آيزنكوت الجديدة إلى شوارع إسرائيل",
+          "تل أبيب تشتعل.. احتجاجات عنيفة وفيديوهات توثق"
         ]
       },
       {
@@ -5995,12 +5995,12 @@
         "country_name": "السعودية",
         "traffic": "500+",
         "traffic_num": 500,
-        "category": "شخصية",
+        "category": "حوادث وقضايا",
         "publishable": false,
         "headlines": [
           "تل أبيب تشتعل.. احتجاجات عنيفة وفيديوهات توثق",
-          "آلاف الإسرائيليين يتظاهرون ضد حكومة إيزنكوت.. في أكبر احتجاج منذ توليها السلطة",
-          "متظاهرون يحتجون ضد الحكومة الجديدة في إسرائيل للأسبوع الثاني على التوالي"
+          "بعد فقدانه السلطة.. نتنياهو ينقل حملته ضد حكومة آيزنكوت الجديدة إلى شوارع إسرائيل",
+          "اعتقالات وإصابات خلال احتجاجات حاشدة ضد حكومة آيزنكوت ونتنياهو يتعهد بإسقاطها"
         ]
       }
     ],
@@ -6011,7 +6011,7 @@
       "sa"
     ],
     "peak_traffic": 2000,
-    "category": "شخصية"
+    "category": "حوادث وقضايا"
   },
   "أحمد-سراج": {
     "slug": "أحمد-سراج",
@@ -16416,10 +16416,25 @@
           "زلزال بقوة 5.4 درجة يضرب تركيا",
           "زلزال بقوة 5.5 درجة يضرب تركيا.. وأنقرة ضمن المناطق المتأثرة"
         ]
+      },
+      {
+        "key": "2026-12-20|eg",
+        "date": "2026-12-20",
+        "country": "eg",
+        "country_name": "مصر",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "دول وأماكن",
+        "publishable": false,
+        "headlines": [
+          "زلزال بقوة 5.7 درجة يضرب محافظة شرقي تركيا",
+          "مركز الزلازل الأوروبى المتوسطى: زلزال بقوة 5.5 درجة يضرب شرق تركيا",
+          "هزات ارتدادية تضرب شرق تركيا بعد زلزال بقوة 5.5 درجة"
+        ]
       }
     ],
-    "last_seen": "2026-12-03",
-    "total": 8,
+    "last_seen": "2026-12-20",
+    "total": 9,
     "countries": [
       "eg",
       "sa"
@@ -74973,14 +74988,29 @@
           "House Passes College Sports Bill Capping Coach Buyouts",
           "BONEYARD: Player compensation changing soon one way or another"
         ]
+      },
+      {
+        "key": "2026-12-20|world",
+        "date": "2026-12-20",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "5000+",
+        "traffic_num": 5000,
+        "category": "تعليم",
+        "publishable": false,
+        "headlines": [
+          "Congress Gives Final Approval to Landmark College Sports Bill",
+          "Senate passes Protect College Sports Act; NCAA calls it 'huge win' for athletes",
+          "Congress approves sweeping overhaul of college sports, sending it to Trump"
+        ]
       }
     ],
-    "last_seen": "2026-12-15",
-    "total": 6,
+    "last_seen": "2026-12-20",
+    "total": 7,
     "countries": [
       "world"
     ],
-    "peak_traffic": 2000,
+    "peak_traffic": 5000,
     "category": "تعليم"
   },
   "martha-stewart": {
@@ -103509,7 +103539,7 @@
         "category": "شخصية",
         "publishable": false,
         "headlines": [
-          "تعرف على جدول امتحانات الفصل الدراسى لصفوف النقل بالبحيرة",
+          "التعليم: توقف امتحانات الترم الأول خلال هذه الأيام.. اعرف المواعيد والتفاصيل",
           "وكيل وزارة التعليم بأسيوط يترأس اجتماعًا لمناقشة الاستعدادات النهائية لامتحانات الفصل الدراسي الأول | صور",
           "مواعيد امتحانات المواد غير المضافة للمجموع 2027 في القاهرة وبورسعيد"
         ]
@@ -186935,10 +186965,25 @@
           "غياب حمدان وجاد.. قائمة بيراميدز لمواجهة حوريا كوناكري في دوري أبطال أفريقيا",
           "بيراميدز «وصايا موكوينا قبل حوريا»"
         ]
+      },
+      {
+        "key": "2026-12-20|eg",
+        "date": "2026-12-20",
+        "country": "eg",
+        "country_name": "مصر",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "الهلال السوداني: كنا نستحق الفوز على بيراميدز.. ولم نناقش فكرة اللعب بالدوري المصري",
+          "الهلال يوقف انتصارات بيراميدز.. والمستوري ينقذ الترجي",
+          "مدرب الهلال السوداني: بيراميدز أفضل فريق في أفريقيا حاليا"
+        ]
       }
     ],
-    "last_seen": "2026-12-04",
-    "total": 8,
+    "last_seen": "2026-12-20",
+    "total": 9,
     "countries": [
       "eg",
       "sa"
@@ -252540,15 +252585,30 @@
           "Fin de semana de lluvias y bajada de temperaturas en Andalucía: Los lugares con avisos amarillo y naranja por el temporal",
           "EL TIEMPO: La borrasca llega con cielos muy nubosos, lluvias y tormentas en la provincia de Granada"
         ]
+      },
+      {
+        "key": "2026-12-20|world",
+        "date": "2026-12-20",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "سياسة",
+        "publishable": false,
+        "headlines": [
+          "Las noticias más importantes en Salamanca hoy sábado 19 de diciembre",
+          "Ávila registra cinco obstáculos en la calzada y dos avisos por caída de objetos",
+          "Más de un centenar de emergencias en siete horas: la huella del mal tiempo en las carreteras de Castilla y Léon"
+        ]
       }
     ],
-    "last_seen": "2026-12-18",
-    "total": 6,
+    "last_seen": "2026-12-20",
+    "total": 7,
     "countries": [
       "world"
     ],
     "peak_traffic": 500,
-    "category": "عام"
+    "category": "سياسة"
   },
   "amanda-seyfried": {
     "slug": "amanda-seyfried",
@@ -285153,10 +285213,25 @@
           "رسميًا في 2027.. انتهاء الإيجار القديم لهذه الفئات «العد التنازلي بدأ»",
           "خلال أيام.. موعد انتهاء حجز السكن البديل لمستأجري الإيجار القديم وخطوات التقديم"
         ]
+      },
+      {
+        "key": "2026-12-20|eg",
+        "date": "2026-12-20",
+        "country": "eg",
+        "country_name": "مصر",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "شخصية",
+        "publishable": false,
+        "headlines": [
+          "تحرك عاجل بشأن قانون الإيجار القديم.. تطورات تشعل البرلمان من جديد",
+          "عصام خليل يطالب بإعادة تقييم قانون الإيجار القديم وإحالة دراسة أثره التشريعي للجنة المختصة بالشيوخ",
+          "آخر موعد للتقديم على وحدات \"السكن البديل\" للإيجار القديم.. طريقة التقديم والشروط"
+        ]
       }
     ],
-    "last_seen": "2026-12-15",
-    "total": 7,
+    "last_seen": "2026-12-20",
+    "total": 8,
     "countries": [
       "eg"
     ],
@@ -333856,11 +333931,11 @@
         "traffic": "2000+",
         "traffic_num": 2000,
         "category": "شخصية",
-        "publishable": false,
+        "publishable": true,
         "headlines": [
-          "«بريطانيا» تُخضع منصات البث الرقمي لقواعد التلفزيون التقليدي اعتبارً",
-          "بريطانيا تفرض على نتفليكس وديزني بلس قواعد للمحتوى التلفزيوني",
-          "بريطانيا تفرض قواعد جديدة على خدمات البث المباشر"
+          "بعد استفسارات التجار عن منصة التجارة الإلكترونية الجديدة.. «المرصد» تكشف أبرز مزاياها وآلية التسجيل قبل إطلاقها",
+          "المرصد: التجارة تطورت والعميل تغيّر.. ولهذا السبب نستعد لإطلاق منصة رقمية تجمع المتاجر من جميع مناطق المملكة في مكان واحد",
+          "مؤسسة المرصد للنشر الإلكتروني تستعد لإطلاق منصة رقمية للتجارة الإلكترونية وتعلن عن مبادرات لدعم المتاجر والشركات والمصانع"
         ]
       }
     ],
@@ -552910,10 +552985,25 @@
           "أسعار الأسماك والمأكولات البحرية في أسواق القليوبية اليوم الخميس.. والبلطي يبدأ من 90 جنيهًا",
           "أسعار الأسماك والمأكولات البحرية في سوق العبور اليوم الأربعاء.. انخفاض البلطي"
         ]
+      },
+      {
+        "key": "2026-12-20|eg",
+        "date": "2026-12-20",
+        "country": "eg",
+        "country_name": "مصر",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "شخصية",
+        "publishable": false,
+        "headlines": [
+          "البلطى بـ60 جنيها.. أسعار الأسماك بكفر الشيخ السبت 19 ديسمبر 2026",
+          "سعر السمك البلطي والمرجان في الأسواق اليوم السبت 19 ديسمبر 2026",
+          "أسعار الأسماك اليوم في سوق العبور.. البوري بين 160 و210 جنيهات"
+        ]
       }
     ],
-    "last_seen": "2026-12-17",
-    "total": 3,
+    "last_seen": "2026-12-20",
+    "total": 4,
     "countries": [
       "eg"
     ],
@@ -605584,8 +605674,8 @@
         "date": "2026-12-20",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "1000+",
-        "traffic_num": 1000,
+        "traffic": "2000+",
+        "traffic_num": 2000,
         "category": "شخصية",
         "publishable": false,
         "headlines": [
@@ -618501,10 +618591,24 @@
           "Donnie Darko Sequel Plans With Jake Gyllenhaal's Return Revealed by Original Director",
           "‘Donnie Darko’ Filmmaker Traveled Back to the Year 2000 — and This Is What He Found"
         ]
+      },
+      {
+        "key": "2026-12-20|world",
+        "date": "2026-12-20",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "'Donnie Darko' Sequel Book Has \"Three Movies' Worth Of Material\"",
+          "Richard Kelly Says His ‘Donnie Darko' Sequel Has “Three Movies' Worth of Material\" — Hopes to Shoot Next Year"
+        ]
       }
     ],
-    "last_seen": "2026-12-19",
-    "total": 2,
+    "last_seen": "2026-12-20",
+    "total": 3,
     "countries": [
       "world"
     ],
@@ -838597,15 +838701,30 @@
           "Jennifer Lopez faces backlash after claiming not being 'a white actress' made it harder to land Hollywood movie roles",
           "Jennifer Lopez says being Latina limited her early acting roles. Not everyone agrees"
         ]
+      },
+      {
+        "key": "2026-12-20|world",
+        "date": "2026-12-20",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "حوادث وقضايا",
+        "publishable": false,
+        "headlines": [
+          "Jennifer Lopez Radiates in a Black String Bikini and Cropped White Cover-Up on Sun-Kissed Getaway",
+          "Jennifer Lopez's Ex Casper Smart Arrested for Alleged Domestic Violence",
+          "Jennifer Lopez’s Ex Casper Smart Arrested on Felony Domestic Violence Allegations, Released on $50,000 Bond"
+        ]
       }
     ],
-    "last_seen": "2026-11-24",
-    "total": 4,
+    "last_seen": "2026-12-20",
+    "total": 5,
     "countries": [
       "world"
     ],
     "peak_traffic": 300,
-    "category": "فن ومشاهير"
+    "category": "حوادث وقضايا"
   },
   "black-friday-sales": {
     "slug": "black-friday-sales",
@@ -869106,9 +869225,9 @@
         "category": "شخصية",
         "publishable": false,
         "headlines": [
+          "سعر البطاطس والطماطم والخضروات في الأسواق اليوم الأحد 20 ديسمبر 2026",
           "أسعار الخضراوات والفاكهة اليوم السبت 19-12-2026 في المنوفية",
-          "تعرف على أسعار أسواق التجزئة اليوم الأحد فى الغربية",
-          "سعر البطاطس والطماطم والخضروات في الأسواق اليوم الأحد 20 ديسمبر 2026"
+          "تعرف على أسعار أسواق التجزئة اليوم الأحد فى الغربية"
         ]
       }
     ],
@@ -876377,10 +876496,25 @@
           "\"غوغل\" تطلق Titanium.. أول نموذج متقدم مخصص للأمن السيبراني",
           "يكتشف ثغرات البرامج.. جوجل تطلق أقوى نموذج ذكاء اصطناعي للأمن السيبراني"
         ]
+      },
+      {
+        "key": "2026-12-20|eg",
+        "date": "2026-12-20",
+        "country": "eg",
+        "country_name": "مصر",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "شخصية",
+        "publishable": false,
+        "headlines": [
+          "\"غوغل\" تطلق Gemini Helium.. ذكاء اصطناعي يخفض تكلفة البرمجة حتى 30%",
+          "بعد إطلاقه.. كل ما تريد معرفته عن نموذج الذكاء الاصطناعي الجديد «جيميناي هيليوم»",
+          "Google تتخلى عن أرقام الإصدارات.. Gemini Helium يصل رسميًا"
+        ]
       }
     ],
-    "last_seen": "2026-12-17",
-    "total": 2,
+    "last_seen": "2026-12-20",
+    "total": 3,
     "countries": [
       "eg"
     ],
@@ -1114312,10 +1114446,25 @@
           "Dodgers owner told two of his companies no longer under investigation",
           "Federal Prosecutors Narrow Investigation Into Dodgers Owner Mark Walter"
         ]
+      },
+      {
+        "key": "2026-12-20|world",
+        "date": "2026-12-20",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "3 tricks to save money on car insurance before your next renewal",
+          "Why the same driver gets different car insurance quotes on different websites",
+          "How Car Insurance Rates Change With Age"
+        ]
       }
     ],
-    "last_seen": "2026-12-17",
-    "total": 2,
+    "last_seen": "2026-12-20",
+    "total": 3,
     "countries": [
       "world"
     ],
@@ -1124787,10 +1124936,25 @@
           "‘Avengers: Doomsday’ Cast Officially Adds Iman Vellani as Ms. Marvel",
           "Despite 3 Young Avengers Superheroes Now Confirmed For Doomsday, Marvel Studios Has Largely Ignored Hailee Steinfeld & Iman Vellani in the Movie’s Marketing - And I Think I Know Why"
         ]
+      },
+      {
+        "key": "2026-12-20|world",
+        "date": "2026-12-20",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "Original-Cin Q&A: Iman Vellani's Super-Power is Transforming from Ms Marvel to Mouse",
+          "Iman Vellani Joins Avengers Doomsday While Starring in Mouse",
+          "Iman Vellani Balances Avengers Doomsday With Indie Drama Mouse"
+        ]
       }
     ],
-    "last_seen": "2026-12-17",
-    "total": 1,
+    "last_seen": "2026-12-20",
+    "total": 2,
     "countries": [
       "world"
     ],
@@ -1139306,10 +1139470,25 @@
           "‘Avengers: Doomsday’ Cast Share Never-Before-Seen BTS Photos from the Movie’s Set",
           "James Marsden Reacts To New Cyclops Casting For MCU’s X-Men Reboot"
         ]
+      },
+      {
+        "key": "2026-12-20|world",
+        "date": "2026-12-20",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "فن ومشاهير",
+        "publishable": false,
+        "headlines": [
+          "James Marsden Shares ‘Avengers: Doomsday’ Set Photos: ‘Proud to Bring Cyclops Back’ 26 Years After Debuting in First ‘X-Men’ Movie",
+          "Original X-Men Star Says Goodbye to Marvel After Avengers: Doomsday",
+          "‘Avengers: Doomsday’ Cast Share Never-Before-Seen BTS Photos from the Movie’s Set"
+        ]
       }
     ],
-    "last_seen": "2026-12-19",
-    "total": 1,
+    "last_seen": "2026-12-20",
+    "total": 2,
     "countries": [
       "world"
     ],
@@ -1148541,8 +1148720,8 @@
         "date": "2026-12-20",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "100+",
-        "traffic_num": 100,
+        "traffic": "200+",
+        "traffic_num": 200,
         "category": "رياضة",
         "publishable": false,
         "headlines": [
@@ -1148557,7 +1148736,7 @@
     "countries": [
       "sa"
     ],
-    "peak_traffic": 100,
+    "peak_traffic": 200,
     "category": "رياضة"
   },
   "airspace": {
@@ -1148575,9 +1148754,9 @@
         "category": "دول وأماكن",
         "publishable": false,
         "headlines": [
+          "Who Owns the Traffic Layer? Exploring Airspace Implications of Archer-SkyGrid Deal",
           "Taiwan welcomes flight safety deal for Xiamen airport",
-          "Factbox-Taiwan's Kinmen Islands, a Cold War Relic on the Frontline With China",
-          "Consensus reached on Xiamen airport: CAA"
+          "Factbox-Taiwan's Kinmen Islands, a Cold War Relic on the Frontline With China"
         ]
       }
     ],
@@ -1148588,5 +1148767,148 @@
     ],
     "peak_traffic": 100,
     "category": "دول وأماكن"
+  },
+  "san-jose-sharks-vs-canucks": {
+    "slug": "san-jose-sharks-vs-canucks",
+    "name": "san jose sharks vs canucks",
+    "first_seen": "2026-12-20",
+    "appearances": [
+      {
+        "key": "2026-12-20|world",
+        "date": "2026-12-20",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Celebrini, Stenberg push point streaks to 12 in Sharks win against Canucks",
+          "San Jose Sharks vs. Vancouver Canucks: Game Highlights",
+          "Cam Lund scores late in the second period as the Sharks beat the Canucks 2-1"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-20",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 2000,
+    "category": "رياضة"
+  },
+  "49ers-playoff-picture-bears-loss": {
+    "slug": "49ers-playoff-picture-bears-loss",
+    "name": "49ers playoff picture bears loss",
+    "first_seen": "2026-12-20",
+    "appearances": [
+      {
+        "key": "2026-12-20|world",
+        "date": "2026-12-20",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "The 49ers are in first, but what’s the rest of the NFC playoff picture look like?",
+          "Week 15 rooting guide: 49ers want nothing more than Josh Allen to dismantle Bears",
+          "San Francisco 49ers Get Massive Playoff Boost After Bears’ Loss to Bills"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-20",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 200,
+    "category": "عام"
+  },
+  "dane-cook": {
+    "slug": "dane-cook",
+    "name": "dane cook",
+    "first_seen": "2026-12-20",
+    "appearances": [
+      {
+        "key": "2026-12-20|world",
+        "date": "2026-12-20",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "54-Year-Old Comic Expecting Baby With His Wife, Who Is 26 Years His Junior"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-20",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 200,
+    "category": "عام"
+  },
+  "أخبار-24": {
+    "slug": "أخبار-24",
+    "name": "أخبار 24",
+    "first_seen": "2026-12-20",
+    "appearances": [
+      {
+        "key": "2026-12-20|eg",
+        "date": "2026-12-20",
+        "country": "eg",
+        "country_name": "مصر",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "شخصية",
+        "publishable": false,
+        "headlines": [
+          "أخبار × 24 ساعة.. الأرصاد توجه تحذيرات عاجلة لسكان هذه المحافظات",
+          "«ليلة ممطرة ورعدية».. الأرصاد تكشف حالة الطقس وخريطة الأمطار (اعرف محافظتك)",
+          "الأرصاد: استمرار فرص سقوط الأمطار على مناطق متفرقة.. والسحب المنخفضة تقترب من القاهرة"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-20",
+    "total": 1,
+    "countries": [
+      "eg"
+    ],
+    "peak_traffic": 100,
+    "category": "شخصية"
+  },
+  "شركة-خزين-للغاز": {
+    "slug": "شركة-خزين-للغاز",
+    "name": "شركة خزين للغاز",
+    "first_seen": "2026-12-20",
+    "appearances": [
+      {
+        "key": "2026-12-20|sa",
+        "date": "2026-12-20",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "category": "شخصية",
+        "publishable": false,
+        "headlines": [
+          "التحالف: تعرض شركة خزين للغاز في جدة لاعتداء بطائرة مسيّرة حوثية",
+          "«التحالف»: اعتداء حوثي على شركة للغاز في جدة",
+          "موجز الصباح — الأحد 20 ديسمبر 2026"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-20",
+    "total": 1,
+    "countries": [
+      "sa"
+    ],
+    "peak_traffic": 2000,
+    "category": "شخصية"
   }
 }

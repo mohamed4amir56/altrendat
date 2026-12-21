@@ -193,13 +193,13 @@
   "output": 0,
   "cut": 0,
   "refused": 0,
-  "written": 32,
-  "g_calls": 33,
-  "g_input": 81580,
-  "g_output": 22360,
-  "g_errors": 24,
+  "written": 33,
+  "g_calls": 34,
+  "g_input": 84061,
+  "g_output": 23205,
+  "g_errors": 26,
   "usd": 0.0,
-  "gemini_usd_if_paid": 0.0539,
-  "last_gemini_error": "RuntimeError: Gemini HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+  "gemini_usd_if_paid": 0.0558,
+  "last_gemini_error": "TimeoutError: The read operation timed out"
  }
 }

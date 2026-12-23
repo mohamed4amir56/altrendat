@@ -5395,12 +5395,12 @@
         "country_name": "السعودية",
         "traffic": "5000+",
         "traffic_num": 5000,
-        "category": "دول وأماكن",
-        "publishable": true,
+        "category": "حوادث وقضايا",
+        "publishable": false,
         "headlines": [
-          "سائق مستشاري الحرس الثوري في العراق يكشف تفاصيل الضربة",
-          "طهران تتوعّد بـ«انتقام موجع» بعد الاغتيالات",
-          "العراق.. الزيدي يبحث مع القائم بأعمال السفير الأمريكي هجوم ذي قار"
+          "مسؤول أمريكي يكشف موقع الضربة في العراق.. وطهران تعلن وفاة 3 إيرانيين",
+          "بعد ضربة ذي قار.. طهران تحث بغداد على التحرك",
+          "توعّد بـ\"انتقام موجع\".. محسن رضائي يعلق بعد الاغتيالات في إيران والعراق"
         ]
       }
     ],
@@ -5411,7 +5411,7 @@
       "sa"
     ],
     "peak_traffic": 5000,
-    "category": "دول وأماكن"
+    "category": "حوادث وقضايا"
   },
   "فنان": {
     "slug": "فنان",
@@ -23670,8 +23670,8 @@
         "date": "2026-12-23",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "100+",
-        "traffic_num": 100,
+        "traffic": "200+",
+        "traffic_num": 200,
         "category": "شخصية",
         "publishable": false,
         "headlines": [
@@ -46716,8 +46716,8 @@
         "date": "2026-12-23",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "200+",
-        "traffic_num": 200,
+        "traffic": "500+",
+        "traffic_num": 500,
         "category": "شخصية",
         "publishable": false,
         "headlines": [
@@ -602248,10 +602248,25 @@
           "چابهار و کراچی؛ دو بندر مکمل در مسیر گسترش تجارت ایران و پاکستان",
           "جابه‌جایی کالا در منطقه منفصله «ریمدان» به بیش از یک میلیون تُن رسید"
         ]
+      },
+      {
+        "key": "2026-12-23|sa",
+        "date": "2026-12-23",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "شخصية",
+        "publishable": false,
+        "headlines": [
+          "تنش مرزی: شمار کشته‌ها و زخمی‌ها در حمله هوایی پاکستان رو به افزایش است",
+          "طالبان پاکستان‌نینگ پکتیکا‌گه‌ اویوشتیرگن هوا هجومی حقیده‌ خبر بېردی | روزنامه هشت صبح",
+          "آرتی: حملات هوایی پاکستان به افغانستان ۱۲ کشته برجای گذاشت"
+        ]
       }
     ],
-    "last_seen": "2026-12-21",
-    "total": 6,
+    "last_seen": "2026-12-23",
+    "total": 7,
     "countries": [
       "sa"
     ],
@@ -638375,10 +638390,25 @@
           "Jazz Mavericks Basketball",
           "Many stars in the Dallas-San Antonio matchup"
         ]
+      },
+      {
+        "key": "2026-12-23|world",
+        "date": "2026-12-23",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Mavericks Fans May Be Worried About Morez Johnson Jr., But Dusty May Isn't",
+          "Mavericks' Morez Johnson: Career-best all-around performance",
+          "NBA Rookies: Morez Johnson Jr. off to Slow Start with Mavericks"
+        ]
       }
     ],
-    "last_seen": "2026-11-06",
-    "total": 2,
+    "last_seen": "2026-12-23",
+    "total": 3,
     "countries": [
       "world"
     ],
@@ -683124,10 +683154,25 @@
           "حصاد مصر في جوائز كاف 2026.. الفراعنة رابعًا ومفاجأة حمزة عبد الكريم وتريزيجيه",
           "\"صفر جوائز بحفل الكاف\".. هل كانت الكرة المصرية سيئة لهذه الدرجة في 2026؟"
         ]
+      },
+      {
+        "key": "2026-12-23|eg",
+        "date": "2026-12-23",
+        "country": "eg",
+        "country_name": "مصر",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "موعد مباراتى منتخب مصر أمام أنجولا وجنوب السودان في تصفيات أفريقيا",
+          "علي ماهر يجتمع مع رابطة الأندية لبحث تعديلات جدول الدوري استعدادًا لارتباطات المنتخب",
+          "منتخب مصر يطارد صدارة مجموعته فى تصفيات أمم أفريقيا 2027"
+        ]
       }
     ],
-    "last_seen": "2026-12-05",
-    "total": 6,
+    "last_seen": "2026-12-23",
+    "total": 7,
     "countries": [
       "eg",
       "sa"
@@ -856204,15 +856249,30 @@
           "تأخيرات بمطارات اليابان وهونغ كونغ بسبب مشكلة في أنظمة تسجيل الوصول",
           "عطل Amadeus يربك طيران العالم.. لماذا تعتمد شركات الطيران على تقنياتها؟"
         ]
+      },
+      {
+        "key": "2026-12-23|sa",
+        "date": "2026-12-23",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "category": "دول وأماكن",
+        "publishable": true,
+        "headlines": [
+          "فرض 112.5 ريال رسوم على المغادرين من مطار القاهرة",
+          "حقيقة رفع رسوم مغادرة مطار القاهرة إلى 30 دولاراً في 2027",
+          "30 دولارا.. توضيح حكومي رسمي بشأن \"رسوم مغادرة مصر\""
+        ]
       }
     ],
-    "last_seen": "2026-12-09",
-    "total": 3,
+    "last_seen": "2026-12-23",
+    "total": 4,
     "countries": [
       "eg",
       "sa"
     ],
-    "peak_traffic": 500,
+    "peak_traffic": 2000,
     "category": "دول وأماكن"
   },
   "محمد-المنياوي": {
@@ -876627,14 +876687,13 @@
         "date": "2026-12-23",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "200+",
-        "traffic_num": 200,
+        "traffic": "500+",
+        "traffic_num": 500,
         "category": "رياضة",
         "publishable": false,
         "headlines": [
           "MMBets Game of the Week: Can the Mavs avoid disaster against the Steph-less Warriors?",
-          "Dabble Promo Code YAHOOBONUS: 100% Deposit Match up to $50 for Tuesday Warriors vs. Mavericks",
-          "Cooper Flagg Player Props vs. Warriors: Points, Rebounds, Assists, more"
+          "Dabble Promo Code YAHOOBONUS: 100% Deposit Match up to $50 for Tuesday Warriors vs. Mavericks"
         ]
       }
     ],
@@ -878743,10 +878802,25 @@
           "Ralph Fiennes jokes new Bond Robert Pattinson should play Voldemort in Harry Potter series",
           "Your Weekly Magical Book of 26 'Harry Potter' Memes (November 21, 2026)"
         ]
+      },
+      {
+        "key": "2026-12-23|world",
+        "date": "2026-12-23",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "فن ومشاهير",
+        "publishable": false,
+        "headlines": [
+          "In photos: Ralph Fiennes turns 64: 25 images of the award-winning actor - All Photos",
+          "10 Things You Must Know About Ralph Fiennes",
+          "Ralph Fiennes turns 64: 25 images of the award-winning actor"
+        ]
       }
     ],
-    "last_seen": "2026-11-24",
-    "total": 2,
+    "last_seen": "2026-12-23",
+    "total": 3,
     "countries": [
       "world"
     ],
@@ -1152591,8 +1152665,8 @@
         "category": "حوادث وقضايا",
         "publishable": false,
         "headlines": [
-          "Death of key witness could give Alex Murdaugh defense ‘huge advantage’ ahead of retrial",
           "‘Cousin Eddie’ Smith of Alex Murdaugh case dies, law firm says",
+          "Death of key witness could give Alex Murdaugh defense ‘huge advantage’ ahead of retrial",
           "Curtis ‘Eddie’ Smith, charged in the 2021 roadside shooting of Alex Murdaugh, dies"
         ]
       }
@@ -1183239,14 +1183313,14 @@
         "date": "2026-12-23",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "500+",
-        "traffic_num": 500,
+        "traffic": "1000+",
+        "traffic_num": 1000,
         "category": "حوادث وقضايا",
         "publishable": false,
         "headlines": [
           "Live updates: Clint Eastwood dies at 96, Hollywood tributes pour in",
-          "Clint Eastwood Appreciation: Why His Final Film Was One Of His Best",
-          "The Ultimate American Cowboy"
+          "Clint Eastwood dies at home in Carmel, California, at 96",
+          "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96"
         ]
       },
       {
@@ -1183259,9 +1183333,9 @@
         "category": "حوادث وقضايا",
         "publishable": false,
         "headlines": [
-          "Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96",
-          "Clint Eastwood Appreciation: Why His Final Film Was One Of His Best",
-          "Clint Eastwood, Hollywood Giant, Quiet Tough Guy, Dies at 96"
+          "Live updates: Clint Eastwood dies at 96, Hollywood tributes pour in",
+          "Clint Eastwood dies at home in Carmel, California, at 96",
+          "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96"
         ]
       },
       {
@@ -1183269,14 +1183343,14 @@
         "date": "2026-12-23",
         "country": "world",
         "country_name": "عالمي (Worldwide)",
-        "traffic": "120,000+",
-        "traffic_num": 120000,
+        "traffic": "20000+",
+        "traffic_num": 20000,
         "category": "حوادث وقضايا",
         "publishable": false,
         "headlines": [
           "Hollywood titan Clint Eastwood dies aged 96 as tributes pour in for 'legendary filmmaker'",
-          "Clint Eastwood fell in love with golf and Pebble Beach and they loved him back",
-          "Clint Eastwood – a life in pictures"
+          "Clint Eastwood – a life in pictures",
+          "Screen legend Clint Eastwood dies at 96"
         ]
       }
     ],
@@ -1183287,7 +1183361,7 @@
       "sa",
       "world"
     ],
-    "peak_traffic": 120000,
+    "peak_traffic": 60000,
     "category": "حوادث وقضايا"
   },
   "golden-knights-vs-ducks": {
@@ -1183653,7 +1183727,7 @@
         "category": "حوادث وقضايا",
         "publishable": false,
         "headlines": [
-          "وفاة أسطورة هوليوود كلينت إيستوود عن عمر ناهز 96 عامًا",
+          "وفاة عملاق هوليوود كلينت إيستوود عن 96 عاما",
           "هوليوود تطوي صفحة أحد عمالقتها.. رحيل كلينت إيستوود",
           "وفاة أسطورة السينما الأمريكية كلينت إيستوود عن عمر 96 عامًا"
         ]
@@ -1183796,12 +1183870,12 @@
         "country_name": "السعودية",
         "traffic": "200+",
         "traffic_num": 200,
-        "category": "حوادث وقضايا",
+        "category": "عام",
         "publishable": false,
         "headlines": [
-          "«أصالة لا يشرفنا وجودك بيننا».. ما علاقة تيسير فهمي بفيديو قديم؟",
+          "«وسخ ومقمل» فيديو قديم لأصالة يثير الجدل.. مي العيدان: نرجسية بامتياز",
           "«لا يشرفنا وجودك بيننا».. هجوم على أصالة بسبب فيديو قديم مثير للجدل",
-          "فيديو قديم لأصالة يثير الجدل بعد وفاة محمد منير... هل أهانته؟"
+          "بعد فيديو محمد منير.. أكرم السعدني يفتح النار على أصالة نصري"
         ]
       }
     ],
@@ -1183811,7 +1183885,7 @@
       "sa"
     ],
     "peak_traffic": 200,
-    "category": "حوادث وقضايا"
+    "category": "عام"
   },
   "nba-news": {
     "slug": "nba-news",
@@ -1183858,8 +1183932,8 @@
         "publishable": false,
         "headlines": [
           "محمد صلاح يودع محمد منير بصورة وقلب مفطور",
-          "(الكينج) والجنازة الشعبية",
-          "وفاة الفنان محمد منير بعد صراع مع المرض عن عمر ناهز 72 عامًا"
+          "عبد الفتاح الجرينى: فقدان محمد منير صعب علينا وربنا يصبرنا على فراقه",
+          "(الكينج) والجنازة الشعبية"
         ]
       }
     ],
@@ -1183886,9 +1183960,9 @@
         "category": "سياسة",
         "publishable": false,
         "headlines": [
-          "تحذير من تراجع جودة الهواء خلال يومين.. مناشدة المواطنين تجنب الأنشطة الخارجية",
+          "وزارة البيئة تحذر المواطنين في بيان رسمي من تراجع جودة الهواء يومي 23 و24 ديسمبر| تفاصيل",
           "بعد تحذير «البيئة».. تنبيه عاجل من «الأرصاد» بشأن ظاهرة جوية اليوم وغدا",
-          "وزارة البيئة تحذر المواطنين في بيان رسمي من تراجع جودة الهواء يومي 23 و24 ديسمبر| تفاصيل"
+          "تحذير من تراجع جودة الهواء خلال يومين.. مناشدة المواطنين تجنب الأنشطة الخارجية"
         ]
       }
     ],
@@ -1183968,14 +1184042,14 @@
         "date": "2026-12-23",
         "country": "world",
         "country_name": "عالمي (Worldwide)",
-        "traffic": "10000+",
-        "traffic_num": 10000,
+        "traffic": "30,000+",
+        "traffic_num": 30000,
         "category": "ديني",
-        "publishable": false,
+        "publishable": true,
         "headlines": [
-          "White Christmas forecast hinges on a holiday week storm",
           "White Christmas: See If Your City Is Forecast for Snow",
-          "Exclusive FOX Weather White Christmas forecast: Which regions have the best odds of snow?"
+          "Exclusive FOX Weather White Christmas forecast: Which regions have the best odds of snow?",
+          "White Christmas forecast hinges on a holiday week storm"
         ]
       },
       {
@@ -1184000,7 +1184074,7 @@
       "sa",
       "world"
     ],
-    "peak_traffic": 10000,
+    "peak_traffic": 30000,
     "category": "ديني"
   },
   "apple-cyber-attack": {
@@ -1184221,8 +1184295,8 @@
         "category": "طقس",
         "publishable": true,
         "headlines": [
-          "الأرصاد تكشف مفاجآت حالة الطقس ودرجات الحرارة حتى الأحد المقبل",
-          "طقس اليوم الأربعاء 23 ديسمبر 2026.. ارتفاع درجات الحرارة وفرص أمطار خفيفة على بعض المناطق",
+          "ارتفاع جديد في درجات الحرارة.. حالة الطقس اليوم الأربعاء 23 ديسمبر 2026",
+          "طقس اليوم: معتدل نهارا شديد البرودة ليلا.. والعظمى بالقاهرة 26",
           "استمرار ارتفاع درجات الحرارة غدًا الأربعاء.. العظمى تصل إلى 32 درجة في جنوب الصعيد"
         ]
       }
@@ -1184274,14 +1184348,159 @@
         "date": "2026-12-23",
         "country": "world",
         "country_name": "عالمي (Worldwide)",
-        "traffic": "200+",
-        "traffic_num": 200,
+        "traffic": "500000+",
+        "traffic_num": 500000,
         "category": "طقس",
+        "publishable": true,
+        "headlines": [
+          "Blizzard warnings in the Midwest, tornado watches in the South as cross-country storm ramps up",
+          "Holiday travel hazards begin today. Here’s where the weather will be worst.",
+          "Christmas week storm brings South threat of strong tornadoes"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-23",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 500000,
+    "category": "طقس"
+  },
+  "morrisons": {
+    "slug": "morrisons",
+    "name": "morrisons",
+    "first_seen": "2026-12-23",
+    "appearances": [
+      {
+        "key": "2026-12-23|world",
+        "date": "2026-12-23",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "10000+",
+        "traffic_num": 10000,
+        "category": "ديني",
+        "publishable": true,
+        "headlines": [
+          "Tesco is giving away free carrots to ‘keep a Christmas tradition alive’",
+          "Morrisons announces new carrot rule in 497 UK stores – started Monday, December 21",
+          "Forget 1p veg - two major UK supermarkets are giving away FREE carrots for Xmas"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-23",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 10000,
+    "category": "ديني"
+  },
+  "apple-security-flaw": {
+    "slug": "apple-security-flaw",
+    "name": "apple security flaw",
+    "first_seen": "2026-12-23",
+    "appearances": [
+      {
+        "key": "2026-12-23|world",
+        "date": "2026-12-23",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "category": "تقنية",
         "publishable": false,
         "headlines": [
-          "Ozarks travelers watch weather as holiday travel season begins",
-          "Quiet Monday before an active week of weather",
-          "Winter starts today but NEO won't feel winter-like until Christmas Eve"
+          "Apple says security flaw exploited in 'extremely sophisticated attack'",
+          "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+          "Apple issues security update to stop \"extremely sophistacted attack\": update now!"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-23",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 2000,
+    "category": "تقنية"
+  },
+  "rick": {
+    "slug": "rick",
+    "name": "rick",
+    "first_seen": "2026-12-23",
+    "appearances": [
+      {
+        "key": "2026-12-23|world",
+        "date": "2026-12-23",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Diana Taurasi, Derrick Rose among 1st-time Hall of Fame candidates",
+          "Red Panda, popular halftime act, among nominees for Naismith Basketball Hall of Fame",
+          "Acrobat known as Red Panda nominated for Naismith Memorial Basketball Hall of Fame"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-23",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 2000,
+    "category": "رياضة"
+  },
+  "jack": {
+    "slug": "jack",
+    "name": "jack",
+    "first_seen": "2026-12-23",
+    "appearances": [
+      {
+        "key": "2026-12-23|world",
+        "date": "2026-12-23",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "سياسة",
+        "publishable": false,
+        "headlines": [
+          "Hegseth summoned to testify before Congress on Iran war",
+          "Hegseth Summoned to Testify Before Senate Panel in January",
+          "Democrats are calling Hegseth and other Pentagon officials to testify about the Iran war"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-23",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 500,
+    "category": "سياسة"
+  },
+  "silksong-steelslayer": {
+    "slug": "silksong-steelslayer",
+    "name": "silksong steelslayer",
+    "first_seen": "2026-12-23",
+    "appearances": [
+      {
+        "key": "2026-12-23|world",
+        "date": "2026-12-23",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "Hollow Knight: Silksong free expansion ‘Steelslayer’ announced",
+          "Hollow Knight: Silksong's Second Free Expansion Teased, Arriving In 2027",
+          "How to Unlock the Seaswimmer in Silksong: Sea of Sorrow DLC"
         ]
       }
     ],
@@ -1184291,6 +1184510,35 @@
       "world"
     ],
     "peak_traffic": 200,
-    "category": "طقس"
+    "category": "عام"
+  },
+  "poverty": {
+    "slug": "poverty",
+    "name": "poverty",
+    "first_seen": "2026-12-23",
+    "appearances": [
+      {
+        "key": "2026-12-23|eg",
+        "date": "2026-12-23",
+        "country": "eg",
+        "country_name": "مصر",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "اقتصاد",
+        "publishable": false,
+        "headlines": [
+          "Egypt's poverty rate rises to 36.6% in first full survey results since 2020",
+          "Egypt’s monetary poverty rate rises to 36.6%: CAPMAS - Economy - Business",
+          "Egypt’s poverty rate rises to 36.6% as inflation erodes household incomes"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-23",
+    "total": 1,
+    "countries": [
+      "eg"
+    ],
+    "peak_traffic": 100,
+    "category": "اقتصاد"
   }
 }

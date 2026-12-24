@@ -4,7 +4,7 @@
   "name_en": "Worldwide",
   "lang": "en",
   "flag": "🌐",
-  "generated_at": "2026-12-24T07:32:28.227944+00:00",
+  "generated_at": "2026-12-24T08:02:42.411397+00:00",
   "day": "2026-12-24",
   "trends": [
     {
@@ -992,10 +992,11 @@
           "url": "https://peradaban.id/en/toyotarou-king-gurumes-dragon-ball",
           "source": "Peradaban.id",
           "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlcBESVu1hjC_Pv1mP6dxjAxjI-IQX_4nyMomxXYjbLsvOlKhbPTULehh9xZA",
-          "og_title": "Toyotarou Revives King Gurumes for Dragon Ball's 40th Anniversary",
-          "og_desc": "Dragon Ball Super artist Toyotarou draws King Gurumes to mark 40 years since The Legend of Shenron, the franchise's first theatrical movie.",
-          "og_image": "https://cdn.peradaban.id/media/images/2026/12/TEYh2Ozenh.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
-          "ok": true
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
         }
       ],
       "geos": [
@@ -1004,7 +1005,7 @@
       "category": "فن ومشاهير",
       "icon": "🎬",
       "color": "#c77dff",
-      "reason": "حجم بحث أقل من 10000",
+      "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
       "publishable": false,
       "card": "cards/world-2026-12-24-toyotarou.png",
       "published_at": "2026-12-24T06:31:44.364887+00:00"
@@ -1476,10 +1477,10 @@
           "url": "https://www.seattletimes.com/business/retail/costco-uses-tariff-refunds-to-discount-customer-favorites/",
           "source": "The Seattle Times",
           "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPWMg-MwsjvQVbOVp-9pMayHFxuqjeIk0hDjqySfu5sYJJZjt9hBC8oE4j2AU",
-          "og_title": "",
-          "og_desc": "",
-          "og_image": "",
-          "ok": false
+          "og_title": "Costco uses tariff refunds to discount customer favorites",
+          "og_desc": "Costco is discounting popular items, including a variety of Kirkland Signature grocery products, after getting most of its tariff refunds from the U.S. government.",
+          "og_image": "https://images.seattletimes.com/wp-content/uploads/2026/12/12232026_tzr_tzr_102543.jpg?d=1200x630",
+          "ok": true
         },
         {
           "title": "Costco’s $489 million tariff refund could make your next shopping trip cheaper",
@@ -1520,30 +1521,9 @@
       "traffic": "200+",
       "traffic_num": 200,
       "published": "Wed, 23 Dec 2026 23:10:00 -0800",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-Xv8DsV0YUE0uKQqdD8MuM7HLiNfS1NyQjXp1C_eV3tXfXS7z3heO0TPJCqU",
-      "image_source": "USA Today",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQflCGPYmMuk1mdnjyTRSP1Gc1LZQDre-k5TQBJCNm5Hxg4oJm1cu61QwM5eM",
+      "image_source": "Yahoo Finance",
       "news": [
-        {
-          "title": "USA Cabinet Store Fairfax Adopts Project Proof Record as Its 2027 Standard for Every Kitchen Remodeling Project",
-          "url": "https://www.usatoday.com/press-release/story/63286/usa-cabinet-store-fairfax-adopts-project-proof-record-as-its-2027-standard-for-every-kitchen-remodeling-project/",
-          "source": "USA Today",
-          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-Xv8DsV0YUE0uKQqdD8MuM7HLiNfS1NyQjXp1C_eV3tXfXS7z3heO0TPJCqU",
-          "og_title": "",
-          "og_desc": "",
-          "og_image": "",
-          "ok": false,
-          "error": "HTTPError"
-        },
-        {
-          "title": "Gilor Remodeling Group Completes Spanish-Revival Whole-Home Remodel in Los Angeles",
-          "url": "https://www.openpr.com/news/4723637/gilor-remodeling-group-completes-spanish-revival-whole-home",
-          "source": "openPR.com",
-          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmdGHxlfZ8KJ1U-af-jihgKAiqUcq4WTxLOsI2Z-pMhgEzVua0J6IYDy85dJc",
-          "og_title": "Gilor Remodeling Group Completes Spanish-Revival Whole-Home Remodel in Los Angeles",
-          "og_desc": "Gilor Remodeling Group has completed a whole home remodel of a Spanish revival residence on Commonwealth Avenue in Los Angeles The project opened the main living areas up under vaulted ceilings rebuilt the kitchen in oak with marble counters and ...",
-          "og_image": "https://cdn.open-pr.com/c/2/c23842666_g.jpg",
-          "ok": true
-        },
         {
           "title": "Remodeling Expert Ben Murphy Outlines How Design & Construction Shape the Remodeling Timeline",
           "url": "https://finance.yahoo.com/real-estate/articles/remodeling-expert-ben-murphy-outlines-220400191.html",
@@ -1553,15 +1533,37 @@
           "og_desc": "How long does a home remodel actually take? Ben Murphy, Remodeling Expert at Murphy Bros. Design | Build | Remodel in Minneapolis, MN, explains in a HelloNation article why a realistic schedule includes planning and preparation as well as construction.",
           "og_image": "https://s.yimg.com/lo/mysterio/api/ebdb234fee423ebdb16bc8cef6e389b256213cf6f38bf67ddda226b60c8a9588/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprnewswire.com%2F385c1dfcc193a932d674a81bdfc72666.jpg",
           "ok": true
+        },
+        {
+          "title": "Ben Murphy Explains Key Factors Behind Remodeling Timelines",
+          "url": "https://cwibc.co.id/en/home-remodeling-timeline-factors",
+          "source": "cwibc.co.id",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrIZpRK9HzJjOzwoVjyG3D6J7uCUGc82_9_l0n3yQytmveGOXwdF5U4_iWoFU",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        },
+        {
+          "title": "Ben Murphy Explains Key Factors That Shape Remodeling Timelines",
+          "url": "https://peradaban.id/en/ben-murphy-remodeling-timeline",
+          "source": "Peradaban.id",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSqFPMByAlY1sW8aXSscopds4y3ZSboBp_BB_SlbO7U9MQhgf8NWdIPBEFjBg",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
         }
       ],
       "geos": [
         "US"
       ],
-      "category": "دول وأماكن",
-      "icon": "🗺️",
-      "color": "#79c0ff",
-      "reason": "حجم بحث أقل من 10000",
+      "category": "عام",
+      "icon": "🌐",
+      "color": "#9aa4b2",
+      "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
       "publishable": false,
       "card": "cards/world-2026-12-24-remodeling.png",
       "published_at": "2026-12-24T07:32:28.227944+00:00"
@@ -1618,6 +1620,57 @@
       "published_at": "2026-12-24T07:32:28.227944+00:00"
     },
     {
+      "title": "texans vs eagles",
+      "traffic": "200+",
+      "traffic_num": 200,
+      "published": "Wed, 23 Dec 2026 22:20:00 -0800",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX-pv3UfZ0bZ3WKPN7PTIOb65SLepPj3633eCV6mcz1o3gFa5aXuQeZzlBVRE",
+      "image_source": "Philadelphia Eagles",
+      "news": [
+        {
+          "title": "Texans vs. Eagles Injury Report",
+          "url": "https://www.philadelphiaeagles.com/news/texans-vs-eagles-injury-report-2026-week-16-christmas-eve",
+          "source": "Philadelphia Eagles",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX-pv3UfZ0bZ3WKPN7PTIOb65SLepPj3633eCV6mcz1o3gFa5aXuQeZzlBVRE",
+          "og_title": "Texans vs. Eagles Injury Report",
+          "og_desc": "Outside linebacker Nolan Smith will be available on Christmas Eve to help the defense against the Texans.",
+          "og_image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/eagles/djqwqrkwahxxam9wirjs",
+          "ok": true
+        },
+        {
+          "title": "Texans vs. Eagles odds, picks, predictions for ‘Thursday Night Football’",
+          "url": "https://www.nytimes.com/athletic/7886971/2026/12/24/texans-eagles-odds-picks-predictions-tnf/",
+          "source": "The New York Times",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMYwsj-QiuhJDUYNpDqFko7ADIG5NvyEsh-86bZy69ZZ2uls6qoc-e_9pRjLQ",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        },
+        {
+          "title": "Tanner McKee’s ‘sneaky speed,’ and a Texan gets a holiday homecoming in Week 16 vs. the Eagles",
+          "url": "https://www.inquirer.com/eagles/eagles-texans-christmas-eve-game-nfl-week-16-tanner-mckee-20261223.html",
+          "source": "Inquirer.com",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdlaE9jJN0Iefb-v6ElpLLv_LxcspwNH7No6AgSTBdh6Qk5A64xeH-mLTmQ0o",
+          "og_title": "Tanner McKee’s ‘sneaky speed,’ and a Texan gets a holiday homecoming in Week 16 vs. the Eagles",
+          "og_desc": "Christian Barmore is a Philly native who starred at Neumann Goretti. Now, he'll play his second game in a Texans uniform in his hometown.",
+          "og_image": "https://www.inquirer.com/resizer/v2/IETQCV4PXNBDTNBQDIEOX6KLOQ.jpg?auth=a6e36cb9b7b3ad5c17eabf8df20a69f3ee05f8fd6c794478a58fcc9d0ed4d76f&width=760&height=507&smart=true",
+          "ok": true
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "رياضة",
+      "icon": "⚽",
+      "color": "#3ddc97",
+      "reason": "حجم بحث أقل من 10000",
+      "publishable": false,
+      "card": "cards/world-2026-12-24-texans-vs-eagles.png",
+      "published_at": "2026-12-24T07:01:52.025194+00:00"
+    },
+    {
       "title": "elsa pataky",
       "traffic": "100+",
       "traffic_num": 100,
@@ -1640,21 +1693,21 @@
           "url": "https://cwibc.co.id/en/elsa-pataky-australian-christmas-traditions",
           "source": "cwibc.co.id",
           "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNHYTxte_EgvzHMuy4Wigm_NkaaSgDEy1vRxV-TUoSRcUEmBHCiGNxqGWMDFc",
-          "og_title": "Elsa Pataky Keeps Christmas Dress Code in Australian Home",
-          "og_desc": "Elsa Pataky maintains family Christmas traditions in Australia, requiring everyone to dress up and enjoy a special holiday dinner.",
-          "og_image": "https://cdn.cwibc.co.id/media/images/2026/12/oquIxdi3hX.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
-          "ok": true
-        },
-        {
-          "title": "Chris Hemsworth’s Son Tristan, 12, Dresses Up for Family Avengers Outing with His Dad and Grandparents",
-          "url": "https://people.com/chris-hemsworth-son-tristan-12-dresses-up-for-avengers-family-outing-with-dad-and-grandparents-12385094",
-          "source": "People.com",
-          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTn5b3Zl3fGkBxTyFf-6_E-k7bOGX8scy_drxJXePKyOm2O-H9NBLeYJOMh28",
           "og_title": "",
           "og_desc": "",
           "og_image": "",
           "ok": false,
           "error": "HTTPError"
+        },
+        {
+          "title": "Chris Hemsworth shares glimpse into 'lunatic' kids' rural Australia life",
+          "url": "https://www.hellomagazine.com/us/942592/chris-hemsworth-sons-daredevils/",
+          "source": "HELLO!",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSp0jpQwQthPTDzr0hnOWhid_AqKdK5FQ4WUj4z8Rbt7w4S_KQxcAmEE1rtyuU",
+          "og_title": "Chris Hemsworth shares glimpse into 'lunatic' kids' rural Australia life",
+          "og_desc": "Marvel star Chris Hemsworth shared videos of his kids mountain biking in Australia",
+          "og_image": "https://images.hellomagazine.com/horizon/landscape/1200/784a63281a67-gettyimages-2260450522.jpg",
+          "ok": true
         }
       ],
       "geos": [
@@ -1717,57 +1770,6 @@
       "publishable": false,
       "card": "cards/world-2026-12-24-is-there-end-credit-scene-for-doomsday.png",
       "published_at": "2026-12-24T06:31:44.364887+00:00"
-    },
-    {
-      "title": "texans vs eagles",
-      "traffic": "100+",
-      "traffic_num": 100,
-      "published": "Wed, 23 Dec 2026 22:20:00 -0800",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX-pv3UfZ0bZ3WKPN7PTIOb65SLepPj3633eCV6mcz1o3gFa5aXuQeZzlBVRE",
-      "image_source": "Philadelphia Eagles",
-      "news": [
-        {
-          "title": "Texans vs. Eagles Injury Report",
-          "url": "https://www.philadelphiaeagles.com/news/texans-vs-eagles-injury-report-2026-week-16-christmas-eve",
-          "source": "Philadelphia Eagles",
-          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX-pv3UfZ0bZ3WKPN7PTIOb65SLepPj3633eCV6mcz1o3gFa5aXuQeZzlBVRE",
-          "og_title": "Texans vs. Eagles Injury Report",
-          "og_desc": "Outside linebacker Nolan Smith will be available on Christmas Eve to help the defense against the Texans.",
-          "og_image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/eagles/djqwqrkwahxxam9wirjs",
-          "ok": true
-        },
-        {
-          "title": "Texans vs. Eagles odds, picks, predictions for ‘Thursday Night Football’",
-          "url": "https://www.nytimes.com/athletic/7886971/2026/12/24/texans-eagles-odds-picks-predictions-tnf/",
-          "source": "The New York Times",
-          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMYwsj-QiuhJDUYNpDqFko7ADIG5NvyEsh-86bZy69ZZ2uls6qoc-e_9pRjLQ",
-          "og_title": "",
-          "og_desc": "",
-          "og_image": "",
-          "ok": false,
-          "error": "HTTPError"
-        },
-        {
-          "title": "Tanner McKee’s ‘sneaky speed,’ and a Texan gets a holiday homecoming in Week 16 vs. the Eagles",
-          "url": "https://www.inquirer.com/eagles/eagles-texans-christmas-eve-game-nfl-week-16-tanner-mckee-20261223.html",
-          "source": "Inquirer.com",
-          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdlaE9jJN0Iefb-v6ElpLLv_LxcspwNH7No6AgSTBdh6Qk5A64xeH-mLTmQ0o",
-          "og_title": "Tanner McKee’s ‘sneaky speed,’ and a Texan gets a holiday homecoming in Week 16 vs. the Eagles",
-          "og_desc": "Christian Barmore is a Philly native who starred at Neumann Goretti. Now, he'll play his second game in a Texans uniform in his hometown.",
-          "og_image": "https://www.inquirer.com/resizer/v2/IETQCV4PXNBDTNBQDIEOX6KLOQ.jpg?auth=a6e36cb9b7b3ad5c17eabf8df20a69f3ee05f8fd6c794478a58fcc9d0ed4d76f&width=760&height=507&smart=true",
-          "ok": true
-        }
-      ],
-      "geos": [
-        "US"
-      ],
-      "category": "رياضة",
-      "icon": "⚽",
-      "color": "#3ddc97",
-      "reason": "حجم بحث أقل من 10000",
-      "publishable": false,
-      "card": "cards/world-2026-12-24-texans-vs-eagles.png",
-      "published_at": "2026-12-24T07:01:52.025194+00:00"
     },
     {
       "title": "kiyan anthony",
@@ -1869,6 +1871,57 @@
       "publishable": false,
       "card": "cards/world-2026-12-24-nicki-minaj.png",
       "published_at": "2026-12-24T07:32:28.227944+00:00"
+    },
+    {
+      "title": "friday",
+      "traffic": "100+",
+      "traffic_num": 100,
+      "published": "Wed, 23 Dec 2026 23:20:00 -0800",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTe8Tq1qiK435nLYbPXz_CFaFmuZ9ZYSqlaHwvutdl69RcY222A2rkaU24mXx8",
+      "image_source": "Los Angeles Daily News",
+      "news": [
+        {
+          "title": "Yosemite under a winter weather advisory Thursday and Friday – potentially 5 inches of snow",
+          "url": "https://www.dailynews.com/2026/12/23/yosemite-under-a-winter-weather-advisory-thursday-and-friday-potentially-5-inches-of-snow/",
+          "source": "Los Angeles Daily News",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTe8Tq1qiK435nLYbPXz_CFaFmuZ9ZYSqlaHwvutdl69RcY222A2rkaU24mXx8",
+          "og_title": "Yosemite under a winter weather advisory Thursday and Friday – potentially 5 inches of snow",
+          "og_desc": "On Wednesday at 7:33 p.m. the National Weather Service issued an updated winter weather advisory valid from Thursday 10 p.m. until Friday Dec. 25, at 4 p.m. for Yosemite.",
+          "og_image": "https://www.dailynews.com/wp-content/uploads/2026/12/Yosemite-under-a-winter-weather-advisory-Thursday-and-Friday-8212-potentially-5-inches-of-snow.png?w=565&h=318",
+          "ok": true
+        },
+        {
+          "title": "Winter weather advisory affecting Modoc County Thursday and Friday, says the NWS",
+          "url": "https://www.sacbee.com/news/weather-news/article318707334.html",
+          "source": "Sacramento Bee",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRnuWpIm_6xAQsKouaweL13Y0cYN2qPcZMJBkeD-IZlGUcAsPfoPUYB2gBrwAQ",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "TimeoutError"
+        },
+        {
+          "title": "Winter weather advisory issued for parts of California and Oregon",
+          "url": "https://cedarnews.net/newstasks/1329276/winter-weather-advisory-issued-for-parts-of-california-and-oregon/",
+          "source": "cedarnews.net",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMlnvHwL31wkK7-fybxFsgscXTEK0xjXQNcM5S4f5HR8XEX22PmW4nyA3N7BM",
+          "og_title": "Winter weather advisory updated for parts of Oregon | Cedar News",
+          "og_desc": "NWS Medford OR updated a winter weather advisory at Dec 24, 2026 06:42 UTC for Northern and Eastern Klamath County and Western Lake County.",
+          "og_image": "https://cedarnews.net/wp-content/uploads/2026/12/winter-weather-advisory-updated-for-parts-of-oregon-1329276.jpg",
+          "ok": true
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "طقس",
+      "icon": "🌤️",
+      "color": "#7fd8ff",
+      "reason": "حجم بحث أقل من 10000",
+      "publishable": false,
+      "card": "cards/world-2026-12-24-friday.png",
+      "published_at": "2026-12-24T08:02:42.411397+00:00"
     }
   ]
 }

@@ -197,8 +197,9 @@
   "g_calls": 4,
   "g_input": 11120,
   "g_output": 3142,
-  "g_errors": 0,
+  "g_errors": 1,
   "usd": 0.0,
-  "gemini_usd_if_paid": 0.0075
+  "gemini_usd_if_paid": 0.0075,
+  "last_gemini_error": "TimeoutError: The read operation timed out"
  }
 }

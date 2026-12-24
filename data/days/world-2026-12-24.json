@@ -4,7 +4,7 @@
   "name_en": "Worldwide",
   "lang": "en",
   "flag": "🌐",
-  "generated_at": "2026-12-24T08:32:06.679230+00:00",
+  "generated_at": "2026-12-24T09:02:35.878474+00:00",
   "day": "2026-12-24",
   "trends": [
     {
@@ -214,20 +214,21 @@
           "url": "https://www.telegraph.co.uk/royal-family/2026/12/23/prince-harry-hints-permanent-move-to-uk/",
           "source": "The Telegraph",
           "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWY0_p1eJ5TGIzbEE10RqC61yvqjTC9MubfXrKzBhwb0f0AhhWSaBN9IT5bgA",
-          "og_title": "Prince Harry hints at permanent move to UK with official address switch",
-          "og_desc": "Duke of Sussex updates details in official Companies House paperwork, which previously listed US as country of residence",
-          "og_image": "https://www.telegraph.co.uk/content/dam/briefs/2026/12/23/TELEMMGLPICT000514920609_17980278507790_trans_NvBQzQNjv4BqqVzuuqpFlyLIwiB6NTmJwSX5rhseiWKOo9p9OQ-ymek.jpeg?impolicy=OG-Standard",
-          "ok": true
-        },
-        {
-          "title": "Meghan and Harry's troubled return to the UK: A chronicle of a divided royal family",
-          "url": "https://www.lemonde.fr/en/international/article/2026/12/24/meghan-and-harry-s-troubled-return-to-the-uk-a-chronicle-of-a-divided-royal-family_6811609_4.html",
-          "source": "Le Monde.fr",
-          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLeXuBvmLL2dXFDWG50hfvet0kQwmxiLsdeGpohkgqOzrS0JxHUkHdPIa3Bms",
           "og_title": "",
           "og_desc": "",
           "og_image": "",
-          "ok": false
+          "ok": false,
+          "error": "HTTPError"
+        },
+        {
+          "title": "Meghan Markle and Prince Harry ‘tensions’ over forever home - ‘difficulties developing’",
+          "url": "https://www.express.co.uk/news/royal/2276696/meghan-markle-prince-harry-tensions-develop",
+          "source": "Daily Express",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWbt4NKNVYUHzgnsfkDfp1xxtW9dWJITfQk37NFBnGPSFV17EDvxH-ssNijpw",
+          "og_title": "Meghan Markle and Prince Harry ‘tensions’ over forever home",
+          "og_desc": "Meghan has recently spelled out her thoughts about where she considers home, but Harry might have other ideas.",
+          "og_image": "https://cdn.images.express.co.uk/img/dynamic/106/1200x630/7286586.jpg",
+          "ok": true
         }
       ],
       "geos": [
@@ -238,6 +239,53 @@
       "color": "#9aa4b2",
       "reason": "بلا تصنيف واضح",
       "publishable": true,
+      "article": {
+        "headline": "Prince Harry officially lists England as primary residence in new corporate paperwork",
+        "summary": "Prince Harry has updated his official country of residence from the United States to England in company filings submitted in December.",
+        "body": "Prince Harry formally changed his official country of residence to England on August 26, according to records lodged by his sustainable travel firm, Travalyst. While the update was documented in Companies House paperwork filed on December 18, it signals a significant shift following the family’s move from California earlier this year. The Duke of Sussex has reportedly settled with his family in the Cotswolds, where his children, seven-year-old Archie and five-year-old Lilibet, are currently enrolled in school.\n\nThis administrative change follows the Duke’s long-running legal battle regarding taxpayer-funded police protection in the United Kingdom. Although the Home Office recently denied the request for additional security, sources suggest the couple remains committed to staying in Britain. Prince Harry has previously expressed a desire to be closer to his family, describing the return to UK soil as \"home\" despite the challenges of adjusting to a new environment.\n\nReports indicate that the transition has not been without complication. Archie and Lilibet transferred schools in September after only two days due to security concerns regarding their transport route. Furthermore, while Harry has reconnected with a social circle in London, speculation has surfaced regarding potential friction over the couple's long-term living arrangements. According to People magazine, Meghan continues to view their California property in Montecito as her primary home, noting her established routines and business activities remain centered in the United States. Despite maintaining the California residence and owning property in Portugal, the Duke has publicly noted the \"fascinating\" experience of returning to the UK, describing it as moving into a different country.",
+        "facts": [
+          {
+            "label": "Change of residency date",
+            "value": "August 26"
+          },
+          {
+            "label": "Paperwork filing date",
+            "value": "December 18"
+          },
+          {
+            "label": "Archie age",
+            "value": "7"
+          },
+          {
+            "label": "Lilibet age",
+            "value": "5"
+          }
+        ],
+        "tags": [
+          "Prince Harry",
+          "United Kingdom",
+          "Travalyst",
+          "Royal Family",
+          "Companies House"
+        ],
+        "_v": 4,
+        "_by": "gemini",
+        "written_at": "2026-12-24T09:02:49.254606+00:00",
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Prince_of_Wales%2C_Peter_George_and_a_young_boy_meeting_staff_at_the_Sandton_Hilton%2C_1997.jpg/1280px-Prince_of_Wales%2C_Peter_George_and_a_young_boy_meeting_staff_at_the_Sandton_Hilton%2C_1997.jpg",
+          "width": 1280,
+          "height": 866,
+          "artist": "مصور غير مذكور",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "file_page": "https://commons.wikimedia.org/wiki/File:Prince_of_Wales,_Peter_George_and_a_young_boy_meeting_staff_at_the_Sandton_Hilton,_1997.jpg",
+          "wiki_title": "Prince Harry, Duke of Sussex",
+          "wiki_lang": "en"
+        },
+        "photo_v": 8,
+        "_had_data": false,
+        "_localized": false
+      },
       "card": "cards/world-2026-12-24-prince-harry-uk-residency-change.png",
       "published_at": "2026-12-24T08:32:06.679230+00:00"
     },
@@ -1112,6 +1160,90 @@
       "published_at": "2026-12-24T06:31:44.364887+00:00"
     },
     {
+      "title": "consumers energy",
+      "traffic": "+400",
+      "traffic_num": 400,
+      "published": "Thu, 24 Dec 2026 00:20:00 -0800",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0hbOqytkaJRg5Ng9A6g3LVzfzVUoM0LM_0P01z_nzfSzFt0Lw1Xo92PZuuuw",
+      "image_source": "WOODTV.com",
+      "news": [
+        {
+          "title": "Heavy lake-effect, strong winds: what to expect",
+          "url": "https://www.woodtv.com/weather/severe-thunderstorms-on-wednesday-followed-by-christmas-eve-snow/",
+          "source": "WOODTV.com",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0hbOqytkaJRg5Ng9A6g3LVzfzVUoM0LM_0P01z_nzfSzFt0Lw1Xo92PZuuuw",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        },
+        {
+          "title": "Winter Storm Warning issued for parts of Michigan: ‘Significant travel impacts are expected’",
+          "url": "https://www.mlive.com/weather/2026/12/winter-storm-warning-issued-for-parts-of-michigan-significant-travel-impacts-are-expected.html",
+          "source": "MLive.com",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbJMsO_BABKROGpyreTWe7UdGQXiuIO-pKfUZ2vSKS0LDadLAw7C-z62IBpBo",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        },
+        {
+          "title": "FIRST ALERT WEATHER DAYS as snow impacts holiday travel west",
+          "url": "https://www.uppermichiganssource.com/2026/12/23/first-alert-weather-days-snow-impacts-holiday-travel-west/",
+          "source": "Upper Michigan's Source",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLaLNFQKZmqthu4DXzMW5uC2hnsePdrB1De89uz25ZKu5L-kuImbU--HOUz5o",
+          "og_title": "FIRST ALERT WEATHER DAYS as snow impacts holiday travel west",
+          "og_desc": "Traveling through the Western U.P. before Christmas may become hazardous at times.",
+          "og_image": "https://gray-wluc-prod.gtv-cdn.com/resizer/v2/UKN326K5M5G5XCQT6QHDSB5CXY.png?auth=2ff7e5d02283e35f505be2bad38df018f2a089331e450931f433825a0d63be84&width=1200&height=600&smart=true",
+          "ok": true
+        },
+        {
+          "title": "Christmas chill: Freeze warning issued as Las Vegas braces for coldest temperatures in 2 years",
+          "url": "https://www.reviewjournal.com/local/weather/christmas-chill-las-vegas-to-see-coldest-temperatures-in-2-years-3930642/",
+          "source": "Las Vegas Review-Journal",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZ2vo-bQhCk_g6DLBOL48TgfWERTuBodqQzs-Vi1JfD9k6V43xvHPlOEpA_5s",
+          "og_title": "Christmas chill: Freeze warning issued as Las Vegas braces for coldest temperatures in 2 years",
+          "og_desc": "A freeze warning has been issued for the Las Vegas Valley from 11 p.m. tonight to 8 a.m. Thursday, according to the National Weather Service.",
+          "og_image": "https://www.reviewjournal.com/wp-content/uploads/2026/12/22426336_web1_decchillLV3.jpg",
+          "ok": true
+        },
+        {
+          "title": "Cold snap hits Las Vegas with daytime highs below 50",
+          "url": "https://www.8newsnow.com/weather/cold-snap-hits-las-vegas-with-daytime-highs-below-50/",
+          "source": "KLAS 8 News Now",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4HTqORAeK6JcFwUDjCE0NQTRIoVF0ayBEWhdVtD58u4EIi84RFIpRO0gRGlo",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        },
+        {
+          "title": "Lake Wind Advisory issued December 23 at 12:15PM PST until December 23 at 6:00PM PST by NWS Las Vegas NV",
+          "url": "https://kesq.com/weather/alerts-weather/2026/12/23/lake-wind-advisory-issued-december-23-at-1215pm-pst-until-december-23-at-600pm-pst-by-nws-las-vegas-nv/",
+          "source": "KESQ",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQVIqadQHmbAKkjEdG8ueenitPQjmPeCm2jldTOgv4uyDYFybfl4UqXktYHrpA",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "طقس",
+      "icon": "🌤️",
+      "color": "#7fd8ff",
+      "reason": "حجم بحث أقل من 10000",
+      "publishable": false,
+      "card": "cards/world-2026-12-24-consumers-energy.png",
+      "published_at": "2026-12-24T09:02:35.878474+00:00"
+    },
+    {
       "title": "general hospital",
       "traffic": "200+",
       "traffic_num": 200,
@@ -1589,20 +1721,22 @@
           "url": "https://cwibc.co.id/en/home-remodeling-timeline-factors",
           "source": "cwibc.co.id",
           "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrIZpRK9HzJjOzwoVjyG3D6J7uCUGc82_9_l0n3yQytmveGOXwdF5U4_iWoFU",
-          "og_title": "Ben Murphy Explains Key Factors Behind Remodeling Timelines",
-          "og_desc": "Ben Murphy explains how design planning, engineering, permits, material availability, and construction coordination affect home remodeling timelines.",
-          "og_image": "https://cdn.cwibc.co.id/media/images/2026/12/yUnvV5Fy8l.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
-          "ok": true
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
         },
         {
           "title": "Ben Murphy Explains Key Factors That Shape Remodeling Timelines",
           "url": "https://peradaban.id/en/ben-murphy-remodeling-timeline",
           "source": "Peradaban.id",
           "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSqFPMByAlY1sW8aXSscopds4y3ZSboBp_BB_SlbO7U9MQhgf8NWdIPBEFjBg",
-          "og_title": "Ben Murphy Explains Key Factors That Shape Remodeling Timelines",
-          "og_desc": "Ben Murphy explains how design decisions, engineering, permits, material availability, and construction coordination affect home remodeling schedules.",
-          "og_image": "https://cdn.peradaban.id/media/images/2026/12/c6SURHlOVx.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
-          "ok": true
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
         }
       ],
       "geos": [
@@ -1611,7 +1745,7 @@
       "category": "عام",
       "icon": "🌐",
       "color": "#9aa4b2",
-      "reason": "حجم بحث أقل من 10000",
+      "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
       "publishable": false,
       "card": "cards/world-2026-12-24-remodeling.png",
       "published_at": "2026-12-24T07:32:28.227944+00:00"
@@ -1773,9 +1907,29 @@
       "traffic": "200+",
       "traffic_num": 200,
       "published": "Wed, 23 Dec 2026 23:50:00 -0800",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTusHnnJeNbpumv0yHO72CYByJSj9mNz_AC69DMukVMnMGMIeM4IHrIXbLG6Ro",
-      "image_source": "Adelaide 36ers",
+      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdL5CltRpJtMnW1mBgWhGBDOYJPsZVqIx0pSEXY7nmxg3NJRl1f9y9NZqd0Kk",
+      "image_source": "Sportsgambler",
       "news": [
+        {
+          "title": "Adelaide 36ers vs Perth Wildcats Prediction, Betting Tips & Odds | 24 Dec 2026",
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/adelaide-36ers-vs-perth-wildcats-prediction-odds-2026-12-24/",
+          "source": "Sportsgambler",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdL5CltRpJtMnW1mBgWhGBDOYJPsZVqIx0pSEXY7nmxg3NJRl1f9y9NZqd0Kk",
+          "og_title": "Adelaide 36ers vs Perth Wildcats Prediction, Betting Tips & Odds | 24 Dec 2026",
+          "og_desc": "Adelaide 36ers vs Perth Wildcats prediction and bet builder tips. NBL preview with betting odds, player props and stats.",
+          "og_image": "https://sportsgambler.sirv.com/teams/basketball_9x4_005.jpg?h=800",
+          "ok": true
+        },
+        {
+          "title": "Adelaide, Perth set for a \"barn burner\"",
+          "url": "https://www.nbl.com.au/news/adelaide-36ers-momentum-perth-wildcats-jla-wortho",
+          "source": "NBL Australia",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAw9vw_DNI8l86fm0sH05iJu_gftVmHWc_ffJE54eYhuX6TrtsPLoGPMExNyk",
+          "og_title": "Adelaide, Perth set for a \"barn burner\" | NBL",
+          "og_desc": "Mark Worthington says momentum is with the Adelaide 36ers, but warns something special always happens against the Perth Wildcats.",
+          "og_image": "https://cms.nbl.com.au/assets/18b7a49e-8c86-4b96-8b72-87a065e21c45?width=1200&quality=80&format=webp",
+          "ok": true
+        },
         {
           "title": "Match preview: Sixers preparing for Christmas Eve cracker against Wildcats",
           "url": "https://www.adelaide36ers.com/news/match-preview-sixers-preparing-for-christmas-eve-cracker-against-wildcats",
@@ -1784,26 +1938,6 @@
           "og_title": "Match preview: Sixers preparing for Christmas Eve cracker against Wildcats | Adelaide 36ers",
           "og_desc": "",
           "og_image": "https://cdn.prod.website-files.com/689dc1cec0e4df4918e9ab4b/6b2b33194f366c4042809595_Blitz%20Match%20Wrap%20(54).jpg",
-          "ok": true
-        },
-        {
-          "title": "Wildcats prepare to set the tone early and attack the boards",
-          "url": "https://www.wildcats.com.au/news/wildcats-look-to-set-the-tone-early-and-control-the-boards",
-          "source": "Perth Wildcats",
-          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOnDzZpikNvwTXYBUOvF6PaZkKLZBmnN5DklR4a7WvEw0xH0kP_TCq1LBk5mQ",
-          "og_title": "Wildcats prepare to set the tone early and attack the boards | Perth Wildcats",
-          "og_desc": "",
-          "og_image": "https://cdn.prod.website-files.com/689dc6a89b2e4e2ffea1d645/6b2b63d26c9a74191b626525_Firefly%20(21).jpg",
-          "ok": true
-        },
-        {
-          "title": "Adelaide 36ers vs. Perth Wildcats",
-          "url": "https://decrypt.co/predict/adelaide-36ers-vs-perth-wildcats--pxs2r",
-          "source": "Decrypt",
-          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStz6pQGZoD4jIQSlAbbPeEEBH0hO8cy1kUyUfyQ799w8RmPx7Z7yUDM_TjIgM",
-          "og_title": "Adelaide 36ers vs. Perth Wildcats",
-          "og_desc": "Adelaide 36ers vs. Perth Wildcats. Compare market odds and see how they’ve moved.",
-          "og_image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/super+cool+basketball+in+red+and+blue+wow.png",
           "ok": true
         }
       ],
@@ -1817,6 +1951,108 @@
       "publishable": false,
       "card": "cards/world-2026-12-24-perth-wildcats.png",
       "published_at": "2026-12-24T08:32:06.679230+00:00"
+    },
+    {
+      "title": "power outage near me",
+      "traffic": "200+",
+      "traffic_num": 200,
+      "published": "Thu, 24 Dec 2026 00:40:00 -0800",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhusEHDjJ060f-0iyY5lFQnPKE7xXL-dLrwj2KSEm8I5d2TnwuG-vbPknf4to",
+      "image_source": "FOX5 Vegas",
+      "news": [
+        {
+          "title": "Mylar balloon hits power lines, ignites pole and causes outage on Spring Mountain Road",
+          "url": "https://www.fox5vegas.com/2026/12/21/mylar-balloon-hits-power-lines-ignites-pole-causes-outage-spring-mountain-road/",
+          "source": "FOX5 Vegas",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhusEHDjJ060f-0iyY5lFQnPKE7xXL-dLrwj2KSEm8I5d2TnwuG-vbPknf4to",
+          "og_title": "Mylar balloon hits power lines, ignites pole and causes outage on Spring Mountain Road",
+          "og_desc": "Mylar balloon hits power lines, ignites pole and causes outage on Spring Mountain Road",
+          "og_image": "https://gray-kvvu-prod.gtv-cdn.com/resizer/v2/MBXOJ55P6BHOBOMAH4OOHBZMSM.png?auth=21489ecc2368652f0f6469a3f50f18f7b9f7d3a5f9b3fb8d20d66d7f283da952&width=1200&height=600&smart=true",
+          "ok": true
+        },
+        {
+          "title": "Mylar balloon blamed for outage that left 1,500 customers, Fashion Show Mall without power",
+          "url": "https://www.ktnv.com/news/mylar-balloon-blamed-for-outage-that-left-1-500-customers-fashion-show-mall-without-power",
+          "source": "KTNV Las Vegas",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzCMPpZcpmPl7mL1bOtbViZQ2OiCfy6WnyZ6l_aY_DAwqdksVi7rpVguFJ2sE",
+          "og_title": "Mylar balloon blamed for outage that left 1,500 customers, Fashion Show Mall without power",
+          "og_desc": "A Mylar balloon struck a power line Monday, contributing to an outage affecting 1,500 NV Energy customers. Officials warn of balloon dangers amid windy weather.",
+          "og_image": "https://ewscripps.brightspotcdn.com/dims4/default/cf53082/2147483647/strip/true/crop/4032x2117+0+615/resize/1200x630!/quality/90/?url=http%3A%2F%2Fewscripps-brightspot.s3.amazonaws.com%2F35%2Fae%2F648aea0f4a729b9c36ae45c3d412%2Fmylar-3.jpg",
+          "ok": true
+        },
+        {
+          "title": "Balloon causes outage near Las Vegas Strip, more than 1,500 affected",
+          "url": "https://www.8newsnow.com/news/local-news/balloon-hits-power-line-causes-outage-near-las-vegas-strip-more-than-1500-affected/",
+          "source": "KLAS 8 News Now",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRt5erggSHyUFT5ed56p2M4lOrDUVs42C10M16PSOsvT772A61A_gu36E-5Eis",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "فن ومشاهير",
+      "icon": "🎬",
+      "color": "#c77dff",
+      "reason": "حجم بحث أقل من 10000",
+      "publishable": false,
+      "card": "cards/world-2026-12-24-power-outage-near-me.png",
+      "published_at": "2026-12-24T09:02:35.878474+00:00"
+    },
+    {
+      "title": "am",
+      "traffic": "200+",
+      "traffic_num": 200,
+      "published": "Thu, 24 Dec 2026 00:40:00 -0800",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTe5g_USAC26w15sZu9gImQDk99V18nedMYeCAGczp0zF3GI8lvfbqWn7ISnx0",
+      "image_source": "Yahoo Finance",
+      "news": [
+        {
+          "title": "Trump says chip export control bill could ignite a trade war",
+          "url": "https://finance.yahoo.com/markets/article/trump-says-chip-export-control-bill-could-ignite-a-trade-war-131045871.html",
+          "source": "Yahoo Finance",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTe5g_USAC26w15sZu9gImQDk99V18nedMYeCAGczp0zF3GI8lvfbqWn7ISnx0",
+          "og_title": "Trump says chip export control bill could ignite a trade war",
+          "og_desc": "President Trump signaled hesitation about signing export control legislation.",
+          "og_image": "https://s.yimg.com/lo/mysterio/api/801f6364fa87860e7a3ba799ab669fbaeb072a730c533c9b075ab124b77d0aa9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Faaef8bd0-52c0-46c2-a733-b5f47cd6cf35",
+          "ok": true
+        },
+        {
+          "title": "Nvidia’s $300 billion day meets a 331-0 vote — and a $150 billion dip",
+          "url": "https://fortune.com/2026/12/22/nvidias-300-billion-day-meets-a-331-0-vote-and-a-156-billion-dip-tech-chips-geopolitics-china/",
+          "source": "Fortune",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVaQiHptaAgYrgdhoCGT9kA21awoHjUfcf0cI3wpaYhtO9B35eXkoYvvpY9MA",
+          "og_title": "Nvidia’s $300 billion day meets a 331-0 vote — and a $150 billion dip | Fortune",
+          "og_desc": "Nvidia gained 12% the day Commerce Secretary Howard Lutnick testified. It fell 4.6% Tuesday with a China chip bill on Trump’s desk.",
+          "og_image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2292606369-e1797975181936.jpg?resize=1200,600",
+          "ok": true
+        },
+        {
+          "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
+          "url": "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/",
+          "source": "Reuters",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnz7kZQ-NfKV8neWqaNCotVVaLV0-0fiNjRa7hU2JOXXe6SxZMF3eaapTSNVE",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "حوادث وقضايا",
+      "icon": "⛔",
+      "color": "#ff6b6b",
+      "reason": "ورد لفظ حسّاس: scandal",
+      "publishable": false,
+      "card": "cards/world-2026-12-24-am.png",
+      "published_at": "2026-12-24T09:02:35.878474+00:00"
     },
     {
       "title": "elsa pataky",
@@ -2068,6 +2304,56 @@
       "publishable": false,
       "card": "cards/world-2026-12-24-ubisoft.png",
       "published_at": "2026-12-24T08:32:06.679230+00:00"
+    },
+    {
+      "title": "blade",
+      "traffic": "100+",
+      "traffic_num": 100,
+      "published": "Thu, 24 Dec 2026 00:20:00 -0800",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDA3ls0ARScsnvce26m-YWviZyJrI0rYHjwnhjXapdYxJUdziNqH4byTfXyjo",
+      "image_source": "Gold Derby",
+      "news": [
+        {
+          "title": "‘Your Mother Your Mother Your Mother’ director reveals how Mahershala Ali channels Clint Eastwood, teases never-made ‘Blade’ movie",
+          "url": "https://www.goldderby.com/film/2026/your-mother-marhershala-ali-blade-clint-eastwood-director-interview/",
+          "source": "Gold Derby",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDA3ls0ARScsnvce26m-YWviZyJrI0rYHjwnhjXapdYxJUdziNqH4byTfXyjo",
+          "og_title": "‘Your Mother Your Mother Your Mother’ director reveals how Mahershala Ali channels Clint Eastwood, teases never-made ‘Blade’ movie",
+          "og_desc": "Bassam Tariq had action icons like Eastwood, Harrison Ford, and Toshiro Mifune in mind when he and Ali created their sword-wielding hitman.",
+          "og_image": "https://www.goldderby.com/wp-content/uploads/2026/12/MCDYOMO_MG005.jpg?w=650",
+          "ok": true
+        },
+        {
+          "title": "Blade Partners with Tropic Ocean Airways Launching Commuter Flights Between Miami and Palm Beach",
+          "url": "https://www.jobyaviation.com/news/blade-partners-with-tropic-ocean-airways-launching-commuter-flights-between-miami-and-palm-beach",
+          "source": "Joby Aviation",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSanpREICPAB5KS8G7ZoKJ52O_W7FSdOLSAgvLiwuyHPq7FZQuLBhIiMAnF3sI",
+          "og_title": "Blade Partners with Tropic Ocean Airways Launching Commuter Flights Between Miami and Palm Beach  | Joby Aviation",
+          "og_desc": "New seaplane service will connect Miami and Palm Beach in approximately 25 minutes, with individual seats starting at $210",
+          "og_image": "https://cdn.sanity.io/images/h5mp19kq/production/2515a4a437d2fe83a640da0611de7bda8d4485ef-1280x720.jpg?rect=0%2C24%2C1280%2C672&w=1200&h=630&fit=crop&v=2026-12-16T08%3A35%3A17Z",
+          "ok": true
+        },
+        {
+          "title": "Blade launches by-the-seat Teterboro–Aspen flights with Aero using GIV-SP aircraft",
+          "url": "https://avi-go.com/news/articles/1c559290316346d68b02c4038c6b6030",
+          "source": "Avi-Go",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj7gWWrSML34z8fK0T40siQ9NRmCnk1lK5mmEd6AXl5CC1pq0ENks4O0zv96k",
+          "og_title": "Blade launches by-the-seat Teterboro–Aspen flights with Aero using GIV-SP aircraft | AviNews",
+          "og_desc": "Selling individual seats on a seasonal mountain route lets Blade fill a large jet without a full charter, and the route ends when Aspen closes for runway work.",
+          "og_image": "https://avi-go.com/images/logo/share_icon.png",
+          "ok": true
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "فن ومشاهير",
+      "icon": "🎬",
+      "color": "#c77dff",
+      "reason": "حجم بحث أقل من 10000",
+      "publishable": false,
+      "card": "cards/world-2026-12-24-blade.png",
+      "published_at": "2026-12-24T09:02:35.878474+00:00"
     }
   ]
 }

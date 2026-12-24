@@ -5,7 +5,7 @@
     "name_en": "Worldwide",
     "lang": "en",
     "flag": "🌐",
-    "generated_at": "2026-12-24T08:32:06.679230+00:00",
+    "generated_at": "2026-12-24T09:02:35.878474+00:00",
     "day": "2026-12-24",
     "trends": [
       {
@@ -31,20 +31,21 @@
             "url": "https://www.telegraph.co.uk/royal-family/2026/12/23/prince-harry-hints-permanent-move-to-uk/",
             "source": "The Telegraph",
             "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWY0_p1eJ5TGIzbEE10RqC61yvqjTC9MubfXrKzBhwb0f0AhhWSaBN9IT5bgA",
-            "og_title": "Prince Harry hints at permanent move to UK with official address switch",
-            "og_desc": "Duke of Sussex updates details in official Companies House paperwork, which previously listed US as country of residence",
-            "og_image": "https://www.telegraph.co.uk/content/dam/briefs/2026/12/23/TELEMMGLPICT000514920609_17980278507790_trans_NvBQzQNjv4BqqVzuuqpFlyLIwiB6NTmJwSX5rhseiWKOo9p9OQ-ymek.jpeg?impolicy=OG-Standard",
-            "ok": true
-          },
-          {
-            "title": "Meghan and Harry's troubled return to the UK: A chronicle of a divided royal family",
-            "url": "https://www.lemonde.fr/en/international/article/2026/12/24/meghan-and-harry-s-troubled-return-to-the-uk-a-chronicle-of-a-divided-royal-family_6811609_4.html",
-            "source": "Le Monde.fr",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLeXuBvmLL2dXFDWG50hfvet0kQwmxiLsdeGpohkgqOzrS0JxHUkHdPIa3Bms",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
-            "ok": false
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "Meghan Markle and Prince Harry ‘tensions’ over forever home - ‘difficulties developing’",
+            "url": "https://www.express.co.uk/news/royal/2276696/meghan-markle-prince-harry-tensions-develop",
+            "source": "Daily Express",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWbt4NKNVYUHzgnsfkDfp1xxtW9dWJITfQk37NFBnGPSFV17EDvxH-ssNijpw",
+            "og_title": "Meghan Markle and Prince Harry ‘tensions’ over forever home",
+            "og_desc": "Meghan has recently spelled out her thoughts about where she considers home, but Harry might have other ideas.",
+            "og_image": "https://cdn.images.express.co.uk/img/dynamic/106/1200x630/7286586.jpg",
+            "ok": true
           }
         ],
         "geos": [
@@ -55,31 +56,68 @@
         "color": "#9aa4b2",
         "reason": "بلا تصنيف واضح",
         "publishable": true,
+        "article": {
+          "headline": "Prince Harry officially lists England as primary residence in new corporate paperwork",
+          "summary": "Prince Harry has updated his official country of residence from the United States to England in company filings submitted in December.",
+          "body": "Prince Harry formally changed his official country of residence to England on August 26, according to records lodged by his sustainable travel firm, Travalyst. While the update was documented in Companies House paperwork filed on December 18, it signals a significant shift following the family’s move from California earlier this year. The Duke of Sussex has reportedly settled with his family in the Cotswolds, where his children, seven-year-old Archie and five-year-old Lilibet, are currently enrolled in school.\n\nThis administrative change follows the Duke’s long-running legal battle regarding taxpayer-funded police protection in the United Kingdom. Although the Home Office recently denied the request for additional security, sources suggest the couple remains committed to staying in Britain. Prince Harry has previously expressed a desire to be closer to his family, describing the return to UK soil as \"home\" despite the challenges of adjusting to a new environment.\n\nReports indicate that the transition has not been without complication. Archie and Lilibet transferred schools in September after only two days due to security concerns regarding their transport route. Furthermore, while Harry has reconnected with a social circle in London, speculation has surfaced regarding potential friction over the couple's long-term living arrangements. According to People magazine, Meghan continues to view their California property in Montecito as her primary home, noting her established routines and business activities remain centered in the United States. Despite maintaining the California residence and owning property in Portugal, the Duke has publicly noted the \"fascinating\" experience of returning to the UK, describing it as moving into a different country.",
+          "facts": [
+            {
+              "label": "Change of residency date",
+              "value": "August 26"
+            },
+            {
+              "label": "Paperwork filing date",
+              "value": "December 18"
+            },
+            {
+              "label": "Archie age",
+              "value": "7"
+            },
+            {
+              "label": "Lilibet age",
+              "value": "5"
+            }
+          ],
+          "tags": [
+            "Prince Harry",
+            "United Kingdom",
+            "Travalyst",
+            "Royal Family",
+            "Companies House"
+          ],
+          "_v": 4,
+          "_by": "gemini",
+          "written_at": "2026-12-24T09:02:49.254606+00:00",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Prince_of_Wales%2C_Peter_George_and_a_young_boy_meeting_staff_at_the_Sandton_Hilton%2C_1997.jpg/1280px-Prince_of_Wales%2C_Peter_George_and_a_young_boy_meeting_staff_at_the_Sandton_Hilton%2C_1997.jpg",
+            "width": 1280,
+            "height": 866,
+            "artist": "مصور غير مذكور",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+            "file_page": "https://commons.wikimedia.org/wiki/File:Prince_of_Wales,_Peter_George_and_a_young_boy_meeting_staff_at_the_Sandton_Hilton,_1997.jpg",
+            "wiki_title": "Prince Harry, Duke of Sussex",
+            "wiki_lang": "en"
+          },
+          "photo_v": 8,
+          "_had_data": false,
+          "_localized": false
+        },
         "card": "cards/world-2026-12-24-prince-harry-uk-residency-change.png"
       },
       {
-        "title": "white",
-        "traffic": "1000+",
-        "traffic_num": 1000,
-        "published": "Wed, 23 Dec 2026 22:50:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsnxaJEIVU4ZKHOW3Wu_B6MStsE11ALrYofVCcGen5jQsf7eLTPjgPzMsWtrA",
-        "image_source": "BBC",
+        "title": "consumers energy",
+        "traffic": "+400",
+        "traffic_num": 400,
+        "published": "Thu, 24 Dec 2026 00:20:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0hbOqytkaJRg5Ng9A6g3LVzfzVUoM0LM_0P01z_nzfSzFt0Lw1Xo92PZuuuw",
+        "image_source": "WOODTV.com",
         "news": [
           {
-            "title": "What we know about the sale of Red Cross headquarters to the Trump library foundation",
-            "url": "https://www.bbc.com/news/articles/c50mm0gknjn0o",
-            "source": "BBC",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsnxaJEIVU4ZKHOW3Wu_B6MStsE11ALrYofVCcGen5jQsf7eLTPjgPzMsWtrA",
-            "og_title": "What we know about the sale of Red Cross headquarters to the Trump library foundation",
-            "og_desc": "The Trump administration's sale of Red Cross headquarters to his library foundation has raised concerns.",
-            "og_image": "https://ichef.bbci.co.uk/news/1024/branded_news/2be0/live/dffe34e0-fec4-11f1-83aa-1be806eb3ef7.jpg",
-            "ok": true
-          },
-          {
-            "title": "House Democrat: Trump ‘got caught’ on Red Cross headquarters deal",
-            "url": "https://thehill.com/homenews/house/6298864-house-democrat-jared-moskowitz-donald-trump-red-cross-headquarters-sale/",
-            "source": "The Hill",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlLlha8TWoXr43Y6vPN_x01v8nwGqH-mytJVIRLxep-D0EBmuFTf4_tvE4hEA",
+            "title": "Heavy lake-effect, strong winds: what to expect",
+            "url": "https://www.woodtv.com/weather/severe-thunderstorms-on-wednesday-followed-by-christmas-eve-snow/",
+            "source": "WOODTV.com",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0hbOqytkaJRg5Ng9A6g3LVzfzVUoM0LM_0P01z_nzfSzFt0Lw1Xo92PZuuuw",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
@@ -87,34 +125,197 @@
             "error": "HTTPError"
           },
           {
-            "title": "Incoming Democratic committee chairs call for investigation into Trump's Red Cross building deal",
-            "url": "https://abcnews.com/Politics/incoming-democratic-committee-chairs-call-investigation-trumps-red/story?id=139153602",
-            "source": "ABC News - Breaking News, Latest News and Videos",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXPhtYSmIjQ5vsaDH5owOeBRcOfyLYPZBA58Se_7ZilCiOZqNob7uUT4GUJ_4",
-            "og_title": "Incoming Democratic committee chairs call for investigation into Trump's Red Cross building deal",
-            "og_desc": "The House Appropriations Committee's incoming chair wants a hearing on the deal.",
-            "og_image": "https://i.abcnewsfe.com/a/8ed9531c-9238-4930-aa5f-5694775bd15a/Rosa-DeLauro-ap-gmh-261223_1798058981952_hpMain_16x9.jpg?w=1600",
+            "title": "Winter Storm Warning issued for parts of Michigan: ‘Significant travel impacts are expected’",
+            "url": "https://www.mlive.com/weather/2026/12/winter-storm-warning-issued-for-parts-of-michigan-significant-travel-impacts-are-expected.html",
+            "source": "MLive.com",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbJMsO_BABKROGpyreTWe7UdGQXiuIO-pKfUZ2vSKS0LDadLAw7C-z62IBpBo",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "FIRST ALERT WEATHER DAYS as snow impacts holiday travel west",
+            "url": "https://www.uppermichiganssource.com/2026/12/23/first-alert-weather-days-snow-impacts-holiday-travel-west/",
+            "source": "Upper Michigan's Source",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLaLNFQKZmqthu4DXzMW5uC2hnsePdrB1De89uz25ZKu5L-kuImbU--HOUz5o",
+            "og_title": "FIRST ALERT WEATHER DAYS as snow impacts holiday travel west",
+            "og_desc": "Traveling through the Western U.P. before Christmas may become hazardous at times.",
+            "og_image": "https://gray-wluc-prod.gtv-cdn.com/resizer/v2/UKN326K5M5G5XCQT6QHDSB5CXY.png?auth=2ff7e5d02283e35f505be2bad38df018f2a089331e450931f433825a0d63be84&width=1200&height=600&smart=true",
             "ok": true
+          },
+          {
+            "title": "Christmas chill: Freeze warning issued as Las Vegas braces for coldest temperatures in 2 years",
+            "url": "https://www.reviewjournal.com/local/weather/christmas-chill-las-vegas-to-see-coldest-temperatures-in-2-years-3930642/",
+            "source": "Las Vegas Review-Journal",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZ2vo-bQhCk_g6DLBOL48TgfWERTuBodqQzs-Vi1JfD9k6V43xvHPlOEpA_5s",
+            "og_title": "Christmas chill: Freeze warning issued as Las Vegas braces for coldest temperatures in 2 years",
+            "og_desc": "A freeze warning has been issued for the Las Vegas Valley from 11 p.m. tonight to 8 a.m. Thursday, according to the National Weather Service.",
+            "og_image": "https://www.reviewjournal.com/wp-content/uploads/2026/12/22426336_web1_decchillLV3.jpg",
+            "ok": true
+          },
+          {
+            "title": "Cold snap hits Las Vegas with daytime highs below 50",
+            "url": "https://www.8newsnow.com/weather/cold-snap-hits-las-vegas-with-daytime-highs-below-50/",
+            "source": "KLAS 8 News Now",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4HTqORAeK6JcFwUDjCE0NQTRIoVF0ayBEWhdVtD58u4EIi84RFIpRO0gRGlo",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "Lake Wind Advisory issued December 23 at 12:15PM PST until December 23 at 6:00PM PST by NWS Las Vegas NV",
+            "url": "https://kesq.com/weather/alerts-weather/2026/12/23/lake-wind-advisory-issued-december-23-at-1215pm-pst-until-december-23-at-600pm-pst-by-nws-las-vegas-nv/",
+            "source": "KESQ",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQVIqadQHmbAKkjEdG8ueenitPQjmPeCm2jldTOgv4uyDYFybfl4UqXktYHrpA",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
           }
         ],
         "geos": [
           "US"
         ],
-        "category": "عام",
-        "icon": "🌐",
-        "color": "#9aa4b2",
+        "category": "طقس",
+        "icon": "🌤️",
+        "color": "#7fd8ff",
         "reason": "حجم بحث أقل من 10000",
         "publishable": false,
-        "card": "cards/world-2026-12-24-white.png"
+        "card": "cards/world-2026-12-24-consumers-energy.png"
+      },
+      {
+        "title": "power outage near me",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "published": "Thu, 24 Dec 2026 00:40:00 -0800",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhusEHDjJ060f-0iyY5lFQnPKE7xXL-dLrwj2KSEm8I5d2TnwuG-vbPknf4to",
+        "image_source": "FOX5 Vegas",
+        "news": [
+          {
+            "title": "Mylar balloon hits power lines, ignites pole and causes outage on Spring Mountain Road",
+            "url": "https://www.fox5vegas.com/2026/12/21/mylar-balloon-hits-power-lines-ignites-pole-causes-outage-spring-mountain-road/",
+            "source": "FOX5 Vegas",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhusEHDjJ060f-0iyY5lFQnPKE7xXL-dLrwj2KSEm8I5d2TnwuG-vbPknf4to",
+            "og_title": "Mylar balloon hits power lines, ignites pole and causes outage on Spring Mountain Road",
+            "og_desc": "Mylar balloon hits power lines, ignites pole and causes outage on Spring Mountain Road",
+            "og_image": "https://gray-kvvu-prod.gtv-cdn.com/resizer/v2/MBXOJ55P6BHOBOMAH4OOHBZMSM.png?auth=21489ecc2368652f0f6469a3f50f18f7b9f7d3a5f9b3fb8d20d66d7f283da952&width=1200&height=600&smart=true",
+            "ok": true
+          },
+          {
+            "title": "Mylar balloon blamed for outage that left 1,500 customers, Fashion Show Mall without power",
+            "url": "https://www.ktnv.com/news/mylar-balloon-blamed-for-outage-that-left-1-500-customers-fashion-show-mall-without-power",
+            "source": "KTNV Las Vegas",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzCMPpZcpmPl7mL1bOtbViZQ2OiCfy6WnyZ6l_aY_DAwqdksVi7rpVguFJ2sE",
+            "og_title": "Mylar balloon blamed for outage that left 1,500 customers, Fashion Show Mall without power",
+            "og_desc": "A Mylar balloon struck a power line Monday, contributing to an outage affecting 1,500 NV Energy customers. Officials warn of balloon dangers amid windy weather.",
+            "og_image": "https://ewscripps.brightspotcdn.com/dims4/default/cf53082/2147483647/strip/true/crop/4032x2117+0+615/resize/1200x630!/quality/90/?url=http%3A%2F%2Fewscripps-brightspot.s3.amazonaws.com%2F35%2Fae%2F648aea0f4a729b9c36ae45c3d412%2Fmylar-3.jpg",
+            "ok": true
+          },
+          {
+            "title": "Balloon causes outage near Las Vegas Strip, more than 1,500 affected",
+            "url": "https://www.8newsnow.com/news/local-news/balloon-hits-power-line-causes-outage-near-las-vegas-strip-more-than-1500-affected/",
+            "source": "KLAS 8 News Now",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRt5erggSHyUFT5ed56p2M4lOrDUVs42C10M16PSOsvT772A61A_gu36E-5Eis",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "فن ومشاهير",
+        "icon": "🎬",
+        "color": "#c77dff",
+        "reason": "حجم بحث أقل من 10000",
+        "publishable": false,
+        "card": "cards/world-2026-12-24-power-outage-near-me.png"
+      },
+      {
+        "title": "am",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "published": "Thu, 24 Dec 2026 00:40:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTe5g_USAC26w15sZu9gImQDk99V18nedMYeCAGczp0zF3GI8lvfbqWn7ISnx0",
+        "image_source": "Yahoo Finance",
+        "news": [
+          {
+            "title": "Trump says chip export control bill could ignite a trade war",
+            "url": "https://finance.yahoo.com/markets/article/trump-says-chip-export-control-bill-could-ignite-a-trade-war-131045871.html",
+            "source": "Yahoo Finance",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTe5g_USAC26w15sZu9gImQDk99V18nedMYeCAGczp0zF3GI8lvfbqWn7ISnx0",
+            "og_title": "Trump says chip export control bill could ignite a trade war",
+            "og_desc": "President Trump signaled hesitation about signing export control legislation.",
+            "og_image": "https://s.yimg.com/lo/mysterio/api/801f6364fa87860e7a3ba799ab669fbaeb072a730c533c9b075ab124b77d0aa9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Faaef8bd0-52c0-46c2-a733-b5f47cd6cf35",
+            "ok": true
+          },
+          {
+            "title": "Nvidia’s $300 billion day meets a 331-0 vote — and a $150 billion dip",
+            "url": "https://fortune.com/2026/12/22/nvidias-300-billion-day-meets-a-331-0-vote-and-a-156-billion-dip-tech-chips-geopolitics-china/",
+            "source": "Fortune",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVaQiHptaAgYrgdhoCGT9kA21awoHjUfcf0cI3wpaYhtO9B35eXkoYvvpY9MA",
+            "og_title": "Nvidia’s $300 billion day meets a 331-0 vote — and a $150 billion dip | Fortune",
+            "og_desc": "Nvidia gained 12% the day Commerce Secretary Howard Lutnick testified. It fell 4.6% Tuesday with a China chip bill on Trump’s desk.",
+            "og_image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2292606369-e1797975181936.jpg?resize=1200,600",
+            "ok": true
+          },
+          {
+            "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
+            "url": "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/",
+            "source": "Reuters",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnz7kZQ-NfKV8neWqaNCotVVaLV0-0fiNjRa7hU2JOXXe6SxZMF3eaapTSNVE",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "حوادث وقضايا",
+        "icon": "⛔",
+        "color": "#ff6b6b",
+        "reason": "ورد لفظ حسّاس: scandal",
+        "publishable": false,
+        "card": "cards/world-2026-12-24-am.png"
       },
       {
         "title": "perth wildcats",
         "traffic": "200+",
         "traffic_num": 200,
         "published": "Wed, 23 Dec 2026 23:50:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTusHnnJeNbpumv0yHO72CYByJSj9mNz_AC69DMukVMnMGMIeM4IHrIXbLG6Ro",
-        "image_source": "Adelaide 36ers",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdL5CltRpJtMnW1mBgWhGBDOYJPsZVqIx0pSEXY7nmxg3NJRl1f9y9NZqd0Kk",
+        "image_source": "Sportsgambler",
         "news": [
+          {
+            "title": "Adelaide 36ers vs Perth Wildcats Prediction, Betting Tips & Odds | 24 Dec 2026",
+            "url": "https://www.sportsgambler.com/betting-tips/basketball/adelaide-36ers-vs-perth-wildcats-prediction-odds-2026-12-24/",
+            "source": "Sportsgambler",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdL5CltRpJtMnW1mBgWhGBDOYJPsZVqIx0pSEXY7nmxg3NJRl1f9y9NZqd0Kk",
+            "og_title": "Adelaide 36ers vs Perth Wildcats Prediction, Betting Tips & Odds | 24 Dec 2026",
+            "og_desc": "Adelaide 36ers vs Perth Wildcats prediction and bet builder tips. NBL preview with betting odds, player props and stats.",
+            "og_image": "https://sportsgambler.sirv.com/teams/basketball_9x4_005.jpg?h=800",
+            "ok": true
+          },
+          {
+            "title": "Adelaide, Perth set for a \"barn burner\"",
+            "url": "https://www.nbl.com.au/news/adelaide-36ers-momentum-perth-wildcats-jla-wortho",
+            "source": "NBL Australia",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAw9vw_DNI8l86fm0sH05iJu_gftVmHWc_ffJE54eYhuX6TrtsPLoGPMExNyk",
+            "og_title": "Adelaide, Perth set for a \"barn burner\" | NBL",
+            "og_desc": "Mark Worthington says momentum is with the Adelaide 36ers, but warns something special always happens against the Perth Wildcats.",
+            "og_image": "https://cms.nbl.com.au/assets/18b7a49e-8c86-4b96-8b72-87a065e21c45?width=1200&quality=80&format=webp",
+            "ok": true
+          },
           {
             "title": "Match preview: Sixers preparing for Christmas Eve cracker against Wildcats",
             "url": "https://www.adelaide36ers.com/news/match-preview-sixers-preparing-for-christmas-eve-cracker-against-wildcats",
@@ -123,26 +324,6 @@
             "og_title": "Match preview: Sixers preparing for Christmas Eve cracker against Wildcats | Adelaide 36ers",
             "og_desc": "",
             "og_image": "https://cdn.prod.website-files.com/689dc1cec0e4df4918e9ab4b/6b2b33194f366c4042809595_Blitz%20Match%20Wrap%20(54).jpg",
-            "ok": true
-          },
-          {
-            "title": "Wildcats prepare to set the tone early and attack the boards",
-            "url": "https://www.wildcats.com.au/news/wildcats-look-to-set-the-tone-early-and-control-the-boards",
-            "source": "Perth Wildcats",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOnDzZpikNvwTXYBUOvF6PaZkKLZBmnN5DklR4a7WvEw0xH0kP_TCq1LBk5mQ",
-            "og_title": "Wildcats prepare to set the tone early and attack the boards | Perth Wildcats",
-            "og_desc": "",
-            "og_image": "https://cdn.prod.website-files.com/689dc6a89b2e4e2ffea1d645/6b2b63d26c9a74191b626525_Firefly%20(21).jpg",
-            "ok": true
-          },
-          {
-            "title": "Adelaide 36ers vs. Perth Wildcats",
-            "url": "https://decrypt.co/predict/adelaide-36ers-vs-perth-wildcats--pxs2r",
-            "source": "Decrypt",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStz6pQGZoD4jIQSlAbbPeEEBH0hO8cy1kUyUfyQ799w8RmPx7Z7yUDM_TjIgM",
-            "og_title": "Adelaide 36ers vs. Perth Wildcats",
-            "og_desc": "Adelaide 36ers vs. Perth Wildcats. Compare market odds and see how they’ve moved.",
-            "og_image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/super+cool+basketball+in+red+and+blue+wow.png",
             "ok": true
           }
         ],
@@ -228,20 +409,22 @@
             "url": "https://cwibc.co.id/en/home-remodeling-timeline-factors",
             "source": "cwibc.co.id",
             "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrIZpRK9HzJjOzwoVjyG3D6J7uCUGc82_9_l0n3yQytmveGOXwdF5U4_iWoFU",
-            "og_title": "Ben Murphy Explains Key Factors Behind Remodeling Timelines",
-            "og_desc": "Ben Murphy explains how design planning, engineering, permits, material availability, and construction coordination affect home remodeling timelines.",
-            "og_image": "https://cdn.cwibc.co.id/media/images/2026/12/yUnvV5Fy8l.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
-            "ok": true
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
           },
           {
             "title": "Ben Murphy Explains Key Factors That Shape Remodeling Timelines",
             "url": "https://peradaban.id/en/ben-murphy-remodeling-timeline",
             "source": "Peradaban.id",
             "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSqFPMByAlY1sW8aXSscopds4y3ZSboBp_BB_SlbO7U9MQhgf8NWdIPBEFjBg",
-            "og_title": "Ben Murphy Explains Key Factors That Shape Remodeling Timelines",
-            "og_desc": "Ben Murphy explains how design decisions, engineering, permits, material availability, and construction coordination affect home remodeling schedules.",
-            "og_image": "https://cdn.peradaban.id/media/images/2026/12/c6SURHlOVx.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
-            "ok": true
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
           }
         ],
         "geos": [
@@ -250,7 +433,7 @@
         "category": "عام",
         "icon": "🌐",
         "color": "#9aa4b2",
-        "reason": "حجم بحث أقل من 10000",
+        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
         "publishable": false,
         "card": "cards/world-2026-12-24-remodeling.png"
       },
@@ -305,154 +488,53 @@
         "card": "cards/world-2026-12-24-isabel-may.png"
       },
       {
-        "title": "costco price reductions tariff refunds",
-        "traffic": "200+",
-        "traffic_num": 200,
-        "published": "Wed, 23 Dec 2026 22:30:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPWMg-MwsjvQVbOVp-9pMayHFxuqjeIk0hDjqySfu5sYJJZjt9hBC8oE4j2AU",
-        "image_source": "The Seattle Times",
-        "news": [
-          {
-            "title": "Costco uses tariff refunds to discount customer favorites",
-            "url": "https://www.seattletimes.com/business/retail/costco-uses-tariff-refunds-to-discount-customer-favorites/",
-            "source": "The Seattle Times",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPWMg-MwsjvQVbOVp-9pMayHFxuqjeIk0hDjqySfu5sYJJZjt9hBC8oE4j2AU",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false
-          },
-          {
-            "title": "Costco’s $489 million tariff refund could make your next shopping trip cheaper",
-            "url": "https://www.fastcompany.com/91662452/costcos-489-million-tariff-refund-could-make-your-next-shopping-trip-cheaper",
-            "source": "Fast Company",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNvcvxirzRSyYZ084V3kenbJleZh-oYU49VKw7YtuYqpSg2Wy0fASZGVzSgmo",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "Costco’s CEO Quietly Announced Upcoming Changes to Kirkland Signature Products",
-            "url": "https://www.allrecipes.com/costco-kirkland-signature-price-reductions-12404261",
-            "source": "Allrecipes",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFCoczz-2YGJ1TkRXMatokSTryY62St9hxFzxA1iig-idmTrs3oXp6dvBc6RI",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "اقتصاد",
-        "icon": "💰",
-        "color": "#f5c542",
-        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
-        "publishable": false,
-        "card": "cards/world-2026-12-24-costco-price-reductions-tariff-refunds.png"
-      },
-      {
-        "title": "texans vs eagles",
-        "traffic": "200+",
-        "traffic_num": 200,
-        "published": "Wed, 23 Dec 2026 22:20:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX-pv3UfZ0bZ3WKPN7PTIOb65SLepPj3633eCV6mcz1o3gFa5aXuQeZzlBVRE",
-        "image_source": "Philadelphia Eagles",
-        "news": [
-          {
-            "title": "Texans vs. Eagles Injury Report",
-            "url": "https://www.philadelphiaeagles.com/news/texans-vs-eagles-injury-report-2026-week-16-christmas-eve",
-            "source": "Philadelphia Eagles",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX-pv3UfZ0bZ3WKPN7PTIOb65SLepPj3633eCV6mcz1o3gFa5aXuQeZzlBVRE",
-            "og_title": "Texans vs. Eagles Injury Report",
-            "og_desc": "Outside linebacker Nolan Smith will be available on Christmas Eve to help the defense against the Texans.",
-            "og_image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/eagles/djqwqrkwahxxam9wirjs",
-            "ok": true
-          },
-          {
-            "title": "Texans vs. Eagles odds, picks, predictions for ‘Thursday Night Football’",
-            "url": "https://www.nytimes.com/athletic/7886971/2026/12/24/texans-eagles-odds-picks-predictions-tnf/",
-            "source": "The New York Times",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMYwsj-QiuhJDUYNpDqFko7ADIG5NvyEsh-86bZy69ZZ2uls6qoc-e_9pRjLQ",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "Tanner McKee’s ‘sneaky speed,’ and a Texan gets a holiday homecoming in Week 16 vs. the Eagles",
-            "url": "https://www.inquirer.com/eagles/eagles-texans-christmas-eve-game-nfl-week-16-tanner-mckee-20261223.html",
-            "source": "Inquirer.com",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdlaE9jJN0Iefb-v6ElpLLv_LxcspwNH7No6AgSTBdh6Qk5A64xeH-mLTmQ0o",
-            "og_title": "Tanner McKee’s ‘sneaky speed,’ and a Texan gets a holiday homecoming in Week 16 vs. the Eagles",
-            "og_desc": "Christian Barmore is a Philly native who starred at Neumann Goretti. Now, he'll play his second game in a Texans uniform in his hometown.",
-            "og_image": "https://www.inquirer.com/resizer/v2/IETQCV4PXNBDTNBQDIEOX6KLOQ.jpg?auth=a6e36cb9b7b3ad5c17eabf8df20a69f3ee05f8fd6c794478a58fcc9d0ed4d76f&width=760&height=507&smart=true",
-            "ok": true
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "رياضة",
-        "icon": "⚽",
-        "color": "#3ddc97",
-        "reason": "حجم بحث أقل من 10000",
-        "publishable": false,
-        "card": "cards/world-2026-12-24-texans-vs-eagles.png"
-      },
-      {
-        "title": "ubisoft",
+        "title": "blade",
         "traffic": "100+",
         "traffic_num": 100,
-        "published": "Wed, 23 Dec 2026 23:30:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLlaaiDKjB1mCeY3lQYHxg--FAcw07rrpUdtTrDjnfki_8s0tnEFKv9ORpgL8",
-        "image_source": "Idéal Investisseur",
+        "published": "Thu, 24 Dec 2026 00:20:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDA3ls0ARScsnvce26m-YWviZyJrI0rYHjwnhjXapdYxJUdziNqH4byTfXyjo",
+        "image_source": "Gold Derby",
         "news": [
           {
-            "title": "Ubisoft shares rebound as short positions fall from 21% to 8% of share capital",
-            "url": "https://www.ideal-investisseur.fr/en/stock-news/ubisoft-shares-rebound-as-short-positions-fall-from-21-to-8-of-share-capital/32349.html",
-            "source": "Idéal Investisseur",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLlaaiDKjB1mCeY3lQYHxg--FAcw07rrpUdtTrDjnfki_8s0tnEFKv9ORpgL8",
-            "og_title": "Ubisoft shares rebound as short positions fall from 21% to 8% of share capital",
-            "og_desc": "The Brittany-based publisher extends its rebound in mid-morning trading on a well-oriented Paris market. Behind the rise in the share price, the short-selling camp has thinned considerably, though it has not disappeared.",
-            "og_image": "https://www.ideal-investisseur.fr/img/0-202611191425-6afef8cdbe078.jpg",
+            "title": "‘Your Mother Your Mother Your Mother’ director reveals how Mahershala Ali channels Clint Eastwood, teases never-made ‘Blade’ movie",
+            "url": "https://www.goldderby.com/film/2026/your-mother-marhershala-ali-blade-clint-eastwood-director-interview/",
+            "source": "Gold Derby",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDA3ls0ARScsnvce26m-YWviZyJrI0rYHjwnhjXapdYxJUdziNqH4byTfXyjo",
+            "og_title": "‘Your Mother Your Mother Your Mother’ director reveals how Mahershala Ali channels Clint Eastwood, teases never-made ‘Blade’ movie",
+            "og_desc": "Bassam Tariq had action icons like Eastwood, Harrison Ford, and Toshiro Mifune in mind when he and Ali created their sword-wielding hitman.",
+            "og_image": "https://www.goldderby.com/wp-content/uploads/2026/12/MCDYOMO_MG005.jpg?w=650",
             "ok": true
           },
           {
-            "title": "Assassin’s Creed Black Flag Resynced Switch 2 Speculation Fueled by Ubisoft Brasil Post",
-            "url": "https://twistedvoxel.com/assassin-creed-black-flag-resynced-switch-2-eshop/",
-            "source": "TwistedVoxel",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1jaPSlNptS9sCADI2_DAvWMW-pmSURKQTGyjg7LCeuYWZRKkd10kCGeJsjFs",
-            "og_title": "Assassin's Creed Black Flag Resynced Switch 2 Speculation Fueled by Ubisoft Brasil Post",
-            "og_desc": "Ubisoft Brasil has listed the Nintendo eShop in a sale announcement for Assassin's Creed Black Flag Resynced, despite no confirmed Nintendo Switch 2 version.",
-            "og_image": "https://twistedvoxel.com/wp-content/uploads/2026/04/assassins-creed-black-flag-resynced-4-scaled.jpg",
+            "title": "Blade Partners with Tropic Ocean Airways Launching Commuter Flights Between Miami and Palm Beach",
+            "url": "https://www.jobyaviation.com/news/blade-partners-with-tropic-ocean-airways-launching-commuter-flights-between-miami-and-palm-beach",
+            "source": "Joby Aviation",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSanpREICPAB5KS8G7ZoKJ52O_W7FSdOLSAgvLiwuyHPq7FZQuLBhIiMAnF3sI",
+            "og_title": "Blade Partners with Tropic Ocean Airways Launching Commuter Flights Between Miami and Palm Beach  | Joby Aviation",
+            "og_desc": "New seaplane service will connect Miami and Palm Beach in approximately 25 minutes, with individual seats starting at $210",
+            "og_image": "https://cdn.sanity.io/images/h5mp19kq/production/2515a4a437d2fe83a640da0611de7bda8d4485ef-1280x720.jpg?rect=0%2C24%2C1280%2C672&w=1200&h=630&fit=crop&v=2026-12-16T08%3A35%3A17Z",
             "ok": true
           },
           {
-            "title": "Ubisoft Shares Rebound as Short Positions Fall to 8.36 Percent",
-            "url": "https://peradaban.id/en/ubisoft-shares-short-positions-decline",
-            "source": "Peradaban.id",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTB3akzfXT-lWis9rGZewZ_wX38ycsk_DTTcc5lHS6CZEqN8TtJS7pfodFJYp0",
-            "og_title": "Ubisoft Shares Rebound as Short Positions Fall to 8.36 Percent",
-            "og_desc": "Ubisoft shares gain 33.75 percent in one month as institutional short positions drop from 21.38 percent to 8.36 percent of share capital.",
-            "og_image": "https://cdn.peradaban.id/media/images/2026/12/5W3FcdyHgO.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+            "title": "Blade launches by-the-seat Teterboro–Aspen flights with Aero using GIV-SP aircraft",
+            "url": "https://avi-go.com/news/articles/1c559290316346d68b02c4038c6b6030",
+            "source": "Avi-Go",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj7gWWrSML34z8fK0T40siQ9NRmCnk1lK5mmEd6AXl5CC1pq0ENks4O0zv96k",
+            "og_title": "Blade launches by-the-seat Teterboro–Aspen flights with Aero using GIV-SP aircraft | AviNews",
+            "og_desc": "Selling individual seats on a seasonal mountain route lets Blade fill a large jet without a full charter, and the route ends when Aspen closes for runway work.",
+            "og_image": "https://avi-go.com/images/logo/share_icon.png",
             "ok": true
           }
         ],
         "geos": [
           "US"
         ],
-        "category": "عام",
-        "icon": "🌐",
-        "color": "#9aa4b2",
+        "category": "فن ومشاهير",
+        "icon": "🎬",
+        "color": "#c77dff",
         "reason": "حجم بحث أقل من 10000",
         "publishable": false,
-        "card": "cards/world-2026-12-24-ubisoft.png"
+        "card": "cards/world-2026-12-24-blade.png"
       },
       {
         "title": "nicki minaj",
@@ -503,55 +585,6 @@
         "reason": "حجم بحث أقل من 10000",
         "publishable": false,
         "card": "cards/world-2026-12-24-nicki-minaj.png"
-      },
-      {
-        "title": "elsa pataky",
-        "traffic": "100+",
-        "traffic_num": 100,
-        "published": "Wed, 23 Dec 2026 22:40:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSTSgLdhDuPXd1yKV3iYhMXFiA5vkc4ZedQ77ITOeiY8cZb_27Zt9ifYH33mA",
-        "image_source": "Yahoo",
-        "news": [
-          {
-            "title": "Elsa Pataky shares the rule her family follows when celebrating Christmas in Australia",
-            "url": "https://www.yahoo.com/entertainment/celebrity/articles/elsa-pataky-shares-rule-her-202406247.html",
-            "source": "Yahoo",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSTSgLdhDuPXd1yKV3iYhMXFiA5vkc4ZedQ77ITOeiY8cZb_27Zt9ifYH33mA",
-            "og_title": "Elsa Pataky shares the rule her family follows when celebrating Christmas in Australia",
-            "og_desc": "Elsa Pataky celebrates Christmas in Australia with Chris Hemsworth and their kids, but one rule from her Spanish roots means swimsuits are off the table.",
-            "og_image": "https://s.yimg.com/lo/mysterio/api/1e3a3a27708578c6b5a2f01e98eecf6d5939b6ac38c69fabc1cf5f59fa930148/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhola_americas_340%2Ff9cb8a4823220bc7671a598ee2607311.jpg",
-            "ok": true
-          },
-          {
-            "title": "Elsa Pataky Keeps Christmas Dress Code in Australian Home",
-            "url": "https://cwibc.co.id/en/elsa-pataky-australian-christmas-traditions",
-            "source": "cwibc.co.id",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNHYTxte_EgvzHMuy4Wigm_NkaaSgDEy1vRxV-TUoSRcUEmBHCiGNxqGWMDFc",
-            "og_title": "Elsa Pataky Keeps Christmas Dress Code in Australian Home",
-            "og_desc": "Elsa Pataky maintains family Christmas traditions in Australia, requiring everyone to dress up and enjoy a special holiday dinner.",
-            "og_image": "https://cdn.cwibc.co.id/media/images/2026/12/oquIxdi3hX.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
-            "ok": true
-          },
-          {
-            "title": "Chris Hemsworth shares glimpse into 'lunatic' kids' rural Australia life",
-            "url": "https://www.hellomagazine.com/us/942592/chris-hemsworth-sons-daredevils/",
-            "source": "HELLO!",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSp0jpQwQthPTDzr0hnOWhid_AqKdK5FQ4WUj4z8Rbt7w4S_KQxcAmEE1rtyuU",
-            "og_title": "Chris Hemsworth shares glimpse into 'lunatic' kids' rural Australia life",
-            "og_desc": "Marvel star Chris Hemsworth shared videos of his kids mountain biking in Australia",
-            "og_image": "https://images.hellomagazine.com/horizon/landscape/1200/784a63281a67-gettyimages-2260450522.jpg",
-            "ok": true
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "ديني",
-        "icon": "🕌",
-        "color": "#4dd0b1",
-        "reason": "حجم بحث أقل من 10000",
-        "publishable": false,
-        "card": "cards/world-2026-12-24-elsa-pataky.png"
       }
     ]
   },
@@ -561,248 +594,13 @@
     "name_en": "Egypt",
     "lang": "ar",
     "flag": "🇪🇬",
-    "generated_at": "2026-12-24T08:32:08.474574+00:00",
+    "generated_at": "2026-12-24T09:02:43.514897+00:00",
     "day": "2026-12-24",
     "trends": [
       {
-        "title": "الفجر",
-        "traffic": "20000+",
-        "traffic_num": 20000,
-        "published": "Wed, 23 Dec 2026 18:50:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR16FFdbdHTRmkntrjT3kyO7RPA9JWqE3HiHtp3pEN5P1IW-mZ_ipBvYwYV4mE",
-        "image_source": "اليوم السابع",
-        "news": [
-          {
-            "title": "مواقيت الصلاة اليوم الخميس 24 ديسمبر 2026 بمحافظات الجمهورية",
-            "url": "https://www.youm7.com/story/2026/12/24/%D9%85%D9%88%D8%A7%D9%82%D9%8A%D8%AA-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-24-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%A8%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9/7666024",
-            "source": "اليوم السابع",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR16FFdbdHTRmkntrjT3kyO7RPA9JWqE3HiHtp3pEN5P1IW-mZ_ipBvYwYV4mE",
-            "og_title": "مواقيت الصلاة اليوم الخميس 24 ديسمبر 2026 بمحافظات الجمهورية - اليوم السابع",
-            "og_desc": "يقدم \"اليوم السابع\" مواقيت الصلاة الخمسة اليوم الخميس 24 ديسمبر 2026، فى عدد من محافظات مصر، شاملة صلاة الفجر وشروق الشمس وصلوات الظهيرة والعصر والمغرب والعشاء.",
-            "og_image": "https://img.youm7.com/xlarge/201810050648374837.jpg",
-            "ok": true
-          },
-          {
-            "title": "«الظهر في الاسكندرية 12.00».. جدول مواقيت الصلوات الخمس في محافظات مصر اليوم الخميس 24 ديسمبر 2026",
-            "url": "https://www.almasryalyoum.com/news/details/4446941",
-            "source": "المصري اليوم",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQwCGllNEEdvntiZ9EPA8iUSF-2UhLPopqI2Ty2KVFTlZTjir_Xv1IZfUb1lI",
-            "og_title": "«الظهر في الاسكندرية 12.00».. جدول مواقيت الصلوات الخمس في محافظات مصر اليوم الخميس 24 ديسمبر 2026 | المصري اليوم",
-            "og_desc": "تتيح الهيئة المصرية العامة للمساحة، للمواطنين جدول مواقيت ومواعيد الصلاة فى مصر، للمواطنين للتعرف على مواعيد كل فريضة من الفرائض الخمسة طوال اليوم.مواقيت الصلاة فى محافظات...",
-            "og_image": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/24/2187622.webp",
-            "ok": true
-          },
-          {
-            "title": "مواعيد الصلاة في مصر اليوم الثلاثاء 22 ديسمبر/ كانون الأول 2026",
-            "url": "https://www.egypt-today.com/2953/065011-%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1-22-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D9%83%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%A3%D9%88%D9%84-2026",
-            "source": "www.egypt-today.com",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUlyVv0Ap3lWd6AXrSlROswiFYSHBYX5GG1kYQEEehUbeyq7VOyH8LPXrqkqY",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          }
-        ],
-        "category": "شخصية",
-        "icon": "👤",
-        "color": "#ffd166",
-        "reason": "شخصية لا يرد اسمها في مصدرين",
-        "publishable": false,
-        "article": {
-          "headline": "مواقيت الفجر في مصر اليوم الخميس 24 ديسمبر 2026 بجميع المحافظات",
-          "summary": "تعرف على موعد صلاة الفجر ومواقيت الصلوات الخمس اليوم الخميس 24 ديسمبر 2026 في محافظات مصر وفقاً للهيئة المصرية العامة للمساحة.",
-          "body": "يبدأ وقت صلاة الفجر في القاهرة والجيزة في تمام الساعة 5:15 صباحاً، بينما يرفع الأذان في الإسكندرية عند الساعة 5:22 صباحاً، وفي أسوان وشرم الشيخ عند الساعة 5:00 صباحاً. هذه الأوقات المحددة من الهيئة المصرية العامة للمساحة تعد المرجع الأساسي للمواطنين الراغبين في أداء الفرائض الخمس في مواقيت دقيقة تتغير يومياً بناءً على حركة الشمس في مختلف أرجاء الجمهورية. يهم هذا الجدول اليومي جميع المصلين في كافة المحافظات، حيث يسهم في تنظيم مواعيد العبادات اليومية، بدءاً من صلاة الفجر وحتى صلاة العشاء، لضمان الالتزام بالأوقات الشرعية المقررة في كل مدينة. تعتمد الهيئة المصرية العامة للمساحة في حساب هذه التوقيتات على معايير دقيقة تراعي التغيرات الجغرافية بين المحافظات، مما يجعلها المصدر الرسمي المعتمد والموثوق به للمواطنين الذين يحرصون على البحث عن هذه البيانات عبر محركات البحث بشكل يومي ومستمر. وتتضمن المواقيت المتاحة لهذا اليوم أيضاً مواعيد الشروق والصلوات الأخرى، مثل الظهر الذي يحين في القاهرة عند الساعة 11:55 صباحاً، والعصر في 2:42 مساءً، بينما يرفع أذان المغرب في 5:01 مساءً، وأذان العشاء في 6:24 مساءً، مع تباين طفيف في هذه المواعيد حسب النطاق الجغرافي لكل محافظة من محافظات مصر. يمكن للمواطنين متابعة هذه الجداول بشكل يومي لضمان الدقة في أداء الصلاة في وقتها المحدد، خاصة مع تقلبات التوقيت المعتادة خلال فصل الشتاء.",
-          "facts": [
-            {
-              "label": "موعد فجر القاهرة",
-              "value": "05:15"
-            },
-            {
-              "label": "موعد فجر الإسكندرية",
-              "value": "05:22"
-            },
-            {
-              "label": "موعد فجر أسوان",
-              "value": "05:00"
-            },
-            {
-              "label": "التاريخ",
-              "value": "24 ديسمبر 2026"
-            },
-            {
-              "label": "الجهة الرسمية",
-              "value": "الهيئة المصرية العامة للمساحة"
-            }
-          ],
-          "tags": [
-            "مواقيت الصلاة",
-            "صلاة الفجر",
-            "مصر",
-            "أوقات الصلاة",
-            "2026"
-          ],
-          "_v": 4,
-          "_by": "gemini",
-          "written_at": "2026-12-24T03:16:34.603679+00:00",
-          "photo": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/The_Courtyard_of_Al-Azhar_Mosque%2C_Cairo%2C_Egypt.jpg/1280px-The_Courtyard_of_Al-Azhar_Mosque%2C_Cairo%2C_Egypt.jpg",
-            "width": 1280,
-            "height": 853,
-            "artist": "Vyacheslav Argenberg",
-            "license": "CC BY 4.0",
-            "license_url": "https://creativecommons.org/licenses/by/4.0",
-            "file_page": "https://commons.wikimedia.org/wiki/File:The_Courtyard_of_Al-Azhar_Mosque,_Cairo,_Egypt.jpg",
-            "stock": true,
-            "topic": "prayer"
-          },
-          "photo_v": 8,
-          "_had_data": true,
-          "_localized": false
-        },
-        "card": "cards/eg-2026-12-24-الفجر.png"
-      },
-      {
-        "title": "تلوث الهواء في مصر",
+        "title": "أفغانستان",
         "traffic": "5000+",
         "traffic_num": 5000,
-        "published": "Wed, 23 Dec 2026 19:10:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwaloq2Icq1IMa01qN8qVBYciKIbYhEib35BT--Pmg6UkcfX2RpfSEYDiDI2k",
-        "image_source": "العربية",
-        "news": [
-          {
-            "title": "مصر تحذر مواطنيها من التعرض للهواء الطلق.. خلال يومين",
-            "url": "https://www.alarabiya.net/arab-and-world/egypt/2026/12/23/%D8%A8%D8%B3%D8%A8%D8%A8-%D8%B8%D8%A7%D9%87%D8%B1%D8%A9-%D8%AC%D9%88%D9%8A%D8%A9-%D9%85%D9%82%D9%84%D9%82%D8%A9-%D9%85%D8%B5%D8%B1-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%85%D9%88%D8%A7%D8%B7%D9%86%D9%8A%D9%87%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%B9%D8%B1%D8%B6-%D9%84%D9%84%D9%87%D9%88%D8%A7%D8%A1-%D8%A7%D9%84%D8%B7%D9%84%D9%82-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%88%D8%BA%D8%AF%D8%A7-",
-            "source": "العربية",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwaloq2Icq1IMa01qN8qVBYciKIbYhEib35BT--Pmg6UkcfX2RpfSEYDiDI2k",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "القاهرة تسجل اليوم المركز الثاني بين أكثر مدن العالم تلوثا بسبب الظروف الجوية",
-            "url": "https://www.youm7.com/story/2026/12/23/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%AA%D8%B3%D8%AC%D9%84-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%A8%D9%8A%D9%86-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D8%AF%D9%86-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%AA%D9%84%D9%88%D8%AB%D8%A7/7666498",
-            "source": "اليوم السابع",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2B76cmBjrnKNqkPrugG7lg6Sh5Wyss6z-l8KgRtTegeGbgtCoS2fP-9zkW2U",
-            "og_title": "القاهرة تسجل اليوم المركز الثاني بين أكثر مدن العالم تلوثا بسبب الظروف الجوية - اليوم السابع",
-            "og_desc": "سجلت القاهرة مستويات مرتفعة من تلوث الهواء، اليوم الأربعاء 23 ديسمبر، لتأتي في المركز الثاني ضمن قائمة أكثر مدن العالم تلوثًا، وفقًا للترتيب اللحظي لمنصة IQAir",
-            "og_image": "https://img.youm7.com/xlarge/20261223030216216_12613.jpg",
-            "ok": true
-          },
-          {
-            "title": "تلوث الهواء في مصر- إليك أبرز النصائح لحماية العين والصدر",
-            "url": "https://www.elconsolto.com/medical-advice/advice-news/details/2026/12/23/3098426/%D8%AA%D9%84%D9%88%D8%AB-%D8%A7%D9%84%D9%87%D9%88%D8%A7%D8%A1-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A5%D9%84%D9%8A%D9%83-%D8%A3%D8%A8%D8%B1%D8%B2-%D8%A7%D9%84%D9%86%D8%B5%D8%A7%D8%A6%D8%AD-%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D9%8A%D9%86-%D9%88%D8%A7%D9%84%D8%B5%D8%AF%D8%B1-",
-            "source": "الكونسلتو",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTF09UVv_Mct8ZfRoRPyv987PUONIob0hUg2nI_mrquPE4ZS2H9voBydI0_Baw",
-            "og_title": "تلوث الهواء في المصر- إليك أفضل النصائح لحماية العين والصدر",
-            "og_desc": "وزارة البيئة حذرت من تلوث الهواء في مصر اليوم الأربعاء وغد ا الخميس الأمر الذي يستدعي من المواطنين اتباع بعض الإرشادات لحماية العين والصدر لمعرفتها تابع التقرير",
-            "og_image": "https://media.gemini.media/img/large/2026/12/23/2026_12_23_21_30_11_641.webp",
-            "ok": true
-          }
-        ],
-        "category": "دول وأماكن",
-        "icon": "🗺️",
-        "color": "#79c0ff",
-        "reason": "العنوان يطابق: مصر",
-        "publishable": true,
-        "article": {
-          "headline": "القاهرة في المركز الثاني عالميًا وتلوث الهواء يفرض تحذيرات رسمية مشددة",
-          "summary": "سجلت القاهرة المركز الثاني ضمن أكثر مدن العالم تلوثًا اليوم الأربعاء بمؤشر 270 نقطة، وسط تحذيرات رسمية من استمرار سوء جودة الهواء حتى غد الخميس.",
-          "body": "وصل مؤشر جودة الهواء في القاهرة إلى 270 نقطة، وهو رقم يصنف ضمن فئة «غير صحي جدًا»، مما دفع المدينة لتسجيل المركز الثاني في قائمة أكثر المدن تلوثًا على مستوى العالم وفقًا للترتيب اللحظي لمنصة IQAir. وخلال الساعات الأولى من اليوم، شهدت العاصمة ارتفاعًا أكبر جعلها تتربع على المركز الأول قبل أن تستقر في المرتبة الثانية خلال فترة الظهيرة، في ظل زيادة ملحوظة في تركيز الجسيمات الدقيقة التي تشكل تهديدًا مباشرًا لصحة المواطنين.\n\nتعد هذه المستويات من التلوث مدعاة للقلق، خاصة للأطفال وكبار السن ومرضى الحساسية والربو وأمراض الجهاز التنفسي، حيث حذر الدكتور محمد علي فهيم، رئيس مركز معلومات تغير المناخ بمركز البحوث الزراعية، من الظروف الجوية المسببة لهذه الحالة. كما أصدرت وزارة البيئة والتنمية المحلية عبر منظومة الإنذار المبكر تحذيرات واضحة للمواطنين من استمرار سوء جودة الهواء اليوم الأربعاء وغدًا الخميس، مؤكدة أن ظاهرة الانقلاب الحراري وسوء التهوية تؤدي إلى احتباس الملوثات بالقرب من سطح الأرض وتحد من تشتتها.\n\nتتطلب هذه الظروف اتخاذ إجراءات وقائية عاجلة، حيث ينصح الأطباء بتقليل التعرض المباشر للهواء الملوث. ولحماية العين، يشدد خبراء الصحة العامة على تجنب لمس أو فرك العينين، وارتداء النظارات الشمسية، والحفاظ على رطوبة الجسم والعين بشرب كميات كافية من الماء. أما مرضى حساسية الصدر، فيُنصحون بالراحة التامة وشرب ما لا يقل عن ثمانية أكواب من السوائل الصافية يوميًا لتقليل حدة الآثار الجانبية الناجمة عن تلوث الهواء.\n\nمن المتوقع أن تستمر تأثيرات الظروف الجوية الراهنة حتى يوم غد الخميس، وفقًا لما أعلنته وزارة البيئة، مما يفرض على المواطنين توخي الحذر والالتزام بالإرشادات الطبية المحددة لتجنب أي مضاعفات صحية طارئة.",
-          "facts": [
-            {
-              "label": "مستوى جودة الهواء",
-              "value": "270 نقطة (غير صحي جدًا)"
-            },
-            {
-              "label": "التصنيف العالمي للقاهرة",
-              "value": "المركز الثاني"
-            },
-            {
-              "label": "فترة التحذير",
-              "value": "الأربعاء 23 ديسمبر وغدًا الخميس"
-            }
-          ],
-          "tags": [
-            "تلوث الهواء",
-            "القاهرة",
-            "وزارة البيئة",
-            "جودة الهواء",
-            "الصحة العامة"
-          ],
-          "_v": 4,
-          "_by": "gemini",
-          "written_at": "2026-12-24T05:33:06.392596+00:00",
-          "photo": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Cairo_Opera_House%2C_Al_Hurriyah_Park_and_the_Nile_river_%2814797782354%29.jpg/1280px-Cairo_Opera_House%2C_Al_Hurriyah_Park_and_the_Nile_river_%2814797782354%29.jpg",
-            "width": 1280,
-            "height": 850,
-            "artist": "Jorge Láscar from Melbourne, Australia",
-            "license": "CC BY 2.0",
-            "license_url": "https://creativecommons.org/licenses/by/2.0",
-            "file_page": "https://commons.wikimedia.org/wiki/File:Cairo_Opera_House,_Al_Hurriyah_Park_and_the_Nile_river_(14797782354).jpg",
-            "wiki_title": "القاهرة",
-            "wiki_lang": "ar"
-          },
-          "photo_v": 8,
-          "_had_data": false,
-          "_localized": false
-        },
-        "card": "cards/eg-2026-12-24-تلوث-الهواء-في-مصر.png"
-      },
-      {
-        "title": "المصري اليوم",
-        "traffic": "2000+",
-        "traffic_num": 2000,
-        "published": "Wed, 23 Dec 2026 21:50:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrlZfYfV5bcSlsDxXjovTa5eRwvqOA__Jev5OTjEeYp0cx5gcoekkU7Qwlw8s",
-        "image_source": "العربية",
-        "news": [
-          {
-            "title": "بعد 4 سنوات من الإنكار.. عيّنات قدمتها طالبان تؤكد وفاة أميركي متهم بكشف مقر الظواهري",
-            "url": "https://www.alarabiya.net/arab-and-world/2026/12/24/%D8%A8%D8%B9%D8%AF-4-%D8%B3%D9%86%D9%88%D8%A7%D8%AA-%D9%85%D9%86-%D8%A7%D9%84%D8%A7%D9%86%D9%83%D8%A7%D8%B1-%D8%B9%D9%8A-%D9%86%D8%A7%D8%AA-%D9%82%D8%AF%D9%85%D8%AA%D9%87%D8%A7-%D8%B7%D8%A7%D9%84%D8%A8%D8%A7%D9%86-%D8%AA%D8%A4%D9%83%D8%AF-%D9%88%D9%81%D8%A7%D8%A9-%D8%A7%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D9%85%D8%AA%D9%87%D9%85-%D8%A8%D9%83%D8%B4%D9%81-%D9%85%D9%82%D8%B1-%D8%A7%D9%84%D8%B8%D9%88%D8%A7%D9%87%D8%B1%D9%8A",
-            "source": "العربية",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrlZfYfV5bcSlsDxXjovTa5eRwvqOA__Jev5OTjEeYp0cx5gcoekkU7Qwlw8s",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "أمريكا تعلن وفاة محمود حبيبي",
-            "url": "https://www.almasryalyoum.com/news/details/4446967",
-            "source": "المصري اليوم",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQG7q4aIUh_EkE5IyMJZ8y7QHaRqvealgUrjrD0kUqxAQDAh5AmiJ9Kj1sOL0E",
-            "og_title": "أمريكا تعلن وفاة محمود حبيبي | المصري اليوم",
-            "og_desc": "أعلنت وزارة الخارجية الأمريكية رسميًا وفاة المواطن الأمريكي من أصول أفغانية محمود حبيبي، الذي اختفى في العاصمة الأفغانية كابول منذ أغسطس 2022، بعد أكثر من أربع سنوات من...",
-            "og_image": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/24/2188248.webp",
-            "ok": true
-          },
-          {
-            "title": "بعد 4 سنوات.. كشف مصير أميركي أفغاني اختفى في كابل",
-            "url": "https://www.skynewsarabia.com/world/1913270-4-%D8%B3%D9%86%D9%88%D8%A7%D8%AA-%D9%83%D8%B4%D9%81-%D9%85%D8%B5%D9%8A%D8%B1-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D8%A3%D9%81%D8%BA%D8%A7%D9%86%D9%8A-%D8%A7%D8%AE%D8%AA%D9%81%D9%89-%D9%83%D8%A7%D8%A8%D9%84",
-            "source": "سكاي نيوز عربية",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzy47jeEdjbDIjJBydCs_zJ_6_J1ic_XXYOlhxD9s6vNZIxROpnc9ChYl1U8E",
-            "og_title": "بعد 4 سنوات.. كشف مصير أميركي أفغاني اختفى في كابل و\"تورط في مقتل الظواهري\"",
-            "og_desc": "أكدت الولايات المتحدة، الأربعاء، وفاة محمود حبيبي، وهو أفغاني أميركية اختفى في كابل عام 2022.",
-            "og_image": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913269/1200/630/1-1913269.jpg",
-            "ok": true
-          }
-        ],
-        "category": "حوادث وقضايا",
-        "icon": "⛔",
-        "color": "#ff6b6b",
-        "reason": "ورد لفظ حسّاس: وفاة",
-        "publishable": false,
-        "card": "cards/eg-2026-12-24-المصري-اليوم.png"
-      },
-      {
-        "title": "أفغانستان",
-        "traffic": "2000+",
-        "traffic_num": 2000,
         "published": "Wed, 23 Dec 2026 21:10:00 -0800",
         "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUbr8RfJN0luNnX2s9ga-0JhIz_iO_I_z1RC8yczLb2BEPSPC-DG0mqvzdvkI",
         "image_source": "مونت كارلو الدولية",
@@ -848,8 +646,8 @@
       },
       {
         "title": "إثيوبيا",
-        "traffic": "2000+",
-        "traffic_num": 2000,
+        "traffic": "5000+",
+        "traffic_num": 5000,
         "published": "Wed, 23 Dec 2026 20:20:00 -0800",
         "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT47ls4cBC2UWQ6UT_y4lKGL9uZtVAUODyrMcZA33z44gNBShGkBaLeo3xDAjc",
         "image_source": "اليوم السابع",
@@ -865,31 +663,32 @@
             "ok": true
           },
           {
-            "title": "الحرب في السودان 21/12/2026 GMT",
-            "url": "https://www.bbc.com/arabic/bbc_arabic_radio/w1730vv14ts1y8t",
-            "source": "BBC",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMBSIXYOl1vFj6RYTlpXwrRwViD_FPWVgtoafRZ3yUsxfE9BpzOnTh0Wy3XXU",
-            "og_title": "المسيّرات تستهدف عدة أسواق في نيالا ومقتل عشرات المدنيين وسوق دريج كان الأكثر دموية - الحرب في السودان - Arabic - BBC News عربي",
-            "og_desc": "ناطقة بما تعرضت له مئات النساء من اغتصابات واعتداءات جنسية",
-            "og_image": "https://ichef.bbci.co.uk/images/ic/400x400/p0g25klj.jpg",
-            "ok": true
+            "title": "الجيش السوداني: استهداف أراضينا من داخل إثيوبيا اعتداء على السيادة",
+            "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=24122026&id=db597b49-43c9-418a-a987-46d22cbaa052",
+            "source": "بوابة الشروق",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSm7twgMtp2OsHoGkK3_d3h4apqz0V-JrKkDcVlJHDn6dWiHsw9SCf_Bb3S5u4",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "https://www.shorouknews.com/uploadedimages/Other/original/ثب43بي334343434.JPG",
+            "ok": false
           },
           {
-            "title": "مستشار رئيس مجلس السيادة السوداني: حشود عسكرية متزايدة على الحدود مع إثيوبيا",
-            "url": "https://www.almasryalyoum.com/news/details/4444751",
-            "source": "المصري اليوم",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4499ly9F4oNmNjJoGhjmJC42YMuzUrDyPCtUvobuxXSjD4aScg_EAZqaW7BY",
-            "og_title": "مستشار رئيس مجلس السيادة السوداني: حشود عسكرية متزايدة على الحدود مع إثيوبيا | المصري اليوم",
-            "og_desc": "قال أمجد فريد، مستشار رئيس مجلس السيادة السوداني للشؤون الخارجية والسياسية، إن الجيش السوداني يواصل تقدمه العسكري على الجبهتين الشرقية والغربية، في ولايتي النيل الأزرق وغرب...",
-            "og_image": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/21/2184045.jfif",
+            "title": "مسيرات أثيوبية تقصف مواقع عسكرية ومدنية سودانية وبيان عاجل من القوات المسلحة",
+            "url": "https://www.elbalad.news/7229972",
+            "source": "صدى البلد",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQI1ijKXN8OdgTvl1dcIEQSn7zUEsaLjIjoN85kCqi5JR0iOcfUWduhgCi50jY",
+            "og_title": "مسيرات أثيوبية تقصف مواقع عسكرية ومدنية سودانية وبيان عاجل من القوات المسلحة",
+            "og_desc": "أعلنت القيادة العامة للقوات المسلحة السودانية عبور  مسيرة معادية الحدود الدولية من اتجاه دولة إثيوبيا حيث اطلقت  (٤ )",
+            "og_image": "https://media.elbalad.news/2026/12/large/759129037262202612241010201020.jpg",
             "ok": true
           }
         ],
         "category": "شخصية",
         "icon": "👤",
         "color": "#ffd166",
-        "reason": "شخصية ورد في مصادرها لفظ حسّاس: مقتل",
-        "publishable": false,
+        "reason": "شخصية: 2 مصادر تذكر الاسم بلا ألفاظ حسّاسة",
+        "publishable": true,
+        "person": true,
         "article": {
           "headline": "إثيوبيا تطالب مصر بتعويض 22.5 مليار دولار بدعوى عرقلة مشروعات مائية",
           "summary": "طالبت إثيوبيا مصر بتعويضات بمليارات الدولارات متهمة إياها بممارسة ضغوط دبلوماسية لعرقلة تمويل أكثر من 20 مشروعًا مائيًا.",
@@ -936,6 +735,54 @@
         "card": "cards/eg-2026-12-24-إثيوبيا.png"
       },
       {
+        "title": "المصري اليوم",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "published": "Wed, 23 Dec 2026 21:50:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrlZfYfV5bcSlsDxXjovTa5eRwvqOA__Jev5OTjEeYp0cx5gcoekkU7Qwlw8s",
+        "image_source": "العربية",
+        "news": [
+          {
+            "title": "بعد 4 سنوات من الإنكار.. عيّنات قدمتها طالبان تؤكد وفاة أميركي متهم بكشف مقر الظواهري",
+            "url": "https://www.alarabiya.net/arab-and-world/2026/12/24/%D8%A8%D8%B9%D8%AF-4-%D8%B3%D9%86%D9%88%D8%A7%D8%AA-%D9%85%D9%86-%D8%A7%D9%84%D8%A7%D9%86%D9%83%D8%A7%D8%B1-%D8%B9%D9%8A-%D9%86%D8%A7%D8%AA-%D9%82%D8%AF%D9%85%D8%AA%D9%87%D8%A7-%D8%B7%D8%A7%D9%84%D8%A8%D8%A7%D9%86-%D8%AA%D8%A4%D9%83%D8%AF-%D9%88%D9%81%D8%A7%D8%A9-%D8%A7%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D9%85%D8%AA%D9%87%D9%85-%D8%A8%D9%83%D8%B4%D9%81-%D9%85%D9%82%D8%B1-%D8%A7%D9%84%D8%B8%D9%88%D8%A7%D9%87%D8%B1%D9%8A",
+            "source": "العربية",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrlZfYfV5bcSlsDxXjovTa5eRwvqOA__Jev5OTjEeYp0cx5gcoekkU7Qwlw8s",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "أمريكا تعلن وفاة محمود حبيبي",
+            "url": "https://www.almasryalyoum.com/news/details/4446967",
+            "source": "المصري اليوم",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQG7q4aIUh_EkE5IyMJZ8y7QHaRqvealgUrjrD0kUqxAQDAh5AmiJ9Kj1sOL0E",
+            "og_title": "أمريكا تعلن وفاة محمود حبيبي | المصري اليوم",
+            "og_desc": "أعلنت وزارة الخارجية الأمريكية رسميًا وفاة المواطن الأمريكي من أصول أفغانية محمود حبيبي، الذي اختفى في العاصمة الأفغانية كابول منذ أغسطس 2022، بعد أكثر من أربع سنوات من...",
+            "og_image": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/24/2188248.webp",
+            "ok": true
+          },
+          {
+            "title": "الولايات المتحدة تؤكد وفاة مواطن أمريكي من أصل أفغاني كان مفقودا منذ 2022",
+            "url": "https://www.albawabhnews.com/5452641",
+            "source": "البوابة نيوز",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUJn-3NIdq8qZlG-DresYsqFHPqszvrYGEG79D1LxlsBExcJw4pZI-AlCjt1k",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          }
+        ],
+        "category": "حوادث وقضايا",
+        "icon": "⛔",
+        "color": "#ff6b6b",
+        "reason": "ورد لفظ حسّاس: وفاة",
+        "publishable": false,
+        "card": "cards/eg-2026-12-24-المصري-اليوم.png"
+      },
+      {
         "title": "معتمد جمال",
         "traffic": "2000+",
         "traffic_num": 2000,
@@ -948,10 +795,11 @@
             "url": "https://www.yallakora.com/egyptian-league/3031/news/579308/%D9%85%D9%84%D9%81-%D9%8A%D9%84%D8%A7-%D9%83%D9%88%D8%B1%D8%A9-%D8%A8%D9%8A%D8%A7%D9%86-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D8%AA%D8%B9%D8%AB%D8%B1-%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D9%88%D9%85%D9%81%D8%A7%D8%AC%D8%A3%D8%A9-%D9%81%D9%8A-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A",
             "source": "يلاكورة",
             "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSv4wnIgZqerVOJIea6KlaHpfacAvf01O-c9L6r0BnjA2k1CcgTJKJqjhnTY8s",
-            "og_title": "ملف يلا كورة..بيان الزمالك وتعثر بيراميدز وقائمة الأهلي",
-            "og_desc": "نشر يلا كورة، العديد من الموضوعات الهامة، على مدار يوم، أمس الأربعاء، والتي يأتي على رأسها انتصار الزمالك ثم بيانه ضد لجنة الحكام، وسقوط بيراميدز في فخ التعادل مع سموحة، والكشف عن قائمة الأهلي لمواجهة سيراميكا.",
-            "og_image": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/12/24/screenshot-2026-12-24-0445172026_12_24_4_45.webp",
-            "ok": true
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
           },
           {
             "title": "عبد الناصر محمد: معتمد جمال لم يطلب من اللاعبين الانسحاب.. وكيف سننسحب ونحن متقدمون؟",
@@ -986,34 +834,34 @@
         "traffic": "500+",
         "traffic_num": 500,
         "published": "Wed, 23 Dec 2026 20:10:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRySwnE_XwpPvZVg5IovztG5BLglU43fXguLQQTcukknhCd6WQBSYtQ-WbyVdA",
-        "image_source": "سكاي نيوز عربية",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzvkCekHfJJUVAgcH-qzVjpMdihzm2ThmA2hQvIcWu7zGpopad7ZfB2NB3brI",
+        "image_source": "الجزيرة نت",
         "news": [
           {
-            "title": "مصر تصدر بيانا بشأن 3 بحارة على متن سفينة تعرضت لهجوم",
-            "url": "https://www.skynewsarabia.com/middle-east/1913262-%D9%85%D8%B5%D8%B1-%D8%AA%D8%B5%D8%AF%D8%B1-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7-%D8%A8%D8%B4%D8%A3%D9%86-3-%D8%A8%D8%AD%D8%A7%D8%B1%D8%A9-%D9%85%D8%AA%D9%86-%D8%B3%D9%81%D9%8A%D9%86%D8%A9-%D8%AA%D8%B9%D8%B1%D8%B6%D8%AA-%D9%84%D9%87%D8%AC%D9%88%D9%85",
+            "title": "إيران مباشر.. آيزنكوت وترمب يحددان الخطوط الحمراء لطهران وإصابة 3 ناقلات نفط بألغام بحرية",
+            "url": "https://www.ajnet.me/news/liveblog/2026/12/23/%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D8%AA%D8%AA%D9%87%D9%85-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%A8%D8%AA%D9%86%D9%81%D9%8A%D8%B0",
+            "source": "الجزيرة نت",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzvkCekHfJJUVAgcH-qzVjpMdihzm2ThmA2hQvIcWu7zGpopad7ZfB2NB3brI",
+            "og_title": "إيران مباشر.. آيزنكوت وترمب يحددان الخطوط الحمراء لطهران وإصابة 3 ناقلات نفط بألغام بحرية",
+            "og_desc": "استبعد ترمب، في لقائه رئيس الوزراء الإسرائيلي غادي آيزنكوت، توجيه ضربة عسكرية جديدة لإيران، مشيرا إلى التأثيرات المباشرة للحصار البحري الصارم على الوضع المالي والنفطي لإيران.",
+            "og_image": "https://www.ajnet.me/wp-content/uploads/2026/12/reuters_6b1e995b-1797167451.jpg?resize=1920%2C1440",
+            "ok": true
+          },
+          {
+            "title": "مقذوف مجهول يستهدف ناقلة نفط قبالة سواحل عمان",
+            "url": "https://www.skynewsarabia.com/middle-east/1913343-%D9%85%D9%82%D8%B0%D9%88%D9%81-%D9%85%D8%AC%D9%87%D9%88%D9%84-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%86%D9%81%D8%B7-%D9%82%D8%A8%D8%A7%D9%84%D8%A9-%D8%B3%D9%88%D8%A7%D8%AD%D9%84-%D8%B9%D9%85%D8%A7%D9%86",
             "source": "سكاي نيوز عربية",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRySwnE_XwpPvZVg5IovztG5BLglU43fXguLQQTcukknhCd6WQBSYtQ-WbyVdA",
-            "og_title": "مصر تصدر بيانا بشأن 3 بحارة على متن سفينة تعرضت لهجوم",
-            "og_desc": "أعلنت مصر، ليل الأربعاء، أنها تتابع أوضاع 3 بحارة مصريين، كانوا على متن ناقلة نفط تعرضت لاعتداء قرب سواحل مدينة البصرة العراقية.",
-            "og_image": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913261/1200/630/1-1913261.jpg",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROMYF1PI3b6mbuPjTTJqRFFavSWHZ3xcMOvgpCEs7DgyMqkjA4O_8j2eYmN3A",
+            "og_title": "مقذوف مجهول يستهدف ناقلة نفط قبالة سواحل عمان",
+            "og_desc": "قالت هيئة عمليات التجارة البحرية البريطانية، الخميس، إن ناقلة تعرضت لضربة بمقذوف مجهول أثناء رسوها بالقرب من شناص، وهي بلدة ساحلية في سلطنة عمان تقع على بحر عمان.",
+            "og_image": "https://www.skynewsarabia.com/images/v2/2026/12/03/1908755/1200/630/1-1908755.jpg",
             "ok": true
           },
           {
-            "title": "القاهرة تُصدر بياناً عن \"تعرض ناقلة نفط على متنها بحارة مصريون لاعتداء\" قرب البصرة",
-            "url": "https://arabic.cnn.com/middle-east/article/2026/12/24/cairo-comments-on-attack-on-a-tanker-carrying-egyptians-near-basra",
-            "source": "CNN Arabic",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6HCqEXsXgAWJDMzXWMcIVsqbIA4srWoaS2t-2n4Tuks-wohKH58PF5_xlOr4",
-            "og_title": "القاهرة تعلق على \"تعرض ناقلة نفط بها مصريون لاعتداء\" قرب البصرة | CNN Arabic | CNN",
-            "og_desc": "",
-            "og_image": "https://media.cnn.com/api/v1/images/stellar/prod/353503.jpg?c=16x9&q=w_800,c_fill",
-            "ok": true
-          },
-          {
-            "title": "استهداف ناقلة نفط ثالثة قبالة البصرة.. \"الهجمات لم تنطلق من العراق\"",
-            "url": "https://www.alarabiya.net/arab-and-world/2026/12/23/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%86%D8%A7%D9%82%D9%84%D8%AA%D9%8A-%D9%86%D9%81%D8%B7-%D8%A8%D9%85%D8%B3%D9%8A-%D8%B1%D8%A9-%D8%AC%D9%86%D9%88%D8%A8-%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D8%A8%D8%B5%D8%B1%D8%A9",
+            "title": "رواية إيران حول الألغام بهرمز تتكشف.. تقارير دولية تثبت تناقضاتها",
+            "url": "https://www.alarabiya.net/iran/2026/12/23/%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%A7%D9%84%D8%BA%D8%A7%D9%85-%D9%88%D8%A7%D9%84%D9%85%D8%B3%D9%8A-%D8%B1%D8%A7%D8%AA-%D8%AA%D9%86%D8%A7%D9%82%D8%B6%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%88%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D8%A7%D9%87%D8%AF%D8%A7%D9%81-%D8%B7%D9%87%D8%B1%D8%A7%D9%86",
             "source": "العربية",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQis0Ekfo06X-LnQHxWmPBDhb-ieQSs8TXjRPDcr_C4I_4sWBVk1A0dQCytfFw",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSb9M0TxcG7daEwlogZJKXE3EMDc71lQIITAK5lJUyDeovB6sasKTGMqcJvkB8",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
@@ -1024,10 +872,103 @@
         "category": "شخصية",
         "icon": "👤",
         "color": "#ffd166",
-        "reason": "حجم بحث أقل من 2000",
+        "reason": "شخصية لا يرد اسمها في مصدرين",
         "publishable": false,
-        "person": true,
         "card": "cards/eg-2026-12-24-ناقلة-نفط.png"
+      },
+      {
+        "title": "24 ديسمبر",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "published": "Thu, 24 Dec 2026 00:30:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZH4fJF4cQasDSNyQHnDp3AD3D5TzS6ucyM3MM8DdAPhIjBmX3FnooFbUsfBo",
+        "image_source": "اليوم السابع",
+        "news": [
+          {
+            "title": "ثبات أسعار الذهب فى مصر اليوم الخميس.. عيار 24 يسجل 6394 جنيها",
+            "url": "https://www.youm7.com/story/2026/12/24/%D8%AB%D8%A8%D8%A7%D8%AA-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%89-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-%D8%B9%D9%8A%D8%A7%D8%B1-24-%D9%8A%D8%B3%D8%AC%D9%84/7666383",
+            "source": "اليوم السابع",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZH4fJF4cQasDSNyQHnDp3AD3D5TzS6ucyM3MM8DdAPhIjBmX3FnooFbUsfBo",
+            "og_title": "ثبات أسعار الذهب فى مصر اليوم الخميس.. عيار 24 يسجل 6394 جنيها - اليوم السابع",
+            "og_desc": "استقرت أسعار الذهب في مصر سجل سعر جرام الذهب عيار 21، الأكثر تداولا في السوق المصري، نحو 5595 جنيها، وسط ترقب لتحركات الأونصة في البورصات العالمية.",
+            "og_image": "https://img.youm7.com/xlarge/20241210072405245.jpg",
+            "ok": true
+          },
+          {
+            "title": "سعر الذهب اليوم في مصر يرتفع مع بداية تعاملات الخميس",
+            "url": "https://www.masrawy.com/news/news_economy/details/2026/12/24/3098575/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%8A%D8%B1%D8%AA%D9%81%D8%B9-%D9%85%D8%B9-%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3",
+            "source": "Masrawy",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9PxPD9ZDjeFqO9YMnaf-8t-IwTaC0KyJO6HhcMFkvjx0AIhHd0n7MelGHkMg",
+            "og_title": "أسعار الذهب اليوم في مصر ترتفع مع بداية تعاملات 24-12-2026 | مصراوي",
+            "og_desc": "سعر الذهب اليوم في مصر يرتفع بنحو 30 جنيها مع بداية تعاملات الخميس تعرف على أسعار الذهب عيار 21 و24 و14 و18 وسعر الجنيه الذهب وسعر سبيكة الذهب وسعر الذهب عالميا | مصراوي",
+            "og_image": "https://media.gemini.media/img/large/2026/11/4/2026_11_4_9_38_25_815.webp",
+            "ok": true
+          },
+          {
+            "title": "أسعار الذهب في مصر مع بداية تعاملات الخميس.. وعيار21 يسجل 5625 جنيهاً",
+            "url": "https://www.mubasher.info/news/21594670/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%85%D8%B9-%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-%D9%88%D8%B9%D9%8A%D8%A7%D8%B121-%D9%8A%D8%B3%D8%AC%D9%84-5625-%D8%AC%D9%86%D9%8A%D9%87%D8%A7",
+            "source": "مباشر",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReG6EsgTY5fsrZGP5jRlHs2tQJNq0B83OJUGvSAYH4Z8QXeQARpKSMBMf9zxQ",
+            "og_title": "أسعار الذهب في مصر مع بداية تعاملات الخميس.. وعيار21 يسجل 5625 جنيهاً | مباشر",
+            "og_desc": "استقرت أسعار الذهب في مصر مع بداية تعاملات يوم الخميس، حيث سجل جرام الذهب عيار 24 حوالي 6428 جنيهاً، وجرام عيار 21 حوالي 5625 جنيهاً، وجرام عيار 18 حوالي 4821…",
+            "og_image": "https://resources-community.mubasher.info/static-resources/news/21594670.png",
+            "ok": true
+          }
+        ],
+        "category": "شخصية",
+        "icon": "👤",
+        "color": "#ffd166",
+        "reason": "شخصية لا يرد اسمها في مصدرين",
+        "publishable": false,
+        "card": "cards/eg-2026-12-24-24-ديسمبر.png"
+      },
+      {
+        "title": "united arab emirates",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "published": "Wed, 23 Dec 2026 21:10:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrmtvYapL0yJUD-veSqWfKX2-zJ5yq-ZUVP9-0mv0db6rmvPAzHUDhfgoP4zA",
+        "image_source": "The Guardian",
+        "news": [
+          {
+            "title": "Top UAE official offloads 49% stake in Trump family’s World Liberty Financial",
+            "url": "https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial",
+            "source": "The Guardian",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrmtvYapL0yJUD-veSqWfKX2-zJ5yq-ZUVP9-0mv0db6rmvPAzHUDhfgoP4zA",
+            "og_title": "Top UAE official offloads 49% stake in Trump family’s World Liberty Financial",
+            "og_desc": "Weeks before Democrats take Congress, entity backed by UAE national security adviser gifts stake to charitable trust",
+            "og_image": "https://i.guim.co.uk/img/media/1bc7356187383a3037dfbe8488afc82fc88e632a/157_0_1720_1376/master/1720.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c4e44da1ed46bf1ad247962a7f8e9a58",
+            "ok": true
+          },
+          {
+            "title": "Exclusive | Emirati Royal Exits Trump Crypto Venture Ahead of Looming Democratic Probes",
+            "url": "https://www.wsj.com/politics/policy/emirati-royal-exits-trump-crypto-venture-ahead-of-looming-democratic-probes-c8add0be",
+            "source": "WSJ",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkohKceaNcqxYOGKX7aRKING4XNSCNUbzfCey2tYenCi-AmCnn-mFvGknEh-4",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes",
+            "url": "https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html",
+            "source": "The New York Times",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2vVQ-ERb9Siu_APzb8A0aSWekntkJECuCdbve00_MMYFBwz1P2hkv2A_DIt4",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          }
+        ],
+        "category": "اقتصاد",
+        "icon": "💰",
+        "color": "#f5c542",
+        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+        "publishable": false,
+        "card": "cards/eg-2026-12-24-united-arab-emirates.png"
       },
       {
         "title": "air quality",
@@ -1077,99 +1018,98 @@
         "card": "cards/eg-2026-12-24-air-quality.png"
       },
       {
-        "title": "united arab emirates",
+        "title": "شعير",
         "traffic": "100+",
         "traffic_num": 100,
-        "published": "Wed, 23 Dec 2026 21:10:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrmtvYapL0yJUD-veSqWfKX2-zJ5yq-ZUVP9-0mv0db6rmvPAzHUDhfgoP4zA",
-        "image_source": "The Guardian",
+        "published": "Wed, 23 Dec 2026 23:30:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQWooryBZT2qFkspXC9Jfh6ioM7J4LYw_diGkm5ChZN-m-RF0AIhGzjCh5nlQ",
+        "image_source": "سكاي نيوز عربية",
         "news": [
           {
-            "title": "Top UAE official offloads 49% stake in Trump family’s World Liberty Financial",
-            "url": "https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial",
-            "source": "The Guardian",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrmtvYapL0yJUD-veSqWfKX2-zJ5yq-ZUVP9-0mv0db6rmvPAzHUDhfgoP4zA",
-            "og_title": "Top UAE official offloads 49% stake in Trump family’s World Liberty Financial",
-            "og_desc": "Weeks before Democrats take Congress, entity backed by UAE national security adviser gifts stake to charitable trust",
-            "og_image": "https://i.guim.co.uk/img/media/1bc7356187383a3037dfbe8488afc82fc88e632a/157_0_1720_1376/master/1720.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c4e44da1ed46bf1ad247962a7f8e9a58",
+            "title": "أسعار الأرز تقفز لأعلى مستوى في 18 عاما",
+            "url": "https://www.skynewsarabia.com/video/1912925-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%A3%D8%B1%D8%B2-%D8%AA%D9%82%D9%81%D8%B2-%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%85%D8%B3%D8%AA%D9%88%D9%89-18-%D8%B9%D8%A7%D9%85%D8%A7",
+            "source": "سكاي نيوز عربية",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQWooryBZT2qFkspXC9Jfh6ioM7J4LYw_diGkm5ChZN-m-RF0AIhGzjCh5nlQ",
+            "og_title": "أسعار الأرز تقفز لأعلى مستوى في 18 عاما وتهدد الملايين بالفقر",
+            "og_desc": "أسعار الأرز تقفز لأعلى مستوى في 18 عاما وتهدد الملايين بالفقر",
+            "og_image": "https://www.skynewsarabia.com/images/v1/2026/12/23/1913095/1200/630/1-1913095.jpeg?videoOverlay=true",
             "ok": true
           },
           {
-            "title": "Exclusive | Emirati Royal Exits Trump Crypto Venture Ahead of Looming Democratic Probes",
-            "url": "https://www.wsj.com/politics/policy/emirati-royal-exits-trump-crypto-venture-ahead-of-looming-democratic-probes-c8add0be",
-            "source": "WSJ",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkohKceaNcqxYOGKX7aRKING4XNSCNUbzfCey2tYenCi-AmCnn-mFvGknEh-4",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes",
-            "url": "https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html",
-            "source": "The New York Times",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2vVQ-ERb9Siu_APzb8A0aSWekntkJECuCdbve00_MMYFBwz1P2hkv2A_DIt4",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          }
-        ],
-        "category": "اقتصاد",
-        "icon": "💰",
-        "color": "#f5c542",
-        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
-        "publishable": false,
-        "card": "cards/eg-2026-12-24-united-arab-emirates.png"
-      },
-      {
-        "title": "الجو اليوم",
-        "traffic": "100+",
-        "traffic_num": 100,
-        "published": "Wed, 23 Dec 2026 19:10:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROeboViq9Z4mQ0TXenoWzS63ES-rQZYrE2wkxBBOp6Bd8ZIcZocGUv4tstzl0",
-        "image_source": "اليوم السابع",
-        "news": [
-          {
-            "title": "هبوب رياح وسماء ملبدة بالغيوم وتوقعات بهطول أمطار بكفر الشيخ.. فيديو",
-            "url": "https://www.youm7.com/story/2026/12/23/%D9%87%D8%A8%D9%88%D8%A8-%D8%B1%D9%8A%D8%A7%D8%AD-%D9%88%D8%B3%D9%85%D8%A7%D8%A1-%D9%85%D9%84%D8%A8%D8%AF%D8%A9-%D8%A8%D8%A7%D9%84%D8%BA%D9%8A%D9%88%D9%85-%D9%88%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%A8%D9%87%D8%B7%D9%88%D9%84-%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%A8%D9%83%D9%81%D8%B1-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE/7665770",
-            "source": "اليوم السابع",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROeboViq9Z4mQ0TXenoWzS63ES-rQZYrE2wkxBBOp6Bd8ZIcZocGUv4tstzl0",
-            "og_title": "هبوب رياح وسماء ملبدة بالغيوم وتوقعات بهطول أمطار بكفر الشيخ.. فيديو - اليوم السابع",
-            "og_desc": "قدم اليوم السابع بثا مباشرا بعنوان «هبوب رياح وسماء ملبدة بالغيوم وتوقعات بهطول أمطار بكفر الشيخ.. مباشر»، حيث تشهد محافظة كفر الشيخ طقسا متقلبا.",
-            "og_image": "https://img.youm7.com/xlarge/202612231128532853_375.jpg",
+            "title": "طن الشعير الآن.. سعر الأرز «رفيع وعريض الحبة» في أسواق الشرقية اليوم الخميس 24 ديسمبر 2026",
+            "url": "https://www.almasryalyoum.com/news/details/4446991",
+            "source": "المصري اليوم",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUUUFKG9NsCwPkNpn_E8deM67FmKq3Oy4H-5royr713SuX6xpnkKhB_ZpZrNo",
+            "og_title": "طن الشعير الآن.. سعر الأرز «رفيع وعريض الحبة» في أسواق الشرقية اليوم الخميس 24 ديسمبر 2026 | المصري اليوم",
+            "og_desc": "تزايدت معدلات بحث المواطنين، اليوم الخميس 24 ديسمبر 2026، حول سعر طن الأرز الشعير والأبيض، فيما تواصل أسعار الأرز استقرارها النسبي في الأسواق والمحال التجارية،وخلال السطور...",
+            "og_image": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/24/2188265.webp",
             "ok": true
           },
           {
-            "title": "حالة الطقس في كفرالشيخ اليوم.. شبورة صباحية وانعدام فرص سقوط الأمطار",
-            "url": "https://gate.ahram.org.eg/News/6038878.aspx",
-            "source": "بوابة الأهرام",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbixpA6fSgyz-TSAXkxSVuUWQj33C_SXYZZKiofqKS8qj7ozVgHideR09iicw",
+            "title": "خبير سلاسل إمداد يحذر من تأثير التغير المناخي على الأمن الغذائي",
+            "url": "https://akhbarelyom.com/news/newdetails/4927698/1/%D8%AE%D8%A8%D9%8A%D8%B1-%D8%B3%D9%84%D8%A7%D8%B3%D9%84-%D8%A5%D9%85%D8%AF%D8%A7%D8%AF-%D9%8A%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%AA%D8%A3%D8%AB%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84",
+            "source": "بوابة أخبار اليوم الإلكترونية",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQw_ge-ocklBoc1Ox1U2-hUXOrsOVeh5RZLhdmzcLzm1b52BJ9k-r00KxTto44",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
             "ok": false,
             "error": "HTTPError"
-          },
-          {
-            "title": "تساقط أمطار متوسطة على المدن الساحلية بكفر الشيخ وسط أجواء شتوية وانخفاض درجات الحرارة",
-            "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=23122026&id=114dda84-c8e7-4324-82d3-ef8ee605dce5",
-            "source": "بوابة الشروق",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUqEP6NVJyra3ANODhOMs5Sn82JJ8upVN1twYvpsOYkbEN25jIkSMdgZEpd_o",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "https://www.shorouknews.com/uploadedimages/Other/original/تمنتمنتنمتن4545454.jpg",
-            "ok": false
           }
         ],
         "category": "شخصية",
         "icon": "👤",
         "color": "#ffd166",
-        "reason": "شخصية بأقل من مصدرين",
+        "reason": "شخصية لا يرد اسمها في مصدرين",
         "publishable": false,
-        "card": "cards/eg-2026-12-24-الجو-اليوم.png"
+        "card": "cards/eg-2026-12-24-شعير.png"
+      },
+      {
+        "title": "بيل بولتي",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "published": "Wed, 23 Dec 2026 23:10:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRtr1PRNuX2fjGodw6tCXUnG5dxGPAbwbLp5QU4JCkulk6Tsn82IryoQoEieZE",
+        "image_source": "سكاي نيوز عربية",
+        "news": [
+          {
+            "title": "\"سأدمرك\".. تفاصيل مواجهة حادة بين مسؤوليْن داخل منتجع ترامب",
+            "url": "https://www.skynewsarabia.com/world/1913275-%D8%B3%D8%A3%D8%AF%D9%85%D8%B1%D9%83-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%AD%D8%A7%D8%AF%D8%A9-%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D9%86-%D8%AF%D8%A7%D8%AE%D9%84-%D9%85%D9%86%D8%AA%D8%AC%D8%B9-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8",
+            "source": "سكاي نيوز عربية",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRtr1PRNuX2fjGodw6tCXUnG5dxGPAbwbLp5QU4JCkulk6Tsn82IryoQoEieZE",
+            "og_title": "\"سأدمرك\".. تفاصيل مواجهة حادة بين مسؤوليْن أميركييْن بارزيْن داخل منتجع ترامب",
+            "og_desc": "اندلعت مواجهة حادة بين اثنين من كبار المسؤولين في إدارة الرئيس الأميركي دونالد ترامب داخل منتجع مارالاغو الخاص به، حسبما نقلت صحيفة \"بوليتيكو\" عن 5 مصادر اطلعوا على الواقعة.",
+            "og_image": "https://www.skynewsarabia.com/images/v1/2026/12/24/1913274/1200/630/1-1913274.JPG",
+            "ok": true
+          },
+          {
+            "title": "مواجهة حادة في مارالاغو.. مدير CIA يهدد مسؤولاً في إدارة ترامب: \"سأدمرك\"",
+            "url": "https://www.alarabiya.net/arab-and-world/american-elections-2016/2026/12/24/%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%AD%D8%A7%D8%AF%D8%A9-%D9%81%D9%8A-%D9%85%D8%A7%D8%B1%D8%A7%D9%84%D8%A7%D8%BA%D9%88-%D9%85%D8%AF%D9%8A%D8%B1-cia-%D9%8A%D9%87%D8%AF%D8%AF-%D9%85%D8%B3%D8%A4%D9%88%D9%84%D8%A7-%D9%81%D9%8A-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A9-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%B3%D8%A7%D8%AF%D9%85%D8%B1%D9%83",
+            "source": "العربية",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4NAhj3435LRj44_pb1BKuLJUMEraadiV1bx4FvYba3V1e-0qGAJIdc3_WH-c",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "\"سأدمرك\".. مدير \"سي آي إيه\" يهدد مسؤولا أمريكيا في منتجع ترمب",
+            "url": "https://www.ajnet.me/news/2026/12/24/%D8%B3%D8%A3%D8%AF%D9%85%D8%B1%D9%83-%D9%85%D8%AF%D9%8A%D8%B1-%D8%B3%D9%8A-%D8%A2%D9%8A-%D8%A5%D9%8A%D9%87-%D9%8A%D9%87%D8%AF%D8%AF-%D9%85%D8%B3%D8%A4%D9%88%D9%84%D8%A7",
+            "source": "الجزيرة نت",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRL7nhDTES-V_s0wqLHbQ0iQUdR-BKdcleKFK7t8fAu3U91TBYCxhGRtqX_Xl8",
+            "og_title": "\"سأدمرك\".. مدير \"سي آي إيه\" يهدد مسؤولا أمريكيا في منتجع ترمب",
+            "og_desc": "كشفت “بوليتيكو” عن مشادة حادة بين مدير “سي آي إيه” جون راتكليف وبيل بولت داخل منتجع مارالاغو، تطورت إلى تهديد راتكليف بتدميره على خلفية خلاف بشأن تصريح أمني.",
+            "og_image": "https://www.ajnet.me/wp-content/uploads/2026/12/5-1798089948.jpg?resize=1920%2C1280&quality=80",
+            "ok": true
+          }
+        ],
+        "category": "شخصية",
+        "icon": "👤",
+        "color": "#ffd166",
+        "reason": "شخصية لا يرد اسمها في مصدرين",
+        "publishable": false,
+        "card": "cards/eg-2026-12-24-بيل-بولتي.png"
       }
     ]
   },
@@ -1179,64 +1119,37 @@
     "name_en": "Saudi Arabia",
     "lang": "ar",
     "flag": "🇸🇦",
-    "generated_at": "2026-12-24T08:32:11.587058+00:00",
+    "generated_at": "2026-12-24T09:02:46.023214+00:00",
     "day": "2026-12-24",
     "trends": [
       {
-        "title": "وزارة",
+        "title": "king",
         "traffic": "1000+",
         "traffic_num": 1000,
-        "published": "Wed, 23 Dec 2026 20:10:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRE3Sssskev9fbWwSnAzT6Lu6M76ritpNrr0TNj7sIti7FOOx4PEFG5EOA_JA",
-        "image_source": "Argaam",
-        "news": [
-          {
-            "title": "التأمين الصحي الوطني: تحديث قائمة الأسعار المرجعية لشراء خدمات الرعاية الصحية من القطاع الخاص.. و94 % دون تغيير",
-            "url": "https://www.argaam.com/ar/article/articledetail/id/1963253",
-            "source": "Argaam",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRE3Sssskev9fbWwSnAzT6Lu6M76ritpNrr0TNj7sIti7FOOx4PEFG5EOA_JA",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false
-          },
-          {
-            "title": "\"رعاية\": نتوقع تأثر 11% من إيراداتنا بسبب تعديلات تعرفة إحالات وزارة الصحة",
-            "url": "https://www.alarabiya.net/aswaq/companies/2026/12/23/%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-%D9%86%D8%AA%D9%88%D9%82%D8%B9-%D8%AA%D8%A7%D8%AB%D8%B1-11-%D9%85%D9%86-%D8%A7%D9%8A%D8%B1%D8%A7%D8%AF%D8%A7%D8%AA%D9%86%D8%A7-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%AA%D8%B9%D8%AF%D9%8A%D9%84%D8%A7%D8%AA-%D8%AA%D8%B9%D8%B1%D9%81%D8%A9-%D8%A7%D8%AD%D8%A7%D9%84%D8%A7%D8%AA-%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9",
-            "source": "العربية",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXsr2MG2rnoQNNq4bPbLRi4IKMNUpYiNljmTQ4mcHCooRSzQRdu_tcEeTeCC8",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "بعد هزة في أسهم المستشفيات.. الصحة السعودية تنفي تعديل تعرفة الإحالات",
-            "url": "https://asharqbusiness.com/financial-markets/161528/%D8%AA%D8%B9%D8%B1%D9%81%D8%A9-%D8%A7%D9%84%D8%A5%D8%AD%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D9%87%D8%B2-%D8%A3%D8%B3%D9%87%D9%85-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%AA%D9%88%D8%B6%D8%AD/",
-            "source": "الشرق بلومبرغ",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwSahBpygMDZbS0iE1C8ZnfrmZ-L-4AbWpMnojVGpWfpjJOOUQ7qzpEJJDtkA",
-            "og_title": "بعد هزة في أسهم المستشفيات.. الصحة السعودية تنفي تعديل تعرفة الإحالات",
-            "og_desc": "أسهم الرعاية الصحية تتراجع جماعياً وسط تقارير تعرفة الإحالات، و\"رعاية\" بالحد الأدنى مجدداً",
-            "og_image": "https://assets.asharqbusiness.com/images/articles/1200x630/social-image/3NtmDY0EVi_1798034872.jpg",
-            "ok": true
-          }
-        ],
-        "category": "حوادث وقضايا",
-        "icon": "⛔",
-        "color": "#ff6b6b",
-        "reason": "ورد لفظ حسّاس: مستشفى",
-        "publishable": false,
-        "card": "cards/sa-2026-12-24-وزارة.png"
-      },
-      {
-        "title": "king",
-        "traffic": "500+",
-        "traffic_num": 500,
         "published": "Wed, 23 Dec 2026 21:20:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnrMJQfB6WF4TQdMWiFq2rrW90h6zuh0xEp-HflcLMd6PUT0ib4brJu4txV9U",
-        "image_source": "NDTV",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4WBugm457I9C3mQD8qlslqpVqurQNulgeFYtYfT-Hw-BvJe0sTiNMREXgXmc",
+        "image_source": "Sacnilk",
         "news": [
+          {
+            "title": "King Box Office Collection Day 1",
+            "url": "https://www.sacnilk.com/quicknews/King_2026_Box_Office_Collection_Day_1",
+            "source": "Sacnilk",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4WBugm457I9C3mQD8qlslqpVqurQNulgeFYtYfT-Hw-BvJe0sTiNMREXgXmc",
+            "og_title": "King Box Office Collection Day 1",
+            "og_desc": "King Box Office Collection Day 1 (Thu 24 Dec): live India net collection, shows and occupancy, updated through the day.",
+            "og_image": "https://cdn.sacnilk.com/image/news/1000029281.jpg",
+            "ok": true
+          },
+          {
+            "title": "'King' FDFS| 'King-sized blockbuster' or 'patience-testing'? Shah Rukh Khan starrer draws mixed fan reactions",
+            "url": "https://www.deccanherald.com/entertainment/king-fdfs-king-sized-blockbuster-or-patience-testing-shah-rukh-khan-starrer-draws-mixed-fan-reactions-4265999",
+            "source": "Deccan Herald",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmCEta9bTWlo3kwJX-A3jRO9qHXazVzOcEeC-KSOLLl0Djcqrn623Q8yMCQc0",
+            "og_title": "'King' FDFS| 'King-sized blockbuster' or 'patience-testing'? Shah Rukh Khan starrer draws mixed fan reactions",
+            "og_desc": "King box office: Siddharth Anand's action film starring Shah Rukh Khan and Suhana Khan beats advance booking records and hits theatres nationwide.",
+            "og_image": "https://media.assettype.com/deccanherald%2F2026-12-15%2Fcrnstv2f%2FKing.jpeg?rect=0%2C0%2C960%2C504&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop",
+            "ok": true
+          },
           {
             "title": "King Review: Shah Rukh Khan's 'Pathaan Pro Max' Has Superhit Written All Over It",
             "url": "https://www.ndtv.com/entertainment/king-review-shah-rukh-khans-pathaan-pro-max-has-superhit-written-all-over-it-3-stars-12507252",
@@ -1247,129 +1160,104 @@
             "og_image": "",
             "ok": false,
             "error": "HTTPError"
-          },
-          {
-            "title": "King Box Office Day 1 Advance Booking (Final): Shah Rukh Khan Beats Awarapan 2 As 6th Biggest Opener Of 2026 Even Before FDFS, Finishes As 3rd Best Pre-Sales!",
-            "url": "https://www.koimoi.com/box-office/king-box-office-day-1-advance-booking-final-shah-rukh-khan-beats-awarapan-2-as-6th-biggest-opener-of-2026-even-before-fdfs-finishes-as-3rd-best-pre-sales/",
-            "source": "Koimoi",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSp0U1ZTYGIDlUS9VY-5ddXgC_IDvQv56hEeeCu_zEnxbyZRWBJGJxOPHrlTPg",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "Can King deliver Bollywoods biggest Christmas jackpot? The mathematics behind Shah Rukh Khans December 24 gamble",
-            "url": "https://www.bollywoodhungama.com/news/features/can-king-deliver-bollywoods-biggest-christmas-jackpot-the-mathematics-behind-shah-rukh-khans-december-24-gamble/",
-            "source": "Bollywood Hungama",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1jel_beWqIN-MXiCB-gnnT93cVMbJCksQLORODzEo9cJKwe5uBrqk0HgTf0I",
-            "og_title": "Can King deliver Bollywood's biggest Christmas jackpot? The mathematics behind Shah Rukh Khan's December 24 gamble",
-            "og_desc": "Christmas releases encourage spectacular projections. Holiday crowds, high-profile stars and premium pricing make the season seem like a guaranteed",
-            "og_image": "https://stat5.bollywoodhungama.in/wp-content/uploads/2026/12/Can-King-deliver-Bollywoods-biggest-Christmas-jackpot-The-mathematics-behind-Shah-Rukh-Khans-December-24-gamble.jpg",
-            "ok": true
           }
         ],
         "category": "فن ومشاهير",
         "icon": "🎬",
         "color": "#c77dff",
-        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+        "reason": "حجم بحث أقل من 2000",
         "publishable": false,
         "card": "cards/sa-2026-12-24-king.png"
       },
       {
-        "title": "lakers vs nuggets",
+        "title": "منزل",
         "traffic": "500+",
         "traffic_num": 500,
-        "published": "Wed, 23 Dec 2026 20:00:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbkUVXwWIXUiZiLsCRT_rBy--_QhJvwOZwV8rNcZ7ycSfNvtFrIQX0loM0eCQ",
-        "image_source": "Denver Stiffs",
+        "published": "Wed, 23 Dec 2026 22:20:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCx4z-8XdS0JpIil_NAHW5_qpuSlKuhV8NKsHRqIeiaxISdFvKoAgqQoSIYQU",
+        "image_source": "الشرق الأوسط",
         "news": [
           {
-            "title": "Preview: New Nuggets get a real test in LA against Luka and the surging Lakers",
-            "url": "https://www.denverstiffs.com/preview-new-nuggets-get-a-real-test-in-la-against-luka-and-the-surging-lakers/",
-            "source": "Denver Stiffs",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbkUVXwWIXUiZiLsCRT_rBy--_QhJvwOZwV8rNcZ7ycSfNvtFrIQX0loM0eCQ",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "Nikola Jokic applauds ‘partner in crime’ Jamal Murray: “Really high level”",
-            "url": "https://www.eurohoops.net/en/nba-news/2054790/nikola-jokic-talks-jamal-murray-denver-nuggets-nba/",
-            "source": "Eurohoops",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz7huHelKiyHeYjytoH9QNGl0Q-UcECFcKThX-U0Q7P4h0tpaG6sREHEi-NGc",
-            "og_title": "Nikola Jokic applauds ‘partner in crime’ Jamal Murray: “Really high level”",
-            "og_desc": "Crediting steady growth, Nikola Jokic lauds Jamal Murray after the Denver Nuggets’ rout of the Los Angeles Lakers",
-            "og_image": "https://images.eurohoops.net/2026/07/bf9eb1d2-gettyimages-2251890307-600x314.jpg",
+            "title": "سرقة منزل لوكاس ديني لاعب باريس سان جيرمان",
+            "url": "https://aawsat.com/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/5356251-%D8%B3%D8%B1%D9%82%D8%A9-%D9%85%D9%86%D8%B2%D9%84-%D9%84%D9%88%D9%83%D8%A7%D8%B3-%D8%AF%D9%8A%D9%86%D9%8A-%D9%84%D8%A7%D8%B9%D8%A8-%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3-%D8%B3%D8%A7%D9%86-%D8%AC%D9%8A%D8%B1%D9%85%D8%A7%D9%86",
+            "source": "الشرق الأوسط",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCx4z-8XdS0JpIil_NAHW5_qpuSlKuhV8NKsHRqIeiaxISdFvKoAgqQoSIYQU",
+            "og_title": "سرقة منزل لوكاس ديني لاعب باريس سان جيرمان",
+            "og_desc": "تعرض لوكاس ديني، لاعب باريس سان جيرمان، لحادثة سرقة بعدما اقتحم ثلاثة أشخاص ملثمين منزل المدافع الأيسر للفريق الباريسي.",
+            "og_image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923194.jpeg.webp?VersionId=lbzU2kGPWgcNPTXU4VTxu2y04OT74_qo",
             "ok": true
           },
           {
-            "title": "Jamal Murray torches Lakers for game-high 39",
-            "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-24/jamal-murray-torches-lakers-for-game-high-39",
-            "source": "NBC Sports",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTAL8MDGaWIvqM4PsND74vYNAqfrwWpS6L9kv44mDFnOQ0StkRHZBMSQORP0VA",
-            "og_title": "Jamal Murray torches Lakers for game-high 39",
-            "og_desc": "Jamal Murray finished Wednesday's rout of the Lakers with 39 points (12-of-16 FGs, 7-of-7 FTs), seven rebounds, seven assists, one block and eight three-pointers.",
-            "og_image": "https://nbcsports.brightspotcdn.com/dims4/default/f46dff9/2147483647/strip/true/crop/800x450+0+315/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F88%2Fda%2F0b0897dc4258a24d4e71fc26f333%2Fjamal-murray-800-1080-65d33e08f34f5098.png",
+            "title": "كوندي وبالمر ثم لاعب باريس.. سلسلة سرقات تستهدف نجوم أوروبا في أسبوع واحد",
+            "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%83%D9%88%D9%86%D8%AF%D9%8A-%D9%88%D8%A8%D8%A7%D9%84%D9%85%D8%B1-%D8%AB%D9%85-%D9%84%D8%A7%D8%B9%D8%A8-%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3--%D8%B3%D9%84%D8%B3%D9%84%D8%A9-%D8%B3%D8%B1%D9%82%D8%A7%D8%AA-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D9%86%D8%AC%D9%88%D9%85-%D8%A7%D9%94%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D9%81%D9%8A-%D8%A7%D9%94%D8%B3%D8%A8%D9%88%D8%B9-%D9%88%D8%A7%D8%AD%D8%AF/blte0d9de3c8642223d",
+            "source": "Kooora",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcCRZ8jPm9ipg2QwTGPxtJb1mNqaC4u5rYgj23653PCBthWDrnOUzIG_HR59o",
+            "og_title": "كوندي وبالمر ثم لاعب باريس.. سلسلة سرقات تستهدف نجوم أوروبا في أسبوع واحد | كووورة",
+            "og_desc": "انضم الفرنسي لوكاس ديني، مدافع باريس سان جيرمان، إلى قائمة نجوم أندية الدوريات الأوروبية الكبرى الذين تعرضت منازلهم للسرقة خلال الأيام الأخيرة، بعدما اقتحم 3 أشخاص منزله في منطقة أوت دو سين بالقرب من العاصمة الفرنسية، في واقعة جديدة تأتي بعد تعرض جول كوندي، مدافع برشلونة، وكول بالمر، نجم تشيلسي، لحادثتين مماثلتين خلال أسبوع واحد.",
+            "og_image": "https://assets.kooora.com/images/v3/getty-2305494238/crop/MM5DGMZXGA5DCOBZGY5G433XMU5DAORQ/GettyImages-2305494238.jpg",
+            "ok": true
+          },
+          {
+            "title": "لصوص يقتحمون منزل نجم باريس سان جيرمان",
+            "url": "https://www.youm7.com/story/2026/12/23/%D9%84%D8%B5%D9%88%D8%B5-%D9%8A%D9%82%D8%AA%D8%AD%D9%85%D9%88%D9%86-%D9%85%D9%86%D8%B2%D9%84-%D9%86%D8%AC%D9%85-%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3-%D8%B3%D8%A7%D9%86-%D8%AC%D9%8A%D8%B1%D9%85%D8%A7%D9%86/7666739",
+            "source": "اليوم السابع",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTMTJzrzmSJyFYJEVfnJlgnN_F-ujxIj62nggSnM7q587AUppRhphqPbUCPYQ",
+            "og_title": "لصوص يقتحمون منزل نجم باريس سان جيرمان - اليوم السابع",
+            "og_desc": "تعرض منزل لوكاس دين، مدافع باريس سان جيرمان، لعملية سطو مساء الثلاثاء، في منطقة أوت دو سين، وفقًا لما ذكرته إذاعة «أوروبا 1» الفرنسية",
+            "og_image": "https://img.youm7.com/xlarge/202612231126242624_381.jpg",
             "ok": true
           }
         ],
-        "category": "رياضة",
-        "icon": "⚽",
-        "color": "#3ddc97",
-        "reason": "حجم بحث أقل من 2000",
+        "category": "شخصية",
+        "icon": "👤",
+        "color": "#ffd166",
+        "reason": "شخصية ورد في مصادرها لفظ حسّاس: حادث",
         "publishable": false,
-        "card": "cards/sa-2026-12-24-lakers-vs-nuggets.png"
+        "card": "cards/sa-2026-12-24-منزل.png"
       },
       {
         "title": "البحرين",
         "traffic": "200+",
         "traffic_num": 200,
         "published": "Wed, 23 Dec 2026 23:00:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYy08r4Nu4C59fZWx8cz5bc1tiMhZWD1O9P_esevDaVkZbH8VugZp2akdYoRY",
-        "image_source": "العربية",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgUio1DZZ-oew5W5ePfejCuY7_OtSYUbtbr9FsJ4nuYh951VByPv_syRfXjeI",
+        "image_source": "سبق",
         "news": [
           {
-            "title": "البحرين والإمارات تبحثان تعزيز التعاون وتوسيع الشراكات",
-            "url": "https://www.alarabiya.net/arab-and-world/gulf/2026/12/23/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D9%86-%D9%88%D8%A7%D9%84%D8%A7%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%A8%D8%AD%D8%AB%D8%A7%D9%86-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D9%88%D8%AA%D9%88%D8%B3%D9%8A%D8%B9-%D8%A7%D9%84%D8%B4%D8%B1%D8%A7%D9%83%D8%A7%D8%AA-",
-            "source": "العربية",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYy08r4Nu4C59fZWx8cz5bc1tiMhZWD1O9P_esevDaVkZbH8VugZp2akdYoRY",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
+            "title": "«الداخلية البحرينية» تنبه المواطنين والمقيمين من وجود خطر",
+            "url": "https://sabq.org/article/F3ilf-8",
+            "source": "سبق",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgUio1DZZ-oew5W5ePfejCuY7_OtSYUbtbr9FsJ4nuYh951VByPv_syRfXjeI",
+            "og_title": "«الداخلية البحرينية» تنبه المواطنين والمقيمين من وجود خطر | سبق",
+            "og_desc": "دعت وزارة الداخلية البحرينية المواطنين والمقيمين إلى التزام الهدوء والتوجه لأقرب مكان آمن بعد تنبيه بوجود خطر، ومتابعة التعليمات عبر القنوات الرسمية.",
+            "og_image": "https://media.sabq.org/news/2026/12/70c711df-8bb5-448b-b7bf-dc06c32bdf75/w1079.webp",
+            "ok": true
           },
           {
-            "title": "عبدالله بن زايد يشهد تدشين لوحة تذكارية امتنانًا للإمارات",
-            "url": "https://www.alayam.com/alayam/local/1156072/News.html",
-            "source": "Alayam.com",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5Zfyi8h-eG9Cef2VtVcmO4nlnUS1PYlV0ea_O9FMz4UL6ykM2vIwavfL7Hj4",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
+            "title": "البحرين تصدر تنبيهًا بوجود خطر قبل إعلان زواله لاحقًا",
+            "url": "https://ajel.sa/international/28qyocpro",
+            "source": "صحيفة عاجل",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNbEm5jfwbOe3Fiy65s0kaCZo4l6xOP4O8f71Qs2SOFHAWW8edTF8M6o29xtc",
+            "og_title": "البحرين تصدر تنبيهًا بوجود خطر قبل إعلان زواله لاحقًا",
+            "og_desc": "أصدرت وزارة الداخلية البحرينية في وقت مبكر من اليوم الخميس تنبيهًا بوجود خطر قبل أن تعلن زواله لاحقا، دون تحديد طبيعته.",
+            "og_image": "https://ajel.sa/cdn-cgi/image/width=1200,height=675,fit=cover,gravity=auto,format=jpeg/https://cdn.ajel.sa/articles/2026-12/template-person-1-1798075301733-XQMCLD9p.jpg",
+            "ok": true
           },
           {
-            "title": "بحضور عبدالله بن زايد وناصر بن حمد.. «خليفة الإنسانية» تنظم العرس الجماعي الـ 14 في البحرين",
-            "url": "https://www.alkhaleej.ae/2026-12-24/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1/%D8%A8%D8%AD%D8%B6%D9%88%D8%B1-%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87-%D8%A8%D9%86-%D8%B2%D8%A7%D9%8A%D8%AF-%D9%88%D9%86%D8%A7%D8%B5%D8%B1-%D8%A8%D9%86-%D8%AD%D9%85%D8%AF-%D8%AE%D9%84%D9%8A%D9%81%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D9%86%D8%B8%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%B3-%D8%A7%D9%84%D8%AC%D9%85%D8%A7%D8%B9%D9%8A-%D8%A7%D9%84-14-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D9%86",
-            "source": "صحيفة الخليج",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWr109SI2me6sARgJw-QTA2q5BTob0bLykMQbePHfWXV_2LyzkgIJ5AoWA2BI",
+            "title": "البحرين تعلن زوال الخطر بعد 11 دقيقة من إطلاق إنذار",
+            "url": "https://aa.com.tr/ar/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D9%86/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D9%86-%D8%AA%D8%B9%D9%84%D9%86-%D8%B2%D9%88%D8%A7%D9%84-%D8%A7%D9%84%D8%AE%D8%B7%D8%B1-%D8%A8%D8%B9%D8%AF-11-%D8%AF%D9%82%D9%8A%D9%82%D8%A9-%D9%85%D9%86-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A5%D9%86%D8%B0%D8%A7%D8%B1/4169304",
+            "source": "Anadolu Ajansı",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5hRbDSF0tMXC23Lb41kkGipvkMEgqJASIo8GeCP6N3b2eR3fR9yzg21CRtz4",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
+            "ok": false
           }
         ],
         "category": "دول وأماكن",
         "icon": "🗺️",
         "color": "#79c0ff",
-        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+        "reason": "حجم بحث أقل من 2000",
         "publishable": false,
         "card": "cards/sa-2026-12-24-البحرين.png"
       },
@@ -1392,30 +1280,30 @@
             "ok": true
           },
           {
+            "title": "لماذا هاجم وزير الحرب الأمريكي تاكر كارلسون واتهمه بـ\"أكاذيب ملفقة\"؟",
+            "url": "https://www.aljazeera.net/news/2026/12/24/%D9%84%D9%85%D8%A7%D8%B0%D8%A7-%D9%87%D8%A7%D8%AC%D9%85-%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A-%D8%AA%D8%A7%D9%83%D8%B1",
+            "source": "الجزيرة نت",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5KWaqUaEdqWuITyMDFhC2jsWWg4_WXwurc3_-vz8OEYGMhxekptQbqe_ZsS8",
+            "og_title": "لماذا هاجم وزيرُ الحرب الأمريكي الإعلاميَ تاكر كارلسون واتهمه بـ\"أكاذيب ملفقة\"؟",
+            "og_desc": "سجال بين وزير الحرب الأمريكي بيت هيغسيث وتاكر كارلسون بشأن إيران وإسرائيل، بعد اتهامات وجهها الأخير للوزير ورد عليها بوصفها “أكاذيب ملفقة”.",
+            "og_image": "https://www.aljazeera.net/wp-content/uploads/2026/12/17-1798095851.jpg?resize=1920%2C1280&quality=80",
+            "ok": true
+          },
+          {
             "title": "\"تسريبات\" عن خطة ضد إيران خلال 10 أيام يدفع بها هيغسيث والأخير يرد",
             "url": "https://arabic.cnn.com/middle-east/article/2026/12/24/tucker-carlson-hegsith-iran-plan-leak-reaction",
             "source": "CNN Arabic",
             "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIDAzv2YRcUTVH6eZmByhJ5kAO8WfiXT50Xku_EkFcABfha5Q3UBaekFkp0XE",
-            "og_title": "\"تسريبات\" عن خطة ضد إيران خلال 10 أيام يدفع بها هيغسيث والأخير يرد | CNN Arabic | CNN",
-            "og_desc": "",
-            "og_image": "https://media.cnn.com/api/v1/images/stellar/prod/353507.jpg?c=16x9&q=w_800,c_fill",
+            "og_title": "\"تسريبات\" عن خطة ضد إيران خلال 10 أيام يدفع بها هيغسيث والأخير يرد",
+            "og_desc": "نشر الإعلامي الأمريكي، تاكر كارلسون، ما وصفت بـ&quot;تسريبات&quot; من اجتماع وزير الدفاع الأمريكي، بيت هيغسيث مع رئيس الوزراء الإسرائيلي الجديد، غادي آيزنكوت في واشنطن، والخطة التي يدفع بها ضد إيران خلال الـ10 أيام المقبلة.",
+            "og_image": "https://cnn-arabic-images.cnn.io/cloudinary/image/upload/x_0,y_0,w_8245,h_4638,c_crop/w_1920,h_1008,c_fill,q_auto,g_center/t_cnnarabic_watermark_logo_v5/cnnarabic/2026/12/24/images/353507.jpg",
             "ok": true
-          },
-          {
-            "title": "تاكر كارلسون يثير شبهات حول تأثير مليارديرة إسرائيلية على موقف وزير الدفاع الأمريكي تجاه إيران",
-            "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=24122026&id=d03f7a16-1f7d-4ffd-a18b-7dfebb383fae",
-            "source": "بوابة الشروق",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8omUnPTE67Et96H1hDsZwqIJMUcKoCrDC22sb-y_n0JX2PP9u0TtqBRPqZdg",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "https://www.shorouknews.com/uploadedimages/Other/original/23puNYLn.jpg",
-            "ok": false
           }
         ],
         "category": "شخصية",
         "icon": "👤",
         "color": "#ffd166",
-        "reason": "شخصية ورد في مصادرها لفظ حسّاس: تسريب",
+        "reason": "شخصية ورد في مصادرها لفظ حسّاس: اتهام",
         "publishable": false,
         "card": "cards/sa-2026-12-24-تاكر-كارلسون.png"
       },
@@ -1487,14 +1375,15 @@
             "error": "HTTPError"
           },
           {
-            "title": "The LA Clippers hold off Warriors' late surge with bench depth",
-            "url": "https://www.nba.com/inside-the-game/blueprint/0022600437/postgame",
-            "source": "NBA.com",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5a_vXi524qmNM7rblDHJW7mYTpJ-t9yejmi2c9lIc6IGrNo6I_gcQcvb8rrg",
+            "title": "CLIPPERS POSTCAST: Looking good from beyond the arc. Ty Lue shaking up the rotations beating the Warriors",
+            "url": "https://www.ktvb.com/video/sports/locked-on/lo-la/postcast-locked-on-clippers/clippers-postcast-looking-good-from-beyond-the-arc-ty-lue-shaking-up-the-rotations-beating-the-warriors/535-945cd756-5dc1-41ba-bca5-c142e645b3f7",
+            "source": "KTVB",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRC7641uV6_ywlJaoEmggiGiL4P0He3Qy2kLiDx36yt4XpDI5y03QEPXRZyf-Y",
             "og_title": "",
             "og_desc": "",
-            "og_image": "https://cdn.nba.com/logos/nba/fallback/NBA.Com-National-Basketball-Association.png",
-            "ok": false
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
           }
         ],
         "category": "رياضة",
@@ -1503,6 +1392,53 @@
         "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
         "publishable": false,
         "card": "cards/sa-2026-12-24-clippers-vs-warriors.png"
+      },
+      {
+        "title": "bbl",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "published": "Thu, 24 Dec 2026 00:30:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSacwQN4iAPOPAselUMKHwFaAcEm84V5fziQPKTSZgq324MQGG72k-N1ENRHGY",
+        "image_source": "VAVEL.com",
+        "news": [
+          {
+            "title": "Melbourne Renegades vs Hobart Hurricanes LIVE, Latest Score, Wickets and Big Bash League Updates (HH 84/3, 10.1 ov)",
+            "url": "https://www.vavel.com/en/cricket/2026/12/24/1285059-melbourne-renegades-vs-hobart-hurricanes-live-latest-score-wickets-and-big-bash-league-updates.html",
+            "source": "VAVEL.com",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSacwQN4iAPOPAselUMKHwFaAcEm84V5fziQPKTSZgq324MQGG72k-N1ENRHGY",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "Double blow 'rattles' winless BBL powerhouse... but big call on one weapon is 'one to watch'",
+            "url": "https://www.foxsports.com.au/en-AU/news/cricket/cricket-2026-bbl-16-hobart-hurricanes-melbourne-renegades-christmas-eve-preview-jake-fraser-mcgurk-nikhil-chaudhary/spntvzuvs75t1rdx0acceojwp",
+            "source": "Fox Sports",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdc5d8cqD5pg765RqQIW4ux5c6tdru-z3RENUbViGqwZx_dFMOIt8MLqNuw6c",
+            "og_title": "Double blow 'rattles' winless BBL powerhouse... but big call on one weapon is 'one to watch'",
+            "og_desc": "The Hobart Hurricanes have been hit with injury to start BBL|16, and now, their biggest challenge yet comes against Jake Fraser-McGurk from the Melbourne Renegades on Christmas Eve. Read more at foxsports.com.au.",
+            "og_image": "https://images.daznservices.com/di/library/foxtel_news/43/1a/the-hobart-hurricanes-host-the-melbourne-renegades-on-christmas-eve-2026_m934kiv9bd3t1l86wdqehjnaq.jpg?t=-1508577118",
+            "ok": true
+          },
+          {
+            "title": "Late Mail: Gades & Canes squads, Lynn & Ellis to miss",
+            "url": "https://honeyball.com.au/2026/12/23/late-mail-gades-canes-squads-lynn-ellis-to-miss/",
+            "source": "Honeyball",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQg5HJqxgoydKhPTGnWpmwi_l36U7C1y-pce5M9FnRBmcycPyXRxzLMiLp5-ps",
+            "og_title": "Late Mail: Gades & Canes squads, Lynn & Ellis to miss - Honeyball",
+            "og_desc": "Chris Lynn and Nathan Ellis will both miss the Christmas Eve clash between the Melbourne Renegades and Hobart",
+            "og_image": "https://honeyball.com.au/wp-content/uploads/2026/12/Lynn-1024x576.jpg",
+            "ok": true
+          }
+        ],
+        "category": "رياضة",
+        "icon": "⚽",
+        "color": "#3ddc97",
+        "reason": "حجم بحث أقل من 2000",
+        "publishable": false,
+        "card": "cards/sa-2026-12-24-bbl.png"
       },
       {
         "title": "شيرين",
@@ -1584,10 +1520,10 @@
             "url": "https://almasdar-dz.com/184174-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%B6%D8%B9-%D9%86%D9%81%D8%B3%D9%87%D8%A7-%D9%81%D9%8A-%D9%85%D8%A3%D8%B2%D9%82",
             "source": "almasdar dz",
             "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRi558wTW8VgQzYngK16W1i87eWuqG1omxBlEek0jpCutXoa3uWkz3AD1UXpN4",
-            "og_title": "الإمارات تضع نفسها في مأزق",
-            "og_desc": "أثارت تصريحات قائد القوات الجوية والدفاع الجوي الإماراتي الأسبق خالد البوعينين المزروعي في «بودكاست 71» جدلاً واسعاً حول تنفيذ طلعات &hellip;",
-            "og_image": "https://almasdar-dz.com/media/articles/261926-231226.png",
-            "ok": true
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false
           }
         ],
         "category": "شخصية",

@@ -3825,13 +3825,13 @@
         "date": "2026-12-25",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "+2100",
-        "traffic_num": 2100,
+        "traffic": "+2200",
+        "traffic_num": 2200,
         "category": "دول وأماكن",
         "publishable": true,
         "headlines": [
           "هجوم القلابات يشعل الحدود.. السودان يتهم إثيوبيا بدعمه ويسحب الشرطة والطواقم المدنية",
-          "مصر تعلّق على عبور عناصر من \"الدعم السريع\" إلى السودان عبر إثيوبيا | CNN Arabic | CNN",
+          "\"تصعيد له تداعيات خطيرة\".. مصر تعلّق على عبور عناصر من \"الدعم السريع\" إلى السودان عبر منفذ حدودي إثيوبي",
           "مواجهات علي الحدود السودانية.. والجيش السوداني: دحرنا العدو إلى داخل إثيوبيا"
         ]
       }
@@ -3842,7 +3842,7 @@
       "eg",
       "sa"
     ],
-    "peak_traffic": 2100,
+    "peak_traffic": 2200,
     "category": "دول وأماكن"
   },
   "ماركو-روبيو": {
@@ -47840,8 +47840,8 @@
         "date": "2026-12-25",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "2000+",
-        "traffic_num": 2000,
+        "traffic": "5000+",
+        "traffic_num": 5000,
         "category": "شخصية",
         "publishable": false,
         "headlines": []
@@ -55194,12 +55194,12 @@
         "country_name": "عالمي (Worldwide)",
         "traffic": "200000+",
         "traffic_num": 200000,
-        "category": "حوادث وقضايا",
-        "publishable": false,
+        "category": "رياضة",
+        "publishable": true,
         "headlines": [
-          "Zach Ertz gets no targets, denied shot at Eagles record in likely home finale",
-          "No targets, no club record for Zach Ertz. Nick Sirianni takes 'full responsibility' for all-time Eagle's snub.",
-          "Tony Gonzalez Rips Sirianni's Eagles Over Ertz's 0 Targets With Chance to Set Record in Home Finale"
+          "Texans snap 3-game skid on Stroud's late TD toss to ex-Buckeyes buddy Harrison",
+          "Texans-Eagles on 'Thursday Night Football': What We Learned from Houston's 17-13 win",
+          "After Texans’ first win over Eagles, Vikings are the last team Houston hasn’t beaten"
         ]
       }
     ],
@@ -55209,7 +55209,7 @@
       "world"
     ],
     "peak_traffic": 211000,
-    "category": "حوادث وقضايا"
+    "category": "رياضة"
   },
   "marcus-mariota": {
     "slug": "marcus-mariota",
@@ -185291,15 +185291,30 @@
           "Malaysia stun Saudi Arabia in Tri-Nations football friendly",
           "Nidzam tells Young Tigress to toughen up despite 8-0 win"
         ]
+      },
+      {
+        "key": "2026-12-25|world",
+        "date": "2026-12-25",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "10000+",
+        "traffic_num": 10000,
+        "category": "تقنية",
+        "publishable": true,
+        "headlines": [
+          "Malaysia to issue biometric digital IDs to foreigners using MyNIISe app from Jan 1",
+          "Singapore passport holders must submit Malaysia Digital Arrival Card from Jan 1",
+          "Malaysia to require foreign travellers to submit arrival cards via MyNIISe 2.0 from Jan 1, 2027"
+        ]
       }
     ],
-    "last_seen": "2026-12-20",
-    "total": 2,
+    "last_seen": "2026-12-25",
+    "total": 3,
     "countries": [
       "world"
     ],
-    "peak_traffic": 500,
-    "category": "رياضة"
+    "peak_traffic": 10000,
+    "category": "تقنية"
   },
   "appletv": {
     "slug": "appletv",
@@ -221856,15 +221871,30 @@
           "James Wiseman’s Knicks Future May Be Beyond Any Saving Now",
           "Warriors' James Wiseman disaster takes another hit with brutal all-time verdict"
         ]
+      },
+      {
+        "key": "2026-12-25|world",
+        "date": "2026-12-25",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "Knicks gave Karl-Anthony Towns’ backup 2.7 seconds with OG",
+          "Knicks can band-aid their failing title defense with a new backup center",
+          "Knicks’ Andre Drummond Isn’t Playing; Center Has Message for Mike Brown"
+        ]
       }
     ],
-    "last_seen": "2026-12-12",
-    "total": 6,
+    "last_seen": "2026-12-25",
+    "total": 7,
     "countries": [
       "world"
     ],
     "peak_traffic": 2000,
-    "category": "رياضة"
+    "category": "عام"
   },
   "timberwolves-game": {
     "slug": "timberwolves-game",
@@ -221989,10 +222019,25 @@
           "The Vikings Can’t Let Bijan Robinson Beat Them",
           "The Two-Man Tackle That Can Neutralize Bijan Robinson's Jump Cut"
         ]
+      },
+      {
+        "key": "2026-12-25|world",
+        "date": "2026-12-25",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Falcons injury report: Bijan Robinson does not practice for second consecutive day",
+          "Bijan Robinson remains out of practice Thursday",
+          "Atlanta Falcons not ready to rule out Bijan Robinson for Buccaneers game"
+        ]
       }
     ],
-    "last_seen": "2026-11-29",
-    "total": 3,
+    "last_seen": "2026-12-25",
+    "total": 4,
     "countries": [
       "world"
     ],
@@ -519610,10 +519655,25 @@
           "“He’s at the point where we’re starting to get hopeful …",
           "Herb Jones, Bennedict Mathurin out Wednesday"
         ]
+      },
+      {
+        "key": "2026-12-25|world",
+        "date": "2026-12-25",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "Tobias Harris has already shown potential to be missing piece for Spurs",
+          "Southwest Notes: Harris, Wemby, Mavs, Boozer, Pelicans",
+          "Tobias Harris' return gives the Spurs' frontcourt a chance to flex its muscle"
+        ]
       }
     ],
-    "last_seen": "2026-12-11",
-    "total": 7,
+    "last_seen": "2026-12-25",
+    "total": 8,
     "countries": [
       "world"
     ],
@@ -525773,15 +525833,30 @@
           "Dylan Harper (ankle) will not return vs. Memphis",
           "Dylan Harper Injury: Leaves for locker room Tuesday"
         ]
+      },
+      {
+        "key": "2026-12-25|world",
+        "date": "2026-12-25",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "+700",
+        "traffic_num": 700,
+        "category": "طقس",
+        "publishable": false,
+        "headlines": [
+          "Spurs' Dylan Harper touched by show of support from his teammates",
+          "Dylan Harper's high school jersey retired",
+          "2x HS Player of Year, Rutgers alum gets jersey retired as NBA stars flood HS gym"
+        ]
       }
     ],
-    "last_seen": "2026-12-08",
-    "total": 6,
+    "last_seen": "2026-12-25",
+    "total": 7,
     "countries": [
       "world"
     ],
     "peak_traffic": 10000,
-    "category": "رياضة"
+    "category": "طقس"
   },
   "julian-champagnie": {
     "slug": "julian-champagnie",
@@ -604501,15 +604576,30 @@
           "Mikal Bridges drills dramatic 3 for Knicks win to avoid collapse",
           "Knicks' Mikal Bridges drills buzzer-beating 3-pointer to defeat Trail Blazers"
         ]
+      },
+      {
+        "key": "2026-12-25|world",
+        "date": "2026-12-25",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Blockbuster 3-Team Trade Proposal Sends Dillon Brooks And Jalen Smith To Knicks, Reunites Mikal Bridges With Suns",
+          "NBA trade proposal sends Knicks’ Mikal Bridges to Clippers in three-team, six-player deal",
+          "Bulls NEED to Stop Getting ROBBED in Trades! This Blockbuster Proposal Is INSULTING!"
+        ]
       }
     ],
-    "last_seen": "2026-11-21",
-    "total": 4,
+    "last_seen": "2026-12-25",
+    "total": 5,
     "countries": [
       "world"
     ],
     "peak_traffic": 2000,
-    "category": "عام"
+    "category": "رياضة"
   },
   "isaiah-stewart": {
     "slug": "isaiah-stewart",
@@ -617410,15 +617500,30 @@
           "Sage Steele says ESPN created the Joe Buck-Troy Aikman mess. Here’s how",
           "5 Decisions That Put ESPN’s Aikman-Buck Booth on the Brink"
         ]
+      },
+      {
+        "key": "2026-12-25|world",
+        "date": "2026-12-25",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Troy Aikman is leaving ESPN after the Super Bowl. What went wrong with Joe Buck?",
+          "ESPN’s Jeremy Schaap Laments Buck-Aikman Breakup: ‘I Love Those Guys on the Air’",
+          "Joe Buck Congratulates Troy Aikman on Sports Broadcasting Hall of Fame Nod After Being Snubbed in Speech"
+        ]
       }
     ],
-    "last_seen": "2026-11-25",
-    "total": 4,
+    "last_seen": "2026-12-25",
+    "total": 5,
     "countries": [
       "world"
     ],
     "peak_traffic": 2000,
-    "category": "عام"
+    "category": "رياضة"
   },
   "daniel-vogelbach": {
     "slug": "daniel-vogelbach",
@@ -668336,15 +668441,30 @@
           "Jordan Clarkson gives the Knicks a reason to rethink the bench",
           "Jordan Clarkson News: Pops for 18 points off bench"
         ]
+      },
+      {
+        "key": "2026-12-25|world",
+        "date": "2026-12-25",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Jordan Clarkson (foot) cleared to play vs. Spurs",
+          "Knicks Get Much-Needed Injury Boost Ahead of Christmas Day Finals Rematch",
+          "Jordan Clarkson DTD For Dec. 25 Against Spurs Due To Plantar Injury"
+        ]
       }
     ],
-    "last_seen": "2026-10-30",
-    "total": 1,
+    "last_seen": "2026-12-25",
+    "total": 2,
     "countries": [
       "world"
     ],
     "peak_traffic": 1000,
-    "category": "عام"
+    "category": "رياضة"
   },
   "karol-nawrocki": {
     "slug": "karol-nawrocki",
@@ -917795,14 +917915,14 @@
         "date": "2026-12-25",
         "country": "world",
         "country_name": "عالمي (Worldwide)",
-        "traffic": "500+",
-        "traffic_num": 500,
-        "category": "رياضة",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "category": "عام",
         "publishable": false,
         "headlines": [
-          "Meet ‘Park Wemby,’ the Wembanyama lookalike taking over social media",
-          "‘Spurs the Night Before Christmas",
-          "get your Christmas Eve started the right way 👽 #spurs #nba #wemby"
+          "'Park Wemby' finally hit up San Antonio and the memes ensued",
+          "Park Wemby Brings Viral Spurs Lookalike Act to San Antonio",
+          "Park Wemby Draws Spurs Fans With Wembanyama Resemblance"
         ]
       }
     ],
@@ -917812,7 +917932,7 @@
       "world"
     ],
     "peak_traffic": 1000,
-    "category": "رياضة"
+    "category": "عام"
   },
   "hawaii-vs-nevada": {
     "slug": "hawaii-vs-nevada",
@@ -952915,8 +953035,8 @@
         "publishable": false,
         "headlines": [
           "مجلس الوزراء يستعرض أبرز أنشطة رئيس مجلس الوزراء هذا الأسبوع",
-          "مدبولي: جولات متعددة في المحافظات للتعرف ميدانيًا على معدلات تنفيذ المشروعات",
-          "بينها «تعديل قانون الجمارك».. مجلس الوزراء يوافق على 7 قرارات جديدة في اجتماعه الأسبوعي (تفاصيل)"
+          "بينها «تعديل قانون الجمارك».. مجلس الوزراء يوافق على 7 قرارات جديدة في اجتماعه الأسبوعي (تفاصيل)",
+          "تحرك برلماني لإنهاء أزمة الفترات المسائية والكثافات الطلابية بمدارس التعليم الاساسى"
         ]
       }
     ],
@@ -1197961,8 +1198081,8 @@
         "publishable": false,
         "headlines": [
           "رونالدو وجواو وأنجيلو يغادرون النصر",
-          "\"يا لها من ليلة\".. رونالدو يواصل الاحتفال بعد فوز النصر بكأس السوبر",
-          "رونالدو يعادل سجله التهديفي مع مانشستر يونايتد بقميص النصر"
+          "جيسوس يهنئ النصر.. «لقب جديد ولحظة فخر»",
+          "\"يا لها من ليلة\".. رونالدو يواصل الاحتفال بعد فوز النصر بكأس السوبر"
         ]
       }
     ],
@@ -1211249,9 +1211369,9 @@
         "category": "دول وأماكن",
         "publishable": false,
         "headlines": [
+          "مباشر.. مباراة اتحاد العاصمة ضد مولودية الجزائر في الدوري الجزائري.. لحظة بلحظة",
           "قبل قمة الليلة.. تاريخ مواجهات اتحاد العاصمة والمولودية",
-          "ديربي الجزائر الكبير يفجر جدلا غير مسبوق يتجاوز حدود كرة القدم",
-          "مباشر.. مباراة اتحاد العاصمة ضد مولودية الجزائر في الدوري الجزائري.. لحظة بلحظة"
+          "ديربي الجزائر الكبير يفجر جدلا غير مسبوق يتجاوز حدود كرة القدم"
         ]
       }
     ],
@@ -1211431,6 +1211551,64 @@
       "sa"
     ],
     "peak_traffic": 100,
+    "category": "رياضة"
+  },
+  "kimberley-walsh": {
+    "slug": "kimberley-walsh",
+    "name": "kimberley walsh",
+    "first_seen": "2026-12-25",
+    "appearances": [
+      {
+        "key": "2026-12-25|world",
+        "date": "2026-12-25",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "10000+",
+        "traffic_num": 10000,
+        "category": "ديني",
+        "publishable": false,
+        "headlines": [
+          "Strictly Come Dancing Christmas Special 2026 – join in the cha-cha-chat",
+          "Strictly Come Dancing Christmas Special 2026 celebrities and pro dancers tease fun, festive, sparkly ballroom spectacular",
+          "Picks Of The Day: Friday 25th December 2026, what to watch today"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-25",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 10000,
+    "category": "ديني"
+  },
+  "knicks-vs-spurs": {
+    "slug": "knicks-vs-spurs",
+    "name": "knicks vs spurs",
+    "first_seen": "2026-12-25",
+    "appearances": [
+      {
+        "key": "2026-12-25|sa",
+        "date": "2026-12-25",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "San Antonio Spurs vs. New York Knicks Live NBA Updates, Scores and Highlights",
+          "NBA Kalshi Promo Code NJCOM55 for Christmas Day: $55 bonus for trading Knicks vs. Spurs",
+          "FanDuel Promo Code: Get $150 in Bonus Bets for Spurs vs. Knicks on Christmas Day"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-25",
+    "total": 1,
+    "countries": [
+      "sa"
+    ],
+    "peak_traffic": 200,
     "category": "رياضة"
   }
 }

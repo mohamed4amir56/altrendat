@@ -5,13 +5,13 @@
     "name_en": "Worldwide",
     "lang": "en",
     "flag": "🌐",
-    "generated_at": "2026-12-26T07:33:44.794165+00:00",
+    "generated_at": "2026-12-26T08:02:43.772014+00:00",
     "day": "2026-12-26",
     "trends": [
       {
         "title": "weather",
-        "traffic": "20000+",
-        "traffic_num": 20000,
+        "traffic": "50000+",
+        "traffic_num": 50000,
         "published": "Fri, 25 Dec 2026 22:40:00 -0800",
         "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUG0zkojWf9Aiajwml0z9w_bSPK2aJch03TXMmk45HxJ1Xtllof4Ni_YkFaNE",
         "image_source": "BBC",
@@ -42,10 +42,11 @@
             "url": "https://www.telegraph.co.uk/news/2026/12/25/mildest-christmas-day-morning-on-record/",
             "source": "The Telegraph",
             "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnFjY58Ug6w6YpKPF0m8zsv369ttOK3MLAPGhbSo4vQrMahYBzxHAsYIzeaIM",
-            "og_title": "Warmest Christmas Day morning on record",
-            "og_desc": "Temperatures stay above 12.8C, surpassing 2023’s 12.4C",
-            "og_image": "https://www.telegraph.co.uk/content/dam/briefs/2026/12/25/TELEMMGLPICT000516098654_17981941059930_trans_NvBQzQNjv4BqRo0U4xU-30oDveS4pXV-Vv4Xpit_DMGvdp2n7FDd82k.jpeg?impolicy=OG-Standard",
-            "ok": true
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
           }
         ],
         "geos": [
@@ -54,8 +55,8 @@
         "category": "طقس",
         "icon": "🌤️",
         "color": "#7fd8ff",
-        "reason": "العنوان يطابق: weather",
-        "publishable": true,
+        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+        "publishable": false,
         "card": "cards/world-2026-12-26-weather.png"
       },
       {
@@ -81,20 +82,22 @@
             "url": "https://cwibc.co.id/en/miniaturist-historical-thriller",
             "source": "cwibc.co.id",
             "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfJ-v-2U4AJn2hTw0xwIYLtQNMbp6iUxaiQBj8gyJTBybT0yFOjrK3PxxrNEY",
-            "og_title": "Anya Taylor Joy Leads The Miniaturist Historical Thriller",
-            "og_desc": "The Miniaturist stars Anya Taylor-Joy in a three-part historical thriller about family secrets, a mysterious dollhouse, and 17th-century Amsterdam.",
-            "og_image": "https://cdn.cwibc.co.id/media/images/2026/12/EmICTHp8N3.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
-            "ok": true
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
           },
           {
             "title": "Anya Taylor-Joy Leads The Miniaturist Period Drama",
             "url": "https://peradaban.id/en/anya-taylor-joy-miniaturist-period-drama",
             "source": "Peradaban.id",
             "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfJ-v-2U4AJn2hTw0xwIYLtQNMbp6iUxaiQBj8gyJTBybT0yFOjrK3PxxrNEY",
-            "og_title": "Anya Taylor-Joy Leads The Miniaturist Period Drama",
-            "og_desc": "Anya Taylor-Joy stars in The Miniaturist, a three-part historical thriller, while The Queen's Gambit inspires comparisons with acclaimed limited series.",
-            "og_image": "https://cdn.peradaban.id/media/images/2026/12/fHqioPXGAS.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
-            "ok": true
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
           }
         ],
         "geos": [
@@ -103,9 +106,109 @@
         "category": "عام",
         "icon": "🌐",
         "color": "#9aa4b2",
-        "reason": "حجم بحث أقل من 10000",
+        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
         "publishable": false,
         "card": "cards/world-2026-12-26-anya-taylor-joy.png"
+      },
+      {
+        "title": "kick",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "published": "Fri, 25 Dec 2026 23:10:00 -0800",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQYndHEU7u1forFP2Q7hczTSlzWVaq8jWOASVZMBTWNH6QJ7k5LXBqTHiTqvo",
+        "image_source": "Reuters Connect",
+        "news": [
+          {
+            "title": "The Chicago Bears field an onside kick during the fourth quarter of their game Friday, Dec. 25, 2026 at Soldier Field in",
+            "url": "https://www.reutersconnect.com/item/the-chicago-bears-field-an-onside-kick-during-the-fourth-quarter-of-their-game-friday-dec-25-2026-at-soldier-field-in/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2NjE2MjA",
+            "source": "Reuters Connect",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQYndHEU7u1forFP2Q7hczTSlzWVaq8jWOASVZMBTWNH6QJ7k5LXBqTHiTqvo",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "Christmas tripleheader: What We Learned from Packers-Bears, Bills-Broncos, Rams-Seahawks",
+            "url": "https://www.nfl.com/news/christmas-tripleheader-what-we-learned-from-packers-bears-bills-broncos-rams-seahawks",
+            "source": "NFL.com",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPpz6MwU-h9OZrN_6lsbX9sY9-Hqp1EbZNS2y7O-g9W763M6r4N4xhmqauSj8",
+            "og_title": "Christmas tripleheader: What We Learned from Packers-Bears, Bills-Broncos, Rams-Seahawks",
+            "og_desc": "Around The NFL breaks down what you need to know from Christmas' Week 16 tripleheader.",
+            "og_image": "https://static.www.nfl.com/image/upload/t_editorial_landscape_12_desktop/league/xus05nmr3jiu1dq3sgod",
+            "ok": true
+          },
+          {
+            "title": "Bears clinch playoff berth with wild win over Packers",
+            "url": "https://www.espn.com/nfl/story/_/id/50878714/bears-caleb-williams-packers-jordan-love",
+            "source": "ESPN",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSpOLvUWuSUZDDIBFldlVEVjmvkobU0687737QVsJ74IYAsw_ID0ne_31Z1zc",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "رياضة",
+        "icon": "⚽",
+        "color": "#3ddc97",
+        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+        "publishable": false,
+        "card": "cards/world-2026-12-26-kick.png"
+      },
+      {
+        "title": "sa vs eng",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "published": "Fri, 25 Dec 2026 23:40:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9mAAUCPW4miUcPfmEaOgGknDu-4gSS4fgVR4PhSh1KiFGDkkGxmhIDTG08Js",
+        "image_source": "Cricinfo",
+        "news": [
+          {
+            "title": "SA vs ENG 2026/27, SA vs ENG 2nd Test Match Preview - Can upbeat England breach South Africa's fortress?",
+            "url": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-2nd-test-1525672/match-preview",
+            "source": "Cricinfo",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9mAAUCPW4miUcPfmEaOgGknDu-4gSS4fgVR4PhSh1KiFGDkkGxmhIDTG08Js",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "South Africa v England: second men’s cricket Test, day one – live",
+            "url": "https://www.theguardian.com/sport/live/2026/dec/26/south-africa-v-england-second-mens-cricket-test-day-one-live",
+            "source": "The Guardian",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3CLxsGtupZvXUvtltEoS8NZ8S-Vnqmid2cQHdZni-Q7X1JKXKtpCCHi1ar7A",
+            "og_title": "South Africa v England: second men’s cricket Test, day one – live",
+            "og_desc": "Over-by-over report: Can England close in on a series win in Centurion or will the hosts fight back after losing the first Test? Join our writers to find out",
+            "og_image": "https://i.guim.co.uk/img/media/5f3904623f46c132b13bccdd24735d4d7fd83e31/284_0_3008_2406/master/3008.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=3bbc26d4631980c749a95ef8ce0f7687",
+            "ok": true
+          },
+          {
+            "title": "SA vs ENG 2nd Test 2026 live scorecard, toss winner, winning probability, result and highlights from Centurion",
+            "url": "https://sports.yahoo.com/cricket/articles/sa-vs-eng-2nd-test-071537902.html",
+            "source": "Yahoo Sports",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8E9V0QHqt2irVpvFSy70oqsTZNQiLer_WuBjQDqTVrOi9FB8poC5X3gpdaNM",
+            "og_title": "SA vs ENG 2nd Test 2026 live scorecard, toss winner, winning probability, result and highlights from Centurion",
+            "og_desc": "Follow SA vs ENG 2nd Test 2026 live from Centurion. Get the toss winner, playing XI, full scorecard, Day 1 highlights & updates for the Boxing Day Test.",
+            "og_image": "https://s.yimg.com/lo/mysterio/api/3a107b35935de9cf5a7b1a3d61269cb494a8153453879c53d1e6c19f2913aa98/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_cricket_news_articles_506%2F40db6014afda85b448ee40c8fb1b9978",
+            "ok": true
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "رياضة",
+        "icon": "⚽",
+        "color": "#3ddc97",
+        "reason": "حجم بحث أقل من 10000",
+        "publishable": false,
+        "card": "cards/world-2026-12-26-sa-vs-eng.png"
       },
       {
         "title": "julian strawther",
@@ -157,152 +260,102 @@
         "card": "cards/world-2026-12-26-julian-strawther.png"
       },
       {
-        "title": "warriors game today",
-        "traffic": "500+",
-        "traffic_num": 500,
-        "published": "Fri, 25 Dec 2026 20:50:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdCWpAfmVIAdO579VwSKE-P2HaGrzNOlNF3AP3CDW8nld7jvyz2AmwT7rQstc",
-        "image_source": "ESPN",
+        "title": "noah jupe",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "published": "Fri, 25 Dec 2026 23:30:00 -0800",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJclqZ9nrOgkaGICG_Y_kZbdK9wcaO9Z8xOxdK5lMcaUM-_0zTp8CpgaSYAAo",
+        "image_source": "GamesRadar+",
         "news": [
           {
-            "title": "Stephen Curry plays through elbow injury as Warriors lose to Clippers",
-            "url": "https://www.espn.com/nba/story/_/id/50872572/stephen-curry-plays-elbow-injury-warriors-lose",
-            "source": "ESPN",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdCWpAfmVIAdO579VwSKE-P2HaGrzNOlNF3AP3CDW8nld7jvyz2AmwT7rQstc",
+            "title": "Avengers: Secret Wars leak confirms A Quiet Place star Noah Jupe's role",
+            "url": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-secret-wars-leak-confirms-role-of-a-quiet-places-noah-jupe-in-upcoming-sequel/",
+            "source": "GamesRadar+",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJclqZ9nrOgkaGICG_Y_kZbdK9wcaO9Z8xOxdK5lMcaUM-_0zTp8CpgaSYAAo",
+            "og_title": "Avengers: Secret Wars leak confirms A Quiet Place star Noah Jupe's role",
+            "og_desc": "Those universe-altering beings grow up so fast, don't they?",
+            "og_image": "https://cdn.mos.cms.futurecdn.net/dpPP2MtKg6vqA55NaAo544-1600-80.jpg",
+            "ok": true
+          },
+          {
+            "title": "Noah Jupe's Mystery Role in Avengers: Secret Wars Just Leaked",
+            "url": "https://www.imdb.com/news/ni66167542/?ref_=nmnw_art_perm",
+            "source": "IMDb",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtc7TIrQSou7D7PQi9tcnZ-BQRb_gyhPZgN8Oi02npsYx6neDPHchRQ7Bytu8",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
             "ok": false
           },
           {
-            "title": "Game Recap: Clippers 114, Warriors 109 (Dec. 23)",
-            "url": "https://www.nba.com/watch/video/game-recap-clippers-114-warriors-109-dec-23",
-            "source": "NBA.com",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyOM8nX-gdaLQDKWrhEiIf7ypPtR2cjzo9DMIwu7U_LABA3hQAjDfLmIgf5JU",
+            "title": "Could Franklin Richards be in Secret Wars? Inside Noah Jupe's latest casting rumors",
+            "url": "https://www.soapcentral.com/entertainment/will-franklin-richards-secret-wars-inside-noah-jupe-s-latest-casting-rumors",
+            "source": "Soap Central",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFRJVdceFGyjyn423bY1q3uh5havvBIGdrebGxzQny8wxWXkRDAiGcKzuqGDc",
+            "og_title": "Could Franklin Richards be in Secret Wars? Inside Noah Jupe's latest casting rumors",
+            "og_desc": "One of the mysterious cast members of Avengers: Secret Wars is Noah Jupe. Jupe attained fame across the world for playing the role of Marcus Abbott in the two A Quiet Place movies.",
+            "og_image": "https://statico.soapcentral.com/editor/2026/12/34725-17977638979343.jpg",
+            "ok": true
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "فن ومشاهير",
+        "icon": "🎬",
+        "color": "#c77dff",
+        "reason": "حجم بحث أقل من 10000",
+        "publishable": false,
+        "card": "cards/world-2026-12-26-noah-jupe.png"
+      },
+      {
+        "title": "the rookie",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "published": "Fri, 25 Dec 2026 23:30:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqXsgK90tqV3oWyg18hdEj3pqthJIqE331B0jojYTwqE0-WuGJT8zq7dTd_ik",
+        "image_source": "IMDb",
+        "news": [
+          {
+            "title": "‘The Rookie’ Season 9 Officially Removes a Fan-Favorite Character From His Role",
+            "url": "https://www.imdb.com/news/ni66166807/",
+            "source": "IMDb",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqXsgK90tqV3oWyg18hdEj3pqthJIqE331B0jojYTwqE0-WuGJT8zq7dTd_ik",
             "og_title": "",
             "og_desc": "",
-            "og_image": "https://cdn.nba.com/logos/nba/fallback/NBA.Com-National-Basketball-Association.png",
+            "og_image": "",
             "ok": false
           },
           {
-            "title": "Western Notes: Curry, Warriors, Flagg, Durant",
-            "url": "https://www.hoopsrumors.com/2026/12/western-notes-curry-warriors-flagg-durant.html",
-            "source": "Hoops Rumors",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgD4VneO-UEc3BtVfQIESdtCrcakOZaenBxiLh-Lko1neL8SlQYJfGHj8e6qg",
-            "og_title": "Western Notes: Curry, Warriors, Flagg, Durant",
-            "og_desc": "Stephen Curry discusses his elbow injury, Cooper Flagg is making a leap as a play-maker, and more from around the West.",
-            "og_image": "https://cdn.hoopsrumors.com/files/2026/11/Stephen-Curry1-900x600.jpg",
-            "ok": true
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "رياضة",
-        "icon": "⚽",
-        "color": "#3ddc97",
-        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
-        "publishable": false,
-        "card": "cards/world-2026-12-26-warriors-game-today.png"
-      },
-      {
-        "title": "paddy pimblett",
-        "traffic": "500+",
-        "traffic_num": 500,
-        "published": "Fri, 25 Dec 2026 20:40:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzzNEbqQvonl0vVUUcDHa4fTksPrSO4GNn9OUUWxqgd1FJgV0F336Gvb17DdY",
-        "image_source": "Sports Illustrated",
-        "news": [
-          {
-            "title": "UFC's Paddy Pimblett Has a New Rival He Hates More Than Ilia Topuria",
-            "url": "https://www.si.com/fannation/mma/news/ufc-s-paddy-pimblett-has-a-new-rival-he-hates-more-than-ilia-topuria",
-            "source": "Sports Illustrated",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzzNEbqQvonl0vVUUcDHa4fTksPrSO4GNn9OUUWxqgd1FJgV0F336Gvb17DdY",
-            "og_title": "UFC's Paddy Pimblett Has a New Rival He Hates More Than Ilia Topuria",
-            "og_desc": "UFC superstar Paddy Pimblett has more beef with another fighter.",
-            "og_image": "https://images2.minutemediacdn.com/image/upload/c_crop,x_1487,y_551,w_2973,h_1672/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/mma_knockout/01mafk2nejzyrwbsq35c.jpg",
-            "ok": true
-          },
-          {
-            "title": "Arman Tsarukyan calls Paddy Pimblett ‘bigger fight than’ Justin Gaethje",
-            "url": "https://www.mmafighting.com/ufc/525739/arman-tsarukyan-calls-paddy-pimblett-bigger-fight-than-justin-gaethje",
-            "source": "MMA Fighting",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQObo4v3fPoRwn_HMwZqwcTXxcHisfSenGj6Up_rnnJetHH8o4Kks7oMnBaf2Q",
-            "og_title": "Arman Tsarukyan calls Paddy Pimblett ‘bigger fight than’ Justin Gaethje",
-            "og_desc": "Arman Tsarukyan explains why a fight with Paddy Pimblett could draw more eyeballs than UFC champion Justin Gaethje.",
-            "og_image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2285941971.jpg?quality=90&strip=all&crop=0%2C8.4062613773724%2C100%2C78.523997680201&w=1200",
-            "ok": true
-          },
-          {
-            "title": "Joe Rogan calls for Paddy Pimblett to fight for UFC title next as he suggests Justin Gaethje retirement",
-            "url": "https://bloodyelbow.com/2026/12/24/joe-rogan-calls-for-paddy-pimblett-to-fight-for-ufc-title-next-as-he-suggests-justin-gaethje-retirement/",
-            "source": "Bloody Elbow",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSb-PfalxDcAw1g87s0E1hrA0DE0VtrUfIgLMBMbwl1f8oq4JNMQiBBLhIdpos",
-            "og_title": "Joe Rogan calls for Paddy Pimblett to fight for UFC title next as he suggests Justin Gaethje retirement",
-            "og_desc": "Rogan wants to see Paddy fight for the title next.",
-            "og_image": "https://cdn1.bloodyelbow.com/uploads/1/2026/09/GettyImages-2293683471-scaled.jpg",
-            "ok": true
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "رياضة",
-        "icon": "⚽",
-        "color": "#3ddc97",
-        "reason": "حجم بحث أقل من 10000",
-        "publishable": false,
-        "card": "cards/world-2026-12-26-paddy-pimblett.png"
-      },
-      {
-        "title": "stephen amell",
-        "traffic": "500+",
-        "traffic_num": 500,
-        "published": "Fri, 25 Dec 2026 20:40:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5kBlhpUzSO9gYfyup71V49M7Y1GaVeWyEH7-LtVZkI7Yr3pCgYTTD7imLcuY",
-        "image_source": "Yahoo",
-        "news": [
-          {
-            "title": "‘Baywatch’ Gets Early Premiere Following Fox NFL Doubleheader",
-            "url": "https://www.yahoo.com/entertainment/tv/articles/baywatch-gets-early-premiere-following-200000452.html",
-            "source": "Yahoo",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5kBlhpUzSO9gYfyup71V49M7Y1GaVeWyEH7-LtVZkI7Yr3pCgYTTD7imLcuY",
-            "og_title": "‘Baywatch’ Gets Early Premiere Following Fox NFL Doubleheader",
-            "og_desc": "Baywatch, Fox’s anticipated upcoming reboot, is getting a special preview on Sunday, Jan. 3 immediately following the Fox NFL doubleheader. It will air at 8 p.m. ET/live to all time zones following th...",
-            "og_image": "https://s.yimg.com/lo/mysterio/api/1aa3e06336b9f2b17a79f2479f853a3b74e6e8568a24c05d844d5032ac0f2658/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdeadline.com%2Fc1ec3a7915669160bbbcd4f1465e411d.jpg_up.jpg",
-            "ok": true
-          },
-          {
-            "title": "'Arrow' Star's Reboot of an Iconic '90s Series Officially Arrives in 2 Weeks",
-            "url": "https://collider.com/fox-baywatch-reboot-release-date-january-2027/",
+            "title": "Nathan Fillion’s ‘The Rookie’ Season 9 Officially Finds Its Tim Bradford Replacement",
+            "url": "https://collider.com/the-rookie-season-9-dule-hill-tim-bradford-replacement/",
             "source": "Collider",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNaELPTU_IiJjpJ7jiVjJ33w6A2XlZN6PApApQupgLeE5SE4bAXMg4lgCGyY0",
-            "og_title": "'Arrow' Star's Reboot of an Iconic '90s Series Officially Arrives in 2 Weeks",
-            "og_desc": "The long-running Baywatch franchise is set to be rebooted again with a new series right around the corner. Find out when you can watch it.",
-            "og_image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/baywatch-4.jpg?w=1600&h=900&fit=crop",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA_zpWG8nn5ma0LELy8g-VXtN9viJqLbA1o6iacUTgw0iqPMiDcnESEtKQcjc",
+            "og_title": "Nathan Fillion’s ‘The Rookie’ Season 9 Officially Finds Its Tim Bradford Replacement",
+            "og_desc": "The Rookie showrunner Alexi Hawley has revealed how a major career change for Eric Winter's Tim Bradford will pave the way for Psych star Dulé Hill.",
+            "og_image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/the-rookie-john-nolan-nathan-fillion.jpg?w=1600&h=900&fit=crop",
             "ok": true
           },
           {
-            "title": "Brooks Nader teases rivalry between her character and Stephen Amell’s on Baywatch : ‘Praying on his downfall’",
-            "url": "https://ew.com/baywatch-brooks-nader-teases-rivalry-with-stephen-amell-character-12391436",
-            "source": "Entertainment Weekly",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCayMiWG06undeE7XsxX6-_NDiFfyEXAk6N9_KnmEIYgKkUndf6kjTZI7x4CE",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
+            "title": "The Rookie Officially Brings Back Fan-Favorite Officer After 6 Years",
+            "url": "https://www.yahoo.com/entertainment/tv/articles/rookie-officially-brings-back-fan-174714685.html",
+            "source": "Yahoo",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuQeLNdY4WMrXnwx2amU07HbWz9p0p8RaNlvGU9pdRrvJ7u2E1034iwIcjA2E",
+            "og_title": "The Rookie Officially Brings Back Fan-Favorite Officer After 6 Years",
+            "og_desc": "ABC has revealed that Katy M. O'Brian will return to The Rookie as Officer Katie Barnes for the Season 9 premiere in January.",
+            "og_image": "https://s.yimg.com/lo/mysterio/api/3adeab0acd9214d706beaea23448420929bce72cc0c7606ddce63c040ec1c0ac/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcbr_331%2Fbb29fbedebf4b6f110b1984130cafda1.jpg",
+            "ok": true
           }
         ],
         "geos": [
           "US"
         ],
-        "category": "رياضة",
-        "icon": "⚽",
-        "color": "#3ddc97",
+        "category": "فن ومشاهير",
+        "icon": "🎬",
+        "color": "#c77dff",
         "reason": "حجم بحث أقل من 10000",
         "publishable": false,
-        "card": "cards/world-2026-12-26-stephen-amell.png"
+        "card": "cards/world-2026-12-26-the-rookie.png"
       },
       {
         "title": "seth meyers",
@@ -317,10 +370,11 @@
             "url": "https://www.broadwayworld.com/bwwtv/article/Seth-Meyers-Says-His-Slammed-Fingernail-Has-Become-a-Tattoo-20261223",
             "source": "BroadwayWorld",
             "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLkofNxnG7ljxgYVZczH75FpxriTRBV0ahNR4LFg2E1xcWxdIOFn63AVTIbuI",
-            "og_title": "Seth Meyers Says His Slammed Fingernail Has Become a 'Tattoo'",
-            "og_desc": "Seth Meyers told a Late Night studio audience he slammed his fingernail in a shower door, has grown attached to the injury, and does not know whether the…",
-            "og_image": "https://cloudimages2.broadwayworld.com/columnpiccloud/1798051468-92797-43415b0e.jpg?format=jpeg&quality=80&width=1200",
-            "ok": true
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
           },
           {
             "title": "Seth Meyers details how he sustained bloody fingernail injury: ‘I’ve fallen in love with it’",
@@ -334,15 +388,14 @@
             "error": "HTTPError"
           },
           {
-            "title": "Democrats ask GAO to probe whether Trump can use TikTok money for construction",
-            "url": "https://www.washingtonpost.com/politics/2026/12/22/democrats-seek-ruling-trump-use-tiktok-money-construction/",
-            "source": "The Washington Post",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHET1bLJ7l7Xw1H4Po7uTT4TCqLvF3Daf7vMfhnZ-6pMJ0159c2oAm-wtTE6g",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "TimeoutError"
+            "title": "Weekly Ratings: Kimmel Leads, NBC Rallies Ahead of Holiday Break",
+            "url": "https://latenighter.com/news/ratings/weekly-ratings-kimmel-nbc-holiday-break/",
+            "source": "LateNighter",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqMQceq8voQECWjqdlP6mJO89H3ycHtgAZYniF6XOiJ_Sb8brue7WcLeg1fu4",
+            "og_title": "Weekly Ratings: Kimmel Leads, NBC Rallies Ahead of Holiday Break - LateNighter",
+            "og_desc": "Jimmy Kimmel closed out his year on top, even as Jimmy Fallon’s demo audience jumped 42 percent, Seth Meyers reclaimed his time slot, and Byron Allen’s CBS lineup set new viewership records.",
+            "og_image": "https://latenighter.com/wp-content/uploads/2026/10/quadratings1500-1024x683.png",
+            "ok": true
           }
         ],
         "geos": [
@@ -436,57 +489,6 @@
         "card": "cards/world-2026-12-26-anderson-cooper.png"
       },
       {
-        "title": "iren",
-        "traffic": "200+",
-        "traffic_num": 200,
-        "published": "Fri, 25 Dec 2026 20:40:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-NXqG_9IqmbuApUyYnCpqJPFCRp-GkxgC3_Cwt_jxU-s5KijljR43wqGE6p4",
-        "image_source": "Yahoo Finance",
-        "news": [
-          {
-            "title": "Santa Claus Rally Sends IREN Ltd. (IREN) Stock Soaring",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/santa-claus-rally-sends-iren-114137410.html",
-            "source": "Yahoo Finance",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-NXqG_9IqmbuApUyYnCpqJPFCRp-GkxgC3_Cwt_jxU-s5KijljR43wqGE6p4",
-            "og_title": "Santa Claus Rally Sends IREN Ltd. (IREN) Stock Soaring",
-            "og_desc": "IREN Ltd. (NASDAQ:IREN) is one of the 10 Stocks Investors Are Buying in this Santa Claus Rally. IREN Ltd. climbed by 8.62 percent on Thursday to finish at $13.74 apiece, amid a Santa Claus rally in both the equities and the cryptocurrency markets, further supported by renewed AI optimism. Santa Claus rally is a term […]",
-            "og_image": "https://s.yimg.com/lo/mysterio/api/fac1acb23b546e48e23433d264664fb96d9415288d49be35b1dd0653c2894469/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2F92277e300edeb2777fe21a4e5ac2924c.jpg",
-            "ok": true
-          },
-          {
-            "title": "Why Is IREN Stock Surging Thursday?",
-            "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64432718/why-is-iren-stock-surging-thursday-2",
-            "source": "Benzinga",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkFZDSvF99FTzYbTFBk2N-itWEiiSy-DY_jivkLFYnNvRnBUBQhyvptbHFG6c",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "The Hours Sell. The Buildings Bill.",
-            "url": "https://www.quantisnow.com/desk/ryan-holt/ryan-the-hours-sell-the-buildings-bill-2026-12-23",
-            "source": "Quantisnow",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDwkm2OegyRoKXw9YI71JMoR5u_NK2sPN5ciOYomaiCj_UC4NTsICKmSJLfcw",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "اقتصاد",
-        "icon": "💰",
-        "color": "#f5c542",
-        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
-        "publishable": false,
-        "card": "cards/world-2026-12-26-iren.png"
-      },
-      {
         "title": "seattle mariners",
         "traffic": "100+",
         "traffic_num": 100,
@@ -506,20 +508,21 @@
             "error": "HTTPError"
           },
           {
-            "title": "Mariners Traded Harry Ford to Nationals in 2025 — Further Committing to Cal Raleigh",
-            "url": "https://sports.yahoo.com/mlb/articles/mariners-traded-harry-ford-nationals-233000410.html",
-            "source": "Yahoo Sports",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShVqaU7fuZsA4JBfcisnYxOrOXSyYS6RI8J48n6T3abyCDxDWU4I2bB2zGTfs",
-            "og_title": "Mariners Traded Harry Ford to Nationals in 2025 — Further Committing to Cal Raleigh",
-            "og_desc": "The Seattle Mariners traded two prospects for a left-handed reliever in December 2025.",
-            "og_image": "https://s.yimg.com/lo/mysterio/api/e9f8468ce99fbc7af2e467631b595c8b9518476fb64dff9a86014a029e2aa911/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fathlon_sports_articles_610%2F9737adae1e845fefe1cd43c108c93553.jpg",
-            "ok": true
+            "title": "Mariners Traded Harry Ford After Raleigh's 2025 Breakout",
+            "url": "https://peradaban.id/en/mariners-traded-harry-ford-raleigh",
+            "source": "Peradaban.id",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZwiS_xJTySeshNaJUFTauM5jlQtdOlyX5oyBl_YHn6MYZMlUgRBJgxgHr7SM",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
           },
           {
-            "title": "Andy McKay's Return SIGNALS Seattle Mariners Are Trying to Find Their Way Again",
-            "url": "https://www.ktvb.com/video/sports/locked-on/lo-seattle/mariners-show/andy-mckays-return-signals-seattle-mariners-are-trying-to-find-their-way-again/535-8cff25cf-814f-40d8-9bb5-b8c7118d5be7",
-            "source": "KTVB",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUn0PqqFpMw1LLzJF1jjm3AcGltmg3kRr0qxY7ksQ3zPg7UpleTH2vfFzI4l8",
+            "title": "Mariners Trade Harry Ford After Raleigh Breakout Season",
+            "url": "https://www.limapagi.id/en/mariners-trade-harry-ford-raleigh",
+            "source": "Limapagi",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZwiS_xJTySeshNaJUFTauM5jlQtdOlyX5oyBl_YHn6MYZMlUgRBJgxgHr7SM",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
@@ -545,211 +548,9 @@
     "name_en": "Egypt",
     "lang": "ar",
     "flag": "🇪🇬",
-    "generated_at": "2026-12-26T07:33:49.995508+00:00",
+    "generated_at": "2026-12-26T08:02:45.822461+00:00",
     "day": "2026-12-26",
     "trends": [
-      {
-        "title": "اذان الفجر اليوم",
-        "traffic": "10000+",
-        "traffic_num": 10000,
-        "published": "Fri, 25 Dec 2026 19:10:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSniH-iREDzYKcxIdlvcSlQ7d5U2hJ7s8cNVfKAxshWcaFdL1FKbQ15iOY9hMk",
-        "image_source": "اليوم السابع",
-        "news": [
-          {
-            "title": "مواقيت الصلاة اليوم السبت 26 ديسمبر 2026 بمحافظات الجمهورية",
-            "url": "https://www.youm7.com/story/2026/12/26/%D9%85%D9%88%D8%A7%D9%82%D9%8A%D8%AA-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-26-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%A8%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9/7668043",
-            "source": "اليوم السابع",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSniH-iREDzYKcxIdlvcSlQ7d5U2hJ7s8cNVfKAxshWcaFdL1FKbQ15iOY9hMk",
-            "og_title": "مواقيت الصلاة اليوم السبت 26 ديسمبر 2026 بمحافظات الجمهورية - اليوم السابع",
-            "og_desc": "لقرائنا الراغبين فى التعرف على مواقيت الصلاة الصحيحة بمحافظات مصر، يقدم \"اليوم السابع\" مواقيت الصلاة الخمسة اليوم السبت 26 ديسمبر 2026، فى عدد من محافظات مصر، شاملة صلاة الفجر ..",
-            "og_image": "https://img.youm7.com/xlarge/201907281147304730.jpg",
-            "ok": true
-          },
-          {
-            "title": "مواقيت الصلاة اليوم الجمعة 25 ديسمبر 2026 في محافظة قنا",
-            "url": "https://www.almasryalyoum.com/news/details/4447882",
-            "source": "المصري اليوم",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRL7qKrn9rWa4Q3FJ-g05MFNbMsiwm_EYSLVzcTpm1JPHL02F0n4SgC22IAwIQ",
-            "og_title": "مواقيت الصلاة اليوم الجمعة 25 ديسمبر 2026 في محافظة قنا | المصري اليوم",
-            "og_desc": "يهتم المواطنون يوميًا بالتعرف على مواقيت الصلاة في مختلف المحافظات حرصًا على أداء الصلوات في أوقاتها الصحيحة ولذلك أتاحت الهيئة العامة للمساحة مواعيد الصلاة لليوم الجمعة 25...",
-            "og_image": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/25/2190153.webp",
-            "ok": true
-          },
-          {
-            "title": "موعد أذان المغرب ومواقيت الصلاة اليوم الجمعة 25 ديسمبر 2026",
-            "url": "https://www.masrawy.com/Islameyat/others-islamic_ppl_news/details/2026/12/25/3099173/%D9%85%D9%88%D8%B9%D8%AF-%D8%A3%D8%B0%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%88%D9%85%D9%88%D8%A7%D9%82%D9%8A%D8%AA-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-25-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026",
-            "source": "Masrawy",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQaJWL2k0-frtDNwNY9GRrToe91-8xjQ6EFCLYFLCPW41aE08AiPQux0PO36vU",
-            "og_title": "موعد أذان المغرب ومواقيت الصلاة اليوم الجمعة 25 ديسمبر 2026 | مصراوي",
-            "og_desc": "الصلاة هي الركن الثاني من أركان الإسلام فرضها الله تعالى على كل مسلم بالغ عاقل ذكرا كان أو أنثى لقوله تعالى إ ن الص لاة ك ان ت ع ل ى ال م ؤ م ن ين ك ت ابا م و ق وتا وحرصا على إقامة | مصراوي",
-            "og_image": "https://media.gemini.media/img/large/2026/11/20/2026_11_20_10_55_12_250.webp",
-            "ok": true
-          }
-        ],
-        "category": "ديني",
-        "icon": "🕌",
-        "color": "#4dd0b1",
-        "reason": "العنوان يطابق: أذان · بيانات حيّة مرفقة",
-        "publishable": true,
-        "data": {
-          "kind": "prayer_times",
-          "title": "مواقيت الصلاة اليوم",
-          "columns": [
-            "الفجر",
-            "الشروق",
-            "الظهر",
-            "العصر",
-            "المغرب",
-            "العشاء"
-          ],
-          "rows": [
-            {
-              "city": "القاهرة",
-              "times": {
-                "الفجر": "05:16",
-                "الشروق": "06:49",
-                "الظهر": "11:56",
-                "العصر": "14:43",
-                "المغرب": "17:02",
-                "العشاء": "18:25"
-              }
-            },
-            {
-              "city": "الإسكندرية",
-              "times": {
-                "الفجر": "05:23",
-                "الشروق": "06:57",
-                "الظهر": "12:01",
-                "العصر": "14:46",
-                "المغرب": "17:05",
-                "العشاء": "18:29"
-              }
-            },
-            {
-              "city": "الجيزة",
-              "times": {
-                "الفجر": "05:16",
-                "الشروق": "06:49",
-                "الظهر": "11:56",
-                "العصر": "14:44",
-                "المغرب": "17:02",
-                "العشاء": "18:25"
-              }
-            },
-            {
-              "city": "أسوان",
-              "times": {
-                "الفجر": "05:01",
-                "الشروق": "06:29",
-                "الظهر": "11:49",
-                "العصر": "14:48",
-                "المغرب": "17:09",
-                "العشاء": "18:27"
-              }
-            },
-            {
-              "city": "الأقصر",
-              "times": {
-                "الفجر": "05:05",
-                "الشروق": "06:34",
-                "الظهر": "11:50",
-                "العصر": "14:47",
-                "المغرب": "17:06",
-                "العشاء": "18:26"
-              }
-            },
-            {
-              "city": "الغردقة",
-              "times": {
-                "الفجر": "05:02",
-                "الشروق": "06:32",
-                "الظهر": "11:45",
-                "العصر": "14:39",
-                "المغرب": "16:58",
-                "العشاء": "18:19"
-              }
-            },
-            {
-              "city": "شرم الشيخ",
-              "times": {
-                "الفجر": "05:01",
-                "الشروق": "06:32",
-                "الظهر": "11:43",
-                "العصر": "14:35",
-                "المغرب": "16:54",
-                "العشاء": "18:16"
-              }
-            },
-            {
-              "city": "بورسعيد",
-              "times": {
-                "الفجر": "05:14",
-                "الشروق": "06:48",
-                "الظهر": "11:51",
-                "العصر": "14:37",
-                "المغرب": "16:55",
-                "العشاء": "18:19"
-              }
-            }
-          ],
-          "hijri": "17-07-1448",
-          "gregorian": "26 Dec 2026",
-          "source": "Egyptian General Authority of Survey",
-          "source_url": "https://aladhan.com"
-        },
-        "article": {
-          "headline": "مواقيت الصلاة اليوم: موعد آذان الفجر في القاهرة والمحافظات السبت 26 ديسمبر",
-          "summary": "يحل موعد آذان الفجر اليوم السبت 26 ديسمبر 2026 في مدينة القاهرة عند الساعة 05:16 صباحًا وفقًا للهيئة المصرية العامة للمساحة.",
-          "body": "يحل موعد آذان الفجر اليوم السبت 26 ديسمبر 2026 في عدد من مدن ومحافظات الجمهورية، حيث تشير الهيئة المصرية العامة للمساحة إلى أن التوقيت يبدأ من مدينة أسوان وشرم الشيخ عند الساعة 05:01 صباحًا، بينما يرفع الآذان في القاهرة والجيزة في تمام الساعة 05:16 صباحًا. تتيح الهيئة هذه البيانات المحدثة يوميًا لضمان أداء الصلوات في أوقاتها الصحيحة، وهو ما يهم قطاعًا واسعًا من المواطنين الذين يحرصون على ضبط مواعيد يومهم وعباداتهم بناءً على التوقيت المحلي الدقيق لكل محافظة.\n\nوفقًا لبيانات الهيئة المصرية العامة للمساحة الصادرة لهذا اليوم الموافق 17 من شهر رجب لعام 1448 هجريًا، فإن التفاوت في توقيتات الصلاة يأتي نتيجة الاختلاف الجغرافي بين المحافظات. ففي بورسعيد يحين موعد الفجر في تمام الساعة 05:14 صباحًا، وفي مدينة الأقصر يرفع الآذان عند الساعة 05:05 صباحًا، بينما يأتي التوقيت في الغردقة عند الساعة 05:02 صباحًا، وتسجل مدينة الإسكندرية الموعد الأحدث لصلاة الفجر بين هذه المدن عند الساعة 05:23 صباحًا.\n\nتأتي هذه المواقيت ضمن الجدول الرسمي الذي تعمده الهيئة بشكل يومي لتغطية كافة المدن المصرية، ويشمل الجدول إلى جانب صلاة الفجر مواعيد الشروق والظهر والعصر والمغرب والعشاء. ويساعد هذا الإعلان الدوري السكان في التخطيط لأنشطتهم اليومية والالتزام بأوقات الصلاة المحددة، حيث توفر الهيئة عبر موقعها الرسمي هذه التفاصيل بشكل دقيق ومنظم ليسهل على الجميع الاطلاع عليها في أي وقت خلال اليوم.",
-          "facts": [
-            {
-              "label": "آذان الفجر بالقاهرة",
-              "value": "05:16"
-            },
-            {
-              "label": "آذان الفجر بالإسكندرية",
-              "value": "05:23"
-            },
-            {
-              "label": "آذان الفجر بشرم الشيخ",
-              "value": "05:01"
-            },
-            {
-              "label": "آذان الفجر بأسوان",
-              "value": "05:01"
-            },
-            {
-              "label": "التاريخ",
-              "value": "26 ديسمبر 2026"
-            }
-          ],
-          "tags": [
-            "مواقيت الصلاة",
-            "آذان الفجر",
-            "مصر",
-            "هيئة المساحة"
-          ],
-          "_v": 4,
-          "_by": "gemini",
-          "written_at": "2026-12-26T03:32:01.644130+00:00",
-          "photo": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/The_Courtyard_of_Al-Azhar_Mosque%2C_Cairo%2C_Egypt.jpg/1280px-The_Courtyard_of_Al-Azhar_Mosque%2C_Cairo%2C_Egypt.jpg",
-            "width": 1280,
-            "height": 853,
-            "artist": "Vyacheslav Argenberg",
-            "license": "CC BY 4.0",
-            "license_url": "https://creativecommons.org/licenses/by/4.0",
-            "file_page": "https://commons.wikimedia.org/wiki/File:The_Courtyard_of_Al-Azhar_Mosque,_Cairo,_Egypt.jpg",
-            "stock": true,
-            "topic": "prayer"
-          },
-          "photo_v": 8,
-          "_had_data": true,
-          "_localized": false
-        },
-        "card": "cards/eg-2026-12-26-اذان-الفجر-اليوم.png"
-      },
       {
         "title": "ماذا قالت اصاله عن محمد منير",
         "traffic": "1000+",
@@ -847,6 +648,100 @@
         "card": "cards/eg-2026-12-26-حد-أدنى-للأجور.png"
       },
       {
+        "title": "26 ديسمبر",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "published": "Fri, 25 Dec 2026 23:50:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQw0ZieQi4TTvV2XDQgAjAxFSSIhCj7n77LZirQrEiiVjV9NZxDFg8cGLRO6cA",
+        "image_source": "اليوم السابع",
+        "news": [
+          {
+            "title": "سعر الجنيه الذهب اليوم السبت في مصر.. استقرار عند 44920 جنيها",
+            "url": "https://www.youm7.com/story/2026/12/26/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%B9%D9%86%D8%AF-44920/7668617",
+            "source": "اليوم السابع",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQw0ZieQi4TTvV2XDQgAjAxFSSIhCj7n77LZirQrEiiVjV9NZxDFg8cGLRO6cA",
+            "og_title": "سعر الجنيه الذهب اليوم السبت في مصر.. استقرار عند 44920 جنيها  - اليوم السابع",
+            "og_desc": "استقر سعر الجنيه الذهب اليوم في مصر خلال مستهل تعاملات السبت 26 ديسمبر 2026 عند مستوى 44920 جنيها، دون تغيير مقارنة بختام تعاملات الجمعة",
+            "og_image": "https://img.youm7.com/xlarge/202612130539203920_420.jpg",
+            "ok": true
+          },
+          {
+            "title": "الجرام وصل كام؟.. سعر الذهب اليوم السبت 26-12-2026 في الصاغة وعيار 21 الآن بالمصنعية",
+            "url": "https://www.almasryalyoum.com/news/details/4448760",
+            "source": "المصري اليوم",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSadhmmeBVuS8H7eS09QLm37mBsgSVEDBiXQwk1PABvoCyaNtdDhAA8d2edvaU",
+            "og_title": "الجرام وصل كام؟.. سعر الذهب اليوم السبت 26-12-2026 في الصاغة وعيار 21 الآن بالمصنعية | المصري اليوم",
+            "og_desc": "استقرت أونصة الذهب اليوم السبت، على آخر ارتفاع سجلته بتعاملات أول أمس الخميس بقيمة 10.84 دولار، بما يعادل 0.30%، لتسجل 3636.99 دولار.أسعار الذهب اليوم السبت 26-12-2026وعلى مستوى الأداء...",
+            "og_image": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/26/2191666.webp",
+            "ok": true
+          },
+          {
+            "title": "سعر الذهب اليوم السبت 26-12-2026 في مصر صباحًا",
+            "url": "https://gate.ahram.org.eg/News/6039918.aspx",
+            "source": "بوابة الأهرام",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-TNsjWu9sLSEjrhD5NgkCHrRxkus_yrVafo1ow5Z-mUUjnFZLCKWHKO3MSPk",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          }
+        ],
+        "category": "شخصية",
+        "icon": "👤",
+        "color": "#ffd166",
+        "reason": "شخصية لا يرد اسمها في مصدرين",
+        "publishable": false,
+        "card": "cards/eg-2026-12-26-26-ديسمبر.png"
+      },
+      {
+        "title": "wetter",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "published": "Fri, 25 Dec 2026 21:20:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbOIw5rfwXhuuQPDuKMejO7eIoHKER8MLGy5clhTrEjJTOW5tF-rAgNimTQ68",
+        "image_source": "Deutschlandfunk",
+        "news": [
+          {
+            "title": "Wetter - Nacht nachlassender Niederschlag, 11 bis 4 Grad, Samstag aufgelockert bewölkt, 9 bis 14 Grad",
+            "url": "https://www.deutschlandfunk.de/nacht-nachlassender-niederschlag-11-bis-4-grad-samstag-aufgelockert-bewoelkt-9-bis-14-grad-100.html",
+            "source": "Deutschlandfunk",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbOIw5rfwXhuuQPDuKMejO7eIoHKER8MLGy5clhTrEjJTOW5tF-rAgNimTQ68",
+            "og_title": "Wetter - Nacht nachlassender Niederschlag, 11 bis 4 Grad, Samstag aufgelockert bewölkt, 9 bis 14 Grad",
+            "og_desc": "Das Wetter:",
+            "og_image": "https://bilder.deutschlandfunk.de/e5/f6/55/84/e5f65584-6dc2-4dce-979d-729a024cd599/wetter-grafik-nachrichten-100-1920x1080.jpg",
+            "ok": true
+          },
+          {
+            "title": "Wetter: Milde Feiertage im Südwesten – hier soll es noch schneien",
+            "url": "https://www.zeit.de/news/2026-12/26/milde-feiertage-im-suedwesten-hier-soll-es-noch-schneien",
+            "source": "DIE ZEIT",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTm6dDF6UBqSwCUvK7pf11Oya5FnFC2ACoDka8I1mERAgx_9IjKPmpQ1Ek-9RQ",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "Baden-Württemberg, News, Regional: Wetterbericht für Baden-Württemberg (26.12.2026)",
+            "url": "https://www.tixio.de/1403032-wetterbericht-fuer-baden-wuerttemberg-26-12-2026.html",
+            "source": "tixio - Nachrichten",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQRuNXSWJvFmYlorqj7jmDb8R96TOphlNB1aJflkEKPxMmYKP22N3Zs42it6g",
+            "og_title": "Baden-Württemberg, News, Regional: Wetterbericht für Baden-Württemberg (26.12.2026) - tixio",
+            "og_desc": "Wetter in Baden-Württemberg Stuttgart () - Für Baden-Württemberg heißt es heute: mehr Wolken als Sonne, aber überwiegend niederschlagsfrei. Zunächst kann es vereinzelt Nieselregen geben; im Tagesverlauf, vor allem am Nachmittag, … | Mehr unter: https://www.tixio.de/?p=1403032",
+            "og_image": "https://www.tixio.de/wp-content/uploads/2026/12/Wetterbericht-fuer-Baden-Wuerttemberg-26122026.jpg",
+            "ok": true
+          }
+        ],
+        "category": "عام",
+        "icon": "🌐",
+        "color": "#9aa4b2",
+        "reason": "حجم بحث أقل من 2000",
+        "publishable": false,
+        "card": "cards/eg-2026-12-26-wetter.png"
+      },
+      {
         "title": "الأزهر الشريف",
         "traffic": "500+",
         "traffic_num": 500,
@@ -915,10 +810,11 @@
             "url": "https://www.yallakora.com/egyptian-league/3031/news/579584/%D9%85%D8%B5%D8%AF%D8%B1-%D9%84%D9%8A%D9%84%D8%A7-%D9%83%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%8A%D9%86%D8%AA%D8%B8%D8%B1-%D8%B9%D8%B1%D8%B6%D8%A7-%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D9%83%D8%A7%D9%88%D9%86%D8%AA%D9%8A",
             "source": "يلاكورة",
             "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTC6c3yK4iJQ22yzFERilx6pmzwA4NHwBKyp9uqcqk5Yj7naRUxn66JTwU9G8U",
-            "og_title": "مصدر ليلا كورة: الزمالك ينتظر عرضا لمواجهة ديربي كاونتي",
-            "og_desc": "ينتظر نادي الزمالك وصول عرض رسمي خلال الأيام المقبلة لخوض مباراة ودية أمام ديربي كاونتي الإنجليزي.",
-            "og_image": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/12/5/382026_12_5_21_20.webp",
-            "ok": true
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
           },
           {
             "title": "مينا ماهر: عرض بمليون دولار للزمالك لخوض مواجهة ودية أمام ديربي كاونتي الإنجليزي",
@@ -934,9 +830,8 @@
         "category": "شخصية",
         "icon": "👤",
         "color": "#ffd166",
-        "reason": "حجم بحث أقل من 2000",
+        "reason": "شخصية بأقل من مصدرين",
         "publishable": false,
-        "person": true,
         "card": "cards/eg-2026-12-26-ديربي-كاونتي.png"
       },
       {
@@ -944,37 +839,37 @@
         "traffic": "200+",
         "traffic_num": 200,
         "published": "Fri, 25 Dec 2026 21:40:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFGgaOTvuFBVxP8QSKJd_E-XDTz25pQZE9z2AEn0nMQlNpMfSIOhWFg4TbmC4",
-        "image_source": "wPolsce24",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSXXGzJzf3O70C5zIxW5mfAeE5M5RGQxAw2a6rKbHntIEXeIRg6VnyddcTzbI",
+        "image_source": "Radio Kielce",
         "news": [
           {
-            "title": "Śnieg czy jesienna szaruga w pierwszy dzień świąt? Pogoda na 25 grudnia zaskoczy wielu Polaków",
-            "url": "https://wpolsce24.tv/polska/jesienna-szaruga-w-pierwszy-dzien-swiat-pogoda-zaskoczy-wielu-polakow,449441",
-            "source": "wPolsce24",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFGgaOTvuFBVxP8QSKJd_E-XDTz25pQZE9z2AEn0nMQlNpMfSIOhWFg4TbmC4",
-            "og_title": "Śnieg czy jesienna szaruga w pierwszy dzień świąt? Pogoda na 25 grudnia zaskoczy wielu Polaków",
-            "og_desc": "Pierwszy dzień świąt Bożego Narodzenia w większości Polski upłynie pod znakiem jesiennej aury, dużego zachmurzenia oraz lokalnych mgieł. Wszystko za sprawą ciepła znad Atlantyku, który ukształtuje pogodę w piątek, 25 grudnia 2026 roku. Choć w większości regionów na biały krajobraz nie ma co liczyć, są miejsca w kraju, gdzie zima przypomni o sobie opadami śniegu.",
-            "og_image": "https://wpolsce24.tv/storage/files/2026/12/24/e9e546b6-2085-401d-94c8-b27b0a27900c/pexels-thatguycraig000-1671865.webp?p=preview",
+            "title": "To będzie niebezpieczna noc. Synoptycy przestrzegają",
+            "url": "https://radiokielce.pl/1467499/to-bedzie-niebezpieczna-noc-synoptycy-przestrzegaja/",
+            "source": "Radio Kielce",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSXXGzJzf3O70C5zIxW5mfAeE5M5RGQxAw2a6rKbHntIEXeIRg6VnyddcTzbI",
+            "og_title": "To będzie niebezpieczna noc. Synoptycy przestrzegają",
+            "og_desc": "W nocy z soboty na niedzielę możliwe są przymrozki.",
+            "og_image": "https://radiokielce.pl/wp-content/uploads/2026/12/CANVA-ZDJECIA-ILUSTRACYJNE-1500x1000-7-8.jpg",
             "ok": true
           },
           {
-            "title": "Warszawa. Sprawdź prognozę pogody w dniu 26.12.2026",
-            "url": "https://wiadomosci.onet.pl/warszawa/warszawa-prognoza-pogody-w-dniu-26122026/fphrvxp",
-            "source": "Wiadomości Onet",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQaPywEZOALARa21AK1h3S_D9zP3AWynjTthNZPJxLIkNsqesrvyfS1RL-pNBM",
-            "og_title": "Warszawa - prognoza pogody w dniu 26.12.2026",
-            "og_desc": "Warszawa - czy dziś będzie ciepło w twoim mieście? Co przyniesie aura w dniu 26.12.2026? Prezentujemy najnowsze przewidywania meteorologów.",
-            "og_image": "https://cdn.wiadomosci.onet.pl/1/Ilvk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8xMWFjYjBlYzI0Y2Y5MWY5ODhlMWUxODMyODllNTY2MS5qcGeSkwXNCWDNBOyVB9mMaHR0cHM6Ly9jZG4ud2lhZG9tb3NjaS5vbmV0LnBsLzEvdWJwazlrN2FIUjBjSE02THk5alpHNHVkMmxoWkc5dGIzTmphUzV2Ym1WMExuQnNMMmx0Wnk5c2IyZHZYMjl1WlhSZmQybGhaRzl0YjNOamFTNXdibWVSbFFJQVpNUEQzZ0FDb1RBSG9URUUIwgDeAAKhMAehMQQ",
+            "title": "Pogoda na jutro - Warszawa i inne miasta. Czy zima wróci?",
+            "url": "https://dziendobry.tvn.pl/newsy/pogoda/prognoza-pogody-na-niedziele-27-grudnia-2026-r-ile-bedzie-stopni-st9405875",
+            "source": "Dzień Dobry TVN",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTIq2guSJdCkSAgEX6VVgiu-cblmIpLLpTICBFM5KQZQH5bkpwmmRrBrhmO8-M",
+            "og_title": "Pogoda na jutro - Warszawa i inne miasta. Czy zima wróci?",
+            "og_desc": "Polska pozostawać będzie pod wpływem rozmytego pola podwyższonego ciśnienia. Sprawdź prognozę pogody na niedzielę, 27 grudnia.",
+            "og_image": "https://dziendobry.tvn.pl/_e/i/najnowsze/cdn-zdjecie-pogoda-na-niedziele-moze-zrobic-sie-wietrznie-ph9405889/alternates/WEBP_LANDSCAPE_1620",
             "ok": true
           },
           {
-            "title": "W Warszawie 26 grudnia do +7 °C, po południu możliwe przejaśnienia",
-            "url": "https://meteofor.pl/news/klimat/w-warszawie-26-grudnia-do-7-c-po-poludniu-mozliwe-przejasnienia/",
-            "source": "GISMETEO",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLN6uzfmL8xMAYPinhZEgfwvC83nhdmgtInAj7IXjfPuQbbi-uvpw3Ssb32SE",
-            "og_title": "W Warszawie 26 grudnia do +7 °C, po południu możliwe przejaśnienia",
-            "og_desc": "W drugi dzień świąt Bożego Narodzenia w stolicy będzie przeważać duże zachmurzenie, ale nie powinno padać.",
-            "og_image": "https://news-img.meteofor.st/pl/2026/12/shutterstock_2845538423_640x427.jpg",
+            "title": "Konin: Gęsta mgła może utrudnić świąteczne powroty. Synoptycy wydali ostrzeżenie",
+            "url": "https://informacje.wp.pl/wiadomosci/gesta-mgla-moze-utrudnic-swiateczne-powroty-synoptycy-wydali-ostrzezenie-7365538050636256a",
+            "source": "WP",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMj-VohJTd4D5rdZ7FijxSlJ_Yb9-5wEwXDk4McltejZKSLltTv9rhlSmLYEo",
+            "og_title": "Konin: Gęsta mgła może utrudnić świąteczne powroty. Synoptycy wydali ostrzeżenie",
+            "og_desc": "Gęsta mgła w nocy z piątku na sobotę może utrudniać poruszanie się po drogach Konina i okolic. Instytut Meteorologii i Gospodarki Wodnej wydał ostrzeżenie.",
+            "og_image": "https://v.wpimg.pl/ZmUwOWYzdQw0FTlkdgF4GXdNbT4wWHZPIFV1dXZLaF1lD3dnaFU8BDkSPTIpFXQKJwI_Ni4KdB05WC4nMFUsXHoTJiQpFjsUehIiNTwedV5tFS1kbRltQGxGd2F0TmMIbVotbjwed1liFCkyaUM8XmQTLnUk",
             "ok": true
           }
         ],
@@ -986,88 +881,41 @@
         "card": "cards/eg-2026-12-26-pogoda.png"
       },
       {
-        "title": "wetter",
-        "traffic": "200+",
-        "traffic_num": 200,
-        "published": "Fri, 25 Dec 2026 21:20:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbOIw5rfwXhuuQPDuKMejO7eIoHKER8MLGy5clhTrEjJTOW5tF-rAgNimTQ68",
-        "image_source": "Deutschlandfunk",
-        "news": [
-          {
-            "title": "Wetter - Nacht nachlassender Niederschlag, 11 bis 4 Grad, Samstag aufgelockert bewölkt, 9 bis 14 Grad",
-            "url": "https://www.deutschlandfunk.de/nacht-nachlassender-niederschlag-11-bis-4-grad-samstag-aufgelockert-bewoelkt-9-bis-14-grad-100.html",
-            "source": "Deutschlandfunk",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbOIw5rfwXhuuQPDuKMejO7eIoHKER8MLGy5clhTrEjJTOW5tF-rAgNimTQ68",
-            "og_title": "Wetter - Nacht nachlassender Niederschlag, 11 bis 4 Grad, Samstag aufgelockert bewölkt, 9 bis 14 Grad",
-            "og_desc": "Das Wetter:",
-            "og_image": "https://bilder.deutschlandfunk.de/e5/f6/55/84/e5f65584-6dc2-4dce-979d-729a024cd599/wetter-grafik-nachrichten-100-1920x1080.jpg",
-            "ok": true
-          },
-          {
-            "title": "Wetter: Milde Feiertage im Südwesten – hier soll es noch schneien",
-            "url": "https://www.zeit.de/news/2026-12/26/milde-feiertage-im-suedwesten-hier-soll-es-noch-schneien",
-            "source": "DIE ZEIT",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTm6dDF6UBqSwCUvK7pf11Oya5FnFC2ACoDka8I1mERAgx_9IjKPmpQ1Ek-9RQ",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "Baden-Württemberg, News, Regional: Wetterbericht für Baden-Württemberg (26.12.2026)",
-            "url": "https://www.tixio.de/1403032-wetterbericht-fuer-baden-wuerttemberg-26-12-2026.html",
-            "source": "tixio - Nachrichten",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQRuNXSWJvFmYlorqj7jmDb8R96TOphlNB1aJflkEKPxMmYKP22N3Zs42it6g",
-            "og_title": "Baden-Württemberg, News, Regional: Wetterbericht für Baden-Württemberg (26.12.2026) - tixio",
-            "og_desc": "Wetter in Baden-Württemberg Stuttgart () - Für Baden-Württemberg heißt es heute: mehr Wolken als Sonne, aber überwiegend niederschlagsfrei. Zunächst kann es vereinzelt Nieselregen geben; im Tagesverlauf, vor allem am Nachmittag, … | Mehr unter: https://www.tixio.de/?p=1403032",
-            "og_image": "https://www.tixio.de/wp-content/uploads/2026/12/Wetterbericht-fuer-Baden-Wuerttemberg-26122026.jpg",
-            "ok": true
-          }
-        ],
-        "category": "عام",
-        "icon": "🌐",
-        "color": "#9aa4b2",
-        "reason": "حجم بحث أقل من 2000",
-        "publishable": false,
-        "card": "cards/eg-2026-12-26-wetter.png"
-      },
-      {
         "title": "بي بي سي",
         "traffic": "200+",
         "traffic_num": 200,
         "published": "Fri, 25 Dec 2026 20:40:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLf0ATPcDhYIlgIHpv_PHAH9SwzC0ZCmUrDPiyvArAmIyUFrfuqmfhr3B13PA",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXkcMUACrjMW0Jpx-g9iu6vMpf9V5pMYcYEC1VsMavo6-CZ9VTgdspk6a3jqk",
         "image_source": "BBC",
         "news": [
           {
-            "title": "حزب الله العراقي يتبنى هجوماً بمسيّرات استهدفت الكويت",
-            "url": "https://www.bbc.com/arabic/articles/cw244nqqnqn6o",
+            "title": "الصين تحذر من فوضى اقتصادية عالمية بسبب قانون أمريكي للرقائق الإلكترونية",
+            "url": "https://www.bbc.com/arabic/articles/cwm22l6gp1zdo",
             "source": "BBC",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLf0ATPcDhYIlgIHpv_PHAH9SwzC0ZCmUrDPiyvArAmIyUFrfuqmfhr3B13PA",
-            "og_title": "حزب الله العراقي يتبنى هجوماً استهدف الكويت - BBC News عربي",
-            "og_desc": "يأتي ذلك بعد أن اتهمت طهران واشنطن بالوقوف وراء هجوم نفذ الإثنين بطائرة مسيّرة على سيارة في جنوب العراق أودت بقيادي في الكتائب وثلاثة إيرانيين، وتوعّدت بالردّ عليه.",
-            "og_image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/3c7b/live/585009c0-00f3-11f2-bc34-a7679c1d976f.jpg",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXkcMUACrjMW0Jpx-g9iu6vMpf9V5pMYcYEC1VsMavo6-CZ9VTgdspk6a3jqk",
+            "og_title": "الصين تحذر من فوضى اقتصادية عالمية بسبب قانون أمريكي للرقائق الإلكترونية - BBC News عربي",
+            "og_desc": "الصين تحذر:  \"إذا دخل التشريع الأمريكي حيز التنفيذ، فسيؤدي حتماً إلى اضطرابات واسعة النطاق وفوضى في سلاسل الإمداد الدولية، وعلى الولايات المتحدة أن تتحمل المسؤولية الكاملة عن ذلك\".",
+            "og_image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/f1c9/live/f4e1a6a0-00bb-11f2-b755-e53e6ec8069f.jpg",
             "ok": true
           },
           {
-            "title": "السعودية تعقّب على هجمات استهدفت الكويت من الأراضي العراقية",
-            "url": "https://arabic.cnn.com/middle-east/article/2026/12/26/saudi-kuwait-attacks-iraq-militias",
+            "title": "الصين تحذر ترامب من \"صدمات هائلة وفوضى\" إذا قيّد تصدير الرقائق الإلكترونية",
+            "url": "https://arabic.cnn.com/world/article/2026/12/26/china-warns-of-massive-shocks-and-chaos-if-trump-signs-us-chips-bill",
             "source": "CNN Arabic",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGzdvfMMFxmo-Dfck0N_wq2T0UVgHEdtSh2yHxZwZjtinJ_SUYxKLY8VVUIRU",
-            "og_title": "السعودية تعقّب على هجمات استهدفت الكويت من الأراضي العراقية | CNN Arabic | CNN",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe4c7Phs2h2rbEggRR5z7vYZPAL4hlb8GXiHsUZNqos3VHmiNnmGBsUIwngSA",
+            "og_title": "الصين تحذر ترامب من \"صدمات وفوضى\" إذا قيّد تصدير الرقائق الإلكترونية | CNN Arabic | CNN",
             "og_desc": "",
-            "og_image": "https://media.cnn.com/api/v1/images/stellar/prod/353673.jpg?c=16x9&q=w_800,c_fill",
+            "og_image": "https://media.cnn.com/api/v1/images/stellar/prod/353663.jpg?c=16x9&q=w_800,c_fill",
             "ok": true
           },
           {
-            "title": "الكويت: هجمات المسيرات على أراضينا الخميس انطلقت من العراق",
-            "url": "https://amp.skynewsarabia.com/article/1913707",
-            "source": "سكاي نيوز عربية",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-ctjkjMCDC1EIoNUXkVV2YK4sNmfCXnEAjsakLNaE5Um6MQ6FKOU3v6WlDo8",
-            "og_title": "الكويت: هجمات المسيرات على أراضينا الخميس انطلقت من العراق",
-            "og_desc": "أدانت وزارة الخارجية الكويتية، الجمعة، هجمات قالت إن فصائل وميليشيات وجماعات مسلحة شنتها من الأراضي العراقية باستخدام طائرات مسيّرة، مساء الخميس، مستهدفة دولة الكويت.",
-            "og_image": "https://www.skynewsarabia.com/images/v4/2026/02/22/1854431/1200/630/1-1854431.jpg",
+            "title": "واشنطن وسلاح الرقائق: قيود تكنولوجية تهدد الهدنة مع بكين",
+            "url": "https://www.dw.com/ar/%D9%82%D9%8A%D9%88%D8%AF-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%AA%D9%87%D8%AF%D8%AF-%D8%A7%D9%84%D9%87%D8%AF%D9%86%D8%A9-%D9%85%D8%B9-%D8%A7%D9%84%D8%B5%D9%8A%D9%86/a-80294633",
+            "source": "DW.com",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjCznOqPniEGiiyRGj4HRGBhgwJYilByJ-OabSWaHYRytcQs1-xV6q-TeriyQ",
+            "og_title": "واشنطن وسلاح الرقائق: قيود تكنولوجية تهدد الهدنة مع بكين",
+            "og_desc": "رغم الهدنة التجارية بين واشنطن وبكين، تلوح بوادر تصعيد جديد، إذ يعتزم الرئيس الأميركي دونالد ترامب توقيع قانون يشدد القيود على تصدير رقائق الذكاء الاصطناعي إلى الصين، ما ينذر بتجدد المواجهة التجارية.",
+            "og_image": "https://static.dw.com/image/80293765_6.jpg",
             "ok": true
           }
         ],
@@ -1129,14 +977,14 @@
         "traffic": "100+",
         "traffic_num": 100,
         "published": "Fri, 25 Dec 2026 20:10:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyOF7wWHe86ipIFO-A1A8eqpfVPUMnDsVnIcwf5_ULjxpRrtaT9AHcfJTgOgg",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfucI3Zg1BliUGPhaxKCW_k3nFzUy0OoB4_on0oPe_KnGzlXDdMffF4H_2IvU",
         "image_source": "CNN",
         "news": [
           {
             "title": "Pope Leo’s Christmas message: ‘Wake-up call’ needed on AI",
             "url": "https://www.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl",
             "source": "CNN",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyOF7wWHe86ipIFO-A1A8eqpfVPUMnDsVnIcwf5_ULjxpRrtaT9AHcfJTgOgg",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfucI3Zg1BliUGPhaxKCW_k3nFzUy0OoB4_on0oPe_KnGzlXDdMffF4H_2IvU",
             "og_title": "Pope Leo’s Christmas message: ‘Wake-up call’ needed on AI | CNN",
             "og_desc": "",
             "og_image": "https://media.cnn.com/api/v1/images/stellar/prod/ap26359400014266.jpg?c=16x9&q=w_800,c_fill",
@@ -1178,9 +1026,141 @@
     "name_en": "Saudi Arabia",
     "lang": "ar",
     "flag": "🇸🇦",
-    "generated_at": "2026-12-26T07:33:52.257722+00:00",
+    "generated_at": "2026-12-26T08:02:58.520012+00:00",
     "day": "2026-12-26",
     "trends": [
+      {
+        "title": "ماذا قالت اصاله عن محمد منير",
+        "traffic": "10000+",
+        "traffic_num": 10000,
+        "published": "Fri, 25 Dec 2026 22:40:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0VAc-9ndrB2o6qQ049J5WOwQu_pDVxs0B70hipMfJF0hFWrdYnnVeXE4fo60",
+        "image_source": "عكاظ",
+        "news": [
+          {
+            "title": "دموع أصالة تربك تسجيل دفاعها عن نفسها في أزمة محمد منير.. وأبناؤها يتولون التصوير",
+            "url": "https://www.okaz.com.sa/culture/art/2282628",
+            "source": "عكاظ",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0VAc-9ndrB2o6qQ049J5WOwQu_pDVxs0B70hipMfJF0hFWrdYnnVeXE4fo60",
+            "og_title": "دموع أصالة تربك تسجيل دفاعها عن نفسها في أزمة محمد منير.. وأبناؤها يتولون التصوير",
+            "og_desc": "بعد أيام من الصمت، خرجت الفنانة السورية أصالة لتواجه عاصفة الانتقادات التي طالتها في مصر، عقب إعادة تداول مقطع فيديو يعود إلى أكثر من 13 عاماً، اعتبره متابعون إساءة إلى الفنان المصري الراحل محمد منير، وسط مطالبات بمنعها من الغناء في مصر.",
+            "og_image": "https://www.okaz.com.sa/okaz/uploads/images/2026/12/25/2815176.webp",
+            "ok": true
+          },
+          {
+            "title": "مدونة اليوم - هند الإرياني: لسانك حصانك",
+            "url": "https://www.mc-doualiya.com/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D9%85%D8%AF%D9%88%D9%86%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85/20261225-%D9%87%D9%86%D8%AF-%D8%A7%D9%84%D8%A5%D8%B1%D9%8A%D8%A7%D9%86%D9%8A-%D9%84%D8%B3%D8%A7%D9%86%D9%83-%D8%AD%D8%B5%D8%A7%D9%86%D9%83",
+            "source": "مونت كارلو الدولية",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5UZvGK_znUsZLfiMYh9CbNimRN4CdO-Q4THR6dMKuqJflKetBzku-AU_qeUk",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "حدث بالفن| رمضان يرقص في حفل نجل لاعب الزمالك ورد أصالة على أزمة منير",
+            "url": "https://www.masrawy.com/arts/zoom/details/2026/12/26/3099373/%D8%AD%D8%AF%D8%AB-%D8%A8%D8%A7%D9%84%D9%81%D9%86-%D8%B1%D9%85%D8%B6%D8%A7%D9%86-%D9%8A%D8%B1%D9%82%D8%B5-%D9%81%D9%8A-%D8%AD%D9%81%D9%84-%D9%86%D8%AC%D9%84-%D9%84%D8%A7%D8%B9%D8%A8-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%88%D8%B1%D8%AF-%D8%A3%D8%B5%D8%A7%D9%84%D8%A9-%D8%B9%D9%84%D9%89-%D8%A3%D8%B2%D9%85%D8%A9-%D9%85%D9%86%D9%8A%D8%B1",
+            "source": "Masrawy",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVXk5C7DOFvGBIvU5T9xO_2Thw_-vRZ9YCtNiNicsQw2VE215I4tt_nBgs2GA",
+            "og_title": "أول رد من أصالة على أزمة الإساءة للفنان محمد منير ورقص محمد رمضان | مصراوي",
+            "og_desc": "نشر موقع مصراوي خلال الساعات القليلة الماضية مجموعة من الأخبار حول رقص محمد رمضان في حفل زفاف نجل لاعب الزمالك السابق فاروق جعفر تعرف على التفاصيل | مصراوي",
+            "og_image": "https://media.gemini.media/img/large/2026/12/26/2026_12_26_2_4_53_625.webp",
+            "ok": true
+          }
+        ],
+        "category": "رياضة",
+        "icon": "⚽",
+        "color": "#3ddc97",
+        "reason": "الأخبار تطابق: الزمالك",
+        "publishable": true,
+        "article": {
+          "headline": "أصالة تخرج عن صمتها وتعتذر بعد أزمة مقطع محمد منير القديم",
+          "summary": "ردت الفنانة أصالة على اتهامات التنمر على الراحل محمد منير، مؤكدة أن حديثها قبل 13 عاماً لم يقصد «الكينغ» بأي إهانة.",
+          "body": "غلبت الدموع الفنانة السورية أصالة خلال تسجيلها مقطع فيديو دفاعي عن نفسها، حيث اضطرت لإعادة تصويره مرات عدة أمام أبنائها الذين تولوا المهمة، لتوثيق لحظة مواجهتها للانتقادات الحادة. وتحدثت أصالة عن حجم الألم والمعاناة التي عاشتها وعائلتها خلال الأيام الماضية، في محاولة لإنهاء حالة الجدل الواسعة التي أثارها إعادة تداول مقطع فيديو قديم يعود لأكثر من 13 عاماً، ظهرت فيه ببرنامجها «صولا» مع الفنانة جنات وهي تصف فناناً بـ«الشعر المقمل» و«الملابس المتسخة».\n\nتأتي هذه الأزمة في وقت حساس، حيث واجهت أصالة مطالبات بمنعها من الغناء في مصر، وهو ما جعل القصة تلامس جمهورها ومسيرتها الفنية، خاصة مع ربط المتابعين بين الأوصاف الواردة في المقطع وبين الفنان الراحل محمد منير. بالنسبة لأصالة، كان التوضيح واجباً ليس فقط لرد الاتهامات، بل للتأكيد على مكانة مصر وأهلها في قلبها، مختتمة اعتذارها بعبارة: «أنا بعتذر لكل من تألم معي من هذه القصة، ومصر حبيبتي وأهلها حبايبي».\n\nوبحسب ما أوردته صحيفة «عكاظ»، نفت أصالة بشكل قاطع أن تكون قد قصدت الإساءة لمحمد منير أو التنمر عليه، موضحة أن طبيعة برنامجها آنذاك كانت تعتمد على المزاح والضحك. وأكدت أنها لم تجلس يوماً مع منير أو تتناول الطعام معه، مشيدة في الوقت ذاته بشخصيته وأناقته وأسلوبه في اختيار ملابسه، معتبرة إياه قدوة وفناناً نبيلاً. من جهة أخرى، ذكر موقع «مصراوي» أن المقطع المتداول تضمن قولها: «فنان شعري كنيش ومقمل ويأكل يشرشر على ملابسه»، وهي الأوصاف التي أثارت غضب المتابعين، رغم عدم ذكرها لاسم منير صراحة في اللقاء الأصلي.",
+          "facts": [
+            {
+              "label": "زمن المقطع المتداول",
+              "value": "أكثر من 13 عاماً"
+            },
+            {
+              "label": "البرنامج المعني",
+              "value": "صولا"
+            }
+          ],
+          "tags": [
+            "أصالة",
+            "محمد منير",
+            "فن",
+            "مشاهير"
+          ],
+          "_v": 4,
+          "_by": "gemini",
+          "written_at": "2026-12-26T08:03:02.421881+00:00",
+          "photo": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Mohamed_Mounir%2C_b.jpg/1280px-Mohamed_Mounir%2C_b.jpg",
+            "width": 1280,
+            "height": 1483,
+            "artist": "Euku",
+            "license": "CC BY-SA 3.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+            "file_page": "https://commons.wikimedia.org/wiki/File:Mohamed_Mounir,_b.jpg",
+            "wiki_title": "محمد منير",
+            "wiki_lang": "ar"
+          },
+          "photo_v": 8,
+          "_had_data": false,
+          "_localized": false
+        },
+        "card": "cards/sa-2026-12-26-ماذا-قالت-اصاله-عن-محمد-منير.png"
+      },
+      {
+        "title": "sa vs eng",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "published": "Fri, 25 Dec 2026 23:10:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9mAAUCPW4miUcPfmEaOgGknDu-4gSS4fgVR4PhSh1KiFGDkkGxmhIDTG08Js",
+        "image_source": "Cricinfo",
+        "news": [
+          {
+            "title": "SA vs ENG 2026/27, SA vs ENG 2nd Test Match Preview - Can upbeat England breach South Africa's fortress?",
+            "url": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-2nd-test-1525672/match-preview",
+            "source": "Cricinfo",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9mAAUCPW4miUcPfmEaOgGknDu-4gSS4fgVR4PhSh1KiFGDkkGxmhIDTG08Js",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "Joe Root asks for England to be ‘fluid’ as South Africa eye Centurion fightback",
+            "url": "https://www.theguardian.com/sport/2026/dec/25/joe-root-asks-for-england-to-be-fluid-as-south-africa-eye-centurion-fightback",
+            "source": "The Guardian",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmCuuONxDVpMuixbg7a4nJ3FIF2v3u6LtMOGSMAYCZffwdqRnHVyTtXgQ5ZKE",
+            "og_title": "Joe Root asks for England to be ‘fluid’ as South Africa eye Centurion fightback",
+            "og_desc": "Tourists must adapt after preparations hurt by weather and Tribe surgery while hosts ponder changes for second Test",
+            "og_image": "https://i.guim.co.uk/img/media/c7dc010b8a59532c2f02a07377de65cd00ffb784/0_0_2691_2153/master/2691.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8f0e726cd8e50a40469f399b01505760",
+            "ok": true
+          },
+          {
+            "title": "Proteas go all-pace for Boxing Day Test",
+            "url": "https://www.sacricketmag.com/proteas-go-all-pace-for-boxing-day-test/",
+            "source": "SA Cricket Mag",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSb9qXtIsh4U08ZryKH7cByqB4wGJycYZdGPI-8_6IUpnh9wHWLiiBzOkMW1Tk",
+            "og_title": "Proteas go all-pace for Boxing Day Test",
+            "og_desc": "The Proteas have made three changes to their playing XI for the second Test against England at SuperSport Park in Centurion.",
+            "og_image": "https://www.sacricketmag.com/wp-content/uploads/2026/12/TL_2651704-scaled-e1798271098704.jpg",
+            "ok": true
+          }
+        ],
+        "category": "رياضة",
+        "icon": "⚽",
+        "color": "#3ddc97",
+        "reason": "حجم بحث أقل من 2000",
+        "publishable": false,
+        "card": "cards/sa-2026-12-26-sa-vs-eng.png"
+      },
       {
         "title": "أبطال آسيا",
         "traffic": "500+",
@@ -1210,14 +1190,15 @@
             "ok": true
           },
           {
-            "title": "النصر بين نشوة السوبر وفخ الاستنزاف البدني قبل صدام الهلال",
-            "url": "https://www.sportksa.net/main/archives/509133",
-            "source": "صحيفة سبورت السعودية",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSaImcOOc-TQEzRQec54WthN-5PYAqNAj9jjI8OQYu5wILPwZOx6JV7gBGBPgc",
+            "title": "رونالدو يغيب عن قمة الوصل والنصر",
+            "url": "https://www.alkhaleej.ae/2026-12-25/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D9%8A%D8%BA%D9%8A%D8%A8-%D8%B9%D9%86-%D9%82%D9%85%D8%A9-%D8%A7%D9%84%D9%88%D8%B5%D9%84-%D9%88%D8%A7%D9%84%D9%86%D8%B5%D8%B1",
+            "source": "صحيفة الخليج",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7k3dGGde94Ato28PNhzkr95ES8ZNWPhCjw9p5hPSFFIHdYQVexdkVe8T_78Y",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
-            "ok": false
+            "ok": false,
+            "error": "HTTPError"
           }
         ],
         "category": "شخصية",
@@ -1276,198 +1257,55 @@
         "card": "cards/sa-2026-12-26-طقس.png"
       },
       {
-        "title": "زفاف",
-        "traffic": "500+",
-        "traffic_num": 500,
-        "published": "Fri, 25 Dec 2026 20:20:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQskZSohWoGCo0bUEnR7Mr3ImXi6gtKPbwCnTdwmNvctQkDfI96VvIQ3QUvJa8",
-        "image_source": "العربية",
+        "title": "harry potter tv series",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "published": "Fri, 25 Dec 2026 23:50:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_PufKFX3CilsLACerGoABKTbziUp63CfYFqztmI0KPBxGZpdLztLESnw3mIE",
+        "image_source": "BBC",
         "news": [
           {
-            "title": "من حفل زفاف افتراضي لاختراقات حقيقية.. بوادر لخروج الذكاء الاصطناعي عن السيطرة",
-            "url": "https://www.alarabiya.net/arab-and-world/egypt/2026/12/25/%D9%85%D9%86-%D8%AD%D9%81%D9%84-%D8%B2%D9%81%D8%A7%D9%81-%D8%A7%D9%81%D8%AA%D8%B1%D8%A7%D8%B6%D9%8A-%D9%84%D8%A7%D8%AE%D8%AA%D8%B1%D8%A7%D9%82%D8%A7%D8%AA-%D8%AD%D9%82%D9%8A%D9%82%D9%8A%D8%A9-%D8%A8%D9%88%D8%A7%D8%AF%D8%B1-%D9%84%D8%AE%D8%B1%D9%88%D8%AC-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%B9%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D8%B7%D8%B1%D8%A9",
-            "source": "العربية",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQskZSohWoGCo0bUEnR7Mr3ImXi6gtKPbwCnTdwmNvctQkDfI96VvIQ3QUvJa8",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "ابن رشد في عرس جماعي صيني في واقع أوبن إيه آي الافتراضي",
-            "url": "https://www.bbc.com/arabic/watch/cm9ddp594dp2o",
+            "title": "Harry Potter fans and critics give their verdicts on new TV show",
+            "url": "https://www.bbc.com/news/articles/c6dj1vp210eeo",
             "source": "BBC",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU8cbuH_u7nniZ3gPEPthyYBw8sKDWythk5HOO05iqTqlo4dAzvDbZsCL64t4",
-            "og_title": "ابن رشد في عرس جماعي صيني في واقع أوبن إيه آي الافتراضي - BBC News عربي",
-            "og_desc": "قالت شركة \"أوبن إيه آي\" إنها ستفرض شروطا أكثر صرامة عند استئناف الاستخدام الداخلي لنموذج ذكاء اصطناعي تجريبي إثر إنشائه عالما افتراضيا لحفل زفاف جماعي، وذلك بعد أن ساهمت توجيهات موظف في دفع النموذج للسعي وراء أهدافه الخاصة.",
-            "og_image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/56df/live/34fe5010-008c-11f2-83aa-1be806eb3ef7.jpg",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_PufKFX3CilsLACerGoABKTbziUp63CfYFqztmI0KPBxGZpdLztLESnw3mIE",
+            "og_title": "Harry Potter fans and critics give their verdicts on new TV show",
+            "og_desc": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
+            "og_image": "https://ichef.bbci.co.uk/news/1024/branded_news/cebf/live/81b30830-00f8-11f2-83aa-1be806eb3ef7.jpg",
             "ok": true
           },
           {
-            "title": "بقيود «أكثر صرامة».. «أوبن إيه آي» تستأنف استخدام نموذج تجريبي للذكاء الاصطناعي",
-            "url": "https://ajel.sa/misc/byayqjq69",
-            "source": "صحيفة عاجل",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSVjRhTEv07wXT3Fk2ey5TyDmfVv9jSa9ema8DUg-sbp2LJcT6FX2nZtgHrbg",
-            "og_title": "بقيود «أكثر صرامة».. «أوبن إيه آي» تستأنف استخدام نموذج تجريبي للذكاء الاصطناعي",
-            "og_desc": "أعلنت شركة «أوبن إيه آي» الأمريكية، اليوم الخميس، استئناف الاستخدام الداخلي لنموذج تجريبي للذكاء الاصطناعي، بعد فرض قيود أكثر صرامة، وذلك عقب تحقيق في سلوك غير متوقع لوكلاء النموذج، الذين تجاوزوا…",
-            "og_image": "https://ajel.sa/cdn-cgi/image/width=1200,height=675,fit=cover,gravity=auto,format=jpeg/https://cdn.ajel.sa/articles/2026-12/template-person-1-1798118807778-Onjl-93g.jpg",
-            "ok": true
-          }
-        ],
-        "category": "شخصية",
-        "icon": "👤",
-        "color": "#ffd166",
-        "reason": "شخصية لا يرد اسمها في مصدرين",
-        "publishable": false,
-        "card": "cards/sa-2026-12-26-زفاف.png"
-      },
-      {
-        "title": "sa vs eng",
-        "traffic": "200+",
-        "traffic_num": 200,
-        "published": "Fri, 25 Dec 2026 23:10:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9mAAUCPW4miUcPfmEaOgGknDu-4gSS4fgVR4PhSh1KiFGDkkGxmhIDTG08Js",
-        "image_source": "Cricinfo",
-        "news": [
-          {
-            "title": "SA vs ENG 2026/27, SA vs ENG 2nd Test Match Preview - Can upbeat England breach South Africa's fortress?",
-            "url": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-2nd-test-1525672/match-preview",
-            "source": "Cricinfo",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9mAAUCPW4miUcPfmEaOgGknDu-4gSS4fgVR4PhSh1KiFGDkkGxmhIDTG08Js",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "Joe Root asks for England to be ‘fluid’ as South Africa eye Centurion fightback",
-            "url": "https://www.theguardian.com/sport/2026/dec/25/joe-root-asks-for-england-to-be-fluid-as-south-africa-eye-centurion-fightback",
+            "title": "Harry Potter and the Philosopher’s Stone review – the most magical TV imaginable",
+            "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/harry-potter-and-philosophers-stone-hbo-series-review",
             "source": "The Guardian",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmCuuONxDVpMuixbg7a4nJ3FIF2v3u6LtMOGSMAYCZffwdqRnHVyTtXgQ5ZKE",
-            "og_title": "Joe Root asks for England to be ‘fluid’ as South Africa eye Centurion fightback",
-            "og_desc": "Tourists must adapt after preparations hurt by weather and Tribe surgery while hosts ponder changes for second Test",
-            "og_image": "https://i.guim.co.uk/img/media/c7dc010b8a59532c2f02a07377de65cd00ffb784/0_0_2691_2153/master/2691.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8f0e726cd8e50a40469f399b01505760",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWbJzuAwR0fFTpdoNOXIpXEDTPhhPrTmdnJkRTF2EcWYn0HofPaIxCIZOfbxo",
+            "og_title": "Harry Potter and the Philosopher’s Stone review – the most magical TV imaginable",
+            "og_desc": "​Bigger, better and far more fun than the films, the starry (and goosebump-inducing) new series about The Boy Who Lived casts a spectacular spell indeed",
+            "og_image": "https://i.guim.co.uk/img/media/c4190205dcd39d9b7c25794161d5d39762ade706/386_0_1351_1081/master/1351.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTUucG5n&enable=upscale&s=0ea641073730741f5d84dac1429aa007",
             "ok": true
           },
           {
-            "title": "Decoding South Africa's Test record at SuperSport Park, Centurion",
-            "url": "https://www.newsbytesapp.com/news/sports/sa-s-test-record-at-supersport-park-centurion/story",
-            "source": "NewsBytes",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSm0CGL9hDv2MnIsPTyCVe9mGzQoV9SrLTfL3B7A-JxOj6_w_aaYYCmtKSH5hc",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          }
-        ],
-        "category": "رياضة",
-        "icon": "⚽",
-        "color": "#3ddc97",
-        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
-        "publishable": false,
-        "card": "cards/sa-2026-12-26-sa-vs-eng.png"
-      },
-      {
-        "title": "ماذا قالت اصاله عن محمد منير",
-        "traffic": "200+",
-        "traffic_num": 200,
-        "published": "Fri, 25 Dec 2026 22:40:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTt6UcwWsTHvJmfOOqQGS9eWgQ533CVgjyS5UsxHAmPLIVT4tb_4V3CTbjsfwg",
-        "image_source": "العربية",
-        "news": [
-          {
-            "title": "\"بالصوت والصورة\".. أصالة تعتذر للجمهور وتوضح حقيقة فيديو محمد منير",
-            "url": "https://www.alarabiya.net/arab-and-world/egypt/2026/12/26/%D8%A7%D8%B5%D8%A7%D9%84%D8%A9-%D8%AA%D8%B9%D8%AA%D8%B0%D8%B1-%D9%84%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1-%D9%88%D8%AA%D9%88%D8%B6%D8%AD-%D8%AD%D9%82%D9%8A%D9%82%D8%A9-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D9%85%D8%AD%D9%85%D8%AF-%D9%85%D9%86%D9%8A%D8%B1",
-            "source": "العربية",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTt6UcwWsTHvJmfOOqQGS9eWgQ533CVgjyS5UsxHAmPLIVT4tb_4V3CTbjsfwg",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "مدونة اليوم - هند الإرياني: لسانك حصانك",
-            "url": "https://www.mc-doualiya.com/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D9%85%D8%AF%D9%88%D9%86%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85/20261225-%D9%87%D9%86%D8%AF-%D8%A7%D9%84%D8%A5%D8%B1%D9%8A%D8%A7%D9%86%D9%8A-%D9%84%D8%B3%D8%A7%D9%86%D9%83-%D8%AD%D8%B5%D8%A7%D9%86%D9%83",
-            "source": "مونت كارلو الدولية",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5UZvGK_znUsZLfiMYh9CbNimRN4CdO-Q4THR6dMKuqJflKetBzku-AU_qeUk",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "مصر تقرر وقف بث أغاني أصالة بسبب فيديو قديم مثير للجدل",
-            "url": "https://sabq.org/article/1h2w1ga",
-            "source": "سبق",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjEkQeGRmf0LOttQvlRXUacVSCtIIL9YbA9hG1d8Bl5tbGu4XmIkcbmShJ_xU",
-            "og_title": "مصر تقرر وقف بث أغاني أصالة بسبب فيديو قديم مثير للجدل | سبق",
-            "og_desc": "قررت الهيئة الوطنية للإعلام في مصر منع بث أغاني أصالة إلى أجل غير مسمى، وشكّلت لجنة للتحقق من تصريحات في فيديو قديم، فيما أكدت الفنانة احترامها لمحمد منير.",
-            "og_image": "https://media.sabq.org/news/2026/12/6b157832-f4d0-4d27-83dd-7945129db17a/w1200.webp",
+            "title": "‘Harry Potter’ Review: HBO Series Kills Whatever Magic Was Left in Wizarding Franchise",
+            "url": "https://www.thewrap.com/creative-content/tv-shows/harry-potter-review-hbo/",
+            "source": "TheWrap",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTiQmMq_rU-CdVRrwqvNNq20B-wx8qvzj_D4sXMRTp8isIqN4jSW8YcZ7DyNB8",
+            "og_title": "'Harry Potter' Review: HBO Series Kills Whatever Magic Was Left in Wizarding Franchise",
+            "og_desc": "HBO's \"Harry Potter and the Philopher's Stone' is an obviously expensive and empty void of a TV adaptation of the magical book series",
+            "og_image": "https://www.thewrap.com/wp-content/uploads/2026/03/harry-potter-hbo-dominic-mclaughlin.jpg",
             "ok": true
           }
         ],
-        "category": "دول وأماكن",
-        "icon": "🗺️",
-        "color": "#79c0ff",
-        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+        "category": "فن ومشاهير",
+        "icon": "🎬",
+        "color": "#c77dff",
+        "reason": "حجم بحث أقل من 2000",
         "publishable": false,
-        "card": "cards/sa-2026-12-26-ماذا-قالت-اصاله-عن-محمد-منير.png"
-      },
-      {
-        "title": "warriors vs nuggets",
-        "traffic": "200+",
-        "traffic_num": 200,
-        "published": "Fri, 25 Dec 2026 21:10:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcceS2aTI3pYqZpq7qEjlpwKtVEeGy3wE7gYSXSNhGWyiw5cUx_YtpJduOW0c",
-        "image_source": "ESPN",
-        "news": [
-          {
-            "title": "Nuggets 116-108 Warriors (Dec 25, 2026) Game Recap",
-            "url": "https://www.espn.com/nba/recap?gameId=401909101",
-            "source": "ESPN",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcceS2aTI3pYqZpq7qEjlpwKtVEeGy3wE7gYSXSNhGWyiw5cUx_YtpJduOW0c",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false
-          },
-          {
-            "title": "Golden State Warriors vs. Denver Nuggets - 2nd Half Highlights",
-            "url": "https://www.nba.com/watch/video/golden-state-warriors-vs-denver-nuggets-2nd-half-highlights-3?plsrc=nba&collection=steph-curry",
-            "source": "NBA.com",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyvI_jYCLGJWjF50MljYSA2iVED3mMVgMmaA8jXBCPzpgq1RuBcFUPBNEUduM",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "https://cdn.nba.com/logos/nba/fallback/NBA.Com-National-Basketball-Association.png",
-            "ok": false
-          },
-          {
-            "title": "Nuggets vs. Warriors on Dec. 25: Jokic's 23.3 PPG Meets Curry's 4.8 Threes at Chase Center",
-            "url": "https://m.dongqiudi.com/en/news/521826",
-            "source": "懂球帝",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQtZObN3q-AAbnulk65gR5bmLd117VhFKkaNhF47v4Ub4_2crwKxnCIWNkZXE",
-            "og_title": "Nuggets vs. Warriors on Dec. 25: Jokic's 23.3 PPG Meets Curry's 4.8 Threes at Chase Center",
-            "og_desc": "Denver Nuggets (16-12) visit Golden State Warriors (15-15) at Chase Center on Friday, Dec. 25 at 10:30 p.m. ET on ABC and ESPN, with Nikola Jokic and Stephen Curry in focus.",
-            "og_image": "https://m.dongqiudi.com/_zb/img/vcg/VCG31N2310759603.jpg",
-            "ok": true
-          }
-        ],
-        "category": "رياضة",
-        "icon": "⚽",
-        "color": "#3ddc97",
-        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
-        "publishable": false,
-        "card": "cards/sa-2026-12-26-warriors-vs-nuggets.png"
+        "card": "cards/sa-2026-12-26-harry-potter-tv-series.png"
       },
       {
         "title": "ميريح ديميرال",
-        "traffic": "100+",
-        "traffic_num": 100,
+        "traffic": "200+",
+        "traffic_num": 200,
         "published": "Fri, 25 Dec 2026 22:50:00 -0800",
         "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl_lgRd1Ni-nkFUmxeT8DFAjhbVgNMvxS6NiZAu7TeirRkFg5U4RyOt3LPr2U",
         "image_source": "Goal.com",
@@ -1512,23 +1350,60 @@
         "card": "cards/sa-2026-12-26-ميريح-ديميرال.png"
       },
       {
+        "title": "warriors vs nuggets",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "published": "Fri, 25 Dec 2026 21:10:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcceS2aTI3pYqZpq7qEjlpwKtVEeGy3wE7gYSXSNhGWyiw5cUx_YtpJduOW0c",
+        "image_source": "ESPN",
+        "news": [
+          {
+            "title": "Nuggets 116-108 Warriors (Dec 25, 2026) Game Recap",
+            "url": "https://www.espn.com/nba/recap?gameId=401909101",
+            "source": "ESPN",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcceS2aTI3pYqZpq7qEjlpwKtVEeGy3wE7gYSXSNhGWyiw5cUx_YtpJduOW0c",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false
+          },
+          {
+            "title": "Golden State Warriors vs. Denver Nuggets - 2nd Half Highlights",
+            "url": "https://www.nba.com/watch/video/golden-state-warriors-vs-denver-nuggets-2nd-half-highlights-3?plsrc=nba&collection=steph-curry",
+            "source": "NBA.com",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyvI_jYCLGJWjF50MljYSA2iVED3mMVgMmaA8jXBCPzpgq1RuBcFUPBNEUduM",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "https://cdn.nba.com/logos/nba/fallback/NBA.Com-National-Basketball-Association.png",
+            "ok": false
+          },
+          {
+            "title": "Nuggets vs. Warriors on Dec. 25: Jokic's 23.3 PPG Meets Curry's 4.8 Threes at Chase Center",
+            "url": "https://m.dongqiudi.com/en/news/521826",
+            "source": "懂球帝",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQtZObN3q-AAbnulk65gR5bmLd117VhFKkaNhF47v4Ub4_2crwKxnCIWNkZXE",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          }
+        ],
+        "category": "رياضة",
+        "icon": "⚽",
+        "color": "#3ddc97",
+        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+        "publishable": false,
+        "card": "cards/sa-2026-12-26-warriors-vs-nuggets.png"
+      },
+      {
         "title": "സ്വര്ണം",
         "traffic": "100+",
         "traffic_num": 100,
         "published": "Fri, 25 Dec 2026 21:30:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLcPQJ-mQfrbgEW5sQxUy5SiK4mwcnkcCp8yrUYNDQuqEI78ki2EtGstQF6RY",
-        "image_source": "Manorama Online",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTppKloRlEb4M3u1IlExuxUkb_Mv6-0R4GS2Pm_h2R3TVINHkfE9JqEq49PbH0",
+        "image_source": "The Economic Times Malayalam",
         "news": [
-          {
-            "title": "സ്വർണവില കത്തിക്കയറുമെന്ന് കൂട്ട ‘പ്രഖ്യാപനം’; റെക്കോർഡ് തകർക്കും, ‘ഉത്തരവാദി’ ചൈന",
-            "url": "https://www.manoramaonline.com/business/commodity/2026/12/26/gold-price-2027-forecast-kerala-record-aks.html",
-            "source": "Manorama Online",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLcPQJ-mQfrbgEW5sQxUy5SiK4mwcnkcCp8yrUYNDQuqEI78ki2EtGstQF6RY",
-            "og_title": "സ്വർണവില കത്തിക്കയറുമെന്ന് കൂട്ട ‘പ്രഖ്യാപനം’; റെക്കോർഡ് തകർക്കും, ‘ഉത്തരവാദി’ ചൈന",
-            "og_desc": "സ്വർണവില കുതിച്ചുയരും; കേരളത്തിൽ‌ റെക്കോർഡ് തകർത്ത് 1.35 ലക്ഷത്തിലേക്ക്",
-            "og_image": "https://img-mm.manoramaonline.com/content/dam/mm/mo/business/commodity/images/2026/8/13/gold-bangles-i-main.jpg",
-            "ok": true
-          },
           {
             "title": "സ്വർണ്ണം തൂക്കി സാന്താ റാലി; കേരളത്തിൽ വില ഉയർന്നു, ഇന്നത്തെ പവൻ, ഗ്രാം, വെള്ളി നിരക്കുകൾ അറിയാം",
             "url": "https://malayalam.economictimes.com/markets/gold-silver-rates/kerala-gold-silver-price-today-24-december-2026-santa-rally/articleshow/137002578.cms",
@@ -1547,6 +1422,16 @@
             "og_title": "'വരുന്നത് വിവാഹ സീസൺ, സ്വർണം വാങ്ങാൻ ഈസ്റ്റർ കഴിയുന്നത് വരെ കാത്തിരിക്കാം, വിലയിൽ ട്വിസ്റ്റുണ്ടാകും'",
             "og_desc": "With the wedding season approaching, should you wait until after Easter to buy gold? There could be a twist in gold prices.|വരുന്നത് വിവാഹ സീസൺ, സ്വർണം വാങ്ങാൻ ഈസ്റ്റർ കഴിയുന്നത് വരെ കാത്തിരിക്കാം, വിലയിൽ ട്വിസ്റ്റുണ്ടാകും",
             "og_image": "https://imagesvs.oneindia.com/ml/img/2026/12/1-78241798223115.jpg",
+            "ok": true
+          },
+          {
+            "title": "ക്രിസ്മസ് ദിനത്തില്‍ അല്‍പം പൊന്ന് വാങ്ങിയാലോ? ഡിസംബര്‍ 25-ലെ സ്വര്‍ണവില | Gold Rate Today Christmas Day December 25, 2026 How Much Will One Pavan of Jewellery Cost",
+            "url": "https://www.malayalamtv9.com/business/gold-rate-today-christmas-day-december-25-2026-how-much-will-one-pavan-of-jewellery-cost-2259715.html",
+            "source": "Malayalam TV9",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-djYoHDb7wrmDXzrRtM2kGC6_LFGTKezrGbbTxP8IHFItMd7l09UIaMkuJVU",
+            "og_title": "ക്രിസ്മസ് ദിനത്തില്‍ അല്‍പം പൊന്ന് വാങ്ങിയാലോ? ഡിസംബര്‍ 25-ലെ സ്വര്‍ണവില | Gold Rate Today Christmas Day December 25, 2026 How Much Will One Pavan of Jewellery Cost",
+            "og_desc": "One Pavan Gold Rate on December 25: രാജ്യാന്തര വിപണിയിലെ സ്വര്‍ണവില, ഡോളറിന്റെ മൂല്യം, യുഎസ് ഫെഡറല്‍ റിസര്‍വിന്റെ പലിശനിരക്ക് സംബന്ധിച്ച തീരുമാനങ്ങള്‍, പണപ്പെരുപ്പം, ഭൗമരാഷ്ട്രീയ സംഘര്‍ഷങ്ങള്‍ എന്നിവയാണ് സ്വര്‍ണവിലയെ ബാധിക്കുന്ന പ്രധാന ഘടകങ്ങള്‍. ഇതിന് പുറമെ രൂപയുടെ വിനിമയമൂല്യത്തിലുണ്ടാകുന്ന മാറ്റങ്ങളും ഇന്ത്യയിലെ സ്വര്‍ണവിലയെ സ്വാധീനിക്കുന്നു.",
+            "og_image": "https://images.malayalamtv9.com/uploads/2026/12/Gold-Rate-Today-December-25.jpg",
             "ok": true
           }
         ],
@@ -1592,10 +1477,11 @@
             "url": "https://newsnow24.com/national/j2fVyLPdE3",
             "source": "NewsNow24",
             "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-w5LLjW0YQzrQ08NKmEzu3EClDZyyAzzNMJFejMrfs3tUJbwu021cknSipps",
-            "og_title": "ইঞ্জিনে ত্রুটি, দেড় ঘণ্টা ধরে ঢাকার আকাশে চক্কর দিচ্ছে বিমানের ফ্লাইট - NewsNow24",
-            "og_desc": "ইঞ্জিনে ত্রুটি দেখা দেওয়ায় চট্টগ্রাম থেকে শারজাহগামী বিমান বাংলাদেশ এয়ারলাইন্সের একটি ফ্লাইট ঢাকায় জরুরি অবতরণের ঘোষণা করেছে।",
-            "og_image": "https://backend.newsnow24.com/storage/photos/shares/news/2026/12/25/file_1798220225_rmr4ggyo.webp",
-            "ok": true
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "URLError"
           }
         ],
         "category": "شخصية",
@@ -1628,10 +1514,10 @@
             "url": "https://www.expresskerala.com/news/al-jazeera-shut-down-explanation-cites-failure-to-comply-with-regulations.html",
             "source": "Express Kerala",
             "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcST_5YwqIOd65OPPyAzdVxfT6wllppYsHKh3T2sL96JO9j8velQbVrMrDa7RxM",
-            "og_title": "അൽജസീറയ്ക്ക് പൂട്ട്; ചട്ടങ്ങൾ പാലിച്ചില്ലെന്ന് വിശദീകരണം | Express Kerala",
-            "og_desc": "നിയമപരവും നിയന്ത്രണപരവുമായ വ്യവസ്ഥകൾ പാലിക്കാത്തതിനാൽ പാകിസ്ഥാനിൽ പ്രവർത്തനം തുടരാനാകില്ലെന്ന് വ്യക്തമാക്കി അൽജസീറയുടെ ഇസ്‌ലാമാബാദ് ബ്യൂറോ സർക്കാർ അടച്ചുപൂട്ടി. ബലൂചിസ്ഥാനിലെ ഭീകരാക്രമണവുമായി ബന്ധപ്പെട്ട വാർത്താ റിപ്പോർട്ടിങ്ങിനെച്ചൊല്ലിയുള്ള വിവാദങ്ങൾക്ക് പിന്നാലെയാണ് നടപടി. തീരുമാനത്തെ ശക്തമായി അപലപിച്ച അൽജസീറ, ഇത് മാധ്യമസ്വാതന്ത്ര്യത്തെയും സ്വതന്ത്ര മാധ്യമപ്രവർത്തനത്തെയും ദുർബലപ്പെടുത്തുന്നതാണെന്നും ഉടൻ പിൻവലിക്കണമെന്നും ആവശ്യപ്പെട്ടു. ഡിസംബർ അഞ്ചിന് തെക്കുപടിഞ്ഞാറൻ ബലൂചിസ്ഥാനിലെ റെക്കോ ഡിക് സ്വർണ-ചെമ്പ് ഖനന പദ്ധതിയുടെ ക്യാമ്പിന് നേരെയുണ്ടായ ആക്രമണത്തിന് പിന്നാലെ രാജ്യത്ത് അൽജസീറയുടെ ഇംഗ്ലീഷ് സംപ്രേഷണത്തിനും വെബ്സൈറ്റിനും തടസം നേരിട്ടിരുന്നു. ആക്രമണത്തിൽ എട്ട് […]",
-            "og_image": "https://www.expresskerala.com/news/wp-content/uploads/2026/12/Untitled-1-100.webp",
-            "ok": true
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false
           },
           {
             "title": "അൽജസീറയ്ക്കെതിരെ പ്രതികാര നടപടിയുമായി പാകിസ്ഥാൻ; ഇസ്ലാമാബാദിലെ ഓഫീസ് അടച്ചുപൂട്ടി",

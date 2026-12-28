@@ -5,45 +5,435 @@
     "name_en": "Worldwide",
     "lang": "en",
     "flag": "🌐",
-    "generated_at": "2026-12-28T12:31:43.943725+00:00",
+    "generated_at": "2026-12-28T13:01:50.657823+00:00",
     "day": "2026-12-28",
     "trends": [
       {
-        "title": "cbs news",
+        "title": "snow",
+        "traffic": "10000+",
+        "traffic_num": 10000,
+        "published": "Mon, 28 Dec 2026 04:10:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRsQN6gT2YHyuCRJfjEMS-Rf4k3_Nwsz87mZx3__wadUxq7-19KtL5aUBnEdR8",
+        "image_source": "CNN",
+        "news": [
+          {
+            "title": "Rapidly strengthening nor’easter slams East Coast with strong wind, heavy rain and snow",
+            "url": "https://www.cnn.com/2026/12/27/weather/live-news/northeast-mid-atlantic-noreaster-after-christmas",
+            "source": "CNN",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRsQN6gT2YHyuCRJfjEMS-Rf4k3_Nwsz87mZx3__wadUxq7-19KtL5aUBnEdR8",
+            "og_title": "Rapidly strengthening nor’easter slams East Coast with strong wind, heavy rain and snow | CNN",
+            "og_desc": "",
+            "og_image": "https://media.cnn.com/api/v1/images/stellar/prod/01-card-noreaster-122826.png?c=16x9&q=w_800,c_fill",
+            "ok": true
+          },
+          {
+            "title": "Storm Set to Batter US Northeast, Canceling Hundreds of Flights",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-28/storm-set-to-batter-us-northeast-canceling-hundreds-of-flights",
+            "source": "Bloomberg.com",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSep5EY6QCp17kbENg9ObkVjnxtTnFf3TykQQ64HflN2m2GFrULtMvj2f9NuA",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "State of emergency declared as nor'easter threatens 60M+ with rain, snow as bomb cyclone potential looms",
+            "url": "https://www.foxweather.com/weather-news/super-el-nino-noreaster-rain-snow-bomb-cyclone-2026",
+            "source": "FOX Weather",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1IPMTD77iIjJKBgU9Xvl3kedCROo1211J6rFJ16sJYEWOvJT7IFFVe2GEjcQ",
+            "og_title": "Powerful nor'easter threatens 80M+ with rain, snow as bomb cyclone potential looms, power outages skyrocket",
+            "og_desc": "A powerful Super El Niño-fueled nor'easter is slamming the East Coast, threatening travel disruptions as a fresh round of heavy rain returns to the Mid-Atlantic and Northeast coasts, while snow falls across the interior Northeast and northern New England.",
+            "og_image": "https://images.foxweather.com/static.foxweather.com/www.foxweather.com/content/uploads/2026/12/1024/512/gettyimages-2306486022.jpg?ve=1&tl=1",
+            "ok": true
+          }
+        ],
+        "geos": [
+          "CA"
+        ],
+        "category": "طقس",
+        "icon": "🌤️",
+        "color": "#7fd8ff",
+        "reason": "العنوان يطابق: snow",
+        "publishable": true,
+        "card": "cards/world-2026-12-28-snow.png"
+      },
+      {
+        "title": "afl player missing",
+        "traffic": "10000+",
+        "traffic_num": 10000,
+        "published": "Mon, 28 Dec 2026 03:40:00 -0800",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSu3kGVyru1VHksr7OlZRbU-7-x56RUDkt7z28cnnyHc-fX4-_JdlKnatYgLnA",
+        "image_source": "NSW Police",
+        "news": [
+          {
+            "title": "Latest News",
+            "url": "https://www.police.nsw.gov.au/news/news?sq_content_src=%2BdXJsPWh0dHBzJTNBJTJGJTJGZWJpenByZC5wb2xpY2UubnN3Lmdvdi5hdSUyRm1lZGlhJTJGMTMwNDg3Lmh0bWwmYWxsPTE%3D",
+            "source": "NSW Police",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSu3kGVyru1VHksr7OlZRbU-7-x56RUDkt7z28cnnyHc-fX4-_JdlKnatYgLnA",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "Well-known AFL player believed to be missing after boating incident",
+            "url": "https://www.heraldsun.com.au/news/victoria/desperate-search-on-the-murray-river-for-missing-man-believed-to-be-wellknown-afl-player/news-story/803c9ef2145c23e42901e8233f8e5ec5",
+            "source": "Herald Sun",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKnGBkv4O0LELlnoL1xWyaQORMLdDn43hvcTIDC1u3KndEFkL4GJfin9xZwTs",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "AFL star believed to be missing, feared dead after horror accident",
+            "url": "https://www.sportingnews.com/au/afl/news/afl-star-believed-be-missing-feared-dead-after-horror-accident/af282b40d7b2fe83944c768b",
+            "source": "Sporting News AU",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHmpGzdHff6SszDtPWLIyfgZb706eVIFBOrL7vUThQel9kXLpyz5HCS8d0pVM",
+            "og_title": "AFL star believed to be missing, feared dead after horror accident | Sporting News",
+            "og_desc": "A search will resume on Tuesday morning for a man believed to be a well-known AFL player, after a boat carrying four men capsized on the Murray River on Monday night.",
+            "og_image": "https://library.sportingnews.com/styles/crop_style_16_9_1280_webp/s3/2026-12/Murray%20River.jpg.webp?itok=IUtL3u3W",
+            "ok": true
+          }
+        ],
+        "geos": [
+          "AU"
+        ],
+        "category": "حوادث وقضايا",
+        "icon": "⛔",
+        "color": "#ff6b6b",
+        "reason": "ورد لفظ حسّاس: dead",
+        "publishable": false,
+        "card": "cards/world-2026-12-28-afl-player-missing.png"
+      },
+      {
+        "title": "cuba",
+        "traffic": "10000+",
+        "traffic_num": 10000,
+        "published": "Sun, 27 Dec 2026 23:30:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxwzy0Eol4GK0L9dcxvWQWnaVHQrJYGv2XCBr8Wd-354qAQiCZIb8t1sIzfH8",
+        "image_source": "BBC",
+        "news": [
+          {
+            "title": "US attacks Cuba, Trump says, 'destroying' military facility in Havana - live updates",
+            "url": "https://www.bbc.com/news/live/c3y0xv8jlpgwt",
+            "source": "BBC",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxwzy0Eol4GK0L9dcxvWQWnaVHQrJYGv2XCBr8Wd-354qAQiCZIb8t1sIzfH8",
+            "og_title": "US attacks Cuba, Trump says, 'destroying' military facility in Havana - live updates",
+            "og_desc": "Trump accuses Cuba of building and testing \"attack drones\" at the base - but the country's UN representative says \"Cuba poses absolutely no threat to the US or to any other country\".",
+            "og_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/23ca/live/6247a450-029d-11f2-918b-25258123ae45.jpg",
+            "ok": true
+          },
+          {
+            "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+            "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+            "source": "CNBC",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBVdo5B8W_B9DHrmkRyHel_Gz51kWSuf6fgwJovr6waAOl38c8jEy8M0mtDmU",
+            "og_title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+            "og_desc": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
+            "og_image": "https://image.cnbcfm.com/api/v1/image/108577590-1798449657314-gettyimages-2310972202-AFP_E3H88KE.jpeg?v=1798462286&w=1920&h=1080",
+            "ok": true
+          },
+          {
+            "title": "Latest Updates: U.S. Attacks Cuba, Says It Targeted Drone and Missile Programs",
+            "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news",
+            "source": "WSJ",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRac1lQ6NKb1nr07hhqIhb-NfDrBYxzUYjFIjfP1mTjVoAVmuzH8BlNar6AVHI",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          }
+        ],
+        "geos": [
+          "PH"
+        ],
+        "category": "عام",
+        "icon": "🌐",
+        "color": "#9aa4b2",
+        "reason": "بلا تصنيف واضح",
+        "publishable": true,
+        "card": "cards/world-2026-12-28-cuba.png"
+      },
+      {
+        "title": "49ers loss impacts detroit lions",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "published": "Mon, 28 Dec 2026 04:30:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2hUSzKPLFzbbw0Xaajj1tJs_cTnTQjMxtrk1EtaX_11Ozd2V1qyRX9Fl1NgE",
+        "image_source": "Yahoo Sports",
+        "news": [
+          {
+            "title": "What 49ers loss to Chiefs means for chances at getting NFC No. 1 seed",
+            "url": "https://sports.yahoo.com/nfl/articles/49ers-loss-chiefs-means-chances-120432733.html",
+            "source": "Yahoo Sports",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2hUSzKPLFzbbw0Xaajj1tJs_cTnTQjMxtrk1EtaX_11Ozd2V1qyRX9Fl1NgE",
+            "og_title": "What 49ers loss to Chiefs means for chances at getting NFC No. 1 seed",
+            "og_desc": "The San Francisco 49ers still have a clear path to the No. 1 seed in the NFC despite their loss to the Kansas City Chiefs. Here's how.",
+            "og_image": "https://s.yimg.com/lo/mysterio/api/2640a1d2c7865b7b5133f546a404d26b90b48672f284423aa9b049e41f0a449c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsan_francisco_49ers_wire_usa_today_sports_articles_952%2F8c61151730df020ec61173b46bd2e978.jpg",
+            "ok": true
+          },
+          {
+            "title": "What’s the NFC playoff picture look like behind the 49ers after Sunday?",
+            "url": "https://www.ninersnation.com/san-francisco-49ers-nfl-playoffs/167835/nfc-playoff-picture-49ers-1-seed-week-16-standings",
+            "source": "Niners Nation",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNWh7YH7KKSlVKHbkCLvzZr0vERuiXjs7ifmeTPIT5ltX3UULm2srsaZYBGuY",
+            "og_title": "What’s the NFC playoff picture look like behind the 49ers after Sunday?",
+            "og_desc": "We know the 49ers are in first place, but by how many games? How did Sunday impact the NFC playoff standings?",
+            "og_image": "https://platform.ninersnation.com/wp-content/uploads/sites/115/2026/12/gettyimages-2311927382.jpg?quality=90&strip=all&crop=0%2C10.728766115548%2C100%2C78.542467768905&w=1200",
+            "ok": true
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "رياضة",
+        "icon": "⚽",
+        "color": "#3ddc97",
+        "reason": "حجم بحث أقل من 10000",
+        "publishable": false,
+        "card": "cards/world-2026-12-28-49ers-loss-impacts-detroit-lions.png"
+      },
+      {
+        "title": "is amon ra st brown playing today",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "published": "Mon, 28 Dec 2026 04:30:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuMbC4EjjYe6yJ5oQc-_x-OXWEjT_0WpQGifd24ROOITBiifhOtcx4Iz1BwD8",
+        "image_source": "Detroit Lions",
+        "news": [
+          {
+            "title": "NOTEBOOK: St. Brown questionable for Lions-Giants",
+            "url": "https://www.detroitlions.com/news/notebook-st-brown-questionable-lions-giants-moore-cochran",
+            "source": "Detroit Lions",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuMbC4EjjYe6yJ5oQc-_x-OXWEjT_0WpQGifd24ROOITBiifhOtcx4Iz1BwD8",
+            "og_title": "NOTEBOOK: St. Brown questionable for Lions-Giants",
+            "og_desc": "Tim Twentyman covers all the Detroit Lions news of the day including wide receiver Amon-Ra St. Brown's game status for MNF, preparing for the New York Giants and more.",
+            "og_image": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/lions/xh9mewsy0ms1u21iw34d",
+            "ok": true
+          },
+          {
+            "title": "Adam Schefter Gives Amon-Ra St. Brown Injury Update",
+            "url": "https://sports.yahoo.com/nfl/articles/adam-schefter-gives-amon-ra-162901628.html",
+            "source": "Yahoo Sports",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9k2nytHIAc3ujrrkFdRffjC6HLJjbKpNsidg2YEVnL0ph4dmd482Y1jDaiEA",
+            "og_title": "Adam Schefter Gives Amon-Ra St. Brown Injury Update",
+            "og_desc": "Amon-Ra St. Brown believes he can play against the Giants, but Adam Schefter revealed that the Detroit Lions still have a decision to make.",
+            "og_image": "https://s.yimg.com/lo/mysterio/api/10f9d60373d6b5ef965198f379e5c02c21d69d9215e363b068c268edf2236f7f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdetroit_sports_nation_articles_492%2Fc9778c8503db006cdb17cf50af005f0b.jpg",
+            "ok": true
+          },
+          {
+            "title": "Is Amon-Ra St. Brown playing? 3 fantasy pickups for playoff lineup pivots if Lions WR is inactive MNF",
+            "url": "https://lindyssports.com/fantasy/fantasy-football-amon-ra-st-brown-injury-waiver-wire-week-16-2026",
+            "source": "Lyndy's Sports Annuals",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfYU2YxxZ4Qql2gE6560KqZv_ZnXi8RTo8dJ94mo_XmGO5Gh89rm67WcfPPNw",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "تقنية",
+        "icon": "💻",
+        "color": "#5aa9ff",
+        "reason": "حجم بحث أقل من 10000",
+        "publishable": false,
+        "card": "cards/world-2026-12-28-is-amon-ra-st-brown-playing-today.png"
+      },
+      {
+        "title": "military bowl",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "published": "Mon, 28 Dec 2026 04:20:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFRg3KGQCewHbUc_3TEMl9TxhCPjAYgAztyHKcphjQDBrmBZNTQwdzstdp15k",
+        "image_source": "247Sports",
+        "news": [
+          {
+            "title": "Military Bowl Odds Flip: Army Moves to 2.5-Point Favorite Over Virginia Tech on Sunday Morning",
+            "url": "https://247sports.com/college/virginia-tech/article/army-virginia-tech-military-odds-flip-2026-294886846/",
+            "source": "247Sports",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFRg3KGQCewHbUc_3TEMl9TxhCPjAYgAztyHKcphjQDBrmBZNTQwdzstdp15k",
+            "og_title": "Military Bowl Odds Flip: Army Moves to 2.5-Point Favorite Over Virginia Tech on Sunday Morning",
+            "og_desc": "Army is now favored over Virginia Tech as the Hokies approach kickoff in the 2026 Military Bowl",
+            "og_image": "https://s3media.247sports.com/Uploads/Assets/82/635/14635082.JPG?width=1200&height=628&crop=1.91:1&fit=cover",
+            "ok": true
+          },
+          {
+            "title": "Army vs Virginia Tech Prediction, Pick, Military Bowl Odds for Monday, Dec. 28",
+            "url": "https://sports.yahoo.com/betting/articles/army-vs-virginia-tech-prediction-103033933.html",
+            "source": "Yahoo Sports",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3q80o98ctaK01m8VjKZKHcnjxOBkLV18SOSzWRwPDurOfIlZsG_8KVKACPSA",
+            "og_title": "Army vs Virginia Tech Prediction, Pick, Military Bowl Odds for Monday, Dec. 28",
+            "og_desc": "Read Army Black Knights vs. Virginia Tech Hokies prediction, pick, and odds for the Military Bowl on Monday, December 28.",
+            "og_image": "https://s.yimg.com/lo/mysterio/api/0b9eacafea643df51b8b0496b170fc1e56646c763bb8220e21a74e686ed2a1ae/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Faction_network_147%2F0a835c414c020eeea9831045f6942715.png_up.jpg",
+            "ok": true
+          },
+          {
+            "title": "Military Bowl Parade Canceled in Annapolis, Army and Virginia Tech Still Set to Play Monday",
+            "url": "https://www.eyeonannapolis.net/2026/12/military-bowl-parade-canceled-in-annapolis-army-and-virginia-tech-still-set-to-play-monday/",
+            "source": "Eye On Annapolis",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDTZ6dUnSTr4e-QV6McpAgJr0HJUiek8Yyv9tOODOVCSfQD7MZ6P5GqYMMx1A",
+            "og_title": "Military Bowl Parade Canceled in Annapolis, Army and Virginia Tech Still Set to Play Monday",
+            "og_desc": "The Freedom Mortgage Military Bowl Parade scheduled for Monday morning in downtown Annapolis has been canceled due to the weather forecast. The football game and tailgate festival will go on as sch…",
+            "og_image": "https://www.eyeonannapolis.net/wp-content/uploads/2026/12/Diagonal-red-cancelled-overlay-on-poster.png",
+            "ok": true
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "رياضة",
+        "icon": "⚽",
+        "color": "#3ddc97",
+        "reason": "حجم بحث أقل من 10000",
+        "publishable": false,
+        "card": "cards/world-2026-12-28-military-bowl.png"
+      },
+      {
+        "title": "cbs sunday morning",
         "traffic": "500+",
         "traffic_num": 500,
-        "published": "Mon, 28 Dec 2026 04:00:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-JNCp-6Op7f12QKw7yL3MttmN5T8P_s7qtg2P56g_gWqki3pThSmLWkhiWaQ",
+        "published": "Mon, 28 Dec 2026 04:30:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRo1Qd1biho2EQOoAxWb1SeNMqT05FXdoNZptkb_7o4986ul_UlOYqQEEGgP9E",
         "image_source": "CBS News",
         "news": [
           {
-            "title": "\"Face the Nation with Margaret Brennan\" guests for Dec. 27, 2026",
-            "url": "https://www.cbsnews.com/news/face-the-nation-with-margaret-brennan-guests-dec-27-2026/",
+            "title": "\"Hail and Farewell\": A tribute to those we lost in 2026",
+            "url": "https://www.cbsnews.com/news/hail-and-farewell-a-tribute-to-those-we-lost-in-2026/",
             "source": "CBS News",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-JNCp-6Op7f12QKw7yL3MttmN5T8P_s7qtg2P56g_gWqki3pThSmLWkhiWaQ",
-            "og_title": "\"Face the Nation with Margaret Brennan\" guests for Dec. 27, 2026",
-            "og_desc": "This week's guests include a year-end roundtable of political correspondents and a panel on national security.",
-            "og_image": "https://assets2.cbsnewsstatic.com/hub/i/r/2024/05/19/29e97ef9-63b6-4d30-a396-229cbd890c16/thumbnail/1200x630/a5d518169b0519b53d4770651459e6c6/1716136133271.png",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRo1Qd1biho2EQOoAxWb1SeNMqT05FXdoNZptkb_7o4986ul_UlOYqQEEGgP9E",
+            "og_title": "\"Hail and Farewell\": A tribute to those we lost in 2026",
+            "og_desc": "\"Sunday Morning\" looks back at some of the newsworthy men and women who passed away this year — storytellers, musicians, activists and innovators who inspired us with their creativity and humanity.",
+            "og_image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/27/75853b7c-9656-44d8-94d8-f3e1c7f5d755/thumbnail/1200x630/aa1a30ac8a64ea2445cb8a46b30a49d0/pale-rider-getty-143426852-1280.jpg",
             "ok": true
           },
           {
-            "title": "Analysis: US under pressure — a 2026 national security review and 2027 outlook",
-            "url": "https://wtop.com/jj-green-national-security/2026/12/analysis-us-under-pressure-a-2026-national-security-review-and-2027-outlook/",
-            "source": "WTOP News",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8iXXrp-0QlimsgDoMkjNIp0vYe34MIWwTF6PB6jmZROFpoaYrSZ0BKw6DUp4",
-            "og_title": "Analysis: US under pressure — a 2026 national security review and 2027 outlook – WTOP News",
-            "og_desc": "The danger heading into 2027 is that these adversaries do not need to coordinate their actions to strain American resources simultaneously.",
-            "og_image": "https://wtop.com/wp-content/uploads/2026/12/APTOPIX_Nvidia_Congress_9_183-scaled.jpg",
-            "ok": true
-          },
-          {
-            "title": "CBS News correspondents share the biggest stories of 2026 and what's ahead for 2027",
-            "url": "https://www.yahoo.com/news/videos/cbs-news-correspondents-share-biggest-182401751.html",
+            "title": "26 in 2026: Progressives We Lost This Year",
+            "url": "https://www.yahoo.com/news/us/articles/26-2026-progressives-lost-100000862.html",
             "source": "Yahoo",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGC5mmAZc7xqQMTfI68MbB9ikTegb1m-R2Y7kpmfu3-RqNlc09HO9ifCx_BJI",
-            "og_title": "CBS News correspondents share the biggest stories of 2026 and what's ahead for 2027",
-            "og_desc": "Nancy Cordes, Weijia Jiang, Caitlin Huey-Burns, Nikole Killion and Jan Crawford join \"Face the Nation with Margaret Brennan\" to discuss the biggest stories of 2026 and what's ahead in 2027. Editor's n...",
-            "og_image": "https://s.yimg.com/lo/mysterio/api/a1f2b65b3d4cb519ae0018ea28142ab230e37604403a75bcc9d980a8ccb07c05/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvideo.cbsnewsvideos.com%2F5c0663f4d7802d5feb1efeee301670ed.jpg",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSK8ZinZcNVyk2nYB1iqQhuKFmeEmtHSnF0ZNi0t8wYwDY7j6YV8XJ9kaMlezQ",
+            "og_title": "26 in 2026: Progressives We Lost This Year",
+            "og_desc": "The progressive world lost both iconic legends and less heralded figures, all of whom played key roles in building movements for social justice. It is important to remember them for their dedication t...",
+            "og_image": "https://s.yimg.com/lo/mysterio/api/e5e459e1749e6cd29f54ea7d2c149d52dd1f40cf813e691246d5795dff84a428/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_nation_cheapism__451%2Fc6fe5ec956b52bf061898c3c78bcba95",
+            "ok": true
+          },
+          {
+            "title": "In Memoriam: Remembering those in politics, culture and media who died in 2026",
+            "url": "https://www.nbcnews.com/meet-the-press/video/in-memoriam-remembering-those-in-politics-culture-and-media-who-died-in-2026-275616325539",
+            "source": "NBC News",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4J5TkfmbbvacoaatQm1e760FDQ0b8QvSoddwPoM6u_5O30pkqwJJMTbznQk0",
+            "og_title": "In Memoriam: Remembering those in politics, culture and media who died in 2026",
+            "og_desc": "Meet the Press looks back at the icons in politics, culture and media who we lost in 2026.",
+            "og_image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/mpx/2704722219/2026_12/1797778547111_mtp_clip_obits_261220_S3_1920x1080-jwi173.jpg",
+            "ok": true
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "حوادث وقضايا",
+        "icon": "⛔",
+        "color": "#ff6b6b",
+        "reason": "ورد لفظ حسّاس: died",
+        "publishable": false,
+        "card": "cards/world-2026-12-28-cbs-sunday-morning.png"
+      },
+      {
+        "title": "waymo cars lined up florida",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "published": "Mon, 28 Dec 2026 04:20:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOm2EuZI3SFTs3VmxOvXF4c7x-GPWb17BCxN8--TJsPgdbIo6PARXDsuQK9wk",
+        "image_source": "The Times of India",
+        "news": [
+          {
+            "title": "A Florida homeowner stepped outside her house overnight to discover nearly 30 self-driving Waymo vehicles",
+            "url": "https://timesofindia.indiatimes.com/world/us/a-florida-homeowner-stepped-outside-her-house-overnight-to-discover-nearly-30-self-driving-waymo-vehicles-lined-up-along-her-residential-street-passengers-said-the-companys-ride-hailing-app-had-directed-them-to-the-neighbourhood/articleshow/136664675.cms",
+            "source": "The Times of India",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOm2EuZI3SFTs3VmxOvXF4c7x-GPWb17BCxN8--TJsPgdbIo6PARXDsuQK9wk",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "Waymo Cars Crowd Florida Residential Street After Concert",
+            "url": "https://www.limapagi.id/en/waymo-cars-florida-street",
+            "source": "Limapagi",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-gf043o6H5-Zg60fpHKXhpU2RFM5NM2fYWBmtxJTtcf5IZ98zbY9DKLnyyd8",
+            "og_title": "Waymo Cars Crowd Florida Residential Street After Concert",
+            "og_desc": "Nearly 30 Waymo driverless vehicles crowded a Florida residential street after the company's app directed passengers to a homeowner's address.",
+            "og_image": "https://cdn.limapagi.id/media/images/2026/12/Ka46b5ic11.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+            "ok": true
+          },
+          {
+            "title": "About 30 driverless Waymo cars lined up outside a Miami home at 2am",
+            "url": "https://www.urdupoint.com/weird/en/story/381.html",
+            "source": "UrduPoint",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_r_QueSU9rQJQJwdQBoj67uyGkddTdhZ6980R-RKDCUCy-XA-pOaF8Q8boHI",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "دول وأماكن",
+        "icon": "🗺️",
+        "color": "#79c0ff",
+        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+        "publishable": false,
+        "card": "cards/world-2026-12-28-waymo-cars-lined-up-florida.png"
+      },
+      {
+        "title": "bills playoffs",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "published": "Mon, 28 Dec 2026 04:40:00 -0800",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSy-FcGBdXz8ND9FsFGY-vdNu5UGLpSvsjxHhHuUuzhJ3q9eqra1LZoUt7c0FI",
+        "image_source": "WIVB News 4",
+        "news": [
+          {
+            "title": "Bills could take AFC No. 1 playoff seed for first time in 30 years",
+            "url": "https://www.wivb.com/sports/buffalo-bills/bills-could-take-no-1-playoff-seed-for-first-time-in-30-years/",
+            "source": "WIVB News 4",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSy-FcGBdXz8ND9FsFGY-vdNu5UGLpSvsjxHhHuUuzhJ3q9eqra1LZoUt7c0FI",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "How Bills can clinch AFC’s No. 1 seed in Week 17 after Jaguars SNF win",
+            "url": "https://sports.yahoo.com/nfl/articles/bills-clinch-afc-no-1-111842916.html",
+            "source": "Yahoo Sports",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbYe3_bNgw6dRM6AOIE5LAq_GlRBIz47zug48xXJtpIVlu_ot-kw5srkz_HDo",
+            "og_title": "How Bills can clinch AFC’s No. 1 seed in Week 17 after Jaguars SNF win",
+            "og_desc": "The Buffalo Bills missed an opportunity to clinch the AFC’s No. 1 seed in Week 16 after the Jacksonville Jaguars took down the Dallas Cowboys 30-24 on Sunday Night Football. However, Buffalo remains in control of its playoff destiny and can secure the conference’s top spot with a favorable result next week . The Bills entered the weekend needing […] The post How Bills can clinch AFC’s No. 1 seed in Week 17 after Jaguars SNF win appeared first on ClutchPoints.",
+            "og_image": "https://s.yimg.com/lo/mysterio/api/d64bfdf804e8711c54f6c65241cbc5729e7d09cd28b72334ad77d166dde02420/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fclutchpoints_articles_939%2Fd7082b415abdfbbad92a207ee5da0e6a.jpg",
+            "ok": true
+          },
+          {
+            "title": "The AFC playoff picture got messier behind the Bills on Sunday",
+            "url": "https://www.buffalorumblings.com/buffalo-bills-nfl-playoffs/148816/bills-playoff-picture-what-are-the-afc-playoff-standings-after-week-16",
+            "source": "Buffalo Rumblings",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjJNGy0gwOY7HYmRUPrqwisBwxBGyr6Ew9rLXG30G7CWVRexpsINc-yqOEMSY",
+            "og_title": "The AFC playoff picture got messier behind the Bills on Sunday",
+            "og_desc": "The Bills couldn’t quite clinch the one seed and the AFC Wild Card race is a mess. The full AFC playoff picture.",
+            "og_image": "https://platform.buffalorumblings.com/wp-content/uploads/sites/51/2026/12/gettyimages-2307065874.jpg?quality=90&strip=all&crop=0%2C1.931240440078%2C100%2C78.543568029449&w=1200",
             "ok": true
           }
         ],
@@ -55,235 +445,21 @@
         "color": "#9aa4b2",
         "reason": "حجم بحث أقل من 10000",
         "publishable": false,
-        "card": "cards/world-2026-12-28-cbs-news.png"
+        "card": "cards/world-2026-12-28-bills-playoffs.png"
       },
       {
-        "title": "weather richmond va",
-        "traffic": "+300",
-        "traffic_num": 300,
-        "published": "Mon, 28 Dec 2026 04:00:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRExBYLcORbA1tHLSF8aOsLfuJGzDbVtakZyj-fAJ33WLByOOoVDOQfhGC4Wuc",
-        "image_source": "CBS News",
-        "news": [
-          {
-            "title": "Another strong storm is taking aim at the tri-state area",
-            "url": "https://www.cbsnews.com/newyork/video/another-strong-storm-is-taking-aim-at-the-tri-state-area/",
-            "source": "CBS News",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRExBYLcORbA1tHLSF8aOsLfuJGzDbVtakZyj-fAJ33WLByOOoVDOQfhGC4Wuc",
-            "og_title": "Another strong storm is taking aim at the tri-state area",
-            "og_desc": "Another storm headed our way. Tomorrow night we'll likely be feeling the impacts of that system, which could bring heavy rain, gusty winds, travel disruptions and even flooding.",
-            "og_image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/27/c16586b9-81b1-4113-afaf-7195f7456b99/thumbnail/1200x630/caf3b04cdd3fef573807abaf31bde800/694b3e31d47baa2f2337cd52fdce78ca.jpg",
-            "ok": true
-          },
-          {
-            "title": "First Alert Forecast: Monday morning rain, with wind all day",
-            "url": "https://www.12onyourside.com/2026/12/28/first-alert-forecast-monday-morning-rain-with-wind-all-day/",
-            "source": "WWBT",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyfmR_ZKivjjuMAXoDuk2oQOpv0AZU6ZPej3TJ2qDlMh4EQiEShjMrX9eJhm4",
-            "og_title": "First Alert Forecast: Monday morning rain, with wind all day",
-            "og_desc": "Heavy rain continues for some of us this morning, with only a few leftover showers in the afternoon.",
-            "og_image": "https://gray-wwbt-prod.gtv-cdn.com/resizer/v2/KWX5FUW6OJFD3I7EQVEWNPMGMM.png?auth=78f84e7605131863ac76d281f38e0c61190eaa827881e514d2ea7c8ea7f9fb56&width=1200&height=600&smart=true",
-            "ok": true
-          },
-          {
-            "title": "Flood Watch: 2-3 inches, gusts to 46 Monday",
-            "url": "https://buttondown.com/rvaweatherbrief/archive/flood-watch-2-3-inches-gusts-to-46-monday/",
-            "source": "Buttondown",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXBv4WwqvZyMgMCkSm1j1VS_TNkWcpR3E0HRcLHQhf73GtkYrKJoZliziOtcA",
-            "og_title": "Flood Watch: 2-3 inches, gusts to 46 Monday",
-            "og_desc": "Richmond Flood Watch tonight: coastal low brings 2-3 inches of rain and gusts to 46 mph Monday, then dry and seasonable Tuesday and Wednesday.",
-            "og_image": "https://fmxhmopxitirfkdpunfs.supabase.co/storage/v1/object/public/media/uploads/2026-12/d1771896d99a542c8cb53eabade7c3fb6a919351a4ce2eec0b9c19620fb5afbc.webp",
-            "ok": true
-          },
-          {
-            "title": "New England braces for nor’easter to bring more rain, damaging winds just days after another powerful storm",
-            "url": "https://www.bostonglobe.com/2026/12/27/metro/noreaster-new-england/",
-            "source": "The Boston Globe",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStc2QoxtnPpzWz8hwpQ9yFP9UQUNGnubL_k2PEsNRwssBmYYC7o1allBRoIZw",
-            "og_title": "New England braces for nor’easter to bring more rain, damaging winds just days after another powerful storm - The Boston Globe",
-            "og_desc": "Large swaths of southern New England up into New Hampshire and Maine are under a flood watch.",
-            "og_image": "https://bostonglobe-prod.cdn.arcpublishing.com/resizer/v2/M7X6TDLO2NLQBIRMXFGZIILPWQ.jpg?auth=5b91c35abc89a2d298276a4c00fde48c8825c1d4e08d40693f269da60e28912f&width=1440",
-            "ok": true
-          },
-          {
-            "title": "Video: StormTeam 5 Weather Alert for rain, wind",
-            "url": "https://www.wcvb.com/article/video-stormteam-5-weather-alert-for-rain-wind/74801858",
-            "source": "WCVB",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_UCypt-d_Sezp5KvsZkwh9r_oSoNbmCzDwV_N5JMr7h2hHIyE_Baa3ghuUok",
-            "og_title": "Video: StormTeam 5 Weather Alert for rain, wind",
-            "og_desc": "Monday brings rain and wind to Boston, with a StormTeam 5 Weather Alert.",
-            "og_image": "https://kubrick.htvapps.com/vidthumb/0361ff02-ffc2-44df-822c-3d7a7a8a395b/e2dc0896-4e06-4d1b-921c-c2eeb436632d.jpg?crop=1xw%3A1.0xh%3Bcenter%2Ctop&resize=1200%3A*",
-            "ok": true
-          },
-          {
-            "title": "Weather Alert: Nor’easter brings heavy rain & strong winds today",
-            "url": "https://www.wpri.com/weather-now/weather-alert-for-mon-12-28-26/",
-            "source": "WPRI.com",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTq-AFBp5QQ6LWb-eyRzIG5fmi38v_FyigJERnzhgKdgNI4UcXUyh244jFkJDQ",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "Redwood City flooding causes closure on Fifth Avenue",
-            "url": "https://www.smdailyjournal.com/news/local/redwood-city-flooding-causes-closure-on-fifth-avenue/article_02ea6b3a-6007-49b6-8b0a-566b2a44a309.html",
-            "source": "San Mateo Daily Journal",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0OxkI-R2oDdodfKOWBhB5jE9XD2ktwtr0B1PZZ2EGbJZd6TAoDLCLi7YJHoQ",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "Redwood City: Flooding Causes Closure Of Portion Of 5Th Avenue",
-            "url": "https://www.sfgate.com/news/bayarea/article/redwood-city-flooding-causes-closure-of-portion-22598331.php",
-            "source": "SFGATE",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWulZ1OYq-2S9lcMwh2MhCXwuKGYmSFmxMM1Rh5hm57Wy0FfVCO5JEdJ98M2Q",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false
-          },
-          {
-            "title": "Catholic Charities offering expanded heating assistance this winter",
-            "url": "https://www.tribdem.com/news/local_news/catholic-charities-offering-expanded-heating-assistance-this-winter/article_56e2af4f-a7fa-40f0-8dd1-8d4e72c0e26c.html",
-            "source": "The Tribune-Democrat",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_X_1SFfNAGaeQZFf7DT3ylE0hqSphB1Unhrp7tgjFm2C65-MeN99m8W58Dks",
-            "og_title": "Catholic Charities offering expanded heating assistance this winter",
-            "og_desc": "Catholic Charities Inc. of the Diocese of Altoona-Johnstown is responding to the strain of increased heating costs on area residents with an expanded assistance program called Fuel for Families.",
-            "og_image": "https://bloximages.chicago2.vip.townnews.com/tribdem.com/content/tncms/assets/v3/editorial/9/b5/9b58395a-b8ec-5551-ab83-e85b6d735889/6b2590d12b777.image.jpg?crop=1763%2C926%2C0%2C124&resize=1200%2C630&order=crop%2Cresize",
-            "ok": true
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "طقس",
-        "icon": "🌤️",
-        "color": "#7fd8ff",
-        "reason": "حجم بحث أقل من 10000",
-        "publishable": false,
-        "card": "cards/world-2026-12-28-weather-richmond-va.png"
-      },
-      {
-        "title": "ncis",
+        "title": "david bedingham",
         "traffic": "200+",
         "traffic_num": 200,
-        "published": "Mon, 28 Dec 2026 04:00:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMfKjazhqDD2oPHiNfc3NDrk1QvIKjAHp-z-REgqj9muSXhQB_pUeauEtv1aY",
-        "image_source": "Entertainment Weekly",
-        "news": [
-          {
-            "title": "‘NCIS’ star Sean Murray addresses the question of McGee’s future on the show",
-            "url": "https://ew.com/ncis-mcgee-leaving-future-sean-murray-response-12411433",
-            "source": "Entertainment Weekly",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMfKjazhqDD2oPHiNfc3NDrk1QvIKjAHp-z-REgqj9muSXhQB_pUeauEtv1aY",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "NCIS star Sean Murray addresses McGee’s possible exit after Season 24 twist",
-            "url": "https://www.primetimer.com/features/ncis-star-sean-murray-addresses-mcgee-s-possible-exit-after-season-24-twist",
-            "source": "primetimer.com",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-TC3NTBbonDzGsmGA3Kei0zNEULT5py8_kagt44cvNFlQcMiQg3OMrdA0w1w",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "Sean Murray Addresses McGee Future on NCIS",
-            "url": "https://www.suaralandak.co.id/en/sean-murray-mcgee-future-ncis",
-            "source": "www.suaralandak.co.id",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9n0retaThCmhUBpGwCNSJ2qkQ47hRfQoKxrgmrcjP4k7jVO3XnFwPIi0eN5g",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "فن ومشاهير",
-        "icon": "🎬",
-        "color": "#c77dff",
-        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
-        "publishable": false,
-        "card": "cards/world-2026-12-28-ncis.png"
-      },
-      {
-        "title": "ohio state buckeyes football",
-        "traffic": "200+",
-        "traffic_num": 200,
-        "published": "Mon, 28 Dec 2026 04:00:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvXulemrHECc6d8CHwoCZSzRfFpMb3UC9pZ1Q07iWE5awt3v94gz1g7FZSur0",
-        "image_source": "Cleveland.com",
-        "news": [
-          {
-            "title": "Mark Ingram says Ohio State is ‘putting together’ a historic offer for Jeremiah Smith to return: Buckeye Breakast",
-            "url": "https://www.cleveland.com/osu/2026/12/mark-ingram-says-ohio-state-is-putting-together-a-historic-offer-for-jeremiah-smith-to-return-buckeye-breakast.html",
-            "source": "Cleveland.com",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvXulemrHECc6d8CHwoCZSzRfFpMb3UC9pZ1Q07iWE5awt3v94gz1g7FZSur0",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "I want Jeremiah Smith back, but I’m not sure I should",
-            "url": "https://www.landgrantholyland.com/ohio-state-football/128655/i-want-jeremiah-smith-back-but-im-not-sure-i-should",
-            "source": "Land-Grant Holy Land",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQzwoIOBEqD0Rym5NmD5m_itpoepAJeuMgtTO9QWyTPOMvVQFx554K_WL2Z8Y",
-            "og_title": "I want Jeremiah Smith back, but I’m not sure I should",
-            "og_desc": "As much as I would love another season of watching the Heisman Trophy winner in scarlet and gray, I am incredibly conflicted about Jeremiah Smith’s potential return.",
-            "og_image": "https://platform.landgrantholyland.com/wp-content/uploads/sites/96/2026/12/gettyimages-2307266112.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C78.546832396728&w=1200",
-            "ok": true
-          },
-          {
-            "title": "How Jeremiah Smith returning to school reshapes the 2027 NFL mock draft",
-            "url": "https://draftwire.usatoday.com/story/sports/nfl/draft/2026/12/26/2027-nfl-mock-draft-jeremiah-smith-ohio-state-return-round-1/93383162007/",
-            "source": "Draft Wire",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6zMsPU8VU9uIgGdFReafraKduMO1O5KZdLy57ITL4LKo3LdiEIXt_aRi92Bs",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "رياضة",
-        "icon": "⚽",
-        "color": "#3ddc97",
-        "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
-        "publishable": false,
-        "card": "cards/world-2026-12-28-ohio-state-buckeyes-football.png"
-      },
-      {
-        "title": "south africa vs england",
-        "traffic": "200+",
-        "traffic_num": 200,
-        "published": "Mon, 28 Dec 2026 04:00:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9yOOLCry9aZA16XNepgRInpKxdMmNHxJ0GRVLbGu3RhOebw0N2LhAOpCdK_k",
+        "published": "Mon, 28 Dec 2026 04:30:00 -0800",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDdJIaDWCZ8pgl6f_HOaGPfJ8qrb9UnoBKPIsiSik_w-65XDkvUG7UdmsD9zg",
         "image_source": "BBC",
         "news": [
           {
             "title": "South Africa vs England LIVE: Second Test, day three, Centurion - cricket score & updates",
             "url": "https://www.bbc.com/sport/cricket/live/c802nkx3ng5t",
             "source": "BBC",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9yOOLCry9aZA16XNepgRInpKxdMmNHxJ0GRVLbGu3RhOebw0N2LhAOpCdK_k",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDdJIaDWCZ8pgl6f_HOaGPfJ8qrb9UnoBKPIsiSik_w-65XDkvUG7UdmsD9zg",
             "og_title": "South Africa vs England LIVE: Second Test, day three, Centurion - cricket score & updates",
             "og_desc": "England face South Africa in the second Test in Centurion - follow live scores and updates.",
             "og_image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3489/live/e50e6d80-02b9-11f2-8f7a-674c63c71558.jpg",
@@ -291,9 +467,9 @@
           },
           {
             "title": "South Africa v England: second men’s cricket Test, day three – live",
-            "url": "https://www.theguardian.com/sport/live/2026/dec/28/south-africa-v-england-second-mens-cricket-test-day-three-live?page=with:block-6b32526c8f08da90aadd8fda",
+            "url": "https://www.theguardian.com/sport/live/2026/dec/28/south-africa-v-england-second-mens-cricket-test-day-three-live?page=with:block-6b3255448f0804d783016d9c",
             "source": "The Guardian",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhJjw_SB4TBYD22tu4pQwcIiQEQWvuFcd59YdTska-O2K7vCuAmAr8oPpXYEY",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQq4d6HEmpv3jYQZr-VdWPVVEB_xaVmzk27puuG09o9NVVohlMJu585YUhvNGo",
             "og_title": "South Africa v England: second men’s cricket Test, day three – live",
             "og_desc": "Over-by-over report: The Boxing Day Test continues at Centurion with South Africa’s batters looking to build a lead. Join our writers",
             "og_image": "https://i.guim.co.uk/img/media/3ffad051115f3ad0a579307b301dd4cfde880a3f/685_0_4210_3369/master/4210.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=14c4ea88df5863fac167ca6345122e9a",
@@ -319,144 +495,93 @@
         "color": "#3ddc97",
         "reason": "حجم بحث أقل من 10000",
         "publishable": false,
-        "card": "cards/world-2026-12-28-south-africa-vs-england.png"
+        "card": "cards/world-2026-12-28-david-bedingham.png"
       },
       {
-        "title": "texas lottery",
+        "title": "top news",
         "traffic": "100+",
         "traffic_num": 100,
-        "published": "Mon, 28 Dec 2026 04:10:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQAOdUTdBUF_jB3gEu_9Vqj2SjUdUtJAbil2-E2dZCz6muAYhqZRpUlJ9jCyUg",
-        "image_source": "kcentv.com",
+        "published": "Mon, 28 Dec 2026 04:40:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6kw2BJx3oQDJ1xtdCh0mthlUhi3MweOqATLgSZ6D95xGQhXmfY0vt8NgDnEM",
+        "image_source": "The Guardian",
         "news": [
           {
-            "title": "Big Texas Lottery change goes into effect on Jan. 1, 2027",
-            "url": "https://www.kcentv.com/article/news/local/texas/texas-lottery-january-1-change/500-3fd885a4-ecbe-49a9-ab38-9ee652ebcd23",
-            "source": "kcentv.com",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQAOdUTdBUF_jB3gEu_9Vqj2SjUdUtJAbil2-E2dZCz6muAYhqZRpUlJ9jCyUg",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "Texas lawmakers could pass bill to end the lottery and scratch-offs",
-            "url": "https://www.kxxv.com/news/local-news/in-your-neighborhood/texas-lawmakers-could-pass-bill-to-end-the-lottery-and-scratch-offs",
-            "source": "KXXV",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxZ9zsdWDnNJNSuVhtMbR5KeFuV1ThAAka-LSruPLAZ86U7R3MLFJDxRTCysU",
-            "og_title": "Texas lawmakers could pass bill to end the lottery and scratch-offs",
-            "og_desc": "There are two Senate bills that will be voted on that can get rid of the lottery and scratch-offs in Texas.",
-            "og_image": "https://ewscripps.brightspotcdn.com/dims4/default/8b3fa06/2147483647/strip/true/crop/1280x672+0+24/resize/1200x630!/quality/90/?url=http%3A%2F%2Fewscripps-brightspot.s3.amazonaws.com%2Ff3%2F33%2F25e8939a409dbf04aefe1b52d094%2Fpic.jpg",
+            "title": "Deadlock, denial and disowning war: how international law was undermined in 2026",
+            "url": "https://www.theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026",
+            "source": "The Guardian",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6kw2BJx3oQDJ1xtdCh0mthlUhi3MweOqATLgSZ6D95xGQhXmfY0vt8NgDnEM",
+            "og_title": "Deadlock, denial and disowning war: how international law was undermined in 2026",
+            "og_desc": "Armed conflicts rose around the world, a new nuclear arms race geared up, and the US joined Israel’s war on Iran",
+            "og_image": "https://i.guim.co.uk/img/media/c1e0104960e21e19fced291a0d4778a99dce2267/1_0_4998_4000/master/4998.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4bfb34f9c26e29fb15377ca5975783fb",
             "ok": true
           },
           {
-            "title": "Texas Lottery tightens ID verification rules for ticket purchases starting Jan. 1",
-            "url": "https://www.click2houston.com/news/texas/2026/12/27/texas-lottery-tightens-id-verification-rules-for-ticket-purchases-starting-jan-1/",
-            "source": "Click2Houston",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7rCLnLxvdo-beGBH5Bh84DNJ_RpIgUUqd1KdFIiyoXAQJ6S_YkJS1Qrd6Ajk",
-            "og_title": "Texas Lottery tightens ID verification rules for ticket purchases starting Jan. 1",
-            "og_desc": "Starting Jan. 1, 2027, Texas lottery retailers must electronically verify every purchaser’s age under new rules implementing reforms enacted after scrutiny of the state lottery.",
-            "og_image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/Q62M6XNOTBCTRPU4G63WFB26NM.jpg?api_key=click2houston_85fdeb57f8cd3635",
+            "title": "Top news headlines of 2026 month-by-month",
+            "url": "https://www.cbsnews.com/news/top-news-headlines-of-2026-month-by-month/",
+            "source": "CBS News",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5EqA6fHgG736r_hhRN-kCmSDbO9jgq0INF0ZJhfh1UVshcXsKdlH0G8LB0cc",
+            "og_title": "Top news headlines of 2026 month-by-month",
+            "og_desc": "From the global repercussions of war, to the largest blue wave in half a century, \"Sunday Morning\" host Jane Pauley looks back at key events of the past year.",
+            "og_image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/89f5c0c2-b991-459b-b8fc-c90be5a06fca/thumbnail/1200x630/0e9b7605f14f3ef95001ad203eddcc03/abdul-senate-mi-1280.jpg",
+            "ok": true
+          },
+          {
+            "title": "Don't Wait for a Calmer Year",
+            "url": "https://www.psychologytoday.com/us/blog/code-conscience/202612/dont-wait-for-a-calmer-year",
+            "source": "Psychology Today",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrVh6ypnXShL75IazPE_Pj_aA27U_ZS1vRMj_LMZfB5fUbJAzU7pBu1eUjMRE",
+            "og_title": "Don't Wait for a Calmer Year",
+            "og_desc": "War, elections, and shocks no one saw coming made 2026 a year of not knowing. 2027 may be no calmer. Here's how to stop waiting for certainty and move forward.",
+            "og_image": "https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/teaser_image/blog_entry/2026-12/adobestock_1265510001.jpeg.jpg?itok=dzNotdG0",
             "ok": true
           }
         ],
         "geos": [
           "US"
         ],
-        "category": "دول وأماكن",
-        "icon": "🗺️",
-        "color": "#79c0ff",
+        "category": "عام",
+        "icon": "🌐",
+        "color": "#9aa4b2",
         "reason": "حجم بحث أقل من 10000",
         "publishable": false,
-        "card": "cards/world-2026-12-28-texas-lottery.png"
+        "card": "cards/world-2026-12-28-top-news.png"
       },
       {
-        "title": "brad keselowski cup series charters",
+        "title": "wake forest demon deacons football",
         "traffic": "100+",
         "traffic_num": 100,
-        "published": "Mon, 28 Dec 2026 04:00:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMLFNI9KN9Ko6k2qg3kxsgLSmvrtzWjbiuwVVntKz7RtOyHYe3ZzaFKfqairk",
-        "image_source": "On3",
+        "published": "Mon, 28 Dec 2026 04:30:00 -0800",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYqw5P-nknl4dx87ywNkxqan0_NGHl5fcpr9k4KjJVBQbabrx057Trt77sZxA",
+        "image_source": "Burnt Orange Nation",
         "news": [
           {
-            "title": "Brad Keselowski drops NASCAR charter bombshell that raises questions about his own future",
-            "url": "https://www.on3.com/nascar/news/brad-keselowski-drops-nascar-charter-bombshell-that-raises-questions-about-his-own-future/",
-            "source": "On3",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMLFNI9KN9Ko6k2qg3kxsgLSmvrtzWjbiuwVVntKz7RtOyHYe3ZzaFKfqairk",
-            "og_title": "Brad Keselowski drops NASCAR charter bombshell that raises questions about his own future",
-            "og_desc": "Brad Keselowski offered a stunning assessment of NASCAR charter values that could complicate his potential return to Cup Series ownership.",
-            "og_image": "https://on3static.com/cdn-cgi/image/height=675,width=1200,quality=90,fit=cover,gravity=0.5x0.5,format=auto,metadata=none/uploads/dev/assets/cms/2026/12/27134732/brad-keselowski-reveals-six-options-for-2027-and-one-goes-beyond-the-racetrack.jpg",
+            "title": "The latest weather forecast for the Rose Bowl game",
+            "url": "https://www.burntorangenation.com/texas-longhorns-football/109478/texas-wake-forest-weather-forecast-rose-bowl",
+            "source": "Burnt Orange Nation",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYqw5P-nknl4dx87ywNkxqan0_NGHl5fcpr9k4KjJVBQbabrx057Trt77sZxA",
+            "og_title": "The latest weather forecast for the Rose Bowl game",
+            "og_desc": "An atmospheric river is scheduled to hit California this week.",
+            "og_image": "https://platform.burntorangenation.com/wp-content/uploads/sites/53/2026/12/gettyimages-2253726018.jpg?quality=90&strip=all&crop=0%2C2.6136157033226%2C100%2C88.922130806948&w=1200",
             "ok": true
           },
           {
-            "title": "NASCAR charters have exploded to astronomical highs",
-            "url": "https://racingnews.co/2026/12/27/nascar-charters-have-exploded-to-astronomical-highs/",
-            "source": "RacingNews.co",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSac9VbqcfH60a0AC2bihzmyyfr1TGsswgr9K9leKRTGFzrAmvWC02dKPQi-E8",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "NASCAR's Brad Keselowski Makes Bold Prediction About 2027 Charter Market",
-            "url": "https://heavy.com/sports/nascar/brad-keselowski-makes-bold-prediction-about-nascars-2027-charter-market/",
-            "source": "Heavy.com",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTn4sTcL3VpezdfrqySI2l_L5BF4pYtX5Neb13BYbrg7_vVzqyxXAaJkCfeAAk",
-            "og_title": "NASCAR: Brad Keselowski Makes Bold Prediction About 2027 Charter Market",
-            "og_desc": "Brad Keselowski has entered the conversation about NASCAR's future, adding a new dimension to questions surrounding the 2027 season.",
-            "og_image": "https://heavy.com/wp-content/uploads/2026/11/nascar-cup-series-xfinity-500-practice-martinsville-virginia-october-31-1.jpg?resize=1024,683",
-            "ok": true
-          }
-        ],
-        "geos": [
-          "US"
-        ],
-        "category": "رياضة",
-        "icon": "⚽",
-        "color": "#3ddc97",
-        "reason": "حجم بحث أقل من 10000",
-        "publishable": false,
-        "card": "cards/world-2026-12-28-brad-keselowski-cup-series-charters.png"
-      },
-      {
-        "title": "michael morales",
-        "traffic": "100+",
-        "traffic_num": 100,
-        "published": "Mon, 28 Dec 2026 03:50:00 -0800",
-        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSZ8oU8QYH_FByQQk2J3Y4pIVD_nnBTlON_eBy6LyjRIfCJ-r3K7812Xd1vTA",
-        "image_source": "MMA Fighting",
-        "news": [
-          {
-            "title": "Michael Morales admits he doesn’t have long left at 170 pounds: ‘I don’t know how I make welterweight’",
-            "url": "https://www.mmafighting.com/ufc/528367/michael-morales-admits-he-doesnt-have-long-left-at-170-pounds-i-dont-know-how-i-make-welterweight",
-            "source": "MMA Fighting",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSZ8oU8QYH_FByQQk2J3Y4pIVD_nnBTlON_eBy6LyjRIfCJ-r3K7812Xd1vTA",
-            "og_title": "Michael Morales admits he doesn’t have long left at 170 pounds: ‘I don’t know how I make welterweight’",
-            "og_desc": "Michael Morales admits he doesn’t know how he cuts down to 170 pounds",
-            "og_image": "https://platform.mmafighting.com/wp-content/uploads/sites/109/2026/12/gettyimages-2246913376.jpg?quality=90&strip=all&crop=0%2C7.2489454800873%2C100%2C78.534031413613&w=1200",
+            "title": "College Football Playoff quarterfinal odds, picks: Best bets for Texas-Wake Forest",
+            "url": "https://sports.yahoo.com/college-football/betting/article/college-football-playoff-quarterfinal-odds-picks-best-bets-for-texas-wake-forest-222507120.html",
+            "source": "Yahoo Sports",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUj7ctSI5iWa_ppjvZKPQXQIxHEVDZI2KdyUpnIK7FMQBW2WpCh5x4BdD1a8U",
+            "og_title": "College Football Playoff quarterfinal odds, picks: Best bets for Texas-Wake Forest",
+            "og_desc": "Our college football experts give their best bets for the Texas-Wake Forest College Football Playoff game.",
+            "og_image": "https://s.yimg.com/lo/mysterio/api/172c5f6434a33b21c113133f677c34b2e0feea56d8271aed2b45ec9760bb72f8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Ffd19a54c-a20e-4593-91bf-1b1855eb97dd",
             "ok": true
           },
           {
-            "title": "Michael Morales wants two UFC title defenses before a middleweight move",
-            "url": "https://www.sherdog.com/news/news/Michael-Morales-wants-two-UFC-title-defenses-before-a-middleweight-move-204126",
-            "source": "Sherdog",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQIE2iZLsyBI8adIZDZNc2Ba4qcZSg4ExAQ_5zcUz9H2wkYTsI9f5VqATmOg7U",
-            "og_title": "Michael Morales wants two UFC title defenses before a middleweight move",
-            "og_desc": "Michael Morales wants to become a two-division Ultimate Fighting Championship ruler, but he plans to establish himself at welterweight before moving up.",
-            "og_image": "https://www1-cdn.sherdog.com/_images/headers/20261227083949_morales.JPG",
-            "ok": true
-          },
-          {
-            "title": "‘Guaranteed f—king chaos!’ Joe Rogan breaks down Carlos Prates vs. Michael Morales | UFC 336",
-            "url": "https://www.mmamania.com/latest-news/494182/guaranteed-f-king-chaos-joe-rogan-breaks-down-carlos-prates-vs-michael-morales-ufc-336",
-            "source": "MMA Mania",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXBG17P59vQLebDFhA6RfByJdVD6D-3hKVstOfs2ojDwBJ4LVEq5z7_4SVDwI",
-            "og_title": "Rogan Breaks Down Prates Vs. Morales For UFC 336",
-            "og_desc": "‘Guaranteed f—king chaos!’",
-            "og_image": "https://platform.mmamania.com/wp-content/uploads/sites/110/2026/12/gettyimages-2305012108.jpg?quality=90&strip=all&crop=0%2C10.739243980059%2C100%2C78.521512039882&w=1200",
+            "title": "Texas' Live Mascot Bevo to Make Trip to Rose Bowl for CFP Quarterfinal vs. Wake Forest",
+            "url": "https://bleacherreport.com/articles/25549171-texas-live-mascot-bevo-make-trip-rose-bowl-cfp-quarterfinal-vs-wake-forest",
+            "source": "Bleacher Report",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxGcefLcIae5eS3_uNA_9tuF-y6rSuneXjMb0YihQ6y6qVNFncrEBGqG18S2s",
+            "og_title": "Texas' Live Mascot Bevo to Make Trip to Rose Bowl for CFP Quarterfinal vs. Wake Forest",
+            "og_desc": "Bevo is headed to the College Football Playoff.",
+            "og_image": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2310422409_large_cropped.jpg?w=1120&h=630",
             "ok": true
           }
         ],
@@ -468,7 +593,56 @@
         "color": "#3ddc97",
         "reason": "حجم بحث أقل من 10000",
         "publishable": false,
-        "card": "cards/world-2026-12-28-michael-morales.png"
+        "card": "cards/world-2026-12-28-wake-forest-demon-deacons-football.png"
+      },
+      {
+        "title": "when does the new congress get sworn in",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "published": "Mon, 28 Dec 2026 04:30:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSggyQg5A1kfXrN7KiDAICqHcQLOXi2xiX4B8yTiMxVVLyXxEjdpk6CbMBHIws",
+        "image_source": "WTOP News",
+        "news": [
+          {
+            "title": "A Capitol Hill moving frenzy: Hundreds of offices, one hard deadline",
+            "url": "https://wtop.com/today-on-the-hill/2026/12/the-big-move-preparing-for-the-120th-congress/",
+            "source": "WTOP News",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSggyQg5A1kfXrN7KiDAICqHcQLOXi2xiX4B8yTiMxVVLyXxEjdpk6CbMBHIws",
+            "og_title": "A Capitol Hill moving frenzy: Hundreds of offices, one hard deadline – WTOP News",
+            "og_desc": "Hundreds of Capitol Hill offices are being moved before the new Congress takes office Jan. 3.",
+            "og_image": "https://wtop.com/wp-content/uploads/2026/06/U.S._Capitol_46535-scaled.jpg",
+            "ok": true
+          },
+          {
+            "title": "What to know about inauguration festivities for DC-area lawmakers",
+            "url": "https://wtop.com/local/2026/12/what-to-know-about-inauguration-festivities-for-dc-area-lawmakers/",
+            "source": "WTOP News",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRA95uGdgUuVH6mvgmMRamMLlZm_-Cmyqi2HGAX5juLZPw8EvO59yyR9dtTeKQ",
+            "og_title": "What to know about inauguration festivities for DC-area lawmakers  – WTOP News",
+            "og_desc": "Between a new mayor, congressional representatives and general assembly members, D.C.-area residents will welcome in a fresh class of lawmakers this new year.",
+            "og_image": "https://wtop.com/wp-content/uploads/2026/06/AP26169647546273-scaled.jpg",
+            "ok": true
+          },
+          {
+            "title": "Week Ahead in Washington: Week of December 27",
+            "url": "https://www.kttc.com/2026/12/27/week-ahead-washington-week-december-27/",
+            "source": "KTTC | Rochester, MN",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSfoGHZcqJko0wRh1GPppi60s9EJ3-95t0G0z-zxxhLW5a9Ae3osIUNkU1Ums",
+            "og_title": "Week Ahead in Washington: Week of December 27",
+            "og_desc": "The 120th Congress gets officially sworn-in and the White House adds a new lead spokesperson. This is your Week Ahead in Washington for the week of December 27.",
+            "og_image": "https://gray-kttc-prod.gtv-cdn.com/resizer/v2/IY4FBSXNAJBARCO7S4HYMLTVRA.jpg?auth=cbe606411b7fedf78e6ba33416ee89dd6becadf3c4c4945e6fceb5bbdd1ea166&width=1200&height=600&smart=true",
+            "ok": true
+          }
+        ],
+        "geos": [
+          "US"
+        ],
+        "category": "سياسة",
+        "icon": "🏛️",
+        "color": "#ff5c7c",
+        "reason": "حجم بحث أقل من 10000",
+        "publishable": false,
+        "card": "cards/world-2026-12-28-when-does-the-new-congress-get-sworn-in.png"
       }
     ]
   },
@@ -478,7 +652,7 @@
     "name_en": "Egypt",
     "lang": "ar",
     "flag": "🇪🇬",
-    "generated_at": "2026-12-28T12:31:45.227315+00:00",
+    "generated_at": "2026-12-28T13:01:51.847623+00:00",
     "day": "2026-12-28",
     "trends": [
       {
@@ -556,13 +730,13 @@
             "ok": false
           },
           {
-            "title": "بعد قرار «الموسيقيين» بوقفها.. أصالة تحذف فيديو اعتذارها للمصريين في أزمة محمد منير (تفاصيل)",
-            "url": "https://www.almasryalyoum.com/news/details/4450617",
-            "source": "المصري اليوم",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwaL7UYaIEDRt-iIzvbQGsIHc9dEJAcRUGKNimRdc_KPRfhN2NqlrLUHTwKps",
-            "og_title": "بعد قرار «الموسيقيين» بوقفها.. أصالة تحذف فيديو اعتذارها للمصريين في أزمة محمد منير (تفاصيل) | المصري اليوم",
-            "og_desc": "في تطور جديد لأزمة تصريحات الفنانة السورية أصالة نصري بشأن الفنان الراحل محمد منير، حذفت أصالة مقطع الفيديو الذي ظهرت خلاله لتقديم اعتذارها للمصريين وتوضيح موقفها من...",
-            "og_image": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/28/2195931.jfif",
+            "title": "نقابة الموسيقيين تمنع أصالة وجنات من الغناء فى مصر.. فيديو",
+            "url": "https://www.youm7.com/7669691",
+            "source": "اليوم السابع",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSkNL75M2sa2E9tqvvepi-FmfqNEmYVlAppxcF2O2iFjvxzSTCtQk1_HE973s",
+            "og_title": "نقابة الموسيقيين تمنع أصالة وجنات من الغناء فى مصر.. فيديو - اليوم السابع",
+            "og_desc": "قرر مجلس نقابة المهن الموسيقية برئاسة الفنان مصطفى كامل منع كل من المطربة أصالة وجنات من مزاولة المهنة والغناء في مصر لحين انتهاء التحقيقات بعد واقعة الإساءة لمحمد منير.",
+            "og_image": "https://img.youm7.com/xlarge/2026122308080080_23665.jpg",
             "ok": true
           }
         ],
@@ -721,28 +895,28 @@
         "card": "cards/eg-2026-12-28-قمار.png"
       },
       {
-        "title": "قانون التصالح",
+        "title": "مطار",
         "traffic": "200+",
         "traffic_num": 200,
-        "published": "Mon, 28 Dec 2026 03:50:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZUvWTlx5WtFF645pQeVi-6mghlVN3GiCBmMxKnbi-KWd1dXpdQhCqHdEvqcE",
-        "image_source": "اليوم السابع",
+        "published": "Mon, 28 Dec 2026 04:50:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpAq-40xI1Lp62ND1xPhXmsHzoejTgRNgT90v1qGpFyFy_PIipQNgSFvBFN2w",
+        "image_source": "المصري اليوم",
         "news": [
           {
-            "title": "تعديلات جديدة على قانون الاتصالات ونزع ملكية العقارات أمام مجلس النواب",
-            "url": "https://www.youm7.com/story/2026/12/28/%D8%AA%D8%B9%D8%AF%D9%8A%D9%84%D8%A7%D8%AA-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%B9%D9%84%D9%89-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%88%D9%86%D8%B2%D8%B9-%D9%85%D9%84%D9%83%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A3%D9%85%D8%A7%D9%85-%D9%85%D8%AC%D9%84%D8%B3/7671364",
-            "source": "اليوم السابع",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZUvWTlx5WtFF645pQeVi-6mghlVN3GiCBmMxKnbi-KWd1dXpdQhCqHdEvqcE",
-            "og_title": "تعديلات جديدة على قانون الاتصالات ونزع ملكية العقارات أمام مجلس النواب - اليوم السابع",
-            "og_desc": "أحال المستشار هشام بدوي، رئيس مجلس النواب خلال الجلسة العامة لمجلس النواب اليوم الاثنين برئاسة المستشار هشام بدوي مشروع قانون مقدمًا من النائب محمد فريد و60 نائبًا.",
-            "og_image": "https://img.youm7.com/xlarge/202612281133193319_20659.jpg",
+            "title": "المطارات المصرية تعمم إلغاء كارت الجوازات الورقي للمسافرين المصريين في 13 مطارًا دوليًا",
+            "url": "https://www.almasryalyoum.com/news/details/4450735",
+            "source": "المصري اليوم",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpAq-40xI1Lp62ND1xPhXmsHzoejTgRNgT90v1qGpFyFy_PIipQNgSFvBFN2w",
+            "og_title": "المطارات المصرية تعمم إلغاء كارت الجوازات الورقي للمسافرين المصريين في 13 مطارًا دوليًا | المصري اليوم",
+            "og_desc": "أعلنت وزارة الطيران المدني، اليوم، تعميم تطبيق قرار إلغاء كارت الجوازات الورقي للمسافرين المصريين، في مرحلتي السفر والوصول، بـ13 مطارًا دوليًا، اعتبارًا من 26 ديسمبر 2026، بما...",
+            "og_image": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/28/2196285.jfif",
             "ok": true
           },
           {
-            "title": "النواب يحيل 16 مشروع قانون وقرارين جمهوريين إلى اللجان المختصة.. ويُخطر على قانون تبادل المعلومات الضريبية",
-            "url": "https://gate.ahram.org.eg/News/6041129.aspx",
-            "source": "بوابة الأهرام",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVein4pnxSDJFNVI3XbpeMHzjkIVgx4ahRaTLs7GUKrztLdTH-6kxGFHsOcKo",
+            "title": "نهاية الكارت الورقي للمصريين.. 13 مطاراً تبدأ التنفيذ لمنع التكدس",
+            "url": "https://www.alarabiya.net/arab-and-world/egypt/2026/12/28/%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D9%83%D8%A7%D8%B1%D8%AA-%D8%A7%D9%84%D9%88%D8%B1%D9%82%D9%8A-%D9%84%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D9%8A%D9%86-13-%D9%85%D8%B7%D8%A7%D8%B1%D8%A7-%D8%AA%D8%A8%D8%AF%D8%A7-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0-%D9%84%D9%85%D9%86%D8%B9-%D8%A7%D9%84%D8%AA%D9%83%D8%AF%D8%B3",
+            "source": "العربية",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLNux4rJ3JXisYk6kJ4YYwQs2gJ3bGpPcWRKtfztTZ2GunDSfT11bFJtIO7xM",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
@@ -750,27 +924,28 @@
             "error": "HTTPError"
           },
           {
-            "title": "أبرزها التصالح في مخالفات البناء.. رئيس النواب يحيل 3 مشروعات قوانين حكومية و13 مشروعا إلى اللجان النوعية",
-            "url": "https://www.elbalad.news/7234681",
-            "source": "صدى البلد",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS3PQxMLwkZChrpIqKA1jznjVs8pgrlwl2G1OsEmtvqKv6KrM_HqlcyImbsJE",
-            "og_title": "أبرزها التصالح في مخالفات البناء.. رئيس النواب يحيل 3 مشروعات قوانين حكومية و13 مشروعا إلى اللجان النوعية",
-            "og_desc": "أحال المستشار هشام بدوي، رئيس مجلس النواب، في بداية الجلسة العامة للمجلس، قرارين جمهوريين بشأن اتفاقيتين دوليتين إلى لجنة الشئون",
-            "og_image": "https://media.elbalad.news/2026/12/large/66180243488202612281140144014.jpg",
-            "ok": true
+            "title": "تسهيلات جديدة لدخول السائحين إلى مصر.. تفاصيل منظومة QR Code",
+            "url": "https://www.elwatannews.com/news/details/8424415",
+            "source": "الوطن",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4bLLYHbutJRy1qUG8IivfG1TN5dgbi1ZKJZFQr2pXeavXB4W6jEZGHUPTYbA",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
           }
         ],
         "category": "شخصية",
         "icon": "👤",
         "color": "#ffd166",
-        "reason": "شخصية لا يرد اسمها في مصدرين",
+        "reason": "شخصية بأقل من مصدرين",
         "publishable": false,
-        "card": "cards/eg-2026-12-28-قانون-التصالح.png"
+        "card": "cards/eg-2026-12-28-مطار.png"
       },
       {
         "title": "سوريا",
-        "traffic": "100+",
-        "traffic_num": 100,
+        "traffic": "200+",
+        "traffic_num": 200,
         "published": "Mon, 28 Dec 2026 04:10:00 -0800",
         "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7OSmbC1T54Hb9yLsz2tmNvWAUdfXaQPg23QQmSNHmiNoXmZXwHnlKBEHeR6I",
         "image_source": "العربية",
@@ -787,20 +962,20 @@
             "error": "HTTPError"
           },
           {
-            "title": "القاهرة الإخبارية: منتدى الاستثمار السوري المصري يبحث إعمار سوريا بمشاركة 290 رجل أعمال",
-            "url": "https://www.youm7.com/story/2026/12/28/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D8%A5%D8%AE%D8%A8%D8%A7%D8%B1%D9%8A%D8%A9-%D9%85%D9%86%D8%AA%D8%AF%D9%89-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D9%8A%D8%A8%D8%AD%D8%AB-%D8%A5%D8%B9%D9%85%D8%A7%D8%B1-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A8%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9/7671664",
+            "title": "وزير الخارجية يصل دمشق على متن أولى الرحلات الرسمية لتشغيل خط الطيران المباشر",
+            "url": "https://www.youm7.com/story/2026/12/28/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D9%8A%D8%B5%D9%84-%D8%AF%D9%85%D8%B4%D9%82-%D8%B9%D9%84%D9%89-%D9%85%D8%AA%D9%86-%D8%A3%D9%88%D9%84%D9%89-%D8%A7%D9%84%D8%B1%D8%AD%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9-%D9%84%D8%AA%D8%B4%D8%BA%D9%8A%D9%84/7671404",
             "source": "اليوم السابع",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCvb9RBlnSPVoIoc3xf0nvTRRjEYf36dp-LB8JA6lW77oU4HFqjDl0eIny-H4",
-            "og_title": "القاهرة الإخبارية: منتدى الاستثمار السوري المصري يبحث إعمار سوريا بمشاركة 290 رجل أعمال - اليوم السابع",
-            "og_desc": "قال خليل هملو، مراسل القاهرة الإخبارية من دمشق، إن المؤتمر الصحفي الذي جمع وزيري الخارجية المصري والسوري تناول مجمل القضايا المتعلقة بالعلاقات الثنائية بين البلدين، مع تركيز كبير",
-            "og_image": "https://img.youm7.com/xlarge/20261228020226226_357.jpg",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSf7E9UlCIZon9Pabfb3fdzwh5DPjLbcqVmcbObAzE9_AzAfqb5zwnzgmKbS2M",
+            "og_title": "وزير الخارجية يصل دمشق على متن أولى الرحلات الرسمية لتشغيل خط الطيران المباشر - اليوم السابع",
+            "og_desc": "وصل وزير الخارجية والتعاون الدولى والمصريين بالخارج الدكتور بدر عبد العاطى، اليوم الاثنين، إلى العاصمة السورية دمشق، وذلك على متن أولى الرحلات الرسمية.",
+            "og_image": "https://img.youm7.com/xlarge/202612161127152715_234.jpg",
             "ok": true
           },
           {
-            "title": "وزير الخارجية يُشارك في اجتماع وزاري مصري ـ سوري لتعزيز التعاون الاقتصادي والاستثماري والصناعي| صور",
-            "url": "https://gate.ahram.org.eg/News/6041153.aspx",
+            "title": "الشيباني: نُشيد بالدور المصري في قطاع غزة ونُثمن مواقفها الداعمة لوحدة سوريا وسيادتها وسلامة أراضيها",
+            "url": "https://gate.ahram.org.eg/News/6041178.aspx",
             "source": "بوابة الأهرام",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTylwUA-Ry-F6R1wwXXpV1AXUkCslbPc1fusM_pkHf4ry2UGp3BmQDmuOIqhWY",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKmhaYZ3CmuFhfXflN8lfKoOg0ibD_2v5492UnRqb6qjch_JVzVnFu5uIl4Dk",
             "og_title": "",
             "og_desc": "",
             "og_image": "",
@@ -814,6 +989,53 @@
         "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
         "publishable": false,
         "card": "cards/eg-2026-12-28-سوريا.png"
+      },
+      {
+        "title": "علي ماهر",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "published": "Mon, 28 Dec 2026 03:40:00 -0800",
+        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDf1sjIKyoYtXMbx2Cj4KBTlH6DHBKtGOy2k4vRIRjkE9jbsaXCKxFi-KKPMI",
+        "image_source": "اليوم السابع",
+        "news": [
+          {
+            "title": "حمزة عبد الكريم يزور اتحاد الكرة.. واجتماع مع على ماهر بحضور جهاز المنتخب",
+            "url": "https://www.youm7.com/story/2026/12/27/%D8%AD%D9%85%D8%B2%D8%A9-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85-%D9%8A%D8%B2%D9%88%D8%B1-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D9%88%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D9%85%D8%B9-%D8%B9%D9%84%D9%89-%D9%85%D8%A7%D9%87%D8%B1/7670349",
+            "source": "اليوم السابع",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDf1sjIKyoYtXMbx2Cj4KBTlH6DHBKtGOy2k4vRIRjkE9jbsaXCKxFi-KKPMI",
+            "og_title": "حمزة عبد الكريم يزور اتحاد الكرة.. واجتماع مع على ماهر بحضور جهاز المنتخب - اليوم السابع",
+            "og_desc": "التقى علي ماهر، المدير الفني لمنتخب مصر الأول، حمزة عبد الكريم لاعب المنتخب المحترف فى صفوف برشلونة الإسباني، بمقر الاتحاد المصري لكرة القدم...",
+            "og_image": "https://img.youm7.com/xlarge/202612270223172317_390.jpg",
+            "ok": true
+          },
+          {
+            "title": "ما سبب لقاء مدرب منتخب مصر مع حمزة عبدالكريم بمقر اتحاد الكرة؟",
+            "url": "https://arabic.cnn.com/sport/article/2026/12/27/hamza-abdelkarim-ali-maher-egypt-national-team",
+            "source": "CNN Arabic",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSafaDPhtMfWuqXoEEV9zMXtNT99B9nYvAShnwEukWSugrmAz_rUMuJQ7Cl-04",
+            "og_title": "ما سبب لقاء مدرب منتخب مصر مع حمزة عبدالكريم بمقر اتحاد الكرة؟ | CNN Arabic | CNN",
+            "og_desc": "",
+            "og_image": "https://media.cnn.com/api/v1/images/stellar/prod/353735.jpg?c=16x9&q=w_800,c_fill",
+            "ok": true
+          },
+          {
+            "title": "علي ماهر يلتقي بـ حمزة عبد الكريم في مقر اتحاد الكرة",
+            "url": "https://www.filgoal.com/articles/545005",
+            "source": "FilGoal",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRDQ8WZS9cZ9EfJdhO9Y1KQQOsfyhk6L77OLOSiUOsdaj9L0HqK3knlFu8bNQ",
+            "og_title": "علي ماهر يلتقي بـ حمزة عبد الكريم في مقر اتحاد الكرة",
+            "og_desc": "التقى علي ماهر مدرب منتخب مصر بحمزة عبد الكريم لاعب برشلونة بمقر اتحاد الكرة.",
+            "og_image": "https://media.filgoal.com/news/verylarge/386586_0.jpg",
+            "ok": true
+          }
+        ],
+        "category": "شخصية",
+        "icon": "👤",
+        "color": "#ffd166",
+        "reason": "حجم بحث أقل من 2000",
+        "publishable": false,
+        "person": true,
+        "card": "cards/eg-2026-12-28-علي-ماهر.png"
       },
       {
         "title": "أيمن الرمادي",
@@ -910,53 +1132,6 @@
         "card": "cards/eg-2026-12-28-اشرف-بن-شرقي.png"
       },
       {
-        "title": "علي ماهر",
-        "traffic": "100+",
-        "traffic_num": 100,
-        "published": "Mon, 28 Dec 2026 03:40:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDf1sjIKyoYtXMbx2Cj4KBTlH6DHBKtGOy2k4vRIRjkE9jbsaXCKxFi-KKPMI",
-        "image_source": "اليوم السابع",
-        "news": [
-          {
-            "title": "حمزة عبد الكريم يزور اتحاد الكرة.. واجتماع مع على ماهر بحضور جهاز المنتخب",
-            "url": "https://www.youm7.com/story/2026/12/27/%D8%AD%D9%85%D8%B2%D8%A9-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85-%D9%8A%D8%B2%D9%88%D8%B1-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D9%88%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D9%85%D8%B9-%D8%B9%D9%84%D9%89-%D9%85%D8%A7%D9%87%D8%B1/7670349",
-            "source": "اليوم السابع",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDf1sjIKyoYtXMbx2Cj4KBTlH6DHBKtGOy2k4vRIRjkE9jbsaXCKxFi-KKPMI",
-            "og_title": "حمزة عبد الكريم يزور اتحاد الكرة.. واجتماع مع على ماهر بحضور جهاز المنتخب - اليوم السابع",
-            "og_desc": "التقى علي ماهر، المدير الفني لمنتخب مصر الأول، حمزة عبد الكريم لاعب المنتخب المحترف فى صفوف برشلونة الإسباني، بمقر الاتحاد المصري لكرة القدم...",
-            "og_image": "https://img.youm7.com/xlarge/202612270223172317_390.jpg",
-            "ok": true
-          },
-          {
-            "title": "ما سبب لقاء مدرب منتخب مصر مع حمزة عبدالكريم بمقر اتحاد الكرة؟",
-            "url": "https://arabic.cnn.com/sport/article/2026/12/27/hamza-abdelkarim-ali-maher-egypt-national-team",
-            "source": "CNN Arabic",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSafaDPhtMfWuqXoEEV9zMXtNT99B9nYvAShnwEukWSugrmAz_rUMuJQ7Cl-04",
-            "og_title": "ما سبب لقاء مدرب منتخب مصر مع حمزة عبدالكريم بمقر اتحاد الكرة؟ | CNN Arabic | CNN",
-            "og_desc": "",
-            "og_image": "https://media.cnn.com/api/v1/images/stellar/prod/353735.jpg?c=16x9&q=w_800,c_fill",
-            "ok": true
-          },
-          {
-            "title": "علي ماهر يلتقي بـ حمزة عبد الكريم في مقر اتحاد الكرة",
-            "url": "https://www.filgoal.com/articles/545005",
-            "source": "FilGoal",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRDQ8WZS9cZ9EfJdhO9Y1KQQOsfyhk6L77OLOSiUOsdaj9L0HqK3knlFu8bNQ",
-            "og_title": "علي ماهر يلتقي بـ حمزة عبد الكريم في مقر اتحاد الكرة",
-            "og_desc": "التقى علي ماهر مدرب منتخب مصر بحمزة عبد الكريم لاعب برشلونة بمقر اتحاد الكرة.",
-            "og_image": "https://media.filgoal.com/news/verylarge/386586_0.jpg",
-            "ok": true
-          }
-        ],
-        "category": "شخصية",
-        "icon": "👤",
-        "color": "#ffd166",
-        "reason": "حجم بحث أقل من 2000",
-        "publishable": false,
-        "person": true,
-        "card": "cards/eg-2026-12-28-علي-ماهر.png"
-      },
-      {
         "title": "vodafone uk cyber attack",
         "traffic": "100+",
         "traffic_num": 100,
@@ -1011,7 +1186,7 @@
     "name_en": "Saudi Arabia",
     "lang": "ar",
     "flag": "🇸🇦",
-    "generated_at": "2026-12-28T12:31:47.403207+00:00",
+    "generated_at": "2026-12-28T13:01:55.935778+00:00",
     "day": "2026-12-28",
     "trends": [
       {
@@ -1034,16 +1209,6 @@
             "error": "HTTPError"
           },
           {
-            "title": "شيكابالا: لا أعلم سبب بيان الزمالك لدعم الحكام.. وأتمنى ألا أرى أي شخص من الإدارة في الانتخابات",
-            "url": "https://www.filgoal.com/articles/545091/%D8%B4%D9%8A%D9%83%D8%A7%D8%A8%D8%A7%D9%84%D8%A7-%D9%84%D8%A7-%D8%A3%D8%B9%D9%84%D9%85-%D8%B3%D8%A8%D8%A8-%D8%A8%D9%8A%D8%A7%D9%86-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%AD%D9%83%D8%A7%D9%85-%D9%88%D8%A3%D8%AA%D9%85%D9%86%D9%89-%D8%A3%D9%84%D8%A7-%D8%A3%D8%B1%D9%89-%D8%A3%D9%8A-%D8%B4%D8%AE%D8%B5-%D9%85%D9%86-%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA",
-            "source": "FilGoal",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRinfVl7sv1JhpN1K0KxaHpnhff69yFYV-dG2KOFGtc3nt9Ng4wL9coy6JJLMo",
-            "og_title": "شيكابالا: لا أعلم سبب بيان الزمالك لدعم الحكام.. وأتمنى ألا أرى أي شخص من الإدارة في الانتخابات",
-            "og_desc": "وجه محمود عبد الرازق \"شيكابالا\" قائد الزمالك السابق هجوما على مجلس إدارة النادي الحالي.",
-            "og_image": "https://media.filgoal.com/news/verylarge/359430_0.jpg",
-            "ok": true
-          },
-          {
             "title": "هدفان ملغيان وركلة جزاء مهدرة.. 7 أحداث خطفت الأضواء في فوز بيراميدز على الزمالك",
             "url": "https://arabic.cnn.com/sport/article/2026/12/28/pyramids-zamalek-egyptian-league-match",
             "source": "CNN Arabic",
@@ -1051,6 +1216,16 @@
             "og_title": "هدفان ملغيان.. 7 أحداث خطفت الأضواء في فوز بيراميدز على الزمالك | CNN Arabic | CNN",
             "og_desc": "",
             "og_image": "https://media.cnn.com/api/v1/images/stellar/prod/353751.jpg?c=16x9&q=w_800,c_fill",
+            "ok": true
+          },
+          {
+            "title": "موكوينا يفتح النار على واقع المدربين بعد تجربة الوداد.. ويثير الجدل بتصريح غير متوقع",
+            "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%88%D9%83%D9%88%D9%8A%D9%86%D8%A7-%D9%8A%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D9%86%D8%A7%D8%B1-%D8%B9%D9%84%D9%89-%D9%88%D8%A7%D9%82%D8%B9-%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%A8%D9%8A%D9%86-%D8%A8%D8%B9%D8%AF-%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9-%D8%A7%D9%84%D9%88%D8%AF%D8%A7%D8%AF--%D9%88%D9%8A%D8%AB%D9%8A%D8%B1-%D8%A7%D9%84%D8%AC%D8%AF%D9%84-%D8%A8%D8%AA%D8%B5%D8%B1%D9%8A%D8%AD-%D8%BA%D9%8A%D8%B1-%D9%85%D8%AA%D9%88%D9%82%D8%B9/blt601e273f1f757eed",
+            "source": "Kooora",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXPBNwEXjJkX7YzeLGpyznexEuxx9kc7wfbz0ONf0_cz4pMGHUER38ASr8iRA",
+            "og_title": "موكوينا يفتح النار على واقع المدربين بعد تجربة الوداد.. ويثير الجدل بتصريح غير متوقع | كووورة",
+            "og_desc": "أطلق الجنوب أفريقي رولاني موكوينا، المدير الفني لبيراميدز، تصريحات لافتة عقب الفوز الثمين على الزمالك، بعدما استعاد ذكريات تجربته السابقة مع الوداد المغربي، وتحدث بصراحة عن تأثير النتائج في مستقبل المدربين، قبل أن يدلي بتصريح غريب بشأن الفارق بين مواجهتي الأهلي والزمالك، في حديث أثار الانتباه.",
+            "og_image": "https://assets.kooora.com/images/v3/getty-2149760410/crop/MM5DENZTGY5DCNJTHE5G433XMU5DGNZWHIYA====/GettyImages-2149760410.jpg",
             "ok": true
           }
         ],
@@ -1107,6 +1282,53 @@
         "reason": "شخصية لا يرد اسمها في مصدرين",
         "publishable": false,
         "card": "cards/sa-2026-12-28-أصالة.png"
+      },
+      {
+        "title": "സൗദി അറേബ്യ",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "published": "Mon, 28 Dec 2026 01:50:00 -0800",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNReDa5NY1i8xpNzt-hrKR4Nq7f-v8h3gWlItCnI08ElqmnR_bONFGPvcOzSU",
+        "image_source": "Madhyamam",
+        "news": [
+          {
+            "title": "റിയാദിന് നേരെ ഹൂതി ഭീകരാക്രമണം: വിവിധ രാജ്യങ്ങളും അന്താരാഷ്​ട്ര സംഘടനകളും ശക്തമായി അപലപിച്ചു | Madhyamam",
+            "url": "https://www.madhyamam.com/gulf-news/saudi-arabia/houthi-attack-on-riyadh-countries-and-global-bodies-condemn-strike-1585917",
+            "source": "Madhyamam",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNReDa5NY1i8xpNzt-hrKR4Nq7f-v8h3gWlItCnI08ElqmnR_bONFGPvcOzSU",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false
+          },
+          {
+            "title": "സൗദിയിലേക്ക് ഹൂതികളുടെ മിസൈലാക്രമണം; രണ്ട് സ്ത്രീകൾ കൊല്ലപ്പെട്ടു,​ 24പേർ‌ക്ക് പരിക്ക്",
+            "url": "https://www.keralakaumudi.com/news-360/gulf/gulf-1841291",
+            "source": "Kerala Kaumudi",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmxx2QCzGaiVOd6JOiBxZMy2rLkszS4bzdFCOmOcdHhJk1FMlRa7V65sHYjso",
+            "og_title": "",
+            "og_desc": "",
+            "og_image": "",
+            "ok": false,
+            "error": "HTTPError"
+          },
+          {
+            "title": "ജിദ്ദയിലെ വൈദ്യുതി നിലയത്തിലുള്ള ട്രാൻസ്‌ഫോർമറിന് നേരെ ഹൂത്തി ആക്രമണം",
+            "url": "https://www.sirajlive.com/houthi-attack-targets-power-substation-transformer-in-jeddah-saudi-coalition-confirms.html",
+            "source": "Siraj Daily",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5VjBzynfyyfSM0CioMdA3uoOcqnujchYgcWmpxPHdmTUo2SupKOJ5Qzb5Txc",
+            "og_title": "ജിദ്ദയിലെ വൈദ്യുതി നിലയത്തിലുള്ള ട്രാൻസ്‌ഫോർമറിന് നേരെ ഹൂത്തി ആക്രമണം | Sirajlive.com",
+            "og_desc": "Houthi Attack Jeddah Jeddah Power Substation Attack International Ongoing News Saudi Arabia ജിദ്ദ|ചെങ്കടൽ തുറമുഖ നഗരമായ ജിദ്ദയിലെ വൈദ്യുതി പ്രസരണ നിലയത്തിലുള്ള ട്രാൻസ്‌ഫോ",
+            "og_image": "https://assets.sirajlive.com/2026/12/joint-forces.jpg",
+            "ok": true
+          }
+        ],
+        "category": "شخصية",
+        "icon": "👤",
+        "color": "#ffd166",
+        "reason": "شخصية بأقل من مصدرين",
+        "publishable": false,
+        "card": "cards/sa-2026-12-28-സദ-അറബയ.png"
       },
       {
         "title": "শেখ হাসিনা",
@@ -1203,23 +1425,59 @@
         "card": "cards/sa-2026-12-28-شيخة-حسينة.png"
       },
       {
+        "title": "brisbane heat vs adelaide strikers standings",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "published": "Mon, 28 Dec 2026 04:30:00 -0800",
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQFHeWDKD7M-Gy1Ljww3mXWU7UinfGfksb-Qp6gpI3LoCmKNFJdnRubsCa8dY",
+        "image_source": "BBC",
+        "news": [
+          {
+            "title": "Big Bash League 2026-27 LIVE: Brisbane Heat vs Adelaide Strikers - cricket score & commentary",
+            "url": "https://www.bbc.com/sport/cricket/live/c65y1l5xjk3vt",
+            "source": "BBC",
+            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQFHeWDKD7M-Gy1Ljww3mXWU7UinfGfksb-Qp6gpI3LoCmKNFJdnRubsCa8dY",
+            "og_title": "Big Bash League 2026-27 LIVE: Brisbane Heat vs Adelaide Strikers - cricket score & commentary",
+            "og_desc": "Brisbane Heat face Adelaide Strikers in the Big Bash League - follow live scores and radio commentary.",
+            "og_image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d4b2/live/c8797c20-ea89-11f1-99b6-a35a62fa4264.png",
+            "ok": true
+          },
+          {
+            "title": "Curran holds nerve in final-ball thriller at Gabba",
+            "url": "https://www.cricbuzz.com/cricket-news/141455/curran-holds-nerve-in-final-ball-thriller-at-gabba",
+            "source": "Cricbuzz",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9SNqdnxfBdELQKmDItpTC1L_Ydj0PZuqBk9YYdsjwHqIxQkyvBWN_3tjv5fU",
+            "og_title": "Curran holds nerve in final-ball thriller at Gabba",
+            "og_desc": "Despite Mark Chapman's 79* off 48, Adelaide Strikers fell agonisingly short in chase against Brisbane Heat",
+            "og_image": "https://static.cricbuzz.com/a/img/v1/540x303/i1/c1200995/tom-curran-defended-11-off-the-final-over.jpg",
+            "ok": true
+          },
+          {
+            "title": "Game of the season?! Final ball BBL chaos stuns after 31-run 'shocker' proves costly",
+            "url": "https://www.foxsports.com.au/en-AU/news/cricket/bbl-2026-brisbane-heat-v-adelaide-strikers-how-to-watch-start-time-live-blog-team-news-video-highlights/1m35kpr7hlw7t1b61d2enukctk",
+            "source": "Fox Sports",
+            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1j7RqI55vY-dwekMvx8oiCJpZgsMoXAZDjRBnUT2WtT-zlkfgZ1doSLxxZnM",
+            "og_title": "Game of the season?! Final ball BBL chaos stuns after 31-run 'shocker' proves costly",
+            "og_desc": "The Brisbane Heat have jumped from seventh to first on the Big Bash League table after defeating the Adelaide Strikers by three runs in a final ball thriller at the Gabba. Read more at foxsports.com.au.",
+            "og_image": "https://images.daznservices.com/di/library/foxtel_news/89/c6/brisbane-heat-won-a-final-ball-thriller-at-the-gabba_150m9fv547h641lisldf67up6n.jpg?t=-1092682926",
+            "ok": true
+          }
+        ],
+        "category": "رياضة",
+        "icon": "⚽",
+        "color": "#3ddc97",
+        "reason": "حجم بحث أقل من 2000",
+        "publishable": false,
+        "card": "cards/sa-2026-12-28-brisbane-heat-vs-adelaide-strikers-standings.png"
+      },
+      {
         "title": "كاظم الساهر",
         "traffic": "500+",
         "traffic_num": 500,
         "published": "Mon, 28 Dec 2026 03:00:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQykFDOMFajIiHK38gBGTzf79nb8SGhMR1OV0h7xrT5B3WXCM6wvIsiGGhCV5g",
-        "image_source": "عكاظ",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7LZ-oixLSZ2P4lQSDdj4DuU0gHg4DeaJPh4MiGYy0HLMpKeXmy2cMNuvzMOs",
+        "image_source": "العربية",
         "news": [
-          {
-            "title": "«القيصر» أوقف الغناء.. شجار وتدافع في حفل كاظم الساهر في بيروت",
-            "url": "https://www.okaz.com.sa/culture/art/2283081",
-            "source": "عكاظ",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQykFDOMFajIiHK38gBGTzf79nb8SGhMR1OV0h7xrT5B3WXCM6wvIsiGGhCV5g",
-            "og_title": "«القيصر» أوقف الغناء.. شجار وتدافع في حفل كاظم الساهر في بيروت",
-            "og_desc": "أوقف الفنان العراقي كاظم الساهر حفله في بيروت بعدما اقتحم معجب مسرح كونغرس أرينا، خلال غناء القيصر متجاوزاً الحواجز الأمنية في محاولة للوصول إليه، ما استدعى تدخلاً سريعاً من أفراد الأمن لتأمين الساهر والسيطرة على الموقف.",
-            "og_image": "https://www.okaz.com.sa/okaz/uploads/images/2026/12/28/2816422.webp",
-            "ok": true
-          },
           {
             "title": "كاظم الساهر يصل بيروت \"ملثماً\".. وموقف صادم على المسرح",
             "url": "https://www.alarabiya.net/culture-and-art/2026/12/28/%D9%83%D8%A7%D8%B8%D9%85-%D8%A7%D9%84%D8%B3%D8%A7%D9%87%D8%B1-%D9%81%D9%8A-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%A7%D9%82%D8%AA%D8%AD%D8%A7%D9%85-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%B3%D8%B1%D8%AD-%D9%88%D8%B1%D8%AD%D9%84%D8%A9-%D8%B3%D9%8A%D8%B1%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%B7%D8%A7%D8%B1",
@@ -1230,6 +1488,16 @@
             "og_image": "",
             "ok": false,
             "error": "HTTPError"
+          },
+          {
+            "title": "«القيصر» أوقف الغناء.. شجار وتدافع في حفل كاظم الساهر في بيروت",
+            "url": "https://www.okaz.com.sa/culture/art/2283081",
+            "source": "عكاظ",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQykFDOMFajIiHK38gBGTzf79nb8SGhMR1OV0h7xrT5B3WXCM6wvIsiGGhCV5g",
+            "og_title": "«القيصر» أوقف الغناء.. شجار وتدافع في حفل كاظم الساهر في بيروت",
+            "og_desc": "أوقف الفنان العراقي كاظم الساهر حفله في بيروت بعدما اقتحم معجب مسرح كونغرس أرينا، خلال غناء القيصر متجاوزاً الحواجز الأمنية في محاولة للوصول إليه، ما استدعى تدخلاً سريعاً من أفراد الأمن لتأمين الساهر والسيطرة على الموقف.",
+            "og_image": "https://www.okaz.com.sa/okaz/uploads/images/2026/12/28/2816422.webp",
+            "ok": true
           },
           {
             "title": "كاظم الساهر وصل… بيروت تتمسّك بموعدها مع الفرح",
@@ -1251,96 +1519,48 @@
         "card": "cards/sa-2026-12-28-كاظم-الساهر.png"
       },
       {
-        "title": "സൗദി അറേബ്യ",
-        "traffic": "500+",
-        "traffic_num": 500,
-        "published": "Mon, 28 Dec 2026 01:50:00 -0800",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNReDa5NY1i8xpNzt-hrKR4Nq7f-v8h3gWlItCnI08ElqmnR_bONFGPvcOzSU",
-        "image_source": "Madhyamam",
-        "news": [
-          {
-            "title": "റിയാദിന് നേരെ ഹൂതി ഭീകരാക്രമണം: വിവിധ രാജ്യങ്ങളും അന്താരാഷ്​ട്ര സംഘടനകളും ശക്തമായി അപലപിച്ചു | Madhyamam",
-            "url": "https://www.madhyamam.com/gulf-news/saudi-arabia/houthi-attack-on-riyadh-countries-and-global-bodies-condemn-strike-1585917",
-            "source": "Madhyamam",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNReDa5NY1i8xpNzt-hrKR4Nq7f-v8h3gWlItCnI08ElqmnR_bONFGPvcOzSU",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false
-          },
-          {
-            "title": "സൗദിയിലേക്ക് ഹൂതികളുടെ മിസൈലാക്രമണം; രണ്ട് സ്ത്രീകൾ കൊല്ലപ്പെട്ടു,​ 24പേർ‌ക്ക് പരിക്ക്",
-            "url": "https://www.keralakaumudi.com/news-360/gulf/gulf-1841291",
-            "source": "Kerala Kaumudi",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmxx2QCzGaiVOd6JOiBxZMy2rLkszS4bzdFCOmOcdHhJk1FMlRa7V65sHYjso",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
-          },
-          {
-            "title": "ജിദ്ദയിലെ വൈദ്യുതി നിലയത്തിലുള്ള ട്രാൻസ്‌ഫോർമറിന് നേരെ ഹൂത്തി ആക്രമണം",
-            "url": "https://www.sirajlive.com/houthi-attack-targets-power-substation-transformer-in-jeddah-saudi-coalition-confirms.html",
-            "source": "Siraj Daily",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5VjBzynfyyfSM0CioMdA3uoOcqnujchYgcWmpxPHdmTUo2SupKOJ5Qzb5Txc",
-            "og_title": "ജിദ്ദയിലെ വൈദ്യുതി നിലയത്തിലുള്ള ട്രാൻസ്‌ഫോർമറിന് നേരെ ഹൂത്തി ആക്രമണം | Sirajlive.com",
-            "og_desc": "Houthi Attack Jeddah Jeddah Power Substation Attack International Ongoing News Saudi Arabia ജിദ്ദ|ചെങ്കടൽ തുറമുഖ നഗരമായ ജിദ്ദയിലെ വൈദ്യുതി പ്രസരണ നിലയത്തിലുള്ള ട്രാൻസ്‌ഫോ",
-            "og_image": "https://assets.sirajlive.com/2026/12/joint-forces.jpg",
-            "ok": true
-          }
-        ],
-        "category": "شخصية",
-        "icon": "👤",
-        "color": "#ffd166",
-        "reason": "شخصية بأقل من مصدرين",
-        "publishable": false,
-        "card": "cards/sa-2026-12-28-സദ-അറബയ.png"
-      },
-      {
         "title": "محكمة",
         "traffic": "200+",
         "traffic_num": 200,
         "published": "Mon, 28 Dec 2026 03:00:00 -0800",
-        "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSElFB8WRW8gRRMQWPk6FtXDt0kMjtlqJkla5lOn1ovpqzvDouZe-paUtieKdc",
-        "image_source": "المصري اليوم",
+        "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8bIVIdt25nUJpPj8pFW8q5-8-x7RKIUMHB-d89RlHdnELXwGyolF0jPQH1Ck",
+        "image_source": "قناة نبأ الفضائية",
         "news": [
           {
-            "title": "براءة 4 أشقاء من خطف آخر بمركز مطاي في المنيا",
-            "url": "https://www.almasryalyoum.com/news/details/4450669",
-            "source": "المصري اليوم",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSElFB8WRW8gRRMQWPk6FtXDt0kMjtlqJkla5lOn1ovpqzvDouZe-paUtieKdc",
-            "og_title": "براءة 4 أشقاء من خطف آخر بمركز مطاي في المنيا | المصري اليوم",
-            "og_desc": "أصدرت الدائرة الثالثة بمحكمة جنايات المنيا، اليوم، حكمًا ببراءة 4 أشقاء مقيمين بمركز مغاغة في شمال المنيا، من الاتهامات الموجه إليهم بخطف اخر بسبب خلافات سابقة بينهم، وذلك في...",
-            "og_image": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/28/2195888.webp",
+            "title": "البحرين: محكمة الاستئناف الخليفية تؤيد سجن فتى في الخامسة عشرة لمدة 3 سنوات",
+            "url": "https://nabaatv.net/archives/453317",
+            "source": "قناة نبأ الفضائية",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8bIVIdt25nUJpPj8pFW8q5-8-x7RKIUMHB-d89RlHdnELXwGyolF0jPQH1Ck",
+            "og_title": "البحرين: محكمة الاستئناف الخليفية تؤيد سجن فتى في الخامسة عشرة لمدة 3 سنوات - قناة نبأ الفضائية",
+            "og_desc": "نبأ - أيدت محكمة الاستئناف التابعة لنظام آل خليفة في البحرين، اليوم الاثنين، حكم السجن لمدة 3 سنوات",
+            "og_image": "https://i0.wp.com/cdn.nabaatv.net/uploads/2026/12/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D9%86-55.jpg?fit=1168%2C652&ssl=1",
             "ok": true
           },
           {
-            "title": "جنايات المنيا تقضي ببراءة 4 أشقاء من تهمة خطف شخص بسبب خلافات سابقة",
-            "url": "https://www.youlyou.com/131704",
-            "source": "https://www.youlyou.com/",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJKuYsUCxUwqsX7W-Zr1QpXM9ZP7ikBAekvw3i-SbHQhsOZq0wGXelzTjZ1CA",
-            "og_title": "جنايات المنيا تقضي ببراءة 4 أشقاء من تهمة خطف شخص بسبب خلافات سابقة - يوليو",
-            "og_desc": "أسدلت الدائرة الثالثة بمحكمة جنايات المنيا الستار على قضية اتهام أربعة أشقاء بخطف شخص، بعدما أصدرت حكمًا ببراءتهم من الاتهامات المنسوبة إليهم",
-            "og_image": "https://media.youlyou.com/2026/6/Landscape/307217750506620260617040141141.jpg",
+            "title": "محكمة جنايات القادسية: الإعدام بحق تاجر مخدرات والمؤبد لزوجته الأجنبية",
+            "url": "https://ultrairaq.ultrasawt.com/%D9%85%D8%AD%D9%83%D9%85%D8%A9-%D8%AC%D9%86%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B3%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D8%B9%D8%AF%D8%A7%D9%85-%D8%A8%D8%AD%D9%82-%D8%AA%D8%A7%D8%AC%D8%B1-%D9%85%D8%AE%D8%AF%D8%B1%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D9%85%D8%A4%D8%A8%D8%AF-%D9%84%D8%B2%D9%88%D8%AC%D8%AA%D9%87-%D8%A7%D9%84%D8%A3%D8%AC%D9%86%D8%A8%D9%8A%D8%A9/%D9%81%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1",
+            "source": "الترا العراق",
+            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwQgqRE-JWljh8SZw4I9wFgdSwEylRci72pqXLYmCi8hvDhbj1YOMmyvhstpc",
+            "og_title": "محكمة جنايات القادسية: الإعدام بحق تاجر مخدرات والمؤبد لزوجته الأجنبية",
+            "og_desc": "أصدرت محكمة جنايات القادسية حكمًا بالإعدام بحق تاجر مخدرات وبالسجن المؤبد بحق زوجته الأجنبية، بعد إدنتهما بالمتاجرة بـ \"الكريستال\"",
+            "og_image": "https://ultrairaq.ultrasawt.com/sites/ultrairaq.ultrasawt.com/files/styles/news_og_800x450/public/2026-12/126112021_photo_2021-11-06_15-38-32.jpg.jpeg?itok=RjKjlGP8",
             "ok": true
           },
           {
-            "title": "السعودية.. أمر ملكي بتسمية خمسة أعضاء في المحكمة الإدارية العليا بديوان المظالم",
-            "url": "https://www.alarabiya.net/saudi-today/2026/12/27/%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D9%85%D8%B1-%D9%85%D9%84%D9%83%D9%8A-%D8%A8%D8%AA%D8%B3%D9%85%D9%8A%D8%A9-%D8%AE%D9%85%D8%B3%D8%A9-%D8%A7%D8%B9%D8%B6%D8%A7%D8%A1-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%AD%D9%83%D9%85%D8%A9-%D8%A7%D9%84%D8%A7%D8%AF%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D8%A7-%D8%A8%D8%AF%D9%8A%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%B8%D8%A7%D9%84%D9%85-",
-            "source": "العربية",
-            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4MyIunngToDLyYyrVV-WbgJ-LMdqRh-aplm1-wN9dMr81sf44RM3dAfHDFFo",
-            "og_title": "",
-            "og_desc": "",
-            "og_image": "",
-            "ok": false,
-            "error": "HTTPError"
+            "title": "الإعدام لتاجر مخدرات والمؤبد لزوجته عن جريمة الاتجار بالكريستال في الديوانية",
+            "url": "https://www.alsumaria.tv/news/localnews/584879/%D8%A7%D9%84%D8%A5%D8%B9%D8%AF%D8%A7%D9%85-%D9%84%D8%AA%D8%A7%D8%AC%D8%B1-%D9%85%D8%AE%D8%AF%D8%B1%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D9%85%D8%A4%D8%A8%D8%AF-%D9%84%D8%B2%D9%88%D8%AC%D8%AA%D9%87-%D8%B9%D9%86-%D8%AC%D8%B1%D9%8A%D9%85%D8%A9-%D8%A7%D9%84%D8%A7%D8%AA%D8%AC%D8%A7%D8%B1-%D8%A8%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D8%B3%D8%AA%D8%A7%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF",
+            "source": "Alsumaria",
+            "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgyfvYSAsAvOttylGqifHmQ1qQsrBoYZxHvpaKd4EjnEtIYtLmyN3tz4GxJ9c",
+            "og_title": "الإعدام لتاجر مخدرات والمؤبد لزوجته عن جريمة الاتجار بالكريستال في الديوانية",
+            "og_desc": "السومرية نيوز – أمن  أصدرت محكمة جنايات القادسية في محافظة الديوانية، اليوم الاثنين، حكماً بالإعدام بحق تاجر مخدرات، وبالسجن المؤبد بحق زوجته التي تحمل جنسية أجنبية، عن جريمة الاتجار بالمواد المخدرة.",
+            "og_image": "https://www.alsumaria.tv/uploadImages/DocumentImages/Doc-P-584879-639340493571398911.jpg",
+            "ok": true
           }
         ],
         "category": "حوادث وقضايا",
         "icon": "⛔",
         "color": "#ff6b6b",
-        "reason": "ورد لفظ حسّاس: محكمة",
+        "reason": "ورد لفظ حسّاس: جريمة",
         "publishable": false,
         "card": "cards/sa-2026-12-28-محكمة.png"
       },
@@ -1390,52 +1610,6 @@
         "reason": "شخصية ورد في مصادرها لفظ حسّاس: حريق",
         "publishable": false,
         "card": "cards/sa-2026-12-28-التسجيل-العيني.png"
-      },
-      {
-        "title": "brisbane heat vs adelaide strikers",
-        "traffic": "200+",
-        "traffic_num": 200,
-        "published": "Mon, 28 Dec 2026 02:30:00 -0800",
-        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmL7voEOigJYitcPq6EtJ3ieBq_rIrwkmajhsmyWRre7hozxqvRJMQnEUCKI4",
-        "image_source": "cwibc.co.id",
-        "news": [
-          {
-            "title": "Adelaide Strikers Chase Down 199 to Beat Brisbane Heat",
-            "url": "https://cwibc.co.id/en/adelaide-strikers-beat-brisbane-heat",
-            "source": "cwibc.co.id",
-            "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmL7voEOigJYitcPq6EtJ3ieBq_rIrwkmajhsmyWRre7hozxqvRJMQnEUCKI4",
-            "og_title": "Adelaide Strikers Chase Down 199 to Beat Brisbane Heat",
-            "og_desc": "Adelaide Strikers chased 199 against Brisbane Heat, winning by four wickets after reaching 184 for 6 in 18.4 overs.",
-            "og_image": "https://cdn.cwibc.co.id/media/images/2026/12/aBIhSF69pH.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
-            "ok": true
-          },
-          {
-            "title": "Game of the season?! Final ball BBL chaos stuns after 31-run 'shocker' proves costly",
-            "url": "https://www.foxsports.com.au/en-AU/news/cricket/bbl-2026-brisbane-heat-v-adelaide-strikers-how-to-watch-start-time-live-blog-team-news-video-highlights/1m35kpr7hlw7t1b61d2enukctk",
-            "source": "Fox Sports",
-            "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1j7RqI55vY-dwekMvx8oiCJpZgsMoXAZDjRBnUT2WtT-zlkfgZ1doSLxxZnM",
-            "og_title": "Game of the season?! Final ball BBL chaos stuns after 31-run 'shocker' proves costly",
-            "og_desc": "The Brisbane Heat have jumped from seventh to first on the Big Bash League table after defeating the Adelaide Strikers by three runs in a final ball thriller at the Gabba. Read more at foxsports.com.au.",
-            "og_image": "https://images.daznservices.com/di/library/foxtel_news/89/c6/brisbane-heat-won-a-final-ball-thriller-at-the-gabba_150m9fv547h641lisldf67up6n.jpg?t=-1092682926",
-            "ok": true
-          },
-          {
-            "title": "Xavier Bartlett set to return for the Heat",
-            "url": "https://www.codesports.com.au/cricket/xavier-bartlett-set-to-return-for-the-heat/video/242e9ee27e15ee410ec1a386999f5fda",
-            "source": "CODE Sports",
-            "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRujrGWqTFvQm56yfCq_AiQGV0d4uJ18C0WKYuB-qGdIy4v8PBJIwWMRPbdsXU",
-            "og_title": "No Cookies | CODE Sports",
-            "og_desc": "No Cookies | CODE Sports",
-            "og_image": "https://www.codesports.com.au/wp-content/themes/newscorpau-news-dna/dist/images/fallback/fallback-codesports-169.svg",
-            "ok": true
-          }
-        ],
-        "category": "رياضة",
-        "icon": "⚽",
-        "color": "#3ddc97",
-        "reason": "حجم بحث أقل من 2000",
-        "publishable": false,
-        "card": "cards/sa-2026-12-28-brisbane-heat-vs-adelaide-strikers.png"
       },
       {
         "title": "aiden markram",

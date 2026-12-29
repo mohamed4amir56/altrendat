@@ -1,10 +1,11 @@
 {
-  "at": "2026-12-29T05:02:49",
+  "at": "2026-12-29T05:32:12",
   "made": 0,
-  "failed": 2,
+  "failed": 3,
   "stopped_on_quota": false,
   "errors": [
-    "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiVRxvWsAapFGLWvTyRMh, path: /v1/messages, type: invalid_request_error)",
-    "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiVRxwYP8GBt3eUtLkqKR, path: /v1/messages, type: invalid_request_error)"
+    "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiVUCsd7XexsQMwaS8Gzg, path: /v1/messages, type: invalid_request_error)",
+    "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiVUCtaexrxDNk6qFy5hB, path: /v1/messages, type: invalid_request_error)",
+    "BadRequestError: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiVUCuC7jLqtGJpx7oGeQ, path: /v1/messages, type: invalid_request_error)"
   ]
 }

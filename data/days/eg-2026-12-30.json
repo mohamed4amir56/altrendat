@@ -4,7 +4,7 @@
   "name_en": "Egypt",
   "lang": "ar",
   "flag": "🇪🇬",
-  "generated_at": "2026-12-30T00:01:57.750969+00:00",
+  "generated_at": "2026-12-30T00:33:04.254062+00:00",
   "day": "2026-12-30",
   "trends": [
     {
@@ -164,10 +164,11 @@
           "url": "https://m.dongqiudi.com/ar/news/545407",
           "source": "懂球帝",
           "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWtTAKLdDUoq23NG0-JgAfYCbLhWeY1Ag8gh0QKDUZQAy9TG5kY4pumWm9LZg",
-          "og_title": "Suárez أمام Benfica بلا أهداف في 197 دقيقة و3 مواجهات",
-          "og_desc": "[إحصاءات بنفيكا ضد سبورتينغ لشبونة: ‎36‎ مواجهة (‎16‎-‎12‎-‎8‎)، آخر نتيجة ‎3-1‎] Luis Javier Suárez يواجه Benfica في ديربي لشبونة باحثًا عن أول هدف له أمامه بعد 3 مواجهات و197 دقيقة دون تسجيل.",
-          "og_image": "https://bdimg7.qunliao.info/fastdfs7/M00/59/75/1200x-/-/-/rBUBsmscUAeAJdgoAAKRXMwPjaQ066.jpg",
-          "ok": true
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
         },
         {
           "title": "ديربي لشبونة يشعل الدوري البرتغالي",
@@ -183,9 +184,8 @@
       "category": "شخصية",
       "icon": "👤",
       "color": "#ffd166",
-      "reason": "حجم بحث أقل من 2000",
+      "reason": "شخصية لا يرد اسمها في مصدرين",
       "publishable": false,
-      "person": true,
       "card": "cards/eg-2026-12-30-بنفيكا-ضد-سبورتينغ.png",
       "published_at": "2026-12-29T22:02:02.858075+00:00"
     },
@@ -255,13 +255,13 @@
           "ok": true
         },
         {
-          "title": "تقارير: الأهلي يتقدم بعرض لاستعارة خوان بيزيرا",
-          "url": "https://www.yallakora.com/egyptian-league/3031/news/580154/%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%8A%D8%AA%D9%82%D8%AF%D9%85-%D8%A8%D8%B9%D8%B1%D8%B6-%D9%84%D8%A7%D8%B3%D8%AA%D8%B9%D8%A7%D8%B1%D8%A9-%D8%AE%D9%88%D8%A7%D9%86-%D8%A8%D9%8A%D8%B2%D9%8A%D8%B1%D8%A7",
-          "source": "يلاكورة",
-          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYxjAvp2HpFy7U-ofv9-M1LaR5bpTb2RKDjZkflKyw8zkPk_UJ_G9uRmHcaKM",
-          "og_title": "الأهلي يتقدم بعرض لاستعارة البرازيلي خوان بيزيرا",
-          "og_desc": "كشفت تقارير صحفية خارجية عن وجود عرض من جانب النادي الأهلي للتعاقد مع خوان بيزيرا، لاعب شباب الأهلي دبي الإماراتي، خلال الفترة المقبلة",
-          "og_image": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/10/8/new-project2026_10_8_18_49.webp",
+          "title": "الأهلي يتحرك لضم خوان بيزيرا من شباب الأهلي في يناير",
+          "url": "https://www.youm7.com/story/2026/12/29/%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%8A%D8%AA%D8%AD%D8%B1%D9%83-%D9%84%D8%B6%D9%85-%D8%AE%D9%88%D8%A7%D9%86-%D8%A8%D9%8A%D8%B2%D9%8A%D8%B1%D8%A7-%D9%85%D9%86-%D8%B4%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%81%D9%8A-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1/7673674",
+          "source": "اليوم السابع",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkOQ_8ZimpPFc4zzTFUXUK4kGF4wbVbFwXp1W4mmtxQbuI9hmpohAPDTwV0ZU",
+          "og_title": "الأهلي يتحرك لضم خوان بيزيرا من شباب الأهلي في يناير - اليوم السابع",
+          "og_desc": "يدرس النادي الأهلي المصري التعاقد مع البرازيلي خوان بيزيرا، جناح فريق شباب الأهلي الإماراتي، على سبيل الإعارة خلال فترة الانتقالات الشتوية المقبلة",
+          "og_image": "https://img.youm7.com/xlarge/202610270926192619_383.jpg",
           "ok": true
         },
         {
@@ -493,16 +493,6 @@
           "ok": true
         },
         {
-          "title": "تحافظ على هويتها العربية باختياراتها الفنية.. من هي سيرين صبا نجمة مسلسل \"Harry Potter\"؟",
-          "url": "https://www.hiamag.com/%D8%AA%D8%B1%D9%81%D9%8A%D9%87-%D9%88%D9%81%D9%86%D9%88%D9%86/%D9%85%D8%B4%D8%A7%D9%87%D9%8A%D8%B1/1809969-%D8%AA%D8%AD%D8%A7%D9%81%D8%B8-%D8%B9%D9%84%D9%89-%D9%87%D9%88%D9%8A%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A8%D8%A7%D8%AE%D8%AA%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D9%81%D9%86%D9%8A%D8%A9-%D9%85%D9%86-%D9%87%D9%8A-%D8%B3%D9%8A%D8%B1%D9%8A%D9%86-%D8%B5%D8%A8%D8%A7-%D9%86%D8%AC%D9%85%D8%A9-%D9%85%D8%B3%D9%84%D8%B3%D9%84",
-          "source": "www.hiamag.com",
-          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvIB6_qtcUjNI7YrW4cojET3NYQNGQsD47Oe37KPWQP5rydtCqH3ntyHlzOHE",
-          "og_title": "تحافظ على هويتها العربية باختياراتها الفنية.. من هي سيرين صبا نجمة مسلسل \"Harry Potter\"؟",
-          "og_desc": "تعرفوا على مسيرة النجمة ذات الاصول اللبنانية والفلسطينية سيرين صبا نجمة مسلسل هاري بوتر والتي تقدم شخصية البروفيسورة بومونا سبراوت",
-          "og_image": "https://static.hiamag.com/styles/1200x600/public/2026-12/937095857_18186476512522187_4260069749943292640_n.jpg?h=f42fb4f4",
-          "ok": true
-        },
-        {
           "title": "انقسام آراء النقاد حول مسلسل «هارى بوتر».. إشادات وانتقادات للحلقات الأولى",
           "url": "https://www.youm7.com/story/2026/12/29/%D8%A7%D9%86%D9%82%D8%B3%D8%A7%D9%85-%D8%A2%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D9%86%D9%82%D8%A7%D8%AF-%D8%AD%D9%88%D9%84-%D9%85%D8%B3%D9%84%D8%B3%D9%84-%C2%AB%D9%87%D8%A7%D8%B1%D9%89-%D8%A8%D9%88%D8%AA%D8%B1%C2%BB-%D8%A5%D8%B4%D8%A7%D8%AF%D8%A7%D8%AA-%D9%88%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%AF%D8%A7%D8%AA-%D9%84%D9%84%D8%AD%D9%84%D9%82%D8%A7%D8%AA/7670869",
           "source": "اليوم السابع",
@@ -510,6 +500,16 @@
           "og_title": "انقسام آراء النقاد حول مسلسل «هارى بوتر».. إشادات وانتقادات للحلقات الأولى - اليوم السابع",
           "og_desc": "انقسمت آراء النقاد حول مسلسل «هاري بوتر» الجديد، بعد طرح أول حلقتين منه يوم عيد الميلاد، وحظي العمل بإشادات من بعض النقاد الذين اعتبروا أنه يقدم معالجة جديدة.",
           "og_image": "https://img.youm7.com/xlarge/20261227074204424_23665.jpg",
+          "ok": true
+        },
+        {
+          "title": "ممثلة من أصول لبنانية وفلسطينية تخلف ميريام مارغوليس في \"هاري بوتر\"",
+          "url": "https://www.ajnet.me/arts/2026/12/29/%D9%85%D9%85%D8%AB%D9%84%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%81%D9%8A-%D8%B9%D8%A7%D9%84%D9%85-%D9%87%D8%A7%D8%B1%D9%8A-%D8%A8%D9%88%D8%AA%D8%B1-%D9%85%D9%86-%D9%87%D9%89",
+          "source": "الجزيرة نت",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnZjSt6ssTqqhN74CiKNSXd1_q_9syms4eVj3HMGifmr06je6umo0Cl6foD1s",
+          "og_title": "ممثلة من أصول لبنانية وفلسطينية تخلف ميريام مارغوليس في \"هاري بوتر\"",
+          "og_desc": "في بيروت زمن الحرب الأهلية، كانت الأفلام الغنائية نافذة طفلة حبيسة المنزل على العالم. تلك الطفلة هي سيرين صبا، الممثلة البريطانية ذات الجذور اللبنانية، التي يشاهدها الجمهور اليوم في عالم هاري بوتر.",
+          "og_image": "https://www.ajnet.me/wp-content/uploads/2026/12/658978-1798572752.jpg?resize=1920%2C1280&quality=80",
           "ok": true
         }
       ],
@@ -524,20 +524,31 @@
     },
     {
       "title": "البنك الاهلى المصرى",
-      "traffic": "100+",
-      "traffic_num": 100,
+      "traffic": "200+",
+      "traffic_num": 200,
       "published": "Tue, 29 Dec 2026 14:10:00 -0800",
-      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQen7w8G96CidIY2BiQAu9vFITTxZpWpah_xrTfGSpxNFVYRWvfqMZ9RxekRvo",
-      "image_source": "اليوم السابع",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmdJ-JuPXPcxTYFTISnk0y81PPYW8ip0DQ4TtG0zDYw8LhyCvASghs-rYoeSE",
+      "image_source": "العربية",
       "news": [
         {
-          "title": "ثبات سعر الدولار مقابل الجنيه فى البنوك اليوم الأربعاء 30 ديسمبر 2026",
-          "url": "https://www.youm7.com/story/2026/12/30/%D8%AB%D8%A8%D8%A7%D8%AA-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D9%81%D9%89-%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-30/7673359",
+          "title": "سعر الدولار في مصر يسجل تقلبات أعلى مستوى 53 جنيهاً",
+          "url": "https://www.alarabiya.net/aswaq/egypt-economy/2026/12/29/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%8A%D8%B3%D8%AC%D9%84-%D8%AA%D9%82%D9%84%D8%A8%D8%A7%D8%AA-%D8%A7%D8%B9%D9%84%D9%89-%D9%85%D8%B3%D8%AA%D9%88%D9%89-53-%D8%AC%D9%86%D9%8A%D9%87%D8%A7-",
+          "source": "العربية",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmdJ-JuPXPcxTYFTISnk0y81PPYW8ip0DQ4TtG0zDYw8LhyCvASghs-rYoeSE",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        },
+        {
+          "title": "خريطة أسعار الدولار مقابل الجنيه فى البنوك اليوم الأربعاء",
+          "url": "https://www.youm7.com/story/2026/12/30/%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D9%81%D9%89-%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1/7673358",
           "source": "اليوم السابع",
-          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQen7w8G96CidIY2BiQAu9vFITTxZpWpah_xrTfGSpxNFVYRWvfqMZ9RxekRvo",
-          "og_title": "ثبات سعر الدولار مقابل الجنيه فى البنوك اليوم الأربعاء 30 ديسمبر 2026 - اليوم السابع",
-          "og_desc": "ثبت سعر الدولار الأمريكي مقابل الجنيه المصرى، اليوم الأربعاء 30 ديسمبر 2026، فى البنوك العاملة بالسوق المصرية.",
-          "og_image": "https://img.youm7.com/xlarge/202506301217441744.jpg",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8gj0vGC_Egpv_XINZltG-jfLhPHBx4y5zOe7btaoIY8Dy7zDWyV1gxGqCgXA",
+          "og_title": "خريطة أسعار الدولار مقابل الجنيه فى البنوك اليوم الأربعاء  - اليوم السابع",
+          "og_desc": "استقر سعر الدولار الأمريكي مقابل الجنيه المصرى، اليوم الأربعاء 30 ديسمبر 2026، فى بنك المصرف المتحد عند 53.75 جنيه للشراء، و53.85 جنيه للبيع.",
+          "og_image": "https://img.youm7.com/xlarge/20241222090611611.jpg",
           "ok": true
         },
         {
@@ -551,6 +562,16 @@
           "ok": true
         },
         {
+          "title": "ثبات سعر الدولار مقابل الجنيه فى البنوك اليوم الأربعاء 30 ديسمبر 2026",
+          "url": "https://www.youm7.com/story/2026/12/30/%D8%AB%D8%A8%D8%A7%D8%AA-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D9%81%D9%89-%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A7%D8%A1-30/7673359",
+          "source": "اليوم السابع",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQen7w8G96CidIY2BiQAu9vFITTxZpWpah_xrTfGSpxNFVYRWvfqMZ9RxekRvo",
+          "og_title": "ثبات سعر الدولار مقابل الجنيه فى البنوك اليوم الأربعاء 30 ديسمبر 2026 - اليوم السابع",
+          "og_desc": "ثبت سعر الدولار الأمريكي مقابل الجنيه المصرى، اليوم الأربعاء 30 ديسمبر 2026، فى البنوك العاملة بالسوق المصرية.",
+          "og_image": "https://img.youm7.com/xlarge/202506301217441744.jpg",
+          "ok": true
+        },
+        {
           "title": "سعر الدولار ينخفض مقابل الجنيه في 8 بنوك مع نهاية تعاملات الثلاثاء",
           "url": "https://www.masrawy.com/news/news-banking/details/2026/12/29/3101036/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%8A%D9%86%D8%AE%D9%81%D8%B6-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D9%81%D9%8A-8-%D8%A8%D9%86%D9%88%D9%83-%D9%85%D8%B9-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1-",
           "source": "Masrawy",
@@ -559,17 +580,6 @@
           "og_desc": "تعرف على سعر الدولار مقابل الجنيه في 8 بنوك مع نهاية تعاملات اليوم الثلاثاء بعد انخفاضه بين 8 قروش و12 قرشا في 8 بنوك مقارنة بمستوياته مع ختام تعاملات أمس | مصراوي",
           "og_image": "https://media.gemini.media/img/large/2026/4/12/2026_4_12_16_14_28_129.webp",
           "ok": true
-        },
-        {
-          "title": "سعر الدولار في مصر يسجل تقلبات أعلى مستوى 53 جنيهاً",
-          "url": "https://www.alarabiya.net/aswaq/egypt-economy/2026/12/29/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%8A%D8%B3%D8%AC%D9%84-%D8%AA%D9%82%D9%84%D8%A8%D8%A7%D8%AA-%D8%A7%D8%B9%D9%84%D9%89-%D9%85%D8%B3%D8%AA%D9%88%D9%89-53-%D8%AC%D9%86%D9%8A%D9%87%D8%A7-",
-          "source": "العربية",
-          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmdJ-JuPXPcxTYFTISnk0y81PPYW8ip0DQ4TtG0zDYw8LhyCvASghs-rYoeSE",
-          "og_title": "",
-          "og_desc": "",
-          "og_image": "",
-          "ok": false,
-          "error": "HTTPError"
         },
         {
           "title": "بنوك مصرية تقيد وصول عملاء الخارج إلى حساباتهم.. ماذا يحدث؟",
@@ -681,10 +691,11 @@
           "url": "https://www.yallakora.com/epl/3033/news/580061/%D8%B5%D8%AF%D8%A7%D9%85-%D9%85%D8%B1%D8%AA%D9%82%D8%A8-%D8%A8%D9%8A%D9%86-%D8%A3%D8%B3%D8%AA%D9%88%D9%86-%D9%81%D9%8A%D9%84%D8%A7-%D9%88%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-18-%D9%85%D9%86-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A",
           "source": "يلاكورة",
           "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQow8T5Wi9tDgAzWK_-gXHnb5U7bVypdM49uLQEkfzAKBQ6W3iiB18nTcArW4U",
-          "og_title": "صدام أستون فيلا وليفربول.. جدول الجولة 18 من بريميرليج",
-          "og_desc": "نستعرض جدول مباريات الجولة 18 من الدوري الإنجليزي الممتاز 2026-2027 والمواعيد بتوقيت القاهرة.",
-          "og_image": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/7/27/fotojet-2026-07-27t155617-926-easy-resize-com2026_7_27_21_37.webp",
-          "ok": true
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
         },
         {
           "title": "اليوم.. انطلاق الجولة الـ18 من الدوري الإنجليزي الممتاز",
@@ -854,19 +865,9 @@
       "traffic": "100+",
       "traffic_num": 100,
       "published": "Tue, 29 Dec 2026 13:10:00 -0800",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9Vsqw1labOKYzkwQvlWHjpr6MX-W_6AWNetGHZ1qE-NXBOGury4vqP40riT8",
-      "image_source": "Pounding The Rock",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSilOvjy2Gh6mQS-nk2lTLXl_cktk_Na3lWnK6-z60dXTzn0kiqiE3xHZq-pUE",
+      "image_source": "Yahoo Sports",
       "news": [
-        {
-          "title": "Game Preview: San Antonio Spurs at Memphis Grizzlies",
-          "url": "https://www.poundingtherock.com/spurs-game-previews/112937/game-preview-san-antonio-spurs-at-memphis-grizzlies",
-          "source": "Pounding The Rock",
-          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9Vsqw1labOKYzkwQvlWHjpr6MX-W_6AWNetGHZ1qE-NXBOGury4vqP40riT8",
-          "og_title": "Game Preview: San Antonio Spurs at Memphis Grizzlies",
-          "og_desc": "The Spurs head to Memphis as they kick-off a 4-game road trip",
-          "og_image": "https://platform.poundingtherock.com/wp-content/uploads/sites/126/2026/12/gettyimages-2267843411.jpg?quality=90&strip=all&crop=0%2C24.059903852874%2C100%2C51.880192294252&w=1200",
-          "ok": true
-        },
         {
           "title": "Grizzlies Await Victor Wembanyama Update Before Spurs Rematch",
           "url": "https://sports.yahoo.com/nba/articles/grizzlies-await-victor-wembanyama-spurs-194512594.html",
@@ -878,14 +879,25 @@
           "ok": true
         },
         {
-          "title": "Grizzlies vs. Spurs Prediction, Odds, Picks, Best Bets for Dec. 29",
-          "url": "https://www.fanduel.com/research/grizzlies-vs-spurs-prediction-nba-odds-spread-best-bets-for-12-29-2026",
-          "source": "FanDuel",
-          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsFzKusRs963A4W0lmyWTRf_pqjmhkR3gqIIsQH2Wq5H86bR3c9QEkxWPMeXE",
-          "og_title": "Grizzlies vs. Spurs Prediction, Odds, Picks, Best Bets for Dec. 29",
-          "og_desc": "Find Grizzlies vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Dec. 29 NBA matchup.",
-          "og_image": "https://cdn.sanity.io/images/pbwem9y5/ch_production/a14c288e23814e6b963f61e0d6a8c3458511a341-6432x4288.jpg?rect=0,553,6432,3183&w=964&h=477",
+          "title": "Dec. 29 NBA Player Props: Spurs at Grizzlies Picks & Odds",
+          "url": "https://www.predictem.com/nba/dec-29-nba-player-props-spurs-at-grizzlies-picks-odds/",
+          "source": "Predictem",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlZ3EUWsOW23M41bZx5XtSL_kKFh6xw4imluaNzXEQUJbQsTEoiFfgC5bGers",
+          "og_title": "Dec. 29 NBA Player Props: Spurs at Grizzlies Picks & Odds",
+          "og_desc": "Short-handed San Antonio is favored by 3.5 in Memphis. My Spurs at Grizzlies player props picks: back Vassell, Coward and Grant, and take Champagnie under.",
+          "og_image": "https://media.predictem.com/wp-content/uploads/2026/12/nba-bulls-hawks-player-props-dec-29-2026.jpg",
           "ok": true
+        },
+        {
+          "title": "Grizzlies vs Spurs score updates, Cam Boozer highlights, TV channel",
+          "url": "https://www.commercialappeal.com/story/sports/nba/grizzlies/2026/12/29/memphis-grizzlies-san-antonio-spurs-live-updates-highlights-cam-boozer-victor-wembanyama--live/93414403007/",
+          "source": "The Commercial Appeal",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwvjNXawEeZtQQd915R1yIDaDK_-LtafPePOi0dsoCs-HtfGIb6ANg6V9UINc",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
         }
       ],
       "category": "رياضة",
@@ -929,7 +941,7 @@
           "url": "https://www.ajaxshowtime.com/voetbalnieuws/buitenland-rulli-lijkt-basisplaats-te-krijgen-bij-manchester-city-kudus-komt-eveneens-in-actie",
           "source": "Ajax Showtime",
           "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbbcGBijdHwM8fh_aM0T2axnyu3R52UP8jPQia8s-gkwrZeKFPwzCWyWe9y9M",
-          "og_title": "Buitenland: Basisspeler Rulli houdt de nul met Manchester City, maar wint niet",
+          "og_title": "Buitenland: Rulli lijkt basisplaats te krijgen bij Manchester City, Kudus komt eveneens in actie",
           "og_desc": "Ondanks de winterstop in meerdere competities wordt er deze week op de buitenlandse velden volop gevoetbald. Verschillende voormalig Ajacieden komen doordeweeks in actie. Volg de verrichtingen van de...",
           "og_image": "https://r.testifier.nl/Acbs8526SDKI/resizing_type:fill/width:1200/height:630/enlarge:1/plain/https%3A%2F%2Fs3-newsifier.ams3.digitaloceanspaces.com%2Fwww.ajaxshowtime.com%2Fimages%2F2026-12%2Fgeronimo-rulli-manchester-city-carabao-cup-6b20e4ad6c427.jpg@jpg",
           "ok": true
@@ -972,13 +984,13 @@
           "ok": true
         },
         {
-          "title": "بعد إلغاء حفله بالقاهرة.. أين سيحتفل أحمد سعد بعام2027؟",
-          "url": "https://al-ain.com/article/ahmed-saad-new-year-2027",
-          "source": "العين الإخبارية",
-          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjZQqgL2XU96KMPKsRlBsKWV9FupUOoNVtUWJ1PSS0WIjc1Z6P2JtJJd5Gcuo",
-          "og_title": "بعد إلغاء حفله بالقاهرة.. أين سيحتفل أحمد سعد بعام2027؟",
-          "og_desc": "ألغى أحمد سعد حفله في القاهرة ليلة رأس السنة بسبب خلافات تعاقدية وفنية، بينما لا يزال حفله في سوما باي ضمن برنامج استقبال 2027.",
-          "og_image": "https://cdn.al-ain.com/images/2026/12/29/214-171353-ahmed-saad-new-year-2027_700x400.jpg",
+          "title": "إلغاء حفل رأس السنة في استاد 30 يونيو بعد انسحاب أحمد سعد وبوسي وليجي سي.. والشركة تعلن استرداد قيمة التذاكر",
+          "url": "https://www.almasryalyoum.com/news/details/4452137",
+          "source": "المصري اليوم",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1najxwE5ug613dsKgkXfavJvH1CnkhMaFfv6HS49EuYuCRS1MZIw8lcraeiE",
+          "og_title": "إلغاء حفل رأس السنة في استاد 30 يونيو بعد انسحاب أحمد سعد وبوسي وليجي سي.. والشركة تعلن استرداد قيمة التذاكر | المصري اليوم",
+          "og_desc": "شهدت الاستعدادات لحفلات ليلة رأس السنة تطورًا جديدًا، بعدما انتهت أزمة حفل استاد 30 يونيو بإلغائه بالكامل، عقب إعلان الفنانين أحمد سعد وليجي سي وبوسي عدم مشاركتهم، بسبب...",
+          "og_image": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/29/2199114.webp",
           "ok": true
         }
       ],
@@ -990,6 +1002,54 @@
       "person": true,
       "card": "cards/eg-2026-12-30-بوسي.png",
       "published_at": "2026-12-30T00:01:57.750969+00:00"
+    },
+    {
+      "title": "ساندرا شهاب",
+      "traffic": "100+",
+      "traffic_num": 100,
+      "published": "Tue, 29 Dec 2026 14:30:00 -0800",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGhUWOjvtrQyqAyZC5iuSu1hcEksqJvxrxsoajzdkyX8guF67IWvNCC7Tu9GQ",
+      "image_source": "القاهرة 24",
+      "news": [
+        {
+          "title": "أشرف حكيمي يظهر مع عارضة أزياء أمريكية من أصول مصرية.. من هي ساندرا شهاب؟",
+          "url": "https://www.cairo24.com/2556225",
+          "source": "القاهرة 24",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGhUWOjvtrQyqAyZC5iuSu1hcEksqJvxrxsoajzdkyX8guF67IWvNCC7Tu9GQ",
+          "og_title": "أشرف حكيمي يظهر مع عارضة أزياء أمريكية من أصول مصرية.. من هي ساندرا شهاب؟",
+          "og_desc": "يبدو أن النجم المغربي أشرف حكيمي يعيش قصة حب جديدة، بعدما ظهر ممسكًا بيد عارضة الأزياء الأمريكية من أصول مصرية ساندرا شهاب، خلال حفل توزيع جوائز جلوب سوكر الذي أقيم أمس في دبي.",
+          "og_image": "https://cdn.cairo24.com/UploadCache/libfiles/199/9/1200x675o/925.webp",
+          "ok": true
+        },
+        {
+          "title": "من تكون ساندرا شهاب؟ عارضة الأزياء المصرية التي خطفت قلب أشرف حكيمي",
+          "url": "https://ralia.lesiteinfo.com/celebrites/%D9%85%D9%86-%D8%AA%D9%83%D9%88%D9%86-%D8%B3%D8%A7%D9%86%D8%AF%D8%B1%D8%A7-%D8%B4%D9%87%D8%A7%D8%A8%D8%9F-%D8%B9%D8%A7%D8%B1%D8%B6%D8%A9-%D8%A7%D9%84%D8%A3%D8%B2%D9%8A%D8%A7%D8%A1-%D8%A7%D9%84%D9%85-260477.html",
+          "source": "LeSiteinfo.com",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ00KEAeIoiB7wNoqIbEQ5p76UKht3FW6mi-mOImM4TrMcyEQ-IcX3sEdbje58",
+          "og_title": "من تكون ساندرا شهاب؟ عارضة الأزياء المصرية التي خطفت قلب أشرف حكيمي",
+          "og_desc": "عادت عارضة الأزياء وصانعة المحتوى الأمريكية من أصول مصرية، ساندرا شهاب، إلى دائرة اهتمام رواد مواقع التواصل، بعد ظهورها رفقة الدولي المغربي أشرف حكيمي في",
+          "og_image": "https://ralia.lesiteinfo.com/wp-content/uploads/2026/12/Design-sans-titre-22.jpg",
+          "ok": true
+        },
+        {
+          "title": "من تكون الحسناء التي رافقت أشرف حكيمي في دبي؟",
+          "url": "https://www.belpresse.com/stars/%D9%85%D9%86-%D8%AA%D9%83%D9%88%D9%86-%D8%A7%D9%84%D8%AD%D8%B3%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D8%AA%D9%8A-%D8%B1%D8%A7%D9%81%D9%82%D8%AA-%D8%A3%D8%B4%D8%B1%D9%81-%D8%AD%D9%83%D9%8A%D9%85%D9%8A-%D9%81/",
+          "source": "بلبريس",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqR9VveJnIC4IdMDLQFB_9g204BN4T7T4hRoRjHA7bE2Ze8GJPYUU326pNO9k",
+          "og_title": "من تكون الحسناء التي رافقت أشرف حكيمي في دبي؟ - بلبريس",
+          "og_desc": "خطف الدولي المغربي أشرف حكيمي الأضواء خلال حضوره حفل توزيع جوائز “غلوب سوكر”، مساء الاثنين 28 دجنبر بمدينة دبي، بعدما ظهر إلى جانب عارضة الأزياء الأمريكية ذات الأصول المصرية ساندرا شهاب، في مشهد أعاد الجدل بشأن طبيعة العلاقة التي تجمع الطرفين إلى الواجهة. وجاء هذا الظهور عقب تتويج نجم المنتخب المغربي بجائزة أفضل مدافع في […]",
+          "og_image": "https://www.belpresse.com/wp-content/uploads/2026/12/IMG_5721.jpeg",
+          "ok": true
+        }
+      ],
+      "category": "شخصية",
+      "icon": "👤",
+      "color": "#ffd166",
+      "reason": "حجم بحث أقل من 2000",
+      "publishable": false,
+      "person": true,
+      "card": "cards/eg-2026-12-30-ساندرا-شهاب.png",
+      "published_at": "2026-12-30T00:33:04.254062+00:00"
     }
   ]
 }

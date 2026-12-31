@@ -6210,8 +6210,8 @@
         "publishable": false,
         "headlines": [
           "سلامة ركاب طائرة مصرية بعد إنذار بوجود متفجرات في نيويورك",
-          "«مصر للطيران» تكشف تفاصيل بلاغ كاذب عن عبوة ناسفة على متن رحلة نيويورك",
-          "إخلاء طائرة أمريكية في نيويورك بعد بلاغ عن وجود 6 قنابل"
+          "استنفار أمني في مطار نيويورك بسبب طائرة مصرية",
+          "«مصر للطيران» تكشف تفاصيل بلاغ كاذب عن عبوة ناسفة على متن رحلة نيويورك"
         ]
       }
     ],
@@ -7706,14 +7706,14 @@
         "date": "2026-12-31",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "200+",
-        "traffic_num": 200,
+        "traffic": "500+",
+        "traffic_num": 500,
         "category": "دول وأماكن",
         "publishable": false,
         "headlines": [
           "سماع دوي انفجار في العاصمة السعودية بعد تحذير السلطات من تهديد جوي",
-          "إنذار جوي في الرياض عقب تهديد حوثي باستهداف برج تجاري.. والدفاع المدني يدعو السكان للاحتماء",
-          "جماعة الحوثي تُصدر تحذيرًا بإخلاء برج المجدول التجاري في الرياض"
+          "الحوثيون يهددون برجا بالرياض والتحالف بقيادة السعودية يعترض صاروخا",
+          "سماع دوي انفجار في الرياض بعد تحذير من تهديد جوي وإعلان الحوثيين استهداف برج المجدول"
         ]
       }
     ],
@@ -14233,10 +14233,25 @@
           "Mostly dry start to 2027: Where to spend a warm and sunny New Year's Eve",
           "Weather: Last week of 2026 brings the heat, cloud and rain"
         ]
+      },
+      {
+        "key": "2026-12-31|world",
+        "date": "2026-12-31",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "100000+",
+        "traffic_num": 100000,
+        "category": "طقس",
+        "publishable": true,
+        "headlines": [
+          "New Year’s Eve weather: Severe thunderstorms, flooding and scorching heat to hit parts of SA",
+          "Morning showers before sunshine returns – Thursday weather forecast",
+          "New Year’s Eve sizzler: Hot to very hot in most provinces, severe storms in other parts"
+        ]
       }
     ],
-    "last_seen": "2026-12-28",
-    "total": 74,
+    "last_seen": "2026-12-31",
+    "total": 75,
     "countries": [
       "eg",
       "sa",
@@ -32397,10 +32412,25 @@
           "بوسي شلبي تعلن وفاة والدة صابرين وموعد ومكان صلاة الجنازة",
           "وفاة والدة صابرين وتشييع الجثمان ظهر اليوم من مسجد الشرطة"
         ]
+      },
+      {
+        "key": "2026-12-31|sa",
+        "date": "2026-12-31",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "حوادث وقضايا",
+        "publishable": false,
+        "headlines": [
+          "الفنانة صابرين تتلقى العزاء فى والدتها بمسجد المشير طنطاوى الأحد المقبل",
+          "بوسي شلبي تعلن وفاة والدة صابرين وموعد ومكان صلاة الجنازة",
+          "وفاة والدة صابرين وتشييع الجثمان ظهر اليوم من مسجد الشرطة"
+        ]
       }
     ],
     "last_seen": "2026-12-31",
-    "total": 10,
+    "total": 11,
     "countries": [
       "eg",
       "sa"
@@ -91181,16 +91211,31 @@
           "خلاف على أولوية المرور.. ضبط السائق المتهم بالتعدي على شخص في الإسكندرية",
           "بسبب أولوية المرور.. ضبط سائق أجرة اعتدى على صاحب سيارة ملاكي بالضرب في الإسكندرية"
         ]
+      },
+      {
+        "key": "2026-12-31|eg",
+        "date": "2026-12-31",
+        "country": "eg",
+        "country_name": "مصر",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "شخصية",
+        "publishable": false,
+        "headlines": [
+          "حتى داخل أميركا.. \"قانون ترامب\" يلاحق السيارات الصينية",
+          "\"BYD\" تواجه تحديات للحفاظ على ميزة انخفاض تكاليف الإنتاج في أوروبا",
+          "ترامب يوقع قانونًا يحظر السيارات الصينية في أمريكا حتى 2042"
+        ]
       }
     ],
-    "last_seen": "2026-12-29",
-    "total": 9,
+    "last_seen": "2026-12-31",
+    "total": 10,
     "countries": [
       "eg",
       "sa"
     ],
     "peak_traffic": 2000,
-    "category": "حوادث وقضايا"
+    "category": "شخصية"
   },
   "openai-dots": {
     "slug": "openai-dots",
@@ -290570,8 +290615,8 @@
         "publishable": false,
         "headlines": [
           "Actor and ‘Big Slick’ host Paul Rudd shares his all-time favorite Chiefs moment",
-          "Paul Rudd Recalls Chiefs Super Bowl Win as Ant-Man Theory Emerges",
-          "Paul Rudd Recalls Chiefs Super Bowl Win as Ant-Man Theory Emerges"
+          "Paul Rudd Recalls Chiefs Super Bowl LIV Victory",
+          "Paul Rudd Recalls Chiefs Triumph and Ant Man Survival Theory"
         ]
       }
     ],
@@ -492564,15 +492609,30 @@
           "Kate Flannery Reveals How Steve Carell Made Her Comfortable During Her First Topless Scene",
           "‘The Office’ star Kate Flannery on growing up in a Philly bar and finding fame at 40"
         ]
+      },
+      {
+        "key": "2026-12-31|world",
+        "date": "2026-12-31",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "Rainn Wilson and Nick Offerman Officially Return for Biggest Sitcom Crossover",
+          "The Office and Parks and Recreation Are Crossing Over Live",
+          "The Office & Parks and Recreation Are Finally Getting a Crossover, But There’s a Twist"
+        ]
       }
     ],
-    "last_seen": "2026-12-26",
-    "total": 3,
+    "last_seen": "2026-12-31",
+    "total": 4,
     "countries": [
       "world"
     ],
     "peak_traffic": 500,
-    "category": "فن ومشاهير"
+    "category": "عام"
   },
   "johannes-radebe": {
     "slug": "johannes-radebe",
@@ -568674,14 +568734,14 @@
         "date": "2026-12-31",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "100+",
-        "traffic_num": 100,
+        "traffic": "200+",
+        "traffic_num": 200,
         "category": "اقتصاد",
         "publishable": false,
         "headlines": [
-          "سعر الذهب يرتد قبل محضر الفيدرالي.. ويتجه لأسوأ خسارة سنوية منذ 2013",
-          "الذهب يتراجع لأقل مستوى في أكثر من شهر بضغط من قوة الدولار",
-          "استقرار أسعار الذهب العالمي مع ترقب محضر اجتماع مجلس الاحتياطي الاتحادي"
+          "عام سلبي للذهب.. تحديث سعر الذهب اليوم الخميس 31 ديسمبر 2026",
+          "الجرام يخسر 280 جنيها.. سعر الذهب عيار 21 الان في مصر",
+          "سعر الذهب في مصر يعود لتسجيل الخسائر والفجوة السعرية تنخفض"
         ]
       }
     ],
@@ -761233,8 +761293,8 @@
         "publishable": false,
         "headlines": [
           "Adam Driver Reveals the Kylo Ren Costume Problem That Made Star Wars a Nightmare",
-          "Adam Driver recalls uncomfortable Star Wars costume and doubts Ben Solo film will happen",
-          "Adam Driver Reveals the Childhood Connection That Made Joining Marvel’s X-Men So Special"
+          "Adam Driver Joins Marvel X-Men as Mister Sinister in 2028",
+          "Adam Driver Questions Ben Solo Film After Disney Rejects Pitch"
         ]
       }
     ],
@@ -809682,10 +809742,25 @@
           "جامعة الباحة تفتح القبول في 9 دبلومات مهنية عن بُعد",
           "بتمويل ميسر.. 15 تخصصًا متاحًا في دبلومات جامعة القصيم عن بعد 1448هـ"
         ]
+      },
+      {
+        "key": "2026-12-31|sa",
+        "date": "2026-12-31",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "تعليم",
+        "publishable": false,
+        "headlines": [
+          "علوم وتقنيات / أمير منطقة القصيم يثمّن تميّز جامعة القصيم في مؤشر التحول الرقمي للعام الخامس على التوالي",
+          "مدينة الملك عبدالله للطاقة الذرية والمتجددة تبلغ مرحلة «الإبداع» في التحول الرقمي بنسبة 92.74%",
+          "ارتفاع نتائج قياس التحول الرقمي للجهات الحكومية إلى 90.46% لعام 2026"
+        ]
       }
     ],
-    "last_seen": "2026-12-15",
-    "total": 4,
+    "last_seen": "2026-12-31",
+    "total": 5,
     "countries": [
       "sa"
     ],
@@ -1270588,14 +1270663,14 @@
         "date": "2026-12-31",
         "country": "world",
         "country_name": "عالمي (Worldwide)",
-        "traffic": "+30400",
-        "traffic_num": 30400,
-        "category": "طقس",
+        "traffic": "20000+",
+        "traffic_num": 20000,
+        "category": "عام",
         "publishable": true,
         "headlines": [
-          "Where should I go and how cold will it be this New Year’s Eve?",
-          "Snowfall on Irish peaks ahead of risk of rain and snow from Storm Eric on New Year’s Eve",
-          "It'll be a chilly New Year's Eve, with temperatures set to drop to -2C (and there might be snow)"
+          "OPINION | Gwen Rockwood: New Year’s Eve hype versus reality",
+          "3 Psychologists Share Why New Year's Eve Can Suck – And What To Do About It",
+          "Taking the pressure off the new year"
         ]
       }
     ],
@@ -1270606,8 +1270681,8 @@
       "sa",
       "world"
     ],
-    "peak_traffic": 30400,
-    "category": "طقس"
+    "peak_traffic": 20000,
+    "category": "عام"
   },
   "kelce-swift-first-married-christmas": {
     "slug": "kelce-swift-first-married-christmas",
@@ -1274014,8 +1274089,8 @@
         "date": "2026-12-31",
         "country": "world",
         "country_name": "عالمي (Worldwide)",
-        "traffic": "50000+",
-        "traffic_num": 50000,
+        "traffic": "+70000",
+        "traffic_num": 70000,
         "category": "رياضة",
         "publishable": true,
         "headlines": [
@@ -1274846,8 +1274921,8 @@
         "category": "رياضة",
         "publishable": true,
         "headlines": [
-          "Bournemouth end winless run at struggling Crystal Palace",
           "C Palace 0-2 Bournemouth (Dec 30, 2026) Game Analysis",
+          "Brooks strikes Bournemouth 1-0 in front of Palace",
           "Match recap & highlights - Crystal Palace 0-2 Bournemouth"
         ]
       }
@@ -1275557,8 +1275632,8 @@
         "publishable": false,
         "headlines": [
           "Houston Rockets vs Golden State Warriors Dec 30, 2026 Box Scores",
-          "Rockets Warriors Basketball",
-          "Rockets make call on Sengun, rest Durant at Golden State Warriors: Preview, Starters, Injuries, How to Watch"
+          "Rockets Make Kevin Durant Call On Second Night Of Back-To-Back",
+          "Rockets Warriors Basketball"
         ]
       }
     ],
@@ -1276044,8 +1276119,8 @@
         "publishable": false,
         "headlines": [
           "Tia Chan, former UConn star, silences Fleet in shootout, and other observations from another loss out west",
-          "Chan Backstops Sea Lions Past Fleet For Third Straight Win",
-          "Tia Chan has career-high 41 saves, adds 4 more in shootout to help Sea Lions beat Fleet 3-2"
+          "San Jose Sea Lions blow late lead, but beat Fleet in OT",
+          "Chan Backstops Sea Lions Past Fleet For Third Straight Win"
         ]
       }
     ],
@@ -1276096,8 +1276171,8 @@
         "date": "2026-12-31",
         "country": "world",
         "country_name": "عالمي (Worldwide)",
-        "traffic": "200+",
-        "traffic_num": 200,
+        "traffic": "500+",
+        "traffic_num": 500,
         "category": "ديني",
         "publishable": false,
         "headlines": [
@@ -1276112,7 +1276187,7 @@
     "countries": [
       "world"
     ],
-    "peak_traffic": 200,
+    "peak_traffic": 500,
     "category": "ديني"
   },
   "kiribati": {
@@ -1276159,9 +1276234,9 @@
         "category": "رياضة",
         "publishable": false,
         "headlines": [
-          "Wolf Pack kicks off conference play at Hawai'i",
+          "Nevada ekes past Wahine in MWC opener",
           "Men's Basketball Makes Mountain West Debut Saturday At San José State",
-          "Nevada vs. Hawaii prediction favors Rainbow Warriors on Dec. 30, 2026"
+          "Nevada vs. Hawaii TV & Stream – Dec. 30"
         ]
       }
     ],
@@ -1276188,8 +1276263,9 @@
         "category": "عام",
         "publishable": false,
         "headlines": [
-          "Celebrate New Year’s Eve safely and responsibly",
-          "Addressing New Years safety: DUI, gunfire, and more"
+          "Happy New Year 2027: 50 heartfelt wishes, messages and quotes to share with friends and family",
+          "Meaningful and heartfelt New Year's greetings for teachers in 2027.",
+          "Happy New Year 2027 Captions In Advance: Short, Funny & Aesthetic Quotes for Instagram, WhatsApp & Facebook"
         ]
       }
     ],
@@ -1276200,5 +1276276,91 @@
     ],
     "peak_traffic": 100,
     "category": "عام"
+  },
+  "houston-rockets-vs-golden-state-warriors": {
+    "slug": "houston-rockets-vs-golden-state-warriors",
+    "name": "houston rockets vs golden state warriors",
+    "first_seen": "2026-12-31",
+    "appearances": [
+      {
+        "key": "2026-12-31|world",
+        "date": "2026-12-31",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "+30000",
+        "traffic_num": 30000,
+        "category": "رياضة",
+        "publishable": true,
+        "headlines": [
+          "Houston Rockets vs Golden State Warriors Dec 30, 2026 Box Scores",
+          "Rockets' Durant, VanVleet sit out Wednesday vs. Warriors",
+          "Kevin Durant Out for Rockets vs. Warriors in 1st Game Since Draymond Green Trade, Details Revealed"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-31",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 30000,
+    "category": "رياضة"
+  },
+  "australian-open": {
+    "slug": "australian-open",
+    "name": "australian open",
+    "first_seen": "2026-12-31",
+    "appearances": [
+      {
+        "key": "2026-12-31|world",
+        "date": "2026-12-31",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "رياضة",
+        "publishable": false,
+        "headlines": [
+          "Five group stage matches to watch at the 2027 United Cup",
+          "Shelton, Fils, Cobolli among ATP stars to watch at United Cup: Scouting Report"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-31",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 200,
+    "category": "رياضة"
+  },
+  "the-rookie-cast": {
+    "slug": "the-rookie-cast",
+    "name": "the rookie cast",
+    "first_seen": "2026-12-31",
+    "appearances": [
+      {
+        "key": "2026-12-31|world",
+        "date": "2026-12-31",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "فن ومشاهير",
+        "publishable": false,
+        "headlines": [
+          "Say Goodbye to 'Reacher,' ABC’s Action Smash Hit Officially Returns in 9 Days",
+          "Pete Davidson Returning as Pete Nolan in 'The Rookie' Season 9",
+          "The Rookie Season 9: Premiere Date and New Cast"
+        ]
+      }
+    ],
+    "last_seen": "2026-12-31",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 100,
+    "category": "فن ومشاهير"
   }
 }

@@ -196277,5 +196277,48 @@
     "photo_v": 8,
     "_had_data": false,
     "_localized": false
+  },
+  "world|2026-12-31|commsec international trading security breach": {
+    "headline": "Commsec hack steals IDs while fraudsters target accounts for $1000 loans",
+    "summary": "Commsec international trading customers face identity theft via a third-party service breach, while separate fraud attempts hit Equifax credit reports.",
+    "body": "Commsec customers have been alerted that their sensitive identification documents, including passports, driver's licences, and digital headshots, were stolen during a cyberattack on a third-party identity verification service. The platform relies on AU10TIX to confirm user identities for international trading, according to reports from SMH.com.au. This breach leaves users vulnerable as their personal verification records have been exposed to unknown actors.\n\nIn a separate wave of fraudulent activity, unauthorised parties used credentials belonging to the lender Pepper Money to access individual credit reports held by Equifax. The hackers exploited these credentials over a three-day period in late December to initiate applications for $1,000 loans in the names of unsuspecting individuals. Many of those targeted were not existing Pepper Money customers, leading to widespread concern among those notified by Equifax of the unauthorized credit-check requests.\n\nWhile neither Equifax nor Pepper Money has disclosed the exact number of people impacted, both companies stated that their internal systems were not directly breached. They are currently investigating how the credentials were compromised and used to bypass security measures. The incident adds to a broader national cybersecurity crisis involving mass data breaches at numerous Australian businesses.\n\nConsumers are now being urged by financial entities to place bans on their credit reports to prevent further fraudulent account openings. Affected individuals can monitor their credit files for any suspicious activity or unrecognized loan applications. Equifax has indicated it will notify those whose files were accessed and plans to implement security blocks on the affected accounts to mitigate further risk.",
+    "facts": [
+      {
+        "label": "Loan amount in fraud attempts",
+        "value": "$1,000"
+      },
+      {
+        "label": "Commsec third-party service involved",
+        "value": "AU10TIX"
+      },
+      {
+        "label": "Affected documents in Commsec breach",
+        "value": "driver's licences, passports, and digital headshots"
+      }
+    ],
+    "tags": [
+      "Commsec",
+      "Equifax",
+      "Cybersecurity",
+      "Identity Theft",
+      "Pepper Money"
+    ],
+    "_v": 4,
+    "_by": "gemini",
+    "written_at": "2026-12-31T07:32:03.516802+00:00",
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/The_Peninsula_Stadium_at_night_-_Salford_City_-_Aug_24.jpg/1280px-The_Peninsula_Stadium_at_night_-_Salford_City_-_Aug_24.jpg",
+      "width": 1280,
+      "height": 720,
+      "artist": "Emessem T",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "file_page": "https://commons.wikimedia.org/wiki/File:The_Peninsula_Stadium_at_night_-_Salford_City_-_Aug_24.jpg",
+      "stock": true,
+      "topic": "football"
+    },
+    "photo_v": 8,
+    "_had_data": false,
+    "_localized": false
   }
 }

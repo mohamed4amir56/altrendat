@@ -4,13 +4,13 @@
   "name_en": "Worldwide",
   "lang": "en",
   "flag": "🌐",
-  "generated_at": "2027-01-01T16:32:05.175890+00:00",
+  "generated_at": "2027-01-01T17:01:59.744384+00:00",
   "day": "2027-01-01",
   "trends": [
     {
       "title": "weather",
-      "traffic": "+576500",
-      "traffic_num": 576500,
+      "traffic": "+576900",
+      "traffic_num": 576900,
       "published": "Thu, 31 Dec 2026 22:30:00 -0800",
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-3Tdtvofjnpiv56W35sKruwrL45YMZ98566Cd7L6Elne3CkMvQSQTSD8GeRE",
       "image_source": "BBC",
@@ -287,6 +287,69 @@
           "og_desc": "NWS Los Angeles/Oxnard CA issued a severe thunderstorm warning at Jan 1, 2027 11:16 UTC for San Luis Obispo, CA; Santa Barbara, CA.",
           "og_image": "https://cedarnews.net/wp-content/uploads/2027/01/severe-thunderstorm-warning-issued-for-san-luis-obispo-and-santa-barbara-california-1386772.jpg",
           "ok": true
+        },
+        {
+          "title": "Rain intensity timeline: When will the heaviest downpours arrive in San Diego County?",
+          "url": "https://www.nbcsandiego.com/weather/series-of-storms-expected-in-san-diego-county-when-will-the-heaviest-rain-arrive/4119546/",
+          "source": "NBC 7 San Diego",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGcDjQdIlwR358QPyPKqoPH7uSQmgJHqoAnBAPrQVgxapAq58jV8g4pGRS9LI",
+          "og_title": "Series of storms expected in San Diego County: When will the heaviest rain arrive?",
+          "og_desc": "The storm system is expected to bring periods of intense rainfall, gusty winds and possible thunderstorms.",
+          "og_image": "https://media.nbcsandiego.com/2020/12/San-Diego-Storm-Rain-Clouds-in-Oceanside.jpg?quality=85&strip=all&resize=1200%2C675",
+          "ok": true
+        },
+        {
+          "title": "Massive storm will begin pounding San Diego County shortly before noon Friday",
+          "url": "https://www.sandiegouniontribune.com/2026/12/31/volatile-storm-moves-into-san-diego-county-with-heavy-rain-strong-winds-and-towering-surf/",
+          "source": "San Diego Union-Tribune",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsLPqPJuXE2Wf5Ay8fTWjYmUZTQLi7fhXn4ZkHG3TGAjHncwcEbx-50S2vzXw",
+          "og_title": "Massive storm will begin pounding San Diego County shortly before noon Friday",
+          "og_desc": "Forecasters say the region could receive 3 to 5 inches of rain in many cities and 10 inches on Palomar Mountain.",
+          "og_image": "https://www.sandiegouniontribune.com/wp-content/uploads/2026/12/sut-l-weather-wednesday-004.jpg?w=2000&h=1332",
+          "ok": true
+        },
+        {
+          "title": "San Diego River expected to flood low-lying roads near Fashion Valley Mall",
+          "url": "https://fox5sandiego.com/weather/san-diego-river-expected-to-flood-low-lying-roads-near-fashion-valley-mall/",
+          "source": "FOX 5 San Diego & KUSI News",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyCEBGBPWJHVuR8J5nVX16WWmo0dGxNAGJsKmsj5hqnEllsDklhZoHS9q3wJE",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        },
+        {
+          "title": "San Diego County on Flood Watch through New Year’s: See projected rainfall totals",
+          "url": "https://fox5sandiego.com/weather/san-diego-new-years-flood-storm/",
+          "source": "FOX 5 San Diego & KUSI News",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjbR8Xa1x158eRoYkRZ8b_ldNo3sGrLZ9RaDLOFbjqsjVfSLxmZsuoNmiFaAE",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        },
+        {
+          "title": "Nearly 2 Million Orange County Residents Expected to be Under Flood Watch",
+          "url": "https://voiceofoc.org/2026/12/nearly-2-million-orange-county-residents-expected-to-be-under-flood-watch/",
+          "source": "Voice of OC",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTl3L8dNY_cZJLIbGFcfq9H6EOq1NDT-OBiVU9EEiO7OyZQaMfqk6Xqzex1as0",
+          "og_title": "Nearly 2 Million Orange County Residents Expected to be Under Flood Watch",
+          "og_desc": "An atmospheric river moving through Southern California has triggered an upcoming flood watch to be issued, covering nearly half of Orange County cities where nearly 2 million people live.",
+          "og_image": "https://voiceofoc.org/wp-content/uploads/2026/12/OC-Rain-CUSTODIO-2026-9.jpg",
+          "ok": true
+        },
+        {
+          "title": "Flash flood warning affecting California until Friday midday triggered by intense rain",
+          "url": "https://www.sacbee.com/news/weather-news/article318827506.html",
+          "source": "Sacramento Bee",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-MZdLcD-RabiQCp7YpM-ortrsundo4oig3urm_4q2f0Z54ul8jz4EUJeWPiw",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "TimeoutError"
         }
       ],
       "geos": [
@@ -353,8 +416,8 @@
     },
     {
       "title": "world juniors hockey canada vs czechia",
-      "traffic": "+150100",
-      "traffic_num": 150100,
+      "traffic": "+250100",
+      "traffic_num": 250100,
       "published": "Thu, 31 Dec 2026 23:30:00 -0800",
       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRU0VRwAUYe2DwXQbDtEDjCgn-rdR2bvIOtzB5mX0cGD-CYbJWGHTrWvmt3UTQ",
       "image_source": "Sportsnet.ca",
@@ -680,8 +743,8 @@
     },
     {
       "title": "al-nassr vs al-hilal",
-      "traffic": "+21100",
-      "traffic_num": 21100,
+      "traffic": "20000+",
+      "traffic_num": 20000,
       "published": "Fri, 1 Jan 2027 07:40:00 -0800",
       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
       "image_source": "BBC",
@@ -697,6 +760,16 @@
           "ok": true
         },
         {
+          "title": "Three left-backs: how did Postecoglou cover Al-Nassr's absences for the Al-Hilal derby?",
+          "url": "https://www.goal.com/en/news/three-left-backs-how-did-postecoglou-cover-al-nassr-s-absences-for-the-al-hilal-derby/blt13d8af2303a97e33",
+          "source": "Goal.com",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtbzwtGEvxiITNpur-p5YApc6cgAo2I_8lQ2126kNsZzl2QPVNsysHAIQN8mQ",
+          "og_title": "Three left-backs: how did Postecoglou cover Al-Nassr's absences for the Al-Hilal derby? | Goal.com",
+          "og_desc": "Al-Nassr head coach Ange Postecoglou, the Australian, made major changes to his side's shape for the derby against neighbours and traditional rivals Al-Hilal in the Saudi Pro League.",
+          "og_image": "https://assets.goal.com/images/v3/getty-2310906449/crop/MM5DGMZTG45DCOBXG45G433XMU5DAORRGU3DG===/GettyImages-2310906449.jpg",
+          "ok": true
+        },
+        {
           "title": "Preview: Al-Nassr vs Al-Hilal - prediction, team news, lineups",
           "url": "https://www.sportsmole.co.uk/football/al-nassr/preview/al-nassr-vs-al-hilal-prediction-team-news-lineups_612115.html",
           "source": "Sports Mole",
@@ -705,51 +778,9 @@
           "og_desc": "Sports Mole previews Friday's Saudi Pro League clash between Al-Nassr and Al-Hilal, including predictions, team news and possible lineups.",
           "og_image": "https://www.sportsmole.co.uk/thumbor/nkAVfkKK8eFQYT0Sq8_10G8t3Fg=/1200x630/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F12%2Fcristiano-ronaldo-6b153b97f01b8768979327.jpg",
           "ok": true
-        },
-        {
-          "title": "Video sparks debate: was Ronaldo late for Al-Nassr training before the Al-Hilal derby?",
-          "url": "https://www.goal.com/en/news/video-sparks-debate-was-ronaldo-late-for-al-nassr-training-before-the-al-hilal-derby/blt9cd83bea044265d0",
-          "source": "Goal.com",
-          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZb0UItx7EgExkoNOtVJeowSAoPNtnDYnLgmc4HOl7Ga7_avXdc9gPeruzVGM",
-          "og_title": "Video sparks debate: was Ronaldo late for Al-Nassr training before the Al-Hilal derby? | Goal.com",
-          "og_desc": "Al-Nassr captain Cristiano Ronaldo has sparked debate with his reaction as he arrived for the team's final training session ahead of the Riyadh derby against neighbours and fierce rivals Al-Hilal.",
-          "og_image": "https://assets.goal.com/images/v3/getty-2310602659/crop/MM5DIMBQGA5DEMRVGA5G433XMU5DMMRWHIZDO===/GettyImages-2310602659.jpg",
-          "ok": true
-        },
-        {
-          "title": "Cristiano Ronaldo confirmed to start as Postecoglou prepares for Al-Hilal showdown",
-          "url": "https://www.besoccer.com/new/cristiano-ronaldo-confirmed-to-start-as-postecoglou-prepares-for-al-hilal-showdown-1450624",
-          "source": "BeSoccer Livescore",
-          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcQ3W8qDxdQiJY19h4pa7lr3p3nQpp7RNeP6-bIv50p6RDkxCUtz62yLUN14E",
-          "og_title": "",
-          "og_desc": "",
-          "og_image": "",
-          "ok": false,
-          "error": "HTTPError"
-        },
-        {
-          "title": "From stars to youngsters: new injury rocks Al-Nassr ahead of Al-Hilal derby",
-          "url": "https://www.goal.com/en/news/from-stars-to-youngsters-new-injury-rocks-al-nassr-ahead-of-al-hilal-derby/blt729735eebf0341bc",
-          "source": "Goal.com",
-          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScPpZX4C-zYep045LovFHxaU4q4XTwyLF655Yg5izxSe8wCeR5jo1xEoG9624",
-          "og_title": "From stars to youngsters: new injury rocks Al-Nassr ahead of Al-Hilal derby | Goal.com",
-          "og_desc": "The injury curse has continued to haunt Al-Nassr ahead of their eagerly awaited derby against neighbours and traditional rivals Al-Hilal in the Saudi capital, Riyadh, in the Roshn Saudi League.",
-          "og_image": "https://assets.goal.com/images/v3/getty-2300657271/crop/MM5DINBXGQ5DENJRG45G433XMU5DAORSGMZQ====/GettyImages-2300657271.jpg",
-          "ok": true
-        },
-        {
-          "title": "Al-Nassr lose their star ahead of the eagerly awaited derby",
-          "url": "https://www.goal.com/en/news/al-nassr-lose-their-star-ahead-of-the-eagerly-awaited-derby/blt25c958260dbff5c0",
-          "source": "Goal.com",
-          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRB7gwOo1Fz9pVSL6h-9p4GTjmwN-xJv2aJxOvpQZvBVjdjjSrwVxlBIPhQjtA",
-          "og_title": "Al-Nassr lose their star ahead of the eagerly awaited derby | Goal.com",
-          "og_desc": "Al-Nassr lose their star ahead of the eagerly awaited derby. Al-Nassr have been dealt a significant blow just hours before their eagerly awaited clash with rivals Al-Hilal, after it was confirmed that French winger Kingsley Coman, of the first team, will miss Friday's Riyadh derby in the 17th round of the Roshn Saudi League through injury.",
-          "og_image": "https://assets.goal.com/images/v3/getty-2310910187/crop/MM5DGMBSGM5DCNZQGA5G433XMU5DAORRGU3Q====/GettyImages-2310910187.jpg",
-          "ok": true
         }
       ],
       "geos": [
-        "US",
         "NG"
       ],
       "category": "رياضة",
@@ -2858,6 +2889,56 @@
       "published_at": "2027-01-01T15:01:29.610686+00:00"
     },
     {
+      "title": "hobby lobby",
+      "traffic": "10000+",
+      "traffic_num": 10000,
+      "published": "Fri, 1 Jan 2027 08:30:00 -0800",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTjc1kI87jResAhdVrn4tW-IGTVOlwCURoL3etiHTilTsFjASz1R5wdVmSRzk",
+      "image_source": "BBC",
+      "news": [
+        {
+          "title": "Watch: Car leaves path of destruction in Colorado craft store crash",
+          "url": "https://www.bbc.com/news/videos/c8vggpkve47yo",
+          "source": "BBC",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTjc1kI87jResAhdVrn4tW-IGTVOlwCURoL3etiHTilTsFjASz1R5wdVmSRzk",
+          "og_title": "Watch: Car leaves path of destruction in Colorado craft store crash",
+          "og_desc": "Local police released footage showing the vehicle inside the damaged store.",
+          "og_image": "https://ichef.bbci.co.uk/news/1024/branded_news/fd24/live/1d559760-0475-11f2-922a-7dfd0ce134df.jpg",
+          "ok": true
+        },
+        {
+          "title": "Multiple injuries reported after vehicle crashes through Hobby Lobby in Denver metro area",
+          "url": "https://www.cbsnews.com/colorado/news/multiple-injuries-vehicle-crash-wheat-ridge-colorado-hobby-lobby/",
+          "source": "CBS News",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3LjSgMsGoAOTzeEvQkjxDOSiFbaojQ8uTGQtN2k1d0kyT1YMN5ATD6ZiU0LM",
+          "og_title": "Multiple injuries reported after vehicle crashes through Hobby Lobby in Denver metro area",
+          "og_desc": "Multiple people were injured after police say a car crashed into a Hobby Lobby in Wheat Ridge.",
+          "og_image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/28/46dd9ba9-f40a-43a7-b027-10dfe2443a2f/thumbnail/1200x630/fcced7d94f0b4cb21b27d74cc7c05bde/wheat-ridge-hobby-lobby.jpg",
+          "ok": true
+        },
+        {
+          "title": "Wild video reveals trail of destruction after 80-year-old crashes SUV through Hobby Lobby",
+          "url": "https://www.the-independent.com/news/world/americas/hobby-lobby-suv-crash-video-colorado-b3110393.html",
+          "source": "The Independent",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRR4wAOicgokNjBP_c02fIgNkGdfd6BJRR7XUHUg1rF93Nywnkv0qBdqEg-O7o",
+          "og_title": "Wild video reveals destruction after 80-year-old crashes SUV through Hobby Lobby",
+          "og_desc": "Police released social media footage showing the white vehicle lodged in an aisle filled with hats, backpacks and craft supplies",
+          "og_image": "https://static.the-independent.com/2026/12/30/22/55/CO-hobby-lobby.png?trim=0,2,0,25&width=1200&height=800&crop=1200:800",
+          "ok": true
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "حوادث وقضايا",
+      "icon": "⛔",
+      "color": "#ff6b6b",
+      "reason": "ورد لفظ حسّاس: crash",
+      "publishable": false,
+      "card": "cards/world-2027-01-01-hobby-lobby.png",
+      "published_at": "2027-01-01T17:01:59.744384+00:00"
+    },
+    {
       "title": "chicago ball drop new years",
       "traffic": "+8000",
       "traffic_num": 8000,
@@ -3568,6 +3649,87 @@
       "publishable": false,
       "card": "cards/world-2027-01-01-kirk-ferentz.png",
       "published_at": "2027-01-01T15:32:28.280457+00:00"
+    },
+    {
+      "title": "winter olympics",
+      "traffic": "+1700",
+      "traffic_num": 1700,
+      "published": "Fri, 1 Jan 2027 08:30:00 -0800",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSN2SxshbvwCeTz0byAItq9crT9lpMBtsWM7bQgcWYce3cfOTXZN7h20HsoBEU",
+      "image_source": "The New York Times",
+      "news": [
+        {
+          "title": "The best sporting events we watched in 2026, from the Olympics to NBA Finals",
+          "url": "https://www.nytimes.com/athletic/7865994/2026/12/31/best-sports-games-2026-knicks-olympics-world-cup/",
+          "source": "The New York Times",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSN2SxshbvwCeTz0byAItq9crT9lpMBtsWM7bQgcWYce3cfOTXZN7h20HsoBEU",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        },
+        {
+          "title": "Alysa Liu, the Knicks and a fight at the White House headline 2026’s defining sports moments",
+          "url": "https://www.nbcnews.com/sports/olympics/alysa-liu-new-york-knicks-ufc-olympics-sports-2026-rcna615263",
+          "source": "NBC News",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHd8UgaZzupSu5VHDU7mSwg-7UIy4QiX9orukzG4B57GB38kPW3Mk-kTeESc8",
+          "og_title": "Alysa Liu, the Knicks and a fight at the White House headline 2026’s defining sports moments",
+          "og_desc": "NBC News’ sports staff also take a look ahead to 2027, including whether MLB will have a season.",
+          "og_image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261224-sports-roundup-2026-jg-fb1018.jpg",
+          "ok": true
+        },
+        {
+          "title": "From the Azteca to AI: football delivered again in 2026, if only I could remember it",
+          "url": "https://www.theguardian.com/football/2026/dec/31/football-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league",
+          "source": "The Guardian",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCAVwGHEfPSFkBeUkHTZiafN5lkRQFhCigf7X6Td0ga5kZNqlJ_kPhNmPOJqU",
+          "og_title": "From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden",
+          "og_desc": "England beat Mexico but lost to Argentina; Cambridge were promoted but Arsenal won the Premier League, and I’ve still got my boots on",
+          "og_image": "https://i.guim.co.uk/img/media/5432b2b66b3e98dcb39779c0e7eb08cde562b937/0_0_4975_3980/master/4975.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=e58cfbf6539eb0d74c7a27503d5fcbb2",
+          "ok": true
+        },
+        {
+          "title": "(SP)XINHUA-PICTURES OF THE YEAR 2026-SPORTS NEWS",
+          "url": "https://www.irishsun.com/news/279536484/spxinhua-pictures-of-the-year-2026-sports-news",
+          "source": "www.irishsun.com",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxjDt6RcGQWm-GxyDpvwTZ2XZEjCoogPQrJynB3a9Kq-Rh5Amo9lzSZLCP4Cc",
+          "og_title": "(SP)XINHUA-PICTURES OF THE YEAR 2026-SPORTS NEWS",
+          "og_desc": "(270101) -- BEIJING, Jan. 1, 2027 (Xinhua) -- Hong Sujung of South Korea competes during the skeleton women competition heat 1 at the Milan-Cortina 20.....",
+          "og_image": "https://chitra-api.kreatio.com/api/v1/wps/5b629c9/5eb8b779-6d9e-4963-8061-479fe1f068b0/0/XxjpbeE000064-20270101-PEPFN0A001-600x315.jpg",
+          "ok": true
+        },
+        {
+          "title": "Yearender: Top 10 Chinese sports news events in 2026",
+          "url": "http://www.china.org.cn/2026-12/30/content_118832865.shtml",
+          "source": "China.org.cn",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzoE8hDasPdOw6Y_caYY-W94pQTbzESNC376JuFmHh1z8zSN0n7i3qxlIh4h0",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false
+        },
+        {
+          "title": "Xinhua Pictures of the Year 2026: Sports News",
+          "url": "https://english.news.cn/20270101/30468a88bad14d40a3bf98814e4b1946/c.html",
+          "source": "Xinhua",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShPxi4za5KYQkhm5fEBzOytSB5mJn0RYKQUYZs5qo8lWkynBKscaTIu0RWfXU",
+          "og_title": "Xinhua Pictures of the Year 2026: Sports News",
+          "og_desc": "",
+          "og_image": "",
+          "ok": true
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "سياسة",
+      "icon": "🏛️",
+      "color": "#ff5c7c",
+      "reason": "حجم بحث أقل من 10000",
+      "publishable": false,
+      "card": "cards/world-2027-01-01-winter-olympics.png",
+      "published_at": "2027-01-01T17:01:59.744384+00:00"
     },
     {
       "title": "slate",
@@ -4805,57 +4967,6 @@
       "published_at": "2027-01-01T15:32:28.280457+00:00"
     },
     {
-      "title": "pat mcafee",
-      "traffic": "500+",
-      "traffic_num": 500,
-      "published": "Fri, 1 Jan 2027 07:30:00 -0800",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSN2SxshbvwCeTz0byAItq9crT9lpMBtsWM7bQgcWYce3cfOTXZN7h20HsoBEU",
-      "image_source": "The New York Times",
-      "news": [
-        {
-          "title": "The best sporting events we watched in 2026, from the Olympics to NBA Finals",
-          "url": "https://www.nytimes.com/athletic/7865994/2026/12/31/best-sports-games-2026-knicks-olympics-world-cup/",
-          "source": "The New York Times",
-          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSN2SxshbvwCeTz0byAItq9crT9lpMBtsWM7bQgcWYce3cfOTXZN7h20HsoBEU",
-          "og_title": "",
-          "og_desc": "",
-          "og_image": "",
-          "ok": false,
-          "error": "HTTPError"
-        },
-        {
-          "title": "Alysa Liu, the Knicks and a fight at the White House headline 2026’s defining sports moments",
-          "url": "https://www.nbcnews.com/sports/olympics/alysa-liu-new-york-knicks-ufc-olympics-sports-2026-rcna615263",
-          "source": "NBC News",
-          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHd8UgaZzupSu5VHDU7mSwg-7UIy4QiX9orukzG4B57GB38kPW3Mk-kTeESc8",
-          "og_title": "Alysa Liu, the Knicks and a fight at the White House headline 2026’s defining sports moments",
-          "og_desc": "NBC News’ sports staff also take a look ahead to 2027, including whether MLB will have a season.",
-          "og_image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261224-sports-roundup-2026-jg-fb1018.jpg",
-          "ok": true
-        },
-        {
-          "title": "From the Azteca to AI: football delivered again in 2026, if only I could remember it",
-          "url": "https://www.theguardian.com/football/2026/dec/31/football-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league",
-          "source": "The Guardian",
-          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCAVwGHEfPSFkBeUkHTZiafN5lkRQFhCigf7X6Td0ga5kZNqlJ_kPhNmPOJqU",
-          "og_title": "From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden",
-          "og_desc": "England beat Mexico but lost to Argentina; Cambridge were promoted but Arsenal won the Premier League, and I’ve still got my boots on",
-          "og_image": "https://i.guim.co.uk/img/media/5432b2b66b3e98dcb39779c0e7eb08cde562b937/0_0_4975_3980/master/4975.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=e58cfbf6539eb0d74c7a27503d5fcbb2",
-          "ok": true
-        }
-      ],
-      "geos": [
-        "US"
-      ],
-      "category": "سياسة",
-      "icon": "🏛️",
-      "color": "#ff5c7c",
-      "reason": "حجم بحث أقل من 10000",
-      "publishable": false,
-      "card": "cards/world-2027-01-01-pat-mcafee.png",
-      "published_at": "2027-01-01T16:01:44.545448+00:00"
-    },
-    {
       "title": "gio lopez",
       "traffic": "500+",
       "traffic_num": 500,
@@ -4955,6 +5066,107 @@
       "publishable": false,
       "card": "cards/world-2027-01-01-jensen-huang.png",
       "published_at": "2027-01-01T16:32:05.175890+00:00"
+    },
+    {
+      "title": "aaron taylor",
+      "traffic": "500+",
+      "traffic_num": 500,
+      "published": "Fri, 1 Jan 2027 08:40:00 -0800",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRM8SOCAYDwXZT_pa5DN0nP9-0P0c80htXi4gvK3GVmTcmjqGkFTfMt-3GDsfM",
+      "image_source": "ScreenRant",
+      "news": [
+        {
+          "title": "Aaron Taylor-Johnson’s 3-Part Spy Thriller Franchise Sets New Streaming Release Amid Future Uncertainty",
+          "url": "https://screenrant.com/aaron-taylor-johnson-kingsman-franchise-netflix-streaming-release-date-january-2027/",
+          "source": "ScreenRant",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRM8SOCAYDwXZT_pa5DN0nP9-0P0c80htXi4gvK3GVmTcmjqGkFTfMt-3GDsfM",
+          "og_title": "Aaron Taylor-Johnson’s 3-Part Spy Thriller Franchise Sets New Streaming Release Amid Future Uncertainty",
+          "og_desc": "Check out the three Kingsman movies.",
+          "og_image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/11/aaron-taylor-johnson-smiling-on-the-red-carpet-for-28-years-later.jpg?w=1600&h=900&fit=crop",
+          "ok": true
+        },
+        {
+          "title": "Netflix Officially Adds One of the Greatest Spy Trilogies Ever Next Month",
+          "url": "https://collider.com/kingsman-trilogy-streaming-netflix-january-2027/",
+          "source": "Collider",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRltmqwrPbjW9SkF6Mbz5RMGyvlz092tiYwUTdSzCO2Zhge58pJUrRiK7EgtIw",
+          "og_title": "Netflix Officially Adds One of the Greatest Spy Trilogies Ever Next Month",
+          "og_desc": "The entire Kingsman franchise is officially coming to Netflix in January 2027 as fans wait for a fourth film. Read on for more.",
+          "og_image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2023/08/richmond-valentine-kingsmen-the-secret-service.jpg?w=1200&h=675&fit=crop",
+          "ok": true
+        },
+        {
+          "title": "Netflix Officially Adds One of the Greatest Spy Trilogies Ever Next Month",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/netflix-officially-adds-one-greatest-210312524.html",
+          "source": "Yahoo",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTygk5RjQTVd_IjUZwW85Y4O392Oniw8a809BYd4MPJbJiYXYz_v6F9II24P94",
+          "og_title": "Netflix Officially Adds One of the Greatest Spy Trilogies Ever Next Month",
+          "og_desc": "The entire Kingsman franchise is officially coming to Netflix in January 2027 as fans wait for a fourth film. Read on for more.",
+          "og_image": "https://s.yimg.com/lo/mysterio/api/2cea6b787fd608db7e6c0f7f488cdd5f34513df9f95d06d08009b011acf0f88c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcollider_340%2Ff044a8537174f8c42e4a38926c1435ab.jpg",
+          "ok": true
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "عام",
+      "icon": "🌐",
+      "color": "#9aa4b2",
+      "reason": "حجم بحث أقل من 10000",
+      "publishable": false,
+      "card": "cards/world-2027-01-01-aaron-taylor.png",
+      "published_at": "2027-01-01T17:01:59.744384+00:00"
+    },
+    {
+      "title": "jordan faison",
+      "traffic": "500+",
+      "traffic_num": 500,
+      "published": "Fri, 1 Jan 2027 08:20:00 -0800",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdtAsTCwnKSBy7N-WZ_T6t8q2-x5kV25eK8eFB2mdsyw4Ke3dT5AMXLme7Pb0",
+      "image_source": "Bleacher Report",
+      "news": [
+        {
+          "title": "NFL Draft 2027 Scouting Report for Notre Dame WR Jordan Faison",
+          "url": "https://bleacherreport.com/articles/25531648-nfl-draft-2027-scouting-report-notre-dame-wr-jordan-faison",
+          "source": "Bleacher Report",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdtAsTCwnKSBy7N-WZ_T6t8q2-x5kV25eK8eFB2mdsyw4Ke3dT5AMXLme7Pb0",
+          "og_title": "NFL Draft 2027 Scouting Report for Notre Dame WR Jordan Faison",
+          "og_desc": "Jordan Faison is a quick-twitch route-runner with a compact, sturdy frame and impactful playmaking versatility.",
+          "og_image": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-11/2301086982_large_cropped.jpg?w=1120&h=630",
+          "ok": true
+        },
+        {
+          "title": "Why Notre Dame WR Jordan Faison is ‘Grateful’ for Iowa",
+          "url": "https://247sports.com/college/notre-dame/article/why-notre-dame-fighting-irish-college-football-playoff-wr-jordan-faison-is-grateful-for-iowa-hawkeyes-cotton-bowl-opponent-that-offered-him-first-football-scholarship-294882760/",
+          "source": "247Sports",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHlf5pdjnyRi5Hfqv7r9ZKEIRyWBeHHaJJfT7l5JGKKQCRbG9qlbvG7-tRoyw",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        },
+        {
+          "title": "How Iowa helped launch the career of the Notre Dame star it now has to stop",
+          "url": "https://www.on3.com/teams/notre-dame-fighting-irish/news/notre-dame-fighting-irish-football-jordan-faison-iowa-hawkeyes/",
+          "source": "On3",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnnbqrpZGcAVLFYWVTaV3kbMhOr4SDg_sP6tdX0EKvnC5xHxKX77CEuYCyL3U",
+          "og_title": "How Iowa helped launch the career of the Notre Dame star it now has to stop",
+          "og_desc": "Four years after Iowa helped launch Jordan Faison’s college football career, the Notre Dame wide receiver stands in the way of the Hawkeyes’ national championship aspirations.",
+          "og_image": "https://on3static.com/cdn-cgi/image/height=675,width=1200,quality=90,fit=cover,gravity=0.5x0.5,format=auto,metadata=none/uploads/dev/assets/cms/2026/12/28192218/Notre-Dame-Jordan-Faison-hookly.png",
+          "ok": true
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "رياضة",
+      "icon": "⚽",
+      "color": "#3ddc97",
+      "reason": "حجم بحث أقل من 10000",
+      "publishable": false,
+      "card": "cards/world-2027-01-01-jordan-faison.png",
+      "published_at": "2027-01-01T17:01:59.744384+00:00"
     },
     {
       "title": "swansea ma",
@@ -8555,6 +8767,128 @@
       "publishable": false,
       "card": "cards/world-2027-01-01-ncaa-division-i-womens-basketball.png",
       "published_at": "2027-01-01T16:32:05.175890+00:00"
+    },
+    {
+      "title": "john gibson",
+      "traffic": "200+",
+      "traffic_num": 200,
+      "published": "Fri, 1 Jan 2027 08:40:00 -0800",
+      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMrf1sGoVFpWD25lpfJExOvl-MzRVCosBDgh6HU3HZl94q3PeUOBa4Tr6wDkk",
+      "image_source": "Yahoo Sports",
+      "news": [
+        {
+          "title": "Insider Reveals Which Red Wings Goaltender Is Likely Gone",
+          "url": "https://sports.yahoo.com/nhl/articles/insider-reveals-red-wings-goaltender-161621844.html",
+          "source": "Yahoo Sports",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMrf1sGoVFpWD25lpfJExOvl-MzRVCosBDgh6HU3HZl94q3PeUOBa4Tr6wDkk",
+          "og_title": "Insider Reveals Which Red Wings Goaltender Is Likely Gone",
+          "og_desc": "John Gibson missed Red Wings practice as Sam Montembeault returned. Here’s why hockey writer Lyle Richardson sees Gibson as the most likely goalie to leave.",
+          "og_image": "https://s.yimg.com/lo/mysterio/api/a4a8defee3dd0f758f3b862e2df9692a4564b6f22e1126086a6188ee991eab78/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdetroit_sports_nation_articles_492%2F2a36e7b5ad18c7016ebd6bdcb51b5db0.jpg",
+          "ok": true
+        },
+        {
+          "title": "Red Wings Get a Goalie Back as Trade Talk Hangs Over Detroit",
+          "url": "https://sports.yahoo.com/nhl/articles/red-wings-goalie-back-trade-160908488.html",
+          "source": "Yahoo Sports",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLI3_SDZA2ICFA8ZqSZ4SAjvrk6m08J4wWsiYOajhrrm7FGmUE_79skXMPg6Y",
+          "og_title": "Red Wings Get a Goalie Back as Trade Talk Hangs Over Detroit",
+          "og_desc": "Samuel Montembeault was back at practice Friday. Detroit now has four goalies, including two who reportedly drew trade calls in December.",
+          "og_image": "https://s.yimg.com/lo/mysterio/api/c20c313f8faea3201fbd38afc82719022fd155b41a81f898066bd036d3a2f855/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdetroit_sports_nation_articles_492%2F725de810d7056cacb8a4af37622db5ef.jpg",
+          "ok": true
+        },
+        {
+          "title": "Red Wings to alleviate goalie glut by waiving John Gibson",
+          "url": "https://www.mlive.com/redwings/2027/01/red-wings-to-alleviate-goalie-glut-by-waiving-john-gibson.html",
+          "source": "MLive.com",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6x6wqsk5Bhb22ZyJBTCpNFqxQsUh1bVuyiOBLBFrHUEkgt5EUwr1JVyqPPtE",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "عام",
+      "icon": "🌐",
+      "color": "#9aa4b2",
+      "reason": "حجم بحث أقل من 10000",
+      "publishable": false,
+      "card": "cards/world-2027-01-01-john-gibson.png",
+      "published_at": "2027-01-01T17:01:59.744384+00:00"
+    },
+    {
+      "title": "coinbase hack 86 million",
+      "traffic": "200+",
+      "traffic_num": 200,
+      "published": "Fri, 1 Jan 2027 08:30:00 -0800",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5Zr4W5aK6YzdaDdih7MCrJSMZ42L1CkNGpaqjPFlo0VEhPF6k3uv-tylihEU",
+      "image_source": "Futurism",
+      "news": [
+        {
+          "title": "Brutal Cyberattack Hits Coinbase, Stealing $86 Million",
+          "url": "https://futurism.com/future-society/brutal-cyberattack-hits-coinbase-stealing-86-million",
+          "source": "Futurism",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5Zr4W5aK6YzdaDdih7MCrJSMZ42L1CkNGpaqjPFlo0VEhPF6k3uv-tylihEU",
+          "og_title": "Brutal Cyberattack Hits Coinbase, Stealing $86 Million",
+          "og_desc": "Coinbase was rattled by a hack over the Christmas holiday, with attackers stealing around $86 million worth of crypto.",
+          "og_image": "https://futurism.com/wp-content/uploads/2026/12/brutal-cyberattack-hits-coinbase-stealing-86-million.jpg?quality=85&w=1200",
+          "ok": true
+        },
+        {
+          "title": "Coinbase Loses Estimated $86 Million in Christmas Day Hack",
+          "url": "https://www.wsj.com/business/coinbase-loses-estimated-86-million-in-christmas-day-hack-ba64ce06",
+          "source": "WSJ",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKjjYhGSbvLr-4NAZcW3cGv5gHpzNt5VUKR5QUUO3mPJ6u-9QlVfNGAjrNzaw",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        },
+        {
+          "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
+          "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
+          "source": "CoinDesk",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtESG5qr79avGdAEbBN9OGq8M2YzrwjRcry5Cqr6UqpYk6xjto8eFJX134p90",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "ديني",
+      "icon": "🕌",
+      "color": "#4dd0b1",
+      "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+      "publishable": false,
+      "card": "cards/world-2027-01-01-coinbase-hack-86-million.png",
+      "published_at": "2027-01-01T17:01:59.744384+00:00"
+    },
+    {
+      "title": "falsificación",
+      "traffic": "200+",
+      "traffic_num": 200,
+      "published": "Fri, 1 Jan 2027 08:20:00 -0800",
+      "image": "",
+      "image_source": "",
+      "news": [],
+      "geos": [
+        "US"
+      ],
+      "category": "عام",
+      "icon": "🌐",
+      "color": "#9aa4b2",
+      "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+      "publishable": false,
+      "card": "cards/world-2027-01-01-falsificación.png",
+      "published_at": "2027-01-01T17:01:59.744384+00:00"
     },
     {
       "title": "marcin rozalski",

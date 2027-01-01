@@ -4,7 +4,7 @@
   "name_en": "Egypt",
   "lang": "ar",
   "flag": "🇪🇬",
-  "generated_at": "2027-01-01T19:01:54.819216+00:00",
+  "generated_at": "2027-01-01T19:33:22.313170+00:00",
   "day": "2027-01-01",
   "trends": [
     {
@@ -1287,10 +1287,11 @@
           "url": "https://www.yallakora.com/epl/3033/news/580533/%D8%B1%D8%BA%D9%85-%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%84-%D8%B9%D9%86-%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84-%D9%85%D8%AD%D9%85%D8%AF-%D8%B5%D9%84%D8%A7%D8%AD-%D9%8A%D8%B8%D9%87%D8%B1-%D8%A8%D8%B1%D9%81%D9%82%D8%A9-%D8%A5%D9%8A%D9%83%D9%8A%D8%AA%D9%8A%D9%83%D9%8A-%D9%81%D9%8A-%D8%B1%D8%AD%D9%84%D8%A9-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%81%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9",
           "source": "يلاكورة",
           "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEUZ4a0i8IVAaxJzUC3zCaYN9U7RyvpazscIn_jb-nyK1rLZ6QPYpfh9ju8zk",
-          "og_title": "صلاح يظهر برفقة إيكيتيكي في رحلة التعافي من الإصابة",
-          "og_desc": "شارك الفرنسي هوجو إيكيتيكي، لاعب ليفربول الإنجليزي، صورا من رحلة تعافيه من إصابته في وتر أكيلس، وظهر رفقته الدولي المصري محمد صلاح، لاعب طرابزون سبور والريدز السابق.",
-          "og_image": "https://mediayk.gemini.media/img/yallakora/xlarge/2027/1/1/990843756-29383717191329067-5353989049457749900-n-1-easy-resize-com2027_1_1_16_49.webp",
-          "ok": true
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
         },
         {
           "title": "إيكتيكي مهاجم ليفربول يكشف كواليس زيارة محمد صلاح.. فيديو",
@@ -2547,10 +2548,11 @@
           "url": "https://www.yallakora.com/ligue1/3037/news/580546/-%D8%AE%D9%84%D9%8A%D9%81%D8%A9-%D8%A8%D9%88%D8%B3%D9%83%D9%8A%D8%AA%D8%B3-%D9%85%D9%88%D9%87%D8%A8%D8%A9-%D9%88%D8%B3%D8%B7-%D9%85%D9%88%D9%86%D8%A7%D9%83%D9%88-%D9%8A%D8%AE%D8%AA%D8%A7%D8%B1-%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84-%D8%B9%D9%84%D9%89-%D8%AD%D8%B3%D8%A7%D8%A8-%D8%AA%D8%B4%D9%8A%D9%84%D8%B3%D9%8A",
           "source": "يلاكورة",
           "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4ySBAADyDqmMuiUqh45dqVKOOo_De2smbfSwHID_p0zFx2LayLb5xfkrVCLQ",
-          "og_title": "لامين كامارا يختار ليفربول على حساب تشيلسي",
-          "og_desc": "يُفضل لامين كامارا، الذي يحتفل بعيد ميلاده الثالث والعشرين اليوم الجمعة، الانتقال إلى نادي ليفربول الإنجليزي، وفقًا لموقع \"نيس ماتين\" الفرنسي.",
-          "og_image": "https://mediayk.gemini.media/img/yallakora/xlarge/2026/5/18/1-1-1-1-1-1-1-easy-resize-com-7-2026_5_18_14_49.webp",
-          "ok": true
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
         },
         {
           "title": "ليفربول يستهدف ضم لامين كامارا من موناكو مقابل 75 مليون يورو",
@@ -2566,8 +2568,8 @@
       "category": "رياضة",
       "icon": "⚽",
       "color": "#3ddc97",
-      "reason": "العنوان يطابق: نادي",
-      "publishable": true,
+      "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+      "publishable": false,
       "article": {
         "headline": "ليفربول يغري موناكو بصفقة كامارا ويضحي بثنائي الفريق لتوفير السيولة",
         "summary": "توصل ليفربول إلى اتفاق مبدئي مع السنغالي لامين كامارا، لاعب وسط موناكو، وسط تحركات النادي الإنجليزي لحسم الصفقة وتوفير ميزانية التعاقد.",
@@ -2769,6 +2771,105 @@
       "published_at": "2026-12-31T22:01:54.766697+00:00"
     },
     {
+      "title": "avengers doomsday movie",
+      "traffic": "+1100",
+      "traffic_num": 1100,
+      "published": "Fri, 1 Jan 2027 10:10:00 -0800",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPdE5EZ6i7tBRYD0MUDrzY9Iqxb64UNnMsNLSbMxt8lLGISMf6oI7pSZGx-Dk",
+      "image_source": "Deadline",
+      "news": [
+        {
+          "title": "‘Doomsday’ Ties ‘Brand New Day’s Record To $700M At Domestic Box Office In 13 Days",
+          "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-spider-man-brand-new-day-1237260768/",
+          "source": "Deadline",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPdE5EZ6i7tBRYD0MUDrzY9Iqxb64UNnMsNLSbMxt8lLGISMf6oI7pSZGx-Dk",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false
+        },
+        {
+          "title": "Weekend Box Office: Avengers: Doomsday Continues Its Reign Over Christmas Weekend",
+          "url": "https://editorial.rottentomatoes.com/article/weekend-box-office-avengers-doomsday-week-2/",
+          "source": "Rotten Tomatoes",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSl-BM8zrDW_3PPh6oT4FH5mRVvPNaXg9cAYBeiFcdllvpimQOLmPT3zjecQbI",
+          "og_title": "Weekend Box Office: Avengers: Doomsday Continues Its Reign Over Christmas Weekend",
+          "og_desc": "To no one's surprise, the Marvel movie easily dominated its second weekend, more than doubling the receipts of 'Jumanji: Open World's debut.",
+          "og_image": "https://editorial.rottentomatoes.com/wp-content/uploads/2026/12/Avengers_Doomsday_BO2-Rep.jpg?w=600",
+          "ok": true
+        },
+        {
+          "title": "‘Avengers: Doomsday’ Officially Overtakes Another James Cameron Movie 1 Day After Beating ‘Titanic’",
+          "url": "https://collider.com/avengers-doomsday-overtakes-avatar-the-way-of-water-black-panther-domestic-box-office-700-million/",
+          "source": "Collider",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2n4m3dLM7XO3bJi-ioWmjv-68GNa2AFJ0NAkpsBSGmnLbJUgUQYuj7BCDw3w",
+          "og_title": "‘Avengers: Doomsday’ Officially Overtakes Another James Cameron Movie 1 Day After Beating ‘Titanic’",
+          "og_desc": "Just one day after passing Titanic and Infinity War, Avengers: Doomsday has now defeated Avatar 2 and Black Panther at the domestic box office.",
+          "og_image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/doomsday-4-1.jpg?w=1600&h=900&fit=crop",
+          "ok": true
+        },
+        {
+          "title": "Avengers: Doomsday officially surpasses Marvel's best ever movie at the box office",
+          "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/avengers-doomsday-officially-surpasses-marvels-032832002.html",
+          "source": "Yahoo",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIFuQUTWOYfgQMaQ6frX1nnqf9zOA_y3kRFqcqfVCLE_kjeYLUNpuOw6EtWZw",
+          "og_title": "Avengers: Doomsday officially surpasses Marvel's best ever movie at the box office",
+          "og_desc": "Marvel Studios has made history with Avengers: Doomsday in a very short amount of time.",
+          "og_image": "https://s.yimg.com/lo/mysterio/api/526009d48e9b9ad6df324715dae01b6f9f3fd66310bdf333f637d18c7ded007c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbam_smack_pow_articles_921%2F5a5771d09a7c4e1b4e3b7ea79164e7a9.jpg_up.jpg",
+          "ok": true
+        },
+        {
+          "title": "Weekend Preview: DOOMSDAY to Ring in the New Year on Top",
+          "url": "https://www.boxofficepro.com/weekend-preview-doomsday-to-ring-in-the-new-year-on-top/",
+          "source": "Boxoffice Pro",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWSCQMYFjsq5BS2IE3Ds0w6eX0KFnOJpxxrr8D1uKYQ8_pzlC07sFBBTIKMnA",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        },
+        {
+          "title": "Avengers: Doomsday",
+          "url": "https://nowgeorgia.com/avengers-doomsday/",
+          "source": "Now Georgia",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQFMC0snpv3iTtoaFdHVPI93h2gWIgQzj4_BOGH66-J2nFAy_ZRhFFJlrVuBw",
+          "og_title": "Avengers: Doomsday - Now Georgia",
+          "og_desc": "Marvel superheroes from different universes collide with Dr. Doom in \"Avengers: Doomsday.\" Justin's grade: B",
+          "og_image": "https://nowgeorgia.com/wp-content/uploads/2027/01/maxresdefault.jpg",
+          "ok": true
+        },
+        {
+          "title": "Avengers Doomsday May Have Exposed the MCU’s Real Problem",
+          "url": "https://see.news/avengers-doomsday-may-have-exposed-the-mcus-real-problem",
+          "source": "Sada Elbalad English",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrd23-bwDeGo7edjHc06U0-Fl6CcHZlUz2jrkpS2N7yL5JFTdytd6uPHVTE50",
+          "og_title": "Avengers Doomsday May Have Exposed the MCU’s Real Problem",
+          "og_desc": "Bofore Avengers Doomsday, the Marvel Cinematic Universe (MCU) was Hollywood's most successful star-making machine.",
+          "og_image": "https://i2.wp.com/see.news/images/2026/12/doomsdayavif-1798387674-0.jpg?resize=750,422&quality=72&strip=all&ssl=1",
+          "ok": true
+        },
+        {
+          "title": "Watch Avengers: Doomsday Full English Movie",
+          "url": "https://steady.page/en/f7d3d9a4-4ddd-43e5-b42f-5dbbd52b57e1/posts/68972153-924b-4310-a751-39d6ec2442e9/",
+          "source": "Steady",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZGnrEufB5vFuUuMX4vciQdm03tpAFYIcbSYZED5_mhhgE0AZca88lUlHHrhA",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        }
+      ],
+      "category": "فن ومشاهير",
+      "icon": "🎬",
+      "color": "#c77dff",
+      "reason": "حجم بحث أقل من 2000",
+      "publishable": false,
+      "card": "cards/eg-2027-01-01-avengers-doomsday-movie.png",
+      "published_at": "2027-01-01T19:33:22.313170+00:00"
+    },
+    {
       "title": "neom sc vs al-ahli saudi fc standings",
       "traffic": "1000+",
       "traffic_num": 1000,
@@ -2862,6 +2963,55 @@
       "person": true,
       "card": "cards/eg-2027-01-01-محمد-سيحا.png",
       "published_at": "2027-01-01T06:32:25.954528+00:00"
+    },
+    {
+      "title": "ليدز ضد إيفرتون",
+      "traffic": "1000+",
+      "traffic_num": 1000,
+      "published": "Fri, 1 Jan 2027 11:10:00 -0800",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_P8uxUBYqG0B9ES6i49xGDWONLS45CuRfRwfaBJe2TpCE7jpFFNxAlmt4yhk",
+      "image_source": "صدى البلد",
+      "news": [
+        {
+          "title": "ليدز يستقبل إيفرتون في أول مباريات 2027 بالبريميرليج",
+          "url": "https://www.elbalad.news/7239498",
+          "source": "صدى البلد",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_P8uxUBYqG0B9ES6i49xGDWONLS45CuRfRwfaBJe2TpCE7jpFFNxAlmt4yhk",
+          "og_title": "ليدز يستقبل إيفرتون في أول مباريات 2027 بالبريميرليج",
+          "og_desc": "يستضيف ليدز يونايتد نظيره إيفرتون مساء اليوم الجمعة على ملعب إيلاند رود في أول مباريات الدوري الإنجليزي الممتاز عام 2027، ضمن الجولة 19، حيث يبحث ليدز صاحب المركز الخامس و30 نقطة عن الفوز للدخول إلى المربع الذهبي بفارق الأهداف، فيما يعاني إيفرتون من غياب الانتصارات منذ بداية نوفمبر ويحتل المركز الرابع عشر.",
+          "og_image": "https://media.elbalad.news/2026/11/large/7051757668595202611280718431843.jpg",
+          "ok": true
+        },
+        {
+          "title": "الدوري الإنجليزي الممتاز: كريس سوتون يدافع عن ديفيد مويس ويتوقع فوز ليدز يونايتد 1-0 على إيفرتون",
+          "url": "https://m.dongqiudi.com/ar/article/100114482",
+          "source": "懂球帝",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvc7lFYEAyI0w8VAFx8ol4YMOLu_qLHjnLJr0B1dqmBmllFLrXAi16ehI3oIo",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        },
+        {
+          "title": "استعدوا لمشاهدة مباراة ليدز يونايتد ضد إيفرتون بث مباشر في الدوري الإنجليزي",
+          "url": "https://arabic.pressbee.net/show11206989.html?title=%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D9%88%D8%A7-%D9%84%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D9%84%D9%8A%D8%AF%D8%B2-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF-%D8%B6%D8%AF-%D8%A5%D9%8A%D9%81%D8%B1%D8%AA%D9%88%D9%86-%D8%A8%D8%AB-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A",
+          "source": "برس بي",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0-Ft5Ab1wenUWmnq1aQOQj8UbK10umDRwzc7e0nCoMbI-D9pSFEvsOsdNvr4",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "TimeoutError"
+        }
+      ],
+      "category": "شخصية",
+      "icon": "👤",
+      "color": "#ffd166",
+      "reason": "شخصية بأقل من مصدرين",
+      "publishable": false,
+      "card": "cards/eg-2027-01-01-ليدز-ضد-إيفرتون.png",
+      "published_at": "2027-01-01T19:33:22.313170+00:00"
     },
     {
       "title": "التاريخ",
@@ -3317,6 +3467,16 @@
           "error": "HTTPError"
         },
         {
+          "title": "هجمات إلكترونية تضرب البنوك الإيطالية.. تعليق الخدمات المصرفية عبر الإنترنت في 12 بنكاً حتى 4 يناير",
+          "url": "https://arabic.euronews.com/2027/01/01/online-banking-services-suspended-at-12-banks-until-january-4",
+          "source": "Euronews.com",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSv_WDBZ0M4zLJWYRsfLDKKzcpg5RxDb-9h1vyz43wOlXFXpmEegI-LryJt3HA",
+          "og_title": "هجمات إلكترونية تضرب البنوك الإيطالية.. تعليق الخدمات المصرفية عبر الإنترنت في 12 بنكاً حتى 4 يناير",
+          "og_desc": "المؤسسات المرتبطة باتحاد CSE قررت، كإجراء احترازي، تعليق بعض العمليات بعد الإنذار الذي أطلقته الحكومة. قصر كيجي أبلغ عن 1,422 حادثة معلوماتية في أقل من ثلاثة أشهر.",
+          "og_image": "https://images.euronews.com/articles/stories/10/05/51/07/1200x675_cmsv2_c71078d8-95a0-59ee-87d0-b243d30f7a31-10055107.jpg",
+          "ok": true
+        },
+        {
           "title": "إيطاليا.. سرقة بيانات عملاء عشرات المؤسسات المالية إثر هجوم إلكتروني",
           "url": "https://www.youm7.com/story/2026/12/31/%D8%A5%D9%8A%D8%B7%D8%A7%D9%84%D9%8A%D8%A7-%D8%B3%D8%B1%D9%82%D8%A9-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%B9%D9%85%D9%84%D8%A7%D8%A1-%D8%B9%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%A4%D8%B3%D8%B3%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%A5%D8%AB%D8%B1-%D9%87%D8%AC%D9%88%D9%85-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A/7674931",
           "source": "اليوم السابع",
@@ -3326,16 +3486,6 @@
           "og_image": "",
           "ok": false,
           "error": "HTTPError"
-        },
-        {
-          "title": "هجوم إلكتروني يهز القطاع المالي الإيطالي.. سرقة بيانات عملاء نحو 30 مؤسسة",
-          "url": "https://www.okaz.com.sa/variety/na/2283646",
-          "source": "عكاظ",
-          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSV7SjltFQ2QPe0djl5G0Rtp_KqWmdqmQB_UCaVUgyf41zqIZMTaIsoRsjrVbI",
-          "og_title": "هجوم إلكتروني يهز القطاع المالي الإيطالي.. سرقة بيانات عملاء نحو 30 مؤسسة",
-          "og_desc": "أدى هجوم إلكتروني استهدف شركةً متخصصةً في الخدمات التقنية إلى سرقة بيانات عملاء نحو 30 مؤسسةً ماليةً في إيطاليا، بينها مؤسسات مصرفية كبرى، في اختراق أثار مخاوف بشأن أمن البيانات وحماية القطاع المالي من الهجمات السيبرانية.",
-          "og_image": "https://www.okaz.com.sa/okaz/uploads/images/2026/12/31/2818017.webp",
-          "ok": true
         }
       ],
       "category": "شخصية",
@@ -3443,6 +3593,54 @@
       "published_at": "2027-01-01T19:01:54.819216+00:00"
     },
     {
+      "title": "leeds vs everton",
+      "traffic": "500+",
+      "traffic_num": 500,
+      "published": "Fri, 1 Jan 2027 11:10:00 -0800",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2_KClu2eY0ELa8XJFo9QoBHHI7beFb0MVJCwl7Qof95VsuSC_GybBMzopxHA",
+      "image_source": "Leeds United | Official Website",
+      "news": [
+        {
+          "title": "‘Late calls to be made’ admits Daniel Farke ahead of Everton clash",
+          "url": "https://www.leedsunited.com/en/news/late-calls-to-be-made-admits-daniel-farke-ahead-of-everton-clash",
+          "source": "Leeds United | Official Website",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2_KClu2eY0ELa8XJFo9QoBHHI7beFb0MVJCwl7Qof95VsuSC_GybBMzopxHA",
+          "og_title": "‘Late calls to be made’ admits Daniel Farke ahead of Everton clash - Leeds United",
+          "og_desc": "Boss issues squad availability update.",
+          "og_image": "https://images.ctfassets.net/phva2knh4vy5/3GaTEZyktPCUq6Xmmm2DB0/7b4584c4a72f77c68a6b1dcb05836953/farke_pre.jpg?w=1200&h=630&fit=crop&f=face",
+          "ok": true
+        },
+        {
+          "title": "Everton Team News For 2027 Opener At Leeds & Transfer Latest",
+          "url": "https://www.evertonfc.com/news/2026/december/31/everton-team-news-for-2027-opener-at-leeds/",
+          "source": "Everton FC",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRqWrNA5I_RokJPtGmHW-ukhkzuoJGDIbYcVp7e9BZeoZFPUtbc6ugxPYBvUM",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false
+        },
+        {
+          "title": "Watch: Moises Caicedo's Player of the Matchweek performance v Ipswich",
+          "url": "https://www.premierleague.com/en/video/4815100/watch-moises-caicedos-player-of-the-matchweek-performance-v-ipswich",
+          "source": "Premier League",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6Fm2D-NTo8tjtPpSBa6N_yLz--rHM3CrUndoFZCWIs7XyYIVWMq5cA5B335U",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        }
+      ],
+      "category": "رياضة",
+      "icon": "⚽",
+      "color": "#3ddc97",
+      "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+      "publishable": false,
+      "card": "cards/eg-2027-01-01-leeds-vs-everton.png",
+      "published_at": "2027-01-01T19:33:22.313170+00:00"
+    },
+    {
       "title": "مسلسل عالم افتراضي 10",
       "traffic": "+400",
       "traffic_num": 400,
@@ -3489,74 +3687,6 @@
       "publishable": false,
       "card": "cards/eg-2027-01-01-مسلسل-عالم-افتراضي-10.png",
       "published_at": "2027-01-01T00:04:08.631918+00:00"
-    },
-    {
-      "title": "spider man brand new day",
-      "traffic": "+400",
-      "traffic_num": 400,
-      "published": "Thu, 31 Dec 2026 10:30:00 -0800",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPdE5EZ6i7tBRYD0MUDrzY9Iqxb64UNnMsNLSbMxt8lLGISMf6oI7pSZGx-Dk",
-      "image_source": "Deadline",
-      "news": [
-        {
-          "title": "‘Doomsday’ Ties ‘Brand New Day’s Record To $700M At Domestic Box Office In 13 Days",
-          "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-spider-man-brand-new-day-1237260768/",
-          "source": "Deadline",
-          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPdE5EZ6i7tBRYD0MUDrzY9Iqxb64UNnMsNLSbMxt8lLGISMf6oI7pSZGx-Dk",
-          "og_title": "",
-          "og_desc": "",
-          "og_image": "",
-          "ok": false
-        },
-        {
-          "title": "Avengers: Doomsday officially surpasses Marvel's best ever movie at the box office",
-          "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/avengers-doomsday-officially-surpasses-marvels-032832002.html",
-          "source": "Yahoo",
-          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIFuQUTWOYfgQMaQ6frX1nnqf9zOA_y3kRFqcqfVCLE_kjeYLUNpuOw6EtWZw",
-          "og_title": "Avengers: Doomsday officially surpasses Marvel's best ever movie at the box office",
-          "og_desc": "Marvel Studios has made history with Avengers: Doomsday in a very short amount of time.",
-          "og_image": "https://s.yimg.com/lo/mysterio/api/526009d48e9b9ad6df324715dae01b6f9f3fd66310bdf333f637d18c7ded007c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbam_smack_pow_articles_921%2F5a5771d09a7c4e1b4e3b7ea79164e7a9.jpg_up.jpg",
-          "ok": true
-        },
-        {
-          "title": "Weekend Preview: DOOMSDAY to Ring in the New Year on Top",
-          "url": "https://www.boxofficepro.com/weekend-preview-doomsday-to-ring-in-the-new-year-on-top/",
-          "source": "Boxoffice Pro",
-          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWSCQMYFjsq5BS2IE3Ds0w6eX0KFnOJpxxrr8D1uKYQ8_pzlC07sFBBTIKMnA",
-          "og_title": "",
-          "og_desc": "",
-          "og_image": "",
-          "ok": false,
-          "error": "HTTPError"
-        },
-        {
-          "title": "Weekend Box Office: Avengers: Doomsday Continues Its Reign Over Christmas Weekend",
-          "url": "https://editorial.rottentomatoes.com/article/weekend-box-office-avengers-doomsday-week-2/",
-          "source": "Rotten Tomatoes",
-          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSl-BM8zrDW_3PPh6oT4FH5mRVvPNaXg9cAYBeiFcdllvpimQOLmPT3zjecQbI",
-          "og_title": "Weekend Box Office: Avengers: Doomsday Continues Its Reign Over Christmas Weekend",
-          "og_desc": "To no one's surprise, the Marvel movie easily dominated its second weekend, more than doubling the receipts of 'Jumanji: Open World's debut.",
-          "og_image": "https://editorial.rottentomatoes.com/wp-content/uploads/2026/12/Avengers_Doomsday_BO2-Rep.jpg?w=600",
-          "ok": true
-        },
-        {
-          "title": "‘Avengers: Doomsday’ Officially Overtakes Another James Cameron Movie 1 Day After Beating ‘Titanic’",
-          "url": "https://collider.com/avengers-doomsday-overtakes-avatar-the-way-of-water-black-panther-domestic-box-office-700-million/",
-          "source": "Collider",
-          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2n4m3dLM7XO3bJi-ioWmjv-68GNa2AFJ0NAkpsBSGmnLbJUgUQYuj7BCDw3w",
-          "og_title": "‘Avengers: Doomsday’ Officially Overtakes Another James Cameron Movie 1 Day After Beating ‘Titanic’",
-          "og_desc": "Just one day after passing Titanic and Infinity War, Avengers: Doomsday has now defeated Avatar 2 and Black Panther at the domestic box office.",
-          "og_image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/doomsday-4-1.jpg?w=1600&h=900&fit=crop",
-          "ok": true
-        }
-      ],
-      "category": "فن ومشاهير",
-      "icon": "🎬",
-      "color": "#c77dff",
-      "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
-      "publishable": false,
-      "card": "cards/eg-2027-01-01-spider-man-brand-new-day.png",
-      "published_at": "2026-12-31T22:01:54.766697+00:00"
     },
     {
       "title": "بتروتريد",
@@ -4255,54 +4385,6 @@
       "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
       "publishable": false,
       "card": "cards/eg-2027-01-01-اون-سبورت-بث-مباشر.png",
-      "published_at": "2027-01-01T15:32:29.864294+00:00"
-    },
-    {
-      "title": "avengers doomsday",
-      "traffic": "200+",
-      "traffic_num": 200,
-      "published": "Fri, 1 Jan 2027 07:10:00 -0800",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQFMC0snpv3iTtoaFdHVPI93h2gWIgQzj4_BOGH66-J2nFAy_ZRhFFJlrVuBw",
-      "image_source": "Now Georgia",
-      "news": [
-        {
-          "title": "Avengers: Doomsday",
-          "url": "https://nowgeorgia.com/avengers-doomsday/",
-          "source": "Now Georgia",
-          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQFMC0snpv3iTtoaFdHVPI93h2gWIgQzj4_BOGH66-J2nFAy_ZRhFFJlrVuBw",
-          "og_title": "Avengers: Doomsday - Now Georgia",
-          "og_desc": "Marvel superheroes from different universes collide with Dr. Doom in \"Avengers: Doomsday.\" Justin's grade: B",
-          "og_image": "https://nowgeorgia.com/wp-content/uploads/2027/01/maxresdefault.jpg",
-          "ok": true
-        },
-        {
-          "title": "Avengers Doomsday May Have Exposed the MCU’s Real Problem",
-          "url": "https://see.news/avengers-doomsday-may-have-exposed-the-mcus-real-problem",
-          "source": "Sada Elbalad English",
-          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrd23-bwDeGo7edjHc06U0-Fl6CcHZlUz2jrkpS2N7yL5JFTdytd6uPHVTE50",
-          "og_title": "Avengers Doomsday May Have Exposed the MCU’s Real Problem",
-          "og_desc": "Bofore Avengers Doomsday, the Marvel Cinematic Universe (MCU) was Hollywood's most successful star-making machine.",
-          "og_image": "https://i2.wp.com/see.news/images/2026/12/doomsdayavif-1798387674-0.jpg?resize=750,422&quality=72&strip=all&ssl=1",
-          "ok": true
-        },
-        {
-          "title": "Watch Avengers: Doomsday Full English Movie",
-          "url": "https://steady.page/en/f7d3d9a4-4ddd-43e5-b42f-5dbbd52b57e1/posts/68972153-924b-4310-a751-39d6ec2442e9/",
-          "source": "Steady",
-          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZGnrEufB5vFuUuMX4vciQdm03tpAFYIcbSYZED5_mhhgE0AZca88lUlHHrhA",
-          "og_title": "",
-          "og_desc": "",
-          "og_image": "",
-          "ok": false,
-          "error": "HTTPError"
-        }
-      ],
-      "category": "فن ومشاهير",
-      "icon": "🎬",
-      "color": "#c77dff",
-      "reason": "حجم بحث أقل من 2000",
-      "publishable": false,
-      "card": "cards/eg-2027-01-01-avengers-doomsday.png",
       "published_at": "2027-01-01T15:32:29.864294+00:00"
     },
     {
@@ -5364,6 +5446,102 @@
       "publishable": false,
       "card": "cards/eg-2027-01-01-alnassr.png",
       "published_at": "2027-01-01T18:32:54.406590+00:00"
+    },
+    {
+      "title": "المجلس القومي للأجور",
+      "traffic": "100+",
+      "traffic_num": 100,
+      "published": "Fri, 1 Jan 2027 11:00:00 -0800",
+      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRUj5-m6V72OqQWQ8CFWgv__kNthk02brAlU3LcbBAbqg4zgmExmjRtkUVLnI",
+      "image_source": "المصري اليوم",
+      "news": [
+        {
+          "title": "تطبيق زيادة المرتبات 2027 اليوم .. تفاصيل رفع الحد الأدنى للأجور إلى 8500 جنيه",
+          "url": "https://www.almasryalyoum.com/news/details/4454081",
+          "source": "المصري اليوم",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRUj5-m6V72OqQWQ8CFWgv__kNthk02brAlU3LcbBAbqg4zgmExmjRtkUVLnI",
+          "og_title": "تطبيق زيادة المرتبات 2027 اليوم .. تفاصيل رفع الحد الأدنى للأجور إلى 8500 جنيه | المصري اليوم",
+          "og_desc": "بدأ تطبيق قرار رفع الحد الأدنى لأجور العاملين بالقطاع الخاص اعتبارًا من اليوم الجمعة 1 يناير 2027، ليصل إلى 8500 جنيه شهريًا بدلًا من 7000 جنيه، بزيادة قدرها 1500 جنيه، وفقًا لقرار...",
+          "og_image": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2027/01/01/2202761.webp",
+          "ok": true
+        },
+        {
+          "title": "حصاد التأمينات والمعاشات 2026| زيادة 15% وتحول رقمي ورفع الحد الأدنى للمعاش لـ2080 جنيهًا في 2027",
+          "url": "https://gate.ahram.org.eg/News/6043472.aspx",
+          "source": "بوابة الأهرام",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkU1H6saiOHy3KkbtwlT7sX6JFp_gMwt9LfPX_Q9YjEwlDHSfw3JUOkUHoPJU",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        },
+        {
+          "title": "من 8500 جنيه حدا أدنى للقطاع الخاص إلى مد تقنين الأراضي.. قرارات حكومية يبدأ تطبيقها اليوم 1 يناير 2027",
+          "url": "https://www.elbalad.news/7239549",
+          "source": "صدى البلد",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8p6cJ0-4lwNWFw3J0CzOYtBoxb4UU_KXzMFJOVF3fuToY3KxXXNdljKK5dIk",
+          "og_title": "من 8500 جنيه حدا أدنى للقطاع الخاص إلى مد تقنين الأراضي.. قرارات حكومية يبدأ تطبيقها اليوم 1 يناير 2027",
+          "og_desc": "تدخل مصر العام الميلادي الجديد 2027 بحزمة من القرارات الحكومية المهمة التي يبدأ تطبيقها رسمياً اليوم، الجمعة 1 يناير 2027",
+          "og_image": "https://media.elbalad.news/2026/12/large/674255947712202612280610121012.jpg",
+          "ok": true
+        }
+      ],
+      "category": "شخصية",
+      "icon": "👤",
+      "color": "#ffd166",
+      "reason": "شخصية لا يرد اسمها في مصدرين",
+      "publishable": false,
+      "card": "cards/eg-2027-01-01-المجلس-القومي-للأجور.png",
+      "published_at": "2027-01-01T19:33:22.313170+00:00"
+    },
+    {
+      "title": "السيسي",
+      "traffic": "100+",
+      "traffic_num": 100,
+      "published": "Fri, 1 Jan 2027 10:50:00 -0800",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6rG-1DuW1PqKE2jiH9NcBsdA1zE44QQf8aDDnznOwKJm8b9xox5PqudpTCsA",
+      "image_source": "اليوم السابع",
+      "news": [
+        {
+          "title": "ماذا قال وزير العمل عن مد الدورة النقابية العمالية وتعديلات القانون؟",
+          "url": "https://www.youm7.com/story/2026/12/31/%D9%85%D8%A7%D8%B0%D8%A7-%D9%82%D8%A7%D9%84-%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%B9%D9%86-%D9%85%D8%AF-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D9%86%D9%82%D8%A7%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D9%88%D8%AA%D8%B9%D8%AF%D9%8A%D9%84%D8%A7%D8%AA/7674244",
+          "source": "اليوم السابع",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6rG-1DuW1PqKE2jiH9NcBsdA1zE44QQf8aDDnznOwKJm8b9xox5PqudpTCsA",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        },
+        {
+          "title": "بعد تصديق الرئيس.. إلزام الجهات المعنية بالدعوة لانتخابات النقابات قبل انتهاء العام الإضافي بـ60 يوم",
+          "url": "https://www.elbalad.news/7240007",
+          "source": "صدى البلد",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzqtp3hrIDdQ51rzQ3EPd36Pmb-YQBCAvTB3hoy2wx9KzxRTNmo3nEzKtx0bQ",
+          "og_title": "بعد تصديق الرئيس.. إلزام الجهات المعنية بالدعوة لانتخابات النقابات قبل انتهاء العام الإضافي بـ60 يوم",
+          "og_desc": "صدق الرئيس عبد الفتاح السيسي على القانون رقم 167 لسنة 2026، بشأن استمرار الدورة النقابية الحالية لمجالس إدارات المنظمات النقابية العمالية لمدة عام إضافي، وذلك عقب موافقة مجلس النواب عليه.",
+          "og_image": "https://media.elbalad.news/2026/10/large/631858567186202610041255525552.jpg",
+          "ok": true
+        },
+        {
+          "title": "«الديمقراطية لا تتجزأ».. «المصري الديمقراطي» يرفض استمرار مد الدورات النقابية دون حسم قانون الانتخابات",
+          "url": "https://www.almasryalyoum.com/news/details/4453125",
+          "source": "المصري اليوم",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-F1shWfJRkSS3xizaE_kKBjB7sAP_iSuaRg_al51PrZZ58vJvNasOEBjdkvo",
+          "og_title": "«الديمقراطية لا تتجزأ».. «المصري الديمقراطي» يرفض استمرار مد الدورات النقابية دون حسم قانون الانتخابات | المصري اليوم",
+          "og_desc": "أعلن الحزب المصري الديمقراطي الاجتماعي رفض تحويل مد الدورات النقابية إلى إجراء متكرر يحل محل الانتخابات، وشدد على ضرورة الإسراع بإصدار قانون انتخابات النقابات العمالية،...",
+          "og_image": "https://mediaaws-live.almasryalyoum.com/almasryalyoum/uploads/images/2026/12/30/2200839.webp",
+          "ok": true
+        }
+      ],
+      "category": "سياسة",
+      "icon": "🏛️",
+      "color": "#ff5c7c",
+      "reason": "حجم بحث أقل من 2000",
+      "publishable": false,
+      "card": "cards/eg-2027-01-01-السيسي.png",
+      "published_at": "2027-01-01T19:33:22.313170+00:00"
     }
   ]
 }

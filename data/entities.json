@@ -2389,10 +2389,10 @@
         "date": "2027-01-01",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "1000+",
-        "traffic_num": 1000,
+        "traffic": "2000+",
+        "traffic_num": 2000,
         "category": "اقتصاد",
-        "publishable": false,
+        "publishable": true,
         "headlines": [
           "دون العودة إلى مصر.. شريحة إلكترونية قد تحل أزمة المغتربين",
           "الأولى في قطاع الاتصالات.. أورنچ تتيح إصدار وتفعيل شرائح eSIM لجميع المصريين بالخارج عبر تطبيق أورنچ سوبر آب Max it",
@@ -41046,7 +41046,7 @@
         "headlines": [
           "وزير التعليم: سلامة الطلبة ومنسوبي المؤسسات التعليمية أولوية قصوى",
           "وزير التعليم: الأمن والسلامة في المدارس أولوية قصوى",
-          "وزير التعليم : سلامة الطلبة ومنسوبي المؤسسات التعليمية في مقدمة أولوياتنا"
+          "وزير التعليم: سلامة الطلبة ومنسوبي المؤسسات التعليمية في مقدمة أولوياتنا"
         ]
       }
     ],
@@ -75215,17 +75215,32 @@
           "Ethiopian troops enter town on border with Eritrea, stoking war fears",
           "Ethiopian forces enter key Tigray town, raising fears among residents"
         ]
+      },
+      {
+        "key": "2027-01-01|world",
+        "date": "2027-01-01",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "حوادث وقضايا",
+        "publishable": false,
+        "headlines": [
+          "Sudan denies Ethiopian charge of killing civilians by shelling border town",
+          "Sudan’s army should choose dialogue over confrontation with Ethiopia",
+          "Fears of a wider war grow as fighting escalates along the Sudan-Ethiopia border"
+        ]
       }
     ],
-    "last_seen": "2026-10-14",
-    "total": 4,
+    "last_seen": "2027-01-01",
+    "total": 5,
     "countries": [
       "eg",
       "sa",
       "world"
     ],
     "peak_traffic": 500,
-    "category": "عام"
+    "category": "حوادث وقضايا"
   },
   "esteban-lepaul": {
     "slug": "esteban-lepaul",
@@ -116102,9 +116117,9 @@
         "category": "شخصية",
         "publishable": false,
         "headlines": [
-          "وزيرة الإسكان تستعرض جهود قطاع مرافق مياه الشرب والصرف الصحى حتى عام 2026",
+          "مياه سوهاج: تشغيل عدد من مشروعات حياة كريمة بـ3 مليارات جنيه خلال 2026",
           "148 محطة تحلية بطاقة مليونى متر يوميًا| الانتهاء من تنفيذ 470 مشروعًا لمياه الشرب والصرف",
-          "رئيس مياه سوهاج: تنفيذ 2500 وصلة مياه شرب وصرف صحى بتكلفة 20 مليون جنيه| صور"
+          "رئيس مياه سوهاج نفذنا أكثر من 2500 وصلة مياه شرب وصرف صحي"
         ]
       }
     ],
@@ -126082,10 +126097,25 @@
           "التأمينات 2027.. من يتحمل زيادة نسبة الاشتراك الجديدة فى يناير 2027 وكم تبلغ؟",
           "اعتبارا من أول يناير.. التأمينات ترفع الحد الأدنى لأجر الاشتراك إلى 3200 جنيه والأقصى إلى 19300 جنيه"
         ]
+      },
+      {
+        "key": "2027-01-01|sa",
+        "date": "2027-01-01",
+        "country": "sa",
+        "country_name": "السعودية",
+        "traffic": "+200",
+        "traffic_num": 200,
+        "category": "شخصية",
+        "publishable": false,
+        "headlines": [
+          "شامل البدل الإضافي.. إيداع معاشات التأمينات الاجتماعية لشهر يناير 2027 اليوم",
+          "500 ريال إضافية للمتقاعدين مع معاش يناير الخميس المقبل",
+          "مواعيد صرف الدعم والرواتب يناير 2027 في السعودية.. التقاعد غدا وحساب المواطن 10 يناير"
+        ]
       }
     ],
-    "last_seen": "2026-12-31",
-    "total": 4,
+    "last_seen": "2027-01-01",
+    "total": 5,
     "countries": [
       "eg",
       "sa"
@@ -149814,8 +149844,8 @@
         "category": "طقس",
         "publishable": false,
         "headlines": [
-          "أمطار ورياح مثيرة للغبار على عدة مناطق.. وصقيع شمال المملكة",
           "سياحة وترفيه / \"شتاء الباحة\" قطرات الندى تزيّن الأشجار وتنعش المكان",
+          "الأرصاد: طقس بارد إلى شديد البرودة وفرصة للضباب والصقيع وسقوط الأمطار على بعض مناطق المملكة",
           "11 منطقة على موعد مع أمطار رعدية ورياح حتى يوم الثلاثاء"
         ]
       }
@@ -452142,15 +452172,30 @@
           "Welcome to Derry Embraces Horror Stranger Things Avoided",
           "Stranger Things Ends as Derry and Magic Expand Fantasy Entertainment"
         ]
+      },
+      {
+        "key": "2027-01-01|world",
+        "date": "2027-01-01",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "500+",
+        "traffic_num": 500,
+        "category": "فن ومشاهير",
+        "publishable": false,
+        "headlines": [
+          "‘Stranger Things’ Officially Returns to Netflix in 2028 With New Release",
+          "Stranger Things’ New 2028 Prequel Series Takes Big Step Forward In New Production Report",
+          "Stranger Things: Other Worlds – Release Date, Cast, Story and Everything We Know"
+        ]
       }
     ],
-    "last_seen": "2026-12-19",
-    "total": 5,
+    "last_seen": "2027-01-01",
+    "total": 6,
     "countries": [
       "world"
     ],
     "peak_traffic": 1000,
-    "category": "عام"
+    "category": "فن ومشاهير"
   },
   "hilary-swank-pregnant-baby-bump": {
     "slug": "hilary-swank-pregnant-baby-bump",
@@ -777120,10 +777165,25 @@
           "أصالة تعتذر مجدداً عن «أزمة منير»... وتُهدي «حبايبنا»",
           "أصالة تفجر مفاجأة وتعتذر رسمياً: رغم أنني لم أقترف ذنباً"
         ]
+      },
+      {
+        "key": "2027-01-01|eg",
+        "date": "2027-01-01",
+        "country": "eg",
+        "country_name": "مصر",
+        "traffic": "1000+",
+        "traffic_num": 1000,
+        "category": "شخصية",
+        "publishable": false,
+        "headlines": [
+          "أصالة تفجر مفاجأة وتعتذر رسمياً: رغم أنني لم أقترف ذنباً",
+          "أصالة تعتذر لـ محمد منير بنشر أغنية ورسالة مؤثرة لأسرته",
+          "أصالة: أقدم أعتذاري \"حتى ولو لم أقترف ذنبا\""
+        ]
       }
     ],
     "last_seen": "2027-01-01",
-    "total": 9,
+    "total": 10,
     "countries": [
       "eg",
       "sa"
@@ -920610,10 +920670,25 @@
           "James Gray Has Some Brutal Truths",
           "Movie Review – Paper Tiger (2026)"
         ]
+      },
+      {
+        "key": "2027-01-01|world",
+        "date": "2027-01-01",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "فن ومشاهير",
+        "publishable": false,
+        "headlines": [
+          "Paper Tiger film review — 1980s New Yorkers make a perilous Russian connection",
+          "Scarlett Johansson gets caught up in the mob",
+          "Paper Tiger Ending Explained: Does Gary Die, and Why?"
+        ]
       }
     ],
-    "last_seen": "2026-12-30",
-    "total": 9,
+    "last_seen": "2027-01-01",
+    "total": 10,
     "countries": [
       "world"
     ],
@@ -1074812,9 +1074887,9 @@
         "category": "شخصية",
         "publishable": false,
         "headlines": [
-          "رئيس وزراء العراق يغادر جدة",
-          "الزيدي إلى السعودية لأداء مناسك العمرة",
-          "عام / دولة رئيس وزراء جمهورية العراق يؤدي مناسك العمرة"
+          "عام / دولة رئيس وزراء جمهورية العراق يؤدي مناسك العمرة",
+          "رئيس وزراء جمهورية العراق علي فالح الزيدي يغادر جدة",
+          "رئيس الوزراء العراقي يتوجه إلى مكة المكرمة لأداء العمرة"
         ]
       }
     ],
@@ -1283779,14 +1283854,14 @@
         "date": "2027-01-01",
         "country": "world",
         "country_name": "عالمي (Worldwide)",
-        "traffic": "+22000",
-        "traffic_num": 22000,
-        "category": "طقس",
+        "traffic": "20,000+",
+        "traffic_num": 20000,
+        "category": "رياضة",
         "publishable": true,
         "headlines": [
-          "Potentially catastrophic new year storm bears down on California",
-          "Powerful storm pummels California, flooding streets and submerging vehicles",
-          "Los Angeles cancels new year parade after storm leaves thousands in California without power"
+          "‘Bad luck’ may be coming if you do these six common things on January 1",
+          "Is it bad luck to clean on New Year’s Day? The rules on hoovering, bins and washing your hair",
+          "Avoid lobster, wear yellow panties on Jan. 1 for a lucky 2027"
         ]
       }
     ],
@@ -1283797,8 +1283872,8 @@
       "sa",
       "world"
     ],
-    "peak_traffic": 22000,
-    "category": "طقس"
+    "peak_traffic": 20000,
+    "category": "رياضة"
   },
   "trump-cuba-strikes": {
     "slug": "trump-cuba-strikes",
@@ -1287544,8 +1287619,8 @@
         "category": "اقتصاد",
         "publishable": false,
         "headlines": [
-          "سعر الذهب اليوم فى مصر مع مستهل تعاملات الجمعة أول أيام 2027",
-          "سعر الذهب اليوم الخميس 31-12-2026 في مصر بعد التراجع",
+          "سعر الجنيه الذهب اليوم فى مصر الجمعة 1 يناير 2027 يسجل 44720 جنيها",
+          "سعر الذهب اليوم في مصر يواصل الارتفاع بحلول التعاملات المسائية الخميس",
           "ارتفاع عيار 21 الآن بالمصنعية.. سعر الذهب اليوم الجمعة بالصاغة في أول أيام 2027"
         ]
       }
@@ -1288291,14 +1288366,14 @@
         "date": "2027-01-01",
         "country": "sa",
         "country_name": "السعودية",
-        "traffic": "500+",
-        "traffic_num": 500,
-        "category": "سياسة",
+        "traffic": "100+",
+        "traffic_num": 100,
+        "category": "عام",
         "publishable": false,
         "headlines": [
-          "New Year, New Cheer",
-          "\"Happiness, Success And Good Health\": PM Modi Extends New Year Wishes",
-          "President Murmu extends New Year 2027 greetings, calls for collective efforts towards Viksit Bharat"
+          "IPL franchises greet fans on X with messages of unity and hope to welcome 2027",
+          "Welcome 2027! From Abhishek Sharma To Novak Djokovic: Sports Fraternity Wishes Fans Happy New Year With",
+          "\"Happy New Year\": ICC Chair Jay Shah, Gayle, SLC, extend greetings to fans"
         ]
       }
     ],
@@ -1288307,8 +1288382,8 @@
     "countries": [
       "sa"
     ],
-    "peak_traffic": 500,
-    "category": "سياسة"
+    "peak_traffic": 100,
+    "category": "عام"
   },
   "kia": {
     "slug": "kia",
@@ -1288587,8 +1288662,8 @@
         "publishable": false,
         "headlines": [
           "കെ ഫോൺ പാട്ടത്തിന്; പൊതുമേഖലയിൽ നിന്ന് ഒഴിവാക്കാൻ സർക്കാർ, സ്വകാര്യ കമ്പനിക്ക് നൽകാൻ ആലോചന",
-          "കെ ഫോണിനെ പൊതുമേഖലയിൽ നിന്ന് ഒഴിവാക്കാൻ സർക്കാർ നീക്കം; നടത്തിപ്പ് സ്വകാര്യ കമ്പനിക്ക് കൈമാറാൻ ആലോചന",
-          "കെ ഫോൺ സ്വകാര്യ കമ്പനിക്ക് പാട്ടത്തിന് നൽകാൻ ആലോചന ; 125 കോടിയുടെ പ്രവർത്തന നഷ്ടം"
+          "കെ ഫോൺ സ്വകാര്യ കമ്പനിക്ക് പാട്ടത്തിന് നൽകാൻ ആലോചന ; 125 കോടിയുടെ പ്രവർത്തന നഷ്ടം",
+          "കെ ഫോണിനെ പൊതുമേഖലയിൽ നിന്ന് ഒഴിവാക്കാൻ സർക്കാർ നീക്കം; നടത്തിപ്പ് സ്വകാര്യ കമ്പനിക്ക് കൈമാറാൻ ആലോചന"
         ]
       }
     ],
@@ -1288783,8 +1288858,8 @@
         "date": "2027-01-01",
         "country": "eg",
         "country_name": "مصر",
-        "traffic": "100+",
-        "traffic_num": 100,
+        "traffic": "200+",
+        "traffic_num": 200,
         "category": "شخصية",
         "publishable": false,
         "headlines": [
@@ -1288798,7 +1288873,179 @@
     "countries": [
       "eg"
     ],
-    "peak_traffic": 100,
+    "peak_traffic": 200,
     "category": "شخصية"
+  },
+  "midnight-countdown": {
+    "slug": "midnight-countdown",
+    "name": "midnight countdown",
+    "first_seen": "2027-01-01",
+    "appearances": [
+      {
+        "key": "2027-01-01|world",
+        "date": "2027-01-01",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "10000+",
+        "traffic_num": 10000,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "Times Square ball drop 2027: Watch New Year's Eve live",
+          "Times Square guide for New Year's Eve 2027 in NYC: ball drop, performers, traffic and more"
+        ]
+      }
+    ],
+    "last_seen": "2027-01-01",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 10000,
+    "category": "عام"
+  },
+  "chemist-warehouse-cyber-attack": {
+    "slug": "chemist-warehouse-cyber-attack",
+    "name": "chemist warehouse cyber attack",
+    "first_seen": "2027-01-01",
+    "appearances": [
+      {
+        "key": "2027-01-01|world",
+        "date": "2027-01-01",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "10000+",
+        "traffic_num": 10000,
+        "category": "تقنية",
+        "publishable": true,
+        "headlines": [
+          "Chemist Warehouse hacked: Personal details accessed, website shut down",
+          "Chemist Warehouse hack: Personal details accessed, website taken down",
+          "Data stolen from mycar, Peter Alexander and Smiggle in latest cyber breaches"
+        ]
+      }
+    ],
+    "last_seen": "2027-01-01",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 10000,
+    "category": "تقنية"
+  },
+  "dallas-raines": {
+    "slug": "dallas-raines",
+    "name": "dallas raines",
+    "first_seen": "2027-01-01",
+    "appearances": [
+      {
+        "key": "2027-01-01|world",
+        "date": "2027-01-01",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "category": "طقس",
+        "publishable": false,
+        "headlines": [
+          "El Niño-fueled superstorm tears up SoCal with mudslides, tornado",
+          "The New York Times. . Millions of people in Central and Southern California faced flooding on Thursday as a powerful storm system continued to move through the state. Read more: https://nytimes.visitlink.me/3Rwuqv",
+          "Storm dumps over 10 inches of rain in parts of SoCal: Here are the latest totals"
+        ]
+      }
+    ],
+    "last_seen": "2027-01-01",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 2000,
+    "category": "طقس"
+  },
+  "new-years-countdown-central-time": {
+    "slug": "new-years-countdown-central-time",
+    "name": "new years countdown central time",
+    "first_seen": "2027-01-01",
+    "appearances": [
+      {
+        "key": "2027-01-01|world",
+        "date": "2027-01-01",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "What's on CNN after the ball drop? Sara Sidner and Cari Champion take over from Austin",
+          "ABC, Disney+ anger viewers of ‘Dick Clark’s New Year’s Rockin’ Eve with Ryan Seacrest’"
+        ]
+      }
+    ],
+    "last_seen": "2027-01-01",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 2000,
+    "category": "عام"
+  },
+  "chicago-nye-countdown": {
+    "slug": "chicago-nye-countdown",
+    "name": "chicago nye countdown",
+    "first_seen": "2027-01-01",
+    "appearances": [
+      {
+        "key": "2027-01-01|world",
+        "date": "2027-01-01",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "2000+",
+        "traffic_num": 2000,
+        "category": "عام",
+        "publishable": false,
+        "headlines": [
+          "ABC7 Chicago New Year's Eve 2026: 'The Dance' returns for 9th year, Cheryl Scott, Terrell Brown ring in 2027",
+          "WLS moves late news to 9 p.m. for New Year’s Eve, bringing back annual dance production",
+          "ABC7 Chicago Presents: The Dance 2027"
+        ]
+      }
+    ],
+    "last_seen": "2027-01-01",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 2000,
+    "category": "عام"
+  },
+  "dog-daycare": {
+    "slug": "dog-daycare",
+    "name": "dog daycare",
+    "first_seen": "2027-01-01",
+    "appearances": [
+      {
+        "key": "2027-01-01|world",
+        "date": "2027-01-01",
+        "country": "world",
+        "country_name": "عالمي (Worldwide)",
+        "traffic": "200+",
+        "traffic_num": 200,
+        "category": "حوادث وقضايا",
+        "publishable": false,
+        "headlines": [
+          "Video Shows Dogs Escaping From Kennel Before 2 Were Killed by Cars",
+          "Grief-stricken owners mourn dog killed after escaping Brooklyn doggy daycare",
+          "Owner Recounts the Harrowing Moments She Learned Dog Escaped Brooklyn Daycare After 2 Other Dogs Died (Exclusive)"
+        ]
+      }
+    ],
+    "last_seen": "2027-01-01",
+    "total": 1,
+    "countries": [
+      "world"
+    ],
+    "peak_traffic": 200,
+    "category": "حوادث وقضايا"
   }
 }

@@ -4,9 +4,111 @@
   "name_en": "Worldwide",
   "lang": "en",
   "flag": "🌐",
-  "generated_at": "2027-01-01T07:01:39.801560+00:00",
+  "generated_at": "2027-01-01T07:31:40.663066+00:00",
   "day": "2027-01-01",
   "trends": [
+    {
+      "title": "weather",
+      "traffic": "500000+",
+      "traffic_num": 500000,
+      "published": "Thu, 31 Dec 2026 22:30:00 -0800",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-3Tdtvofjnpiv56W35sKruwrL45YMZ98566Cd7L6Elne3CkMvQSQTSD8GeRE",
+      "image_source": "BBC",
+      "news": [
+        {
+          "title": "Storm Eric brings snow and strong winds with warnings issued for parts of UK on New Year's Day",
+          "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo",
+          "source": "BBC",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-3Tdtvofjnpiv56W35sKruwrL45YMZ98566Cd7L6Elne3CkMvQSQTSD8GeRE",
+          "og_title": "Storm Eric brings snow and strong winds with warnings issued for parts of UK on New Year's Day",
+          "og_desc": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+          "og_image": "https://ichef.bbci.co.uk/ace/branded_weather/1200/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg",
+          "ok": true
+        },
+        {
+          "title": "UK weather: Warnings for snow, ice and wind as Storm Eric heads to the UK",
+          "url": "https://news.sky.com/story/uk-weather-yellow-warnings-in-force-as-storm-eric-heads-to-the-uk-13628816",
+          "source": "Sky News",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTztyfeCOdJ4udSLxtlTBRQS3JfQ0t3zGgWSA5rwJ8bSTjh0Zte2bmLmg7pKBs",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        },
+        {
+          "title": "Cold health alert across England as Storm Eric to bring snow and high winds to UK | UK weather",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office",
+          "source": "The Guardian",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNG16IwRcJqMV1-FQ1kJ_Y3eeS7Nqj8zjZB5kZFWvwMm28Yq_-nnCwc9MELrU",
+          "og_title": "Cold health alert across England as Storm Eric to bring snow and high winds to UK",
+          "og_desc": "Met Office issues yellow weather warnings for snow in parts of England and Wales and ice in Scotland",
+          "og_image": "https://i.guim.co.uk/img/media/bdc48326f3818dbbb9f206bae5cdb3eef870f155/149_0_3464_2772/master/3464.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f46420189390a86659e0e7ead40602a1",
+          "ok": true
+        }
+      ],
+      "geos": [
+        "GB"
+      ],
+      "category": "طقس",
+      "icon": "🌤️",
+      "color": "#7fd8ff",
+      "reason": "العنوان يطابق: weather",
+      "publishable": true,
+      "article": {
+        "headline": "Storm Eric hits UK with 80mph gusts and snow on New Year",
+        "summary": "Storm Eric brings snow, ice, and 80mph winds to the UK on New Year's Day, triggering amber and yellow weather alerts.",
+        "body": "Jersey faces the brunt of the storm with a red weather warning and expected gusts reaching 80mph, while parts of Scotland have already seen snowfall accumulation of 20cm. The Scottish Avalanche Information Service warns of a significant avalanche risk across the northern Cairngorms, Creag Meagaidh, and Lochaber areas.\n\nThese severe weather conditions pose substantial health risks, leading the UK Health Security Agency to issue an amber cold health alert for northern England lasting until 8am on Monday. Officials warn that the plummeting temperatures could increase the incidence of strokes, heart attacks, and chest infections, specifically among older and vulnerable populations, putting additional pressure on social care services.\n\nAccording to the Met Office, Storm Eric is bringing a complex mix of hazards. While southern England and Wales face snow and windy conditions, much of Scotland remains under a yellow ice warning with temperatures dropping as low as -8C in some rural locations. Transport authorities advise that heavy rain, snow, and flying debris may disrupt holiday travel throughout the weekend, and the AA projects Monday will be among the busiest days of 2027 for vehicle breakdowns.\n\nTravelers should prepare for potential delays as various warnings remain in effect. A snow warning covering southern and central England, including London, as well as southern and mid-Wales, is valid until 15:00 on New Year's Day. Motorists are encouraged to inspect their vehicles and monitor official transit reports before beginning journeys.",
+        "facts": [
+          {
+            "label": "Red warning gust speed",
+            "value": "80mph"
+          },
+          {
+            "label": "Scotland ice warning expiry",
+            "value": "11:00 New Year's Day"
+          },
+          {
+            "label": "Wales and England snow warning end",
+            "value": "15:00 New Year's Day"
+          },
+          {
+            "label": "Northern England cold health alert end",
+            "value": "8am Monday"
+          },
+          {
+            "label": "Low temperature estimate",
+            "value": "-8C"
+          }
+        ],
+        "tags": [
+          "Storm Eric",
+          "Met Office",
+          "UK Weather",
+          "Snow",
+          "Health Alert"
+        ],
+        "_v": 4,
+        "_by": "gemini",
+        "written_at": "2027-01-01T07:31:59.851806+00:00",
+        "photo": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Cloud_cumulonimbus_at_baltic_sea%281%29.jpg/1280px-Cloud_cumulonimbus_at_baltic_sea%281%29.jpg",
+          "width": 1280,
+          "height": 960,
+          "artist": "Arnold Paul",
+          "license": "CC BY-SA 2.5",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+          "file_page": "https://commons.wikimedia.org/wiki/File:Cloud_cumulonimbus_at_baltic_sea(1).jpg",
+          "stock": true,
+          "topic": "weather"
+        },
+        "photo_v": 8,
+        "_had_data": false,
+        "_localized": false
+      },
+      "card": "cards/world-2027-01-01-weather.png",
+      "published_at": "2027-01-01T07:31:40.663066+00:00"
+    },
     {
       "title": "2027 australia",
       "traffic": "100000+",
@@ -107,8 +209,8 @@
     },
     {
       "title": "new year's day",
-      "traffic": "+22000",
-      "traffic_num": 22000,
+      "traffic": "20,000+",
+      "traffic_num": 20000,
       "published": "Thu, 31 Dec 2026 16:10:00 -0800",
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsDthyj8B66T1tiUS088ybTQXekQkIpd1LMvtvvWDt3TGBi6ZzSpof_qoNvPM",
       "image_source": "Daily Express",
@@ -718,6 +820,16 @@
           "ok": true
         },
         {
+          "title": "Chemist Warehouse website offline after records accessed",
+          "url": "https://www.1news.co.nz/2027/01/01/chemist-warehouse-website-offline-after-records-accessed/",
+          "source": "1News",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5jimRw6HrlMfXeGOsfZ5FmGYeluHkaQ8eywdh0gRZwevXtaomXXgMw1loZbU",
+          "og_title": "Chemist Warehouse website offline after records accessed",
+          "og_desc": "The company said it had identified a “minor customer breach” of about 4300 customers in Australia and New Zealand.",
+          "og_image": "https://tvnz-1-news-prod.cdn.arcpublishing.com/resizer/v2/chemist-warehouse-store-4GFH2VFRDJERFM7WZDYA4MRPR4.jpg?auth=349a118be1406cab6eec59732e528a9f3214524418b11046e272f0d0b6c0885e&quality=70&width=600&height=315&focal=722%2C620",
+          "ok": true
+        },
+        {
           "title": "Data stolen from mycar, Peter Alexander and Smiggle in latest cyber breaches",
           "url": "https://www.abc.net.au/news/2027-01-01/smiggle-peter-alexander-hacks-customer-data-taken/107549748",
           "source": "ABC News & Headlines – Australian Broadcasting Corporation",
@@ -1027,6 +1139,66 @@
       "publishable": false,
       "card": "cards/world-2027-01-01-new-years-countdown-central-time.png",
       "published_at": "2027-01-01T07:01:39.801560+00:00"
+    },
+    {
+      "title": "slate",
+      "traffic": "+1200",
+      "traffic_num": 1200,
+      "published": "Thu, 31 Dec 2026 21:30:00 -0800",
+      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9uXM2KAuqchn2AA-SKWE3DatTYbRL31IsrX7TiIEfTMRA98ZgH_lgLnt7nt8",
+      "image_source": "Slate",
+      "news": [
+        {
+          "title": "The Movies I’m Most Looking Forward To in 2027, Only One of Which Is “The Breakfast Club Meets Inception”",
+          "url": "https://slate.com/culture/2026/12/movies-coming-2027-jennifer-lawrence-dicaprio-coen-brothers.html",
+          "source": "Slate",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9uXM2KAuqchn2AA-SKWE3DatTYbRL31IsrX7TiIEfTMRA98ZgH_lgLnt7nt8",
+          "og_title": "The Movies I’m Most Looking Forward To in 2027, Only One of Which Is “The Breakfast Club Meets Inception”",
+          "og_desc": "Only one of which is “The Breakfast Club meets Inception meets an anime film meets an episode of the John Oliver show that didn’t get aired.”",
+          "og_image": "https://compote.slate.com/images/21f97420-8c13-48d8-a862-36bc02a070b8.jpeg?crop=1560%2C1040%2Cx0%2Cy0&width=1560",
+          "ok": true
+        },
+        {
+          "title": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027",
+          "url": "https://www.theguardian.com/film/2026/dec/29/30-films-to-look-forward-to-in-2027",
+          "source": "The Guardian",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSP6gQbIuqJKicQVRyeowo11IPKvz-bs8NAG5DTfSH5ZuYo7V_BYv2eWc58feo",
+          "og_title": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027",
+          "og_desc": "Godzilla and Kong duke it out, OpenAI gets the Social Network treatment and there’s murderous evil afoot. Our pick of the best films coming to UK cinemas over the next six months",
+          "og_image": "https://i.guim.co.uk/img/media/6ddca48dabca49791fd4d5a38ee82c5d127746e6/0_0_3000_2400/master/3000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3527057cc2a6bc62543da6d630ff8b1a",
+          "ok": true
+        },
+        {
+          "title": "Film Critic Shares Her Most-Anticipated Movie Picks for 2027",
+          "url": "https://www.today.com/video/new-year-movie-watchlist-thomas-crown-affair-narnia-more-276145733528",
+          "source": "TODAY.com",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4CfV0I92548RovRgW3Led698BpY0c-OnEB1WSg9L3hScSXGZnY4K_ESybUE0",
+          "og_title": "Film Critic Shares Her Most-Anticipated Movie Picks for 2027",
+          "og_desc": "Whether you’re cozying up with your family or just need a reason to unwind this winter, film critic Jasmine Simpkins joins TODAY’s Jenna Bush Hager and Sheinelle Jones with must-watch movies to add to your watchlist for the new year. Her picks include the remake of heist film “The Thomas Crown Affair” starring Michael B. Jordan, Greta Gerwig’s “Narnia: The Magician’s Nephew,” and more!",
+          "og_image": "https://media-cldnry.s-nbcnews.com/image/upload/t_social_share_1200x630_center,f_auto,q_auto:best/mpx/2704722219/2026_12/1798732284286_tdy_pop_10a_watchlist_261231_S3_1920x1080-1mqyxk.jpg",
+          "ok": true
+        },
+        {
+          "title": "Everything We Know About STAR WARS: STARFIGHTER",
+          "url": "https://nerdist.com/?post_type=article&p=1112558",
+          "source": "Nerdist",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEz6tgKKUkFqPjkqWmuUurm5ecjjRu85sz_FSyYMGN__MDgfyTKuKo-PqMyAU",
+          "og_title": "Everything We Know About STAR WARS: STARFIGHTER",
+          "og_desc": "Here's everything we know about Lucasfilm's Star Wars: Starfighter, which stars Ryan Gosling in a post-Skywalker Saga standalone adventure.",
+          "og_image": "https://cdn.nerdist.com/wp-content/uploads/2026/11/30093415/Star-Wars-Starfighter-Ryan-Gosling.webp",
+          "ok": true
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "رياضة",
+      "icon": "⚽",
+      "color": "#3ddc97",
+      "reason": "حجم بحث أقل من 10000",
+      "publishable": false,
+      "card": "cards/world-2027-01-01-slate.png",
+      "published_at": "2027-01-01T06:32:24.006193+00:00"
     },
     {
       "title": "nfl playoff bracket",
@@ -1412,54 +1584,55 @@
       "published_at": "2027-01-01T06:32:24.006193+00:00"
     },
     {
-      "title": "slate",
-      "traffic": "1000+",
-      "traffic_num": 1000,
-      "published": "Thu, 31 Dec 2026 21:30:00 -0800",
-      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9uXM2KAuqchn2AA-SKWE3DatTYbRL31IsrX7TiIEfTMRA98ZgH_lgLnt7nt8",
-      "image_source": "Slate",
+      "title": "willem dafoe",
+      "traffic": "+700",
+      "traffic_num": 700,
+      "published": "Thu, 31 Dec 2026 23:00:00 -0800",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKCJ_iqy8yTasDPGB9adzkLz7tuHf-VYptkK8wcEu-99N5uS89gspOFF0U85A",
+      "image_source": "Yahoo",
       "news": [
         {
-          "title": "The Movies I’m Most Looking Forward To in 2027, Only One of Which Is “The Breakfast Club Meets Inception”",
-          "url": "https://slate.com/culture/2026/12/movies-coming-2027-jennifer-lawrence-dicaprio-coen-brothers.html",
-          "source": "Slate",
-          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9uXM2KAuqchn2AA-SKWE3DatTYbRL31IsrX7TiIEfTMRA98ZgH_lgLnt7nt8",
-          "og_title": "The Movies I’m Most Looking Forward To in 2027, Only One of Which Is “The Breakfast Club Meets Inception”",
-          "og_desc": "Only one of which is “The Breakfast Club meets Inception meets an anime film meets an episode of the John Oliver show that didn’t get aired.”",
-          "og_image": "https://compote.slate.com/images/21f97420-8c13-48d8-a862-36bc02a070b8.jpeg?crop=1560%2C1040%2Cx0%2Cy0&width=1560",
+          "title": "Conan O’Brien Apologizes to Willem Dafoe for Making Up a Celebrity Feud Between Them During His Live Shows",
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/conan-o-brien-apologizes-willem-185114656.html",
+          "source": "Yahoo",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKCJ_iqy8yTasDPGB9adzkLz7tuHf-VYptkK8wcEu-99N5uS89gspOFF0U85A",
+          "og_title": "Conan O’Brien Apologizes to Willem Dafoe for Making Up a Celebrity Feud Between Them During His Live Shows",
+          "og_desc": "“I just love that it was such a weird left turn that you and I would have beef,” the comedian told Dafoe on the Dec. 28 episode of the ‘Conan O’Brien Needs a Friend’ podcast",
+          "og_image": "https://s.yimg.com/lo/mysterio/api/f8f854c94033695cb7463d4b51b7d3a4f37a20514a9bfd9c1cc67713dafadf80/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Fcf02ae3c3cf210017ae4babc07466b89.jpg",
           "ok": true
         },
         {
-          "title": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027",
-          "url": "https://www.theguardian.com/film/2026/dec/29/30-films-to-look-forward-to-in-2027",
-          "source": "The Guardian",
-          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSP6gQbIuqJKicQVRyeowo11IPKvz-bs8NAG5DTfSH5ZuYo7V_BYv2eWc58feo",
-          "og_title": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027",
-          "og_desc": "Godzilla and Kong duke it out, OpenAI gets the Social Network treatment and there’s murderous evil afoot. Our pick of the best films coming to UK cinemas over the next six months",
-          "og_image": "https://i.guim.co.uk/img/media/6ddca48dabca49791fd4d5a38ee82c5d127746e6/0_0_3000_2400/master/3000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3527057cc2a6bc62543da6d630ff8b1a",
+          "title": "Conan O’Brien Issues Apology to Willem Dafoe Over Fake Celebrity Feud: “It Was Such a Weird Left Turn”",
+          "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/conan-obrien-apology-willem-dafoe-fake-celebrity-feud-1236786958/",
+          "source": "The Hollywood Reporter",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDtJ7VYKGZSZ6s0Gf-2kAWcnDzEXEjQERTbhPWVUaX5nwQCKDoS3vtlo2XFGE",
+          "og_title": "Conan O’Brien Issues Apology to Willem Dafoe Over Fake Celebrity Feud: “It Was Such a Weird Left Turn”",
+          "og_desc": "“I just doubled down on it, and I would talk about it every night to the crowd for just a little bit,\" the comedian told Dafoe about their made-up \"beef.\"",
+          "og_image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/willem_dafoe_conan_split.jpg?w=1296&h=730&crop=1",
           "ok": true
         },
         {
-          "title": "Film Critic Shares Her Most-Anticipated Movie Picks for 2027",
-          "url": "https://www.today.com/video/new-year-movie-watchlist-thomas-crown-affair-narnia-more-276145733528",
-          "source": "TODAY.com",
-          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4CfV0I92548RovRgW3Led698BpY0c-OnEB1WSg9L3hScSXGZnY4K_ESybUE0",
-          "og_title": "Film Critic Shares Her Most-Anticipated Movie Picks for 2027",
-          "og_desc": "Whether you’re cozying up with your family or just need a reason to unwind this winter, film critic Jasmine Simpkins joins TODAY’s Jenna Bush Hager and Sheinelle Jones with must-watch movies to add to your watchlist for the new year. Her picks include the remake of heist film “The Thomas Crown Affair” starring Michael B. Jordan, Greta Gerwig’s “Narnia: The Magician’s Nephew,” and more!",
-          "og_image": "https://media-cldnry.s-nbcnews.com/image/upload/t_social_share_1200x630_center,f_auto,q_auto:best/mpx/2704722219/2026_12/1798732284286_tdy_pop_10a_watchlist_261231_S3_1920x1080-1mqyxk.jpg",
-          "ok": true
+          "title": "Conan O’Brien apologizes to Willem Dafoe for creating a fake ‘beef’ between them: ‘I just doubled down on it’",
+          "url": "https://ew.com/conan-obrien-apologizes-willem-dafoe-creating-fake-feud-12428053",
+          "source": "Entertainment Weekly",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd2Q3RezhJe40tWrBX87mP7Se9Xdl6T4VIE6jEyPf20i4XWPYCMgxkf_zS3rc",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
         }
       ],
       "geos": [
         "US"
       ],
-      "category": "رياضة",
-      "icon": "⚽",
-      "color": "#3ddc97",
+      "category": "فن ومشاهير",
+      "icon": "🎬",
+      "color": "#c77dff",
       "reason": "حجم بحث أقل من 10000",
       "publishable": false,
-      "card": "cards/world-2027-01-01-slate.png",
-      "published_at": "2027-01-01T06:32:24.006193+00:00"
+      "card": "cards/world-2027-01-01-willem-dafoe.png",
+      "published_at": "2027-01-01T07:31:40.663066+00:00"
     },
     {
       "title": "the take",
@@ -1612,6 +1785,56 @@
       "publishable": false,
       "card": "cards/world-2027-01-01-stranger-things.png",
       "published_at": "2027-01-01T07:01:39.801560+00:00"
+    },
+    {
+      "title": "ryan gosling",
+      "traffic": "500+",
+      "traffic_num": 500,
+      "published": "Thu, 31 Dec 2026 23:10:00 -0800",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQr53F1WgrPpZ_SAQXc0HqSvVIBbfz2KE7_EUrv0Bpjr-gEHW1brQSEW4HGhY",
+      "image_source": "Vulture",
+      "news": [
+        {
+          "title": "Connor Storrie Is Going Evil Mode in Ryan Gosling’s Ghost Rider",
+          "url": "https://www.vulture.com/article/connor-storrie-ghost-rider-villain.html",
+          "source": "Vulture",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQr53F1WgrPpZ_SAQXc0HqSvVIBbfz2KE7_EUrv0Bpjr-gEHW1brQSEW4HGhY",
+          "og_title": "Connor Storrie Is Going Evil Mode in Ryan Gosling’s Ghost Rider",
+          "og_desc": "But which bad guy will he be?",
+          "og_image": "https://pyxis.nymag.com/v1/imgs/283/976/1b673cab3a921cf3127b18ca7c010d1240-connor-storrie.1x.rsocial.w1200.jpg",
+          "ok": true
+        },
+        {
+          "title": "Ryan Gosling's Ghost Rider Movie Eyes Its Next Major Character",
+          "url": "https://www.cbr.com/ryan-gosling-ghost-rider-movie-eyes-next-major-character/",
+          "source": "Comic Book Resources",
+          "thumb": "",
+          "og_title": "Ryan Gosling's Ghost Rider Movie Eyes Its Next Major Character",
+          "og_desc": "This might get extremely intriguing for the Ghost Rider reboot — for one specific reason.",
+          "og_image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/11/ghost-rider-roars-in-the-spirit-of-vengeance-sequel.jpg?w=1600&h=900&fit=crop",
+          "ok": true
+        },
+        {
+          "title": "Heated Rivalry's Connor Storrie joins MCU as villain in Marvel's 'Ghostrider'",
+          "url": "https://www.indy100.com/showbiz/connor-storrie-heated-rivalry-marvel-ghostrider",
+          "source": "Indy100",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXrPL-7kS8_hnrIWdEMaSIXkp1VSJNrJBT8ELq40r18OpA7XHEAeO376NF9A8",
+          "og_title": "Heated Rivalry's Connor Storrie joins MCU as villain in Marvel's 'Ghostrider'",
+          "og_desc": "Connor Storrie is entering his villain era. It has been confirmed the Heated Rivalry star has joined the Marvel Cinematic Universe, starring as the antagonist in upcoming film Ghostrider alongside Ryan Gosling. This news comes after reports back in October Storrie was circling the role in the film t...",
+          "og_image": "https://www.indy100.com/media-library/image.jpg?id=69052683&width=1200&height=600&coordinates=0%2C171%2C0%2C1784",
+          "ok": true
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "فن ومشاهير",
+      "icon": "🎬",
+      "color": "#c77dff",
+      "reason": "حجم بحث أقل من 10000",
+      "publishable": false,
+      "card": "cards/world-2027-01-01-ryan-gosling.png",
+      "published_at": "2027-01-01T07:31:40.663066+00:00"
     },
     {
       "title": "trump emergency power grid orders",
@@ -2064,57 +2287,6 @@
       "reason": "ورد لفظ حسّاس: lawsuit",
       "publishable": false,
       "card": "cards/world-2027-01-01-nicki-minaj.png",
-      "published_at": "2027-01-01T06:02:04.007024+00:00"
-    },
-    {
-      "title": "conan o'brien",
-      "traffic": "200+",
-      "traffic_num": 200,
-      "published": "Thu, 31 Dec 2026 21:20:00 -0800",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKCJ_iqy8yTasDPGB9adzkLz7tuHf-VYptkK8wcEu-99N5uS89gspOFF0U85A",
-      "image_source": "Yahoo",
-      "news": [
-        {
-          "title": "Conan O’Brien Apologizes to Willem Dafoe for Making Up a Celebrity Feud Between Them During His Live Shows",
-          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/conan-o-brien-apologizes-willem-185114656.html",
-          "source": "Yahoo",
-          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKCJ_iqy8yTasDPGB9adzkLz7tuHf-VYptkK8wcEu-99N5uS89gspOFF0U85A",
-          "og_title": "Conan O’Brien Apologizes to Willem Dafoe for Making Up a Celebrity Feud Between Them During His Live Shows",
-          "og_desc": "“I just love that it was such a weird left turn that you and I would have beef,” the comedian told Dafoe on the Dec. 28 episode of the ‘Conan O’Brien Needs a Friend’ podcast",
-          "og_image": "https://s.yimg.com/lo/mysterio/api/f8f854c94033695cb7463d4b51b7d3a4f37a20514a9bfd9c1cc67713dafadf80/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Fcf02ae3c3cf210017ae4babc07466b89.jpg",
-          "ok": true
-        },
-        {
-          "title": "Conan O’Brien Issues Apology to Willem Dafoe Over Fake Celebrity Feud: “It Was Such a Weird Left Turn”",
-          "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/conan-obrien-apology-willem-dafoe-fake-celebrity-feud-1236786958/",
-          "source": "The Hollywood Reporter",
-          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDtJ7VYKGZSZ6s0Gf-2kAWcnDzEXEjQERTbhPWVUaX5nwQCKDoS3vtlo2XFGE",
-          "og_title": "Conan O’Brien Issues Apology to Willem Dafoe Over Fake Celebrity Feud: “It Was Such a Weird Left Turn”",
-          "og_desc": "“I just doubled down on it, and I would talk about it every night to the crowd for just a little bit,\" the comedian told Dafoe about their made-up \"beef.\"",
-          "og_image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/willem_dafoe_conan_split.jpg?w=1296&h=730&crop=1",
-          "ok": true
-        },
-        {
-          "title": "Conan O’Brien apologizes to Willem Dafoe for creating a fake ‘beef’ between them: ‘I just doubled down on it’",
-          "url": "https://ew.com/conan-obrien-apologizes-willem-dafoe-creating-fake-feud-12428053",
-          "source": "Entertainment Weekly",
-          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd2Q3RezhJe40tWrBX87mP7Se9Xdl6T4VIE6jEyPf20i4XWPYCMgxkf_zS3rc",
-          "og_title": "",
-          "og_desc": "",
-          "og_image": "",
-          "ok": false,
-          "error": "HTTPError"
-        }
-      ],
-      "geos": [
-        "US"
-      ],
-      "category": "فن ومشاهير",
-      "icon": "🎬",
-      "color": "#c77dff",
-      "reason": "حجم بحث أقل من 10000",
-      "publishable": false,
-      "card": "cards/world-2027-01-01-conan-obrien.png",
       "published_at": "2027-01-01T06:02:04.007024+00:00"
     },
     {
@@ -2671,6 +2843,260 @@
       "publishable": false,
       "card": "cards/world-2027-01-01-miles-teller.png",
       "published_at": "2027-01-01T07:01:39.801560+00:00"
+    },
+    {
+      "title": "elle fanning",
+      "traffic": "200+",
+      "traffic_num": 200,
+      "published": "Thu, 31 Dec 2026 23:10:00 -0800",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhAoxTGQMaZ1OUt7VkM8wZ6KJN-7MXe_lpD9ik2bBoj66J5l7YrkuEjk4nv4k",
+      "image_source": "ABC News - Breaking News, Latest News and Videos",
+      "news": [
+        {
+          "title": "Elle Fanning announces engagement to Gus Wenner",
+          "url": "https://abcnews.com/GMA/Culture/elle-fanning-announces-engagement-gus-wenner/story?id=138620546",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhAoxTGQMaZ1OUt7VkM8wZ6KJN-7MXe_lpD9ik2bBoj66J5l7YrkuEjk4nv4k",
+          "og_title": "Elle Fanning announces engagement to Gus Wenner",
+          "og_desc": "Elle Fanning and Gus Wenner announced their engagement on Instagram on Wednesday.",
+          "og_image": "https://i.abcnewsfe.com/a/012d3d38-73c4-4fb4-ab76-6410a489009a/GettyImages-2151260020_1796266883056_hpMain_16x9.jpg?w=1600",
+          "ok": true
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "عام",
+      "icon": "🌐",
+      "color": "#9aa4b2",
+      "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+      "publishable": false,
+      "card": "cards/world-2027-01-01-elle-fanning.png",
+      "published_at": "2027-01-01T07:31:40.663066+00:00"
+    },
+    {
+      "title": "lindsay lohan",
+      "traffic": "200+",
+      "traffic_num": 200,
+      "published": "Thu, 31 Dec 2026 23:00:00 -0800",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSnL4ZpGS8-nbS7a0CCXQjy7_lfzfQmDCNt44ouRKCFNCxYEyAK4zYLa2sQVk",
+      "image_source": "IMDb",
+      "news": [
+        {
+          "title": "Kit Harington & Lindsay Lohan Lead First Look at New 8-Part Streaming Thriller Based on Hit Novel",
+          "url": "https://www.imdb.com/news/ni66172261/?ref_=nmnw_art_perm",
+          "source": "IMDb",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSnL4ZpGS8-nbS7a0CCXQjy7_lfzfQmDCNt44ouRKCFNCxYEyAK4zYLa2sQVk",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false
+        },
+        {
+          "title": "Lindsay Lohan’s New 8-Part Psychological Thriller Officially Arrives in March",
+          "url": "https://collider.com/count-my-lies-hulu-release-date-kit-harington-katherine-lanasa-sophia-bush/",
+          "source": "Collider",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwPSfqdW62l9oiOJ1ugTlnH6bPZk0FQZuUAY9eOlPfPVsw3rC1kfwymlFIzoo",
+          "og_title": "Lindsay Lohan’s New 8-Part Psychological Thriller Officially Arrives in March",
+          "og_desc": "Kit Harington, Katherine LaNasa, and Sophia Bush are joining Lindsay Lohan and Shailene Woodley in Hulu's new thriller Count My Lies this March.",
+          "og_image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/07/lindsay-lohan.jpg?w=1200&h=675&fit=crop",
+          "ok": true
+        },
+        {
+          "title": "Shailene Woodley’s Housemaid Replacement Officially Confirms Release Date",
+          "url": "https://screenrant.com/shailene-woodley-count-my-lies-housemaid-replacement-hulu-release-date/",
+          "source": "ScreenRant",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQS7rItPC5NG-mkShilMYP6fyWpYauFSBDXWcihyOe_JI0NluumQXVEDso7WN0",
+          "og_title": "Shailene Woodley’s Housemaid Replacement Officially Confirms Release Date",
+          "og_desc": "Woodley's series explained.",
+          "og_image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/shailene-woodley-at-disney-upfront-2026.jpg?w=1600&h=900&fit=crop",
+          "ok": true
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "عام",
+      "icon": "🌐",
+      "color": "#9aa4b2",
+      "reason": "حجم بحث أقل من 10000",
+      "publishable": false,
+      "card": "cards/world-2027-01-01-lindsay-lohan.png",
+      "published_at": "2027-01-01T07:31:40.663066+00:00"
+    },
+    {
+      "title": "ken jeong",
+      "traffic": "200+",
+      "traffic_num": 200,
+      "published": "Thu, 31 Dec 2026 22:50:00 -0800",
+      "image": "",
+      "image_source": "",
+      "news": [],
+      "geos": [
+        "US"
+      ],
+      "category": "عام",
+      "icon": "🌐",
+      "color": "#9aa4b2",
+      "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+      "publishable": false,
+      "card": "cards/world-2027-01-01-ken-jeong.png",
+      "published_at": "2027-01-01T07:31:40.663066+00:00"
+    },
+    {
+      "title": "ktvb",
+      "traffic": "200+",
+      "traffic_num": 200,
+      "published": "Thu, 31 Dec 2026 22:50:00 -0800",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgv3q5bt4-aj8LDeX3F7ea_qJPap1ZSg-TynVVugyBMgye51E5BUIZvw_brq0",
+      "image_source": "KTVB",
+      "news": [
+        {
+          "title": "Security breach on Idaho Fish and Game third-party site; multiple states potentially affected",
+          "url": "https://www.ktvb.com/article/news/local/security-breach-idaho-fish-and-game-third-party-site-multiple-states-potentially-affected/277-3bb68402-183b-4a53-9084-c64c9e6024dd",
+          "source": "KTVB",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgv3q5bt4-aj8LDeX3F7ea_qJPap1ZSg-TynVVugyBMgye51E5BUIZvw_brq0",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        },
+        {
+          "title": "Kansas’ app for hunting and fishing licenses involved in cybersecurity incident",
+          "url": "https://www.ksn.com/news/state-regional/kansas-app-for-hunting-and-fishing-licenses-involved-in-cybersecurity-incident/",
+          "source": "KSN-TV",
+          "thumb": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdPP4W6nuBVoVr_xcfc2CzTkRLqBWonvdSBRS1cifA4VMNMQRs8MLSpA7OCJ8",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        },
+        {
+          "title": "Idaho’s Fish and Game vendor affected by recent multi-state security breach",
+          "url": "https://www.eastidahonews.com/2026/12/idahos-fish-and-game-vendor-affected-by-recent-multi-state-security-breach/",
+          "source": "East Idaho News",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKZMD4hulEs4M0ZsPU3LB0ZvcrwOU8e5lcIfFWFuGe2ev7ZpT53Lo3setJxl8",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "رياضة",
+      "icon": "⚽",
+      "color": "#3ddc97",
+      "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+      "publishable": false,
+      "card": "cards/world-2027-01-01-ktvb.png",
+      "published_at": "2027-01-01T07:31:40.663066+00:00"
+    },
+    {
+      "title": "space needle fireworks",
+      "traffic": "200+",
+      "traffic_num": 200,
+      "published": "Thu, 31 Dec 2026 22:50:00 -0800",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsMx4sLEvK3MJU05ldYKanBh8OHmIHUA_MADFd9tvlf-qV0ZxUKkTct1TTSdo",
+      "image_source": "KING5.com",
+      "news": [
+        {
+          "title": "Seattle prepares to ring in 2027 with fireworks, lasers and heightened security",
+          "url": "https://www.king5.com/article/news/local/seattle/seattle-prepares-to-ring-in-2027-with-fireworks-lasers-and-heightened-security/281-53cdf0f0-d9cb-404e-842a-7634495c5ea7",
+          "source": "KING5.com",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsMx4sLEvK3MJU05ldYKanBh8OHmIHUA_MADFd9tvlf-qV0ZxUKkTct1TTSdo",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        },
+        {
+          "title": "The Space Needle and beyond: Plenty of events to ring in the New Year",
+          "url": "https://www.seattletimes.com/entertainment/events/new-years-eve-fireworks-and-events-around-seattle-to-ring-in-2027/",
+          "source": "The Seattle Times",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVWCVFgXdL-aqT_H785PLXk5WBw17cHeDTHggbZ77R3W42QHO_9exA34fgkCg",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false
+        },
+        {
+          "title": "How to watch 'New Year's at the Needle' fireworks show",
+          "url": "https://www.kgw.com/article/entertainment/events/how-to-watch-new-years-at-the-needle-fireworks-show/283-18203f52-a070-4980-9b38-83bc4b6cccf7",
+          "source": "KGW",
+          "thumb": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQactNpP7FiZpyUiTYM9KAaNaZTo09naiSm1EpmdhwfYtss8vnal1nveFKt6Wc",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false,
+          "error": "HTTPError"
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "فضول عام",
+      "icon": "🐾",
+      "color": "#8fd694",
+      "reason": "مصادر غير كافية (أقل من خبرين حقيقيين)",
+      "publishable": false,
+      "card": "cards/world-2027-01-01-space-needle-fireworks.png",
+      "published_at": "2027-01-01T07:31:40.663066+00:00"
+    },
+    {
+      "title": "emilia clarke",
+      "traffic": "200+",
+      "traffic_num": 200,
+      "published": "Thu, 31 Dec 2026 22:40:00 -0800",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbsR-fIKA9GKq_9JYJOG146gz9dRQ9flsevx_niLCrmyJVVNyCptXOgXfkjkU",
+      "image_source": "IMDb",
+      "news": [
+        {
+          "title": "’Sons of Anarchy’s Charlie Hunnam Officially Returns to the Crime Genre in 2027",
+          "url": "https://www.imdb.com/news/ni66168955/?ref_=nm_nwr_1",
+          "source": "IMDb",
+          "thumb": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbsR-fIKA9GKq_9JYJOG146gz9dRQ9flsevx_niLCrmyJVVNyCptXOgXfkjkU",
+          "og_title": "",
+          "og_desc": "",
+          "og_image": "",
+          "ok": false
+        },
+        {
+          "title": "Emilia Clarke’s (Very) R-Rated Crime Thriller Officially Arrives in 2 Weeks",
+          "url": "https://collider.com/criminal-series-premiere-airdate/",
+          "source": "Collider",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBrAMc7prNVrYEGuYKUdaSq0E3-srDhJoeiqOskCuLhTWzCNavn55W2UY48gk",
+          "og_title": "Emilia Clarke’s (Very) R-Rated Crime Thriller Officially Arrives in 2 Weeks",
+          "og_desc": "Emilia Clarke and Adria Arjona's new adaptation of a hit graphic novel officially arrives in just 2 weeks.",
+          "og_image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/criminal-emillia-clarke.jpg?w=1600&h=900&fit=crop",
+          "ok": true
+        },
+        {
+          "title": "Criminal Key Art: Two Stories, One World & A Whole Lot of Bad Choices",
+          "url": "https://bleedingcool.com/tv/criminal-key-art-two-stories-one-world-a-whole-lot-of-bad-choices/",
+          "source": "Bleeding Cool News",
+          "thumb": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVjxk4qK41yt7j_itFl1FNHKbczxghhtdmEK2Lrd3ZNADZ5lNVUEZuCO4hOIY",
+          "og_title": "Criminal Key Art: Two Stories, One World & A Whole Lot of Bad Choices",
+          "og_desc": "Check out new key art for Prime Video's live-action series adaptation of Ed Brubaker and Sean Phillips's multi-Eisner Award-winning Criminal, with Part One debuting on January 13th.",
+          "og_image": "https://bleedingcool.com/wp-content/uploads/2026/12/MixCollage-29-Dec-2026-03-15-PM-2349-2000x1125.jpg",
+          "ok": true
+        }
+      ],
+      "geos": [
+        "US"
+      ],
+      "category": "حوادث وقضايا",
+      "icon": "⛔",
+      "color": "#ff6b6b",
+      "reason": "ورد لفظ حسّاس: crime",
+      "publishable": false,
+      "card": "cards/world-2027-01-01-emilia-clarke.png",
+      "published_at": "2027-01-01T07:31:40.663066+00:00"
     }
   ]
 }
